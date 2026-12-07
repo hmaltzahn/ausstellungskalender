@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:29b6fd3740b4f8c8-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:🎨 Letzter Tag: Maurizio Cattelan. NIGHT (Berlin)
@@ -25,7 +25,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:b0bb3997a62e733f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:🎨 Letzter Tag: Ryuichi Sakamoto: seeing sound\, hearing time (Be
@@ -41,7 +41,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eb92407bcb0eaee1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:📷 Letzter Tag: Carrie Mae Weems: The Heart of the Matter (Berlin
@@ -57,7 +57,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:99d2c143a9be4ef3-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Christoph Schlingensief: Es ist nicht mehr mein P
@@ -73,7 +73,7 @@ URL:https://www.berlinerfestspiele.de/en/gropius-bau/ueber-uns/presse
 END:VEVENT
 BEGIN:VEVENT
 UID:00fe07157671832b-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎨 Letzter Tag: Rubens\, Jordaens\, van Dyck. Flämische Meisterz
@@ -89,7 +89,7 @@ URL:https://www.smb.museum/ausstellungen/vorschau/
 END:VEVENT
 BEGIN:VEVENT
 UID:036c6482fe92c73d-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:📷 Letzter Tag: Materialitäten der Fotografie (Berlin)
@@ -106,7 +106,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:8a314fd720e27117-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:📷 Eröffnung: Paul McCartney: Photographs 1963–64. Eyes of the
@@ -122,7 +122,7 @@ URL:https://www.visitberlin.de/de/node/2296678
 END:VEVENT
 BEGIN:VEVENT
 UID:8a314fd720e27117-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:📷 Letzter Tag: Paul McCartney: Photographs 1963–64. Eyes of th
@@ -138,7 +138,7 @@ URL:https://www.visitberlin.de/de/node/2296678
 END:VEVENT
 BEGIN:VEVENT
 UID:05a4ae7c8d52972d-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:🎨 Eröffnung: Schatten Reich. Die andere deutsche Kunst 1933–1
@@ -157,7 +157,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:05a4ae7c8d52972d-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:🎨 Letzter Tag: Schatten Reich. Die andere deutsche Kunst 1933–
@@ -176,7 +176,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:6aef3e2250a1bd55-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:📷 Eröffnung: Helen Levitt: City at Play (Berlin)
@@ -191,7 +191,7 @@ URL:https://www.visitberlin.de/en/node/2296911
 END:VEVENT
 BEGIN:VEVENT
 UID:6aef3e2250a1bd55-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:📷 Letzter Tag: Helen Levitt: City at Play (Berlin)
@@ -206,7 +206,7 @@ URL:https://www.visitberlin.de/en/node/2296911
 END:VEVENT
 BEGIN:VEVENT
 UID:55b282ad1a7dc6a6-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:📷 Eröffnung: EMOP Berlin 2027 – Europäischer Monat der Fotog
@@ -222,7 +222,7 @@ URL:https://www.visitberlin.de/de/node/2262730
 END:VEVENT
 BEGIN:VEVENT
 UID:55b282ad1a7dc6a6-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:📷 Letzter Tag: EMOP Berlin 2027 – Europäischer Monat der Foto
@@ -238,7 +238,7 @@ URL:https://www.visitberlin.de/de/node/2262730
 END:VEVENT
 BEGIN:VEVENT
 UID:eb7b90a8dc1c23a8-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎨 Eröffnung: Verner Panton – World of Colours (Berlin)
@@ -255,7 +255,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:eb7b90a8dc1c23a8-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:🎨 Letzter Tag: Verner Panton – World of Colours (Berlin)
@@ -272,7 +272,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:59b45f97186f5c74-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🎨 Eröffnung: Böcklin. Jenseits des Mythos (Berlin)
@@ -289,7 +289,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:59b45f97186f5c74-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:🎨 Letzter Tag: Böcklin. Jenseits des Mythos (Berlin)
@@ -306,7 +306,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:100d015b539bb298-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🎨 Eröffnung: Wenn ich an Deutschland denke (Berlin)
@@ -321,7 +321,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:100d015b539bb298-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:🎨 Letzter Tag: Wenn ich an Deutschland denke (Berlin)
@@ -336,7 +336,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:77e0214bcadccaee-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🎨 Eröffnung: Huma Bhabha (Berlin)
@@ -351,7 +351,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:77e0214bcadccaee-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:🎨 Letzter Tag: Huma Bhabha (Berlin)
@@ -366,7 +366,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6b7a22bb8da2dcc5-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:🎨 Eröffnung: Florentina Holzinger: SEAWORLD -V-E-N-I-C-E- BERLI
@@ -382,7 +382,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6b7a22bb8da2dcc5-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:🎨 Letzter Tag: Florentina Holzinger: SEAWORLD -V-E-N-I-C-E- BERL
@@ -398,7 +398,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ca2d90086d5789-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:📷 Eröffnung: Katharina Sieverding. Retrospektive (Berlin)
@@ -415,7 +415,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ca2d90086d5789-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:📷 Letzter Tag: Katharina Sieverding. Retrospektive (Berlin)
@@ -432,7 +432,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:1e28a058b8066fbf-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:🎨 Eröffnung: Firelei Báez (CHANEL Commission) (Berlin)
@@ -447,7 +447,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1e28a058b8066fbf-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:🎨 Letzter Tag: Firelei Báez (CHANEL Commission) (Berlin)
@@ -462,7 +462,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:99810f0d18a63dcf-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:🎨 Eröffnung: Ai Weiwei im Bode-Museum (Berlin)
@@ -479,7 +479,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:99810f0d18a63dcf-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280604
 DTEND;VALUE=DATE:20280605
 SUMMARY:🎨 Letzter Tag: Ai Weiwei im Bode-Museum (Berlin)
@@ -496,7 +496,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:91e69e47cd62e72c-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:🎨 Eröffnung: Thomas Gainsborough. Maler des Lebendigen (Berlin)
@@ -513,7 +513,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:91e69e47cd62e72c-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:🎨 Letzter Tag: Thomas Gainsborough. Maler des Lebendigen (Berlin
@@ -531,7 +531,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:873f39c35f83b860-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:🎨 Eröffnung: Transmodernisms: Emily Carr (Berlin)
@@ -546,7 +546,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:873f39c35f83b860-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:🎨 Letzter Tag: Transmodernisms: Emily Carr (Berlin)
@@ -561,7 +561,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:a156e479537da485-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:🎨 Eröffnung: Jonathan Meese: GESAMTKUNSTWERK „ERZBUCH“ (Ber
@@ -579,7 +579,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:a156e479537da485-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:🎨 Letzter Tag: Jonathan Meese: GESAMTKUNSTWERK „ERZBUCH“ (Be
@@ -597,7 +597,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:abba6097984651ed-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:🎨 Eröffnung: Große Abstraktion. Internationaler Aufbruch in de
@@ -616,7 +616,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:abba6097984651ed-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:🎨 Letzter Tag: Große Abstraktion. Internationaler Aufbruch in d
@@ -635,7 +635,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:1110a45a4cd752f3-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:🎨 Eröffnung: Rosa Barba: Myth and Mercury (Berlin)
@@ -650,7 +650,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1110a45a4cd752f3-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:🎨 Letzter Tag: Rosa Barba: Myth and Mercury (Berlin)
@@ -665,7 +665,7 @@ URL:https://www.e-flux.com/announcements/6788461/programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d0bf7823bea5d9a6-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:🎨 Eröffnung: James Turrell (Berlin)
@@ -682,7 +682,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:d0bf7823bea5d9a6-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280702
 DTEND;VALUE=DATE:20280703
 SUMMARY:🎨 Letzter Tag: James Turrell (Berlin)
@@ -699,7 +699,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a2fc5e167803e3-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:🎨 Eröffnung: Hans Op de Beeck (Berlin)
@@ -714,7 +714,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a2fc5e167803e3-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:🎨 Letzter Tag: Hans Op de Beeck (Berlin)
@@ -729,7 +729,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1081ac6fb9b077d1-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:🎨 Eröffnung: M.K. Čiurlionis. Von einer anderen Welt (Berlin)
@@ -746,7 +746,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:1081ac6fb9b077d1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280123
 DTEND;VALUE=DATE:20280124
 SUMMARY:🎨 Letzter Tag: M.K. Čiurlionis. Von einer anderen Welt (Berlin)
@@ -763,7 +763,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:57f0988ad849adc8-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:🎨 Eröffnung: Keith Haring Lives (Berlin)
@@ -778,7 +778,7 @@ URL:https://www.museumsportal-berlin.de/en/exhibitions/map/
 END:VEVENT
 BEGIN:VEVENT
 UID:57f0988ad849adc8-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280123
 DTEND;VALUE=DATE:20280124
 SUMMARY:🎨 Letzter Tag: Keith Haring Lives (Berlin)
@@ -793,7 +793,7 @@ URL:https://www.museumsportal-berlin.de/en/exhibitions/map/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef113f09ece99a0-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:🎨 Eröffnung: Cosima von Bonin (Berlin)
@@ -808,7 +808,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1ef113f09ece99a0-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:🎨 Letzter Tag: Cosima von Bonin (Berlin)
@@ -823,7 +823,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:a69212efda82461f-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:🎨 Eröffnung: Cranach – Menschen – Bilder (Berlin)
@@ -840,7 +840,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:a69212efda82461f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280131
 DTEND;VALUE=DATE:20280201
 SUMMARY:🎨 Letzter Tag: Cranach – Menschen – Bilder (Berlin)
@@ -857,7 +857,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:804b06eece636ee2-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:📷 Eröffnung: Taryn Simon: Father Country I Do Love You (Berlin)
@@ -872,7 +872,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:804b06eece636ee2-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280501
 DTEND;VALUE=DATE:20280502
 SUMMARY:📷 Letzter Tag: Taryn Simon: Father Country I Do Love You (Berlin
@@ -888,7 +888,7 @@ URL:https://e-flux.com/announcements/6788051/annual-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1625ed087d777546-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:📷 Eröffnung: Die Kunst zu sehen. Zeitgenössische Fotografie un
@@ -907,7 +907,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:1625ed087d777546-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280423
 DTEND;VALUE=DATE:20280424
 SUMMARY:📷 Letzter Tag: Die Kunst zu sehen. Zeitgenössische Fotografie u
@@ -926,7 +926,7 @@ URL:https://www.preussischer-kulturbesitz.de/fileadmin/user_upload_SPK/docu
 END:VEVENT
 BEGIN:VEVENT
 UID:070bf6526a43f4c7-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎨 Letzter Tag: Die Impressionisten. Monet\, Morisot\, Renoir und
@@ -942,7 +942,7 @@ URL:https://www.museum-barberini.de/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:c2e27727e37de5bd-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Elmgreen & Dragset: Stillleben mit Gemüse (Frank
@@ -958,7 +958,7 @@ URL:https://newsroom.staedelmuseum.de/en/node/56
 END:VEVENT
 BEGIN:VEVENT
 UID:cfe91c8cd6669f22-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Maria Magdalena. Sünde. Beten. Lieben. (Frankfur
@@ -974,7 +974,7 @@ URL:https://newsroom.staedelmuseum.de/en/node/56
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe2dd4545ab9113-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎨 Letzter Tag: Leonor Fini (Frankfurt am Main)
@@ -989,7 +989,7 @@ URL:https://www.schirn.de/en/story/die-schirn-in-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20afeb36eb1c0c33-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎨 Eröffnung: Im Paradiesgarten. Kunst und Naturwahrnehmung um 1
@@ -1005,7 +1005,7 @@ URL:https://www.staedelmuseum.de/en/welcome-to-paradise
 END:VEVENT
 BEGIN:VEVENT
 UID:20afeb36eb1c0c33-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:🎨 Letzter Tag: Im Paradiesgarten. Kunst und Naturwahrnehmung um 
@@ -1021,7 +1021,7 @@ URL:https://www.staedelmuseum.de/en/welcome-to-paradise
 END:VEVENT
 BEGIN:VEVENT
 UID:63eced9f0d6e40df-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:🎨 Letzter Tag: Von Monet bis Picasso. Jüdische Kunstsammler:inn
@@ -1039,7 +1039,7 @@ URL:https://markk-hamburg.de/wp-content/uploads/2026/06/Ausstellungsempfehl
 END:VEVENT
 BEGIN:VEVENT
 UID:b53232d370fe1ec5-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:🎨 Letzter Tag: This is the modern world. Durchbrüche in der Kun
@@ -1057,7 +1057,7 @@ URL:https://www.hamburg.de/kultur/ausstellung/this-is-the-modern-world-1123
 END:VEVENT
 BEGIN:VEVENT
 UID:64e8a858e7b41c6f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎨 Letzter Tag: Joyce Pensato (Hamburg)
@@ -1072,7 +1072,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:ca1a903c039f8485-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:🎨 Letzter Tag: Hito Steyerl (Hamburg)
@@ -1087,7 +1087,7 @@ URL:https://www.deichtorhallen.de/en/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:98df6a5e3936ba0f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:🎨 Letzter Tag: Tomás Saraceno: Ancestral Futures (München)
@@ -1104,7 +1104,7 @@ URL:https://www.muenchen.de/sehenswuerdigkeiten/museen/vorschau-der-muenchn
 END:VEVENT
 BEGIN:VEVENT
 UID:7a71335b313516c9-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎨 Letzter Tag: Barcelona moderna. Von Gaudí bis Picasso (Münch
@@ -1122,7 +1122,7 @@ URL:https://www.muenchen.de/sehenswuerdigkeiten/museen/vorschau-der-muenchn
 END:VEVENT
 BEGIN:VEVENT
 UID:52f3a814a0be3eb0-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:🎨 Letzter Tag: Maria Jarema (München)
@@ -1137,7 +1137,7 @@ URL:https://www.munich.travel/en/topics/arts-culture/exhibitions-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:505c42cafce265db-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:🎨 Letzter Tag: Diane Severin Nguyen. Powerless (München)
@@ -1152,7 +1152,7 @@ URL:https://www.munich.travel/en/topics/arts-culture/exhibitions-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:ab1474de8d4a1c4e-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎨 Letzter Tag: Liaisons françaises. Französische Malerei in Ba
@@ -1168,7 +1168,7 @@ URL:https://www.munich.travel/en/topics/arts-culture/exhibitions-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:972ce55d4fe1ea19-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:🎨 Eröffnung: Die Künstlerinnen des Blauen Reiter (München)
@@ -1183,7 +1183,7 @@ URL:https://www.munich.travel/en/topics/arts-culture/exhibitions-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:972ce55d4fe1ea19-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280423
 DTEND;VALUE=DATE:20280424
 SUMMARY:🎨 Letzter Tag: Die Künstlerinnen des Blauen Reiter (München)
@@ -1198,7 +1198,7 @@ URL:https://www.munich.travel/en/topics/arts-culture/exhibitions-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:dcac37bb439a3f65-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:🎨 Letzter Tag: Along the Color Line (Köln)
@@ -1213,7 +1213,7 @@ URL:https://www.nrw-tourism.com/culture/top-exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:5e08ee9f8de1788f-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:📷 Eröffnung: In the Stream of Images: Video\, Film und Fotograf
@@ -1230,7 +1230,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:5e08ee9f8de1788f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:📷 Letzter Tag: In the Stream of Images: Video\, Film und Fotogra
@@ -1247,7 +1247,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:252ce4f14c3a4bbd-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:📷 Eröffnung: August Sander: Menschen des 20. Jahrhunderts (Köl
@@ -1263,7 +1263,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:252ce4f14c3a4bbd-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:📷 Letzter Tag: August Sander: Menschen des 20. Jahrhunderts (Kö
@@ -1279,7 +1279,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:33a19b863b3b509b-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:📷 Eröffnung: Fotopapier: Die Haut der Bilder (Köln)
@@ -1294,7 +1294,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:33a19b863b3b509b-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:📷 Letzter Tag: Fotopapier: Die Haut der Bilder (Köln)
@@ -1309,7 +1309,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d96af4c05b800367-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:🎨 Eröffnung: Lorna Simpson (Wolfgang-Hahn-Preis 2027) (Köln)
@@ -1324,7 +1324,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d96af4c05b800367-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280326
 DTEND;VALUE=DATE:20280327
 SUMMARY:🎨 Letzter Tag: Lorna Simpson (Wolfgang-Hahn-Preis 2027) (Köln)
@@ -1339,7 +1339,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:3c486cb9e7ef7f20-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
 SUMMARY:📷 Eröffnung: Andy Warhol – Photographs (Köln)
@@ -1354,7 +1354,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:3c486cb9e7ef7f20-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280423
 DTEND;VALUE=DATE:20280424
 SUMMARY:📷 Letzter Tag: Andy Warhol – Photographs (Köln)
@@ -1369,7 +1369,7 @@ URL:https://www.e-flux.com/announcements/6787964/program-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc3144db7c6f31e-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:🎨 Letzter Tag: Niki de Saint Phalle. Dream Machine (Düsseldorf)
@@ -1384,7 +1384,7 @@ URL:https://www.kunstpalast.de/en/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1339b534ea4f0d7-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🎨 Letzter Tag: Jörg Immendorff. Retrospektive (Düsseldorf)
@@ -1399,7 +1399,7 @@ URL:https://www.nrw-tourism.com/culture/top-exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0fb4389e4c97ee-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:🎨 Letzter Tag: Franz Marc (Düsseldorf)
@@ -1414,7 +1414,7 @@ URL:https://www.nrw-tourism.com/culture/top-exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:d3c285de694aa0cd-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:📷 Eröffnung: Wilhelm Schürmann: The Analysis (Essen)
@@ -1429,7 +1429,7 @@ URL:https://www.e-flux.com/announcements/6788640/exhibition-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d3c285de694aa0cd-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:📷 Letzter Tag: Wilhelm Schürmann: The Analysis (Essen)
@@ -1444,7 +1444,7 @@ URL:https://www.e-flux.com/announcements/6788640/exhibition-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f531398447804f-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:🎨 Eröffnung: Wangechi Mutu: To soothe your Golden gilt (Essen)
@@ -1459,7 +1459,7 @@ URL:https://www.e-flux.com/announcements/6788640/exhibition-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f531398447804f-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:🎨 Letzter Tag: Wangechi Mutu: To soothe your Golden gilt (Essen)
@@ -1474,7 +1474,7 @@ URL:https://www.e-flux.com/announcements/6788640/exhibition-programme-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:13e3307cf97e61c3-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:📷 Eröffnung: Wolfgang Tillmans: Real Time (Bonn)
@@ -1490,7 +1490,7 @@ URL:https://www.e-flux.com/announcements/6786508/on-beauty-annual-theme-and
 END:VEVENT
 BEGIN:VEVENT
 UID:13e3307cf97e61c3-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY:📷 Letzter Tag: Wolfgang Tillmans: Real Time (Bonn)
@@ -1506,7 +1506,7 @@ URL:https://www.e-flux.com/announcements/6786508/on-beauty-annual-theme-and
 END:VEVENT
 BEGIN:VEVENT
 UID:0096f4c2236eb1d9-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:📷 Letzter Tag: Alles surreal?! Surrealistische Fotografie aus de
@@ -1524,7 +1524,7 @@ URL:https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/alles-s
 END:VEVENT
 BEGIN:VEVENT
 UID:d2e86a3dba54eec3-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:🎨 Eröffnung: Simply the Best! Klassische Moderne der Staatsgale
@@ -1544,7 +1544,7 @@ URL:https://www.stuttgart.de/en/veranstaltungskalender/veranstaltungen/simp
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a0af5fbb0539e7-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:🎨 Letzter Tag: La Collection: Revoir Picasso (Paris)
@@ -1559,7 +1559,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:54eca3a1afae5857-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Cézanne et nous (Paris)
@@ -1575,7 +1575,7 @@ URL:https://parisjetaime.com/eng/article/major-exhibitions-in-paris-this-au
 END:VEVENT
 BEGIN:VEVENT
 UID:8fd376eba002e002-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:🎨 Letzter Tag: Monet. Peindre le temps (Paris)
@@ -1590,7 +1590,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:4cf54777377963a0-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎨 Letzter Tag: Mary Cassatt. Le choix de l'indépendance (Paris)
@@ -1606,7 +1606,7 @@ URL:https://parisjetaime.com/eng/article/major-exhibitions-in-paris-this-au
 END:VEVENT
 BEGIN:VEVENT
 UID:4033c0520d29bbf4-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:🎨 Letzter Tag: Kerry James Marshall (Paris)
@@ -1622,7 +1622,7 @@ URL:https://parisjetaime.com/eng/article/major-exhibitions-in-paris-this-au
 END:VEVENT
 BEGIN:VEVENT
 UID:3967c508ea0a1553-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎨 Letzter Tag: Andy Warhol: Line and Image (Paris)
@@ -1638,7 +1638,7 @@ URL:https://parisjetaime.com/eng/article/major-exhibitions-in-paris-this-au
 END:VEVENT
 BEGIN:VEVENT
 UID:31c1fe19bc35c902-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:🎨 Letzter Tag: Zurbarán (Paris)
@@ -1653,7 +1653,7 @@ URL:https://parisjetaime.com/eng/article/exhibitions-in-paris-a955
 END:VEVENT
 BEGIN:VEVENT
 UID:30ace4535f97eadd-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:🎨 Letzter Tag: Gustave Fayet. Icônes de l'art moderne (Paris)
@@ -1670,7 +1670,7 @@ URL:https://parisjetaime.com/eng/article/major-exhibitions-in-paris-this-au
 END:VEVENT
 BEGIN:VEVENT
 UID:b884eb3121aab200-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎨 Eröffnung: The Broad Collection – Los Angeles in Paris (Par
@@ -1686,7 +1686,7 @@ URL:https://parisjetaime.com/eng/convention/article/major-exhibitions-a1218
 END:VEVENT
 BEGIN:VEVENT
 UID:b884eb3121aab200-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:🎨 Letzter Tag: The Broad Collection – Los Angeles in Paris (Pa
@@ -1702,7 +1702,7 @@ URL:https://parisjetaime.com/eng/convention/article/major-exhibitions-a1218
 END:VEVENT
 BEGIN:VEVENT
 UID:014d8f003603e735-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:🎨 Letzter Tag: Peggy Guggenheim in London (London)
@@ -1717,7 +1717,7 @@ URL:https://www.ianvisits.co.uk/calendar/date/2027/01/26/exhibitions/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c3052c7b116fa1-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🎨 Eröffnung: Peter Blake: Pop Art Life (London)
@@ -1732,7 +1732,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c3052c7b116fa1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:🎨 Letzter Tag: Peter Blake: Pop Art Life (London)
@@ -1747,7 +1747,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e67af72f66a3d3d-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:🎨 Eröffnung: Monet: Painting Time (London)
@@ -1762,7 +1762,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e67af72f66a3d3d-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:🎨 Letzter Tag: Monet: Painting Time (London)
@@ -1777,7 +1777,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:58ca6124da95e23b-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:🎨 Eröffnung: Rembrandt: Radical Printmaker (London)
@@ -1792,7 +1792,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:58ca6124da95e23b-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:🎨 Letzter Tag: Rembrandt: Radical Printmaker (London)
@@ -1807,7 +1807,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:20fc23e5d0af8eda-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎨 Eröffnung: Thomas Gainsborough (London)
@@ -1826,7 +1826,7 @@ URL:https://www.timeout.com/london/news/tate-has-announced-its-blockbuster-
 END:VEVENT
 BEGIN:VEVENT
 UID:20fc23e5d0af8eda-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:🎨 Letzter Tag: Thomas Gainsborough (London)
@@ -1845,7 +1845,7 @@ URL:https://www.timeout.com/london/news/tate-has-announced-its-blockbuster-
 END:VEVENT
 BEGIN:VEVENT
 UID:f146a6294f9f8227-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:🎨 Eröffnung: Chris Ofili (London)
@@ -1860,7 +1860,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:f146a6294f9f8227-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:🎨 Letzter Tag: Chris Ofili (London)
@@ -1875,7 +1875,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:7927abf748f425fd-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:🎨 Eröffnung: Simone Leigh (London)
@@ -1890,7 +1890,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:7927abf748f425fd-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:🎨 Letzter Tag: Simone Leigh (London)
@@ -1905,7 +1905,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:d174f8b4e0deae88-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:🎨 Eröffnung: Georgia O'Keeffe: Ghost Ranch (London)
@@ -1920,7 +1920,7 @@ URL:https://elitetraveler.com/lifestyle/best-art-exhibitions-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d174f8b4e0deae88-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280130
 DTEND;VALUE=DATE:20280131
 SUMMARY:🎨 Letzter Tag: Georgia O'Keeffe: Ghost Ranch (London)
@@ -1935,7 +1935,7 @@ URL:https://elitetraveler.com/lifestyle/best-art-exhibitions-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:e344f16d0263af15-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:🎨 Eröffnung: Piero della Francesca (London)
@@ -1950,7 +1950,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:e344f16d0263af15-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280130
 DTEND;VALUE=DATE:20280131
 SUMMARY:🎨 Letzter Tag: Piero della Francesca (London)
@@ -1965,7 +1965,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:e58d26974beb9097-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:🎨 Eröffnung: David Hockney (London)
@@ -1980,7 +1980,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:e58d26974beb9097-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280220
 DTEND;VALUE=DATE:20280221
 SUMMARY:🎨 Letzter Tag: David Hockney (London)
@@ -1995,7 +1995,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f9fc4d8c2afd894-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:🎨 Eröffnung: Edvard Munch (London)
@@ -2014,7 +2014,7 @@ URL:https://www.timeout.com/london/news/tate-has-announced-its-blockbuster-
 END:VEVENT
 BEGIN:VEVENT
 UID:5f9fc4d8c2afd894-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280423
 DTEND;VALUE=DATE:20280424
 SUMMARY:🎨 Letzter Tag: Edvard Munch (London)
@@ -2033,7 +2033,7 @@ URL:https://www.timeout.com/london/news/tate-has-announced-its-blockbuster-
 END:VEVENT
 BEGIN:VEVENT
 UID:a65cc17981a29bdb-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:🎨 Eröffnung: Matisse\, Picasso\, Klee: Meisterwerke aus dem Mus
@@ -2049,7 +2049,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:a65cc17981a29bdb-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280319
 DTEND;VALUE=DATE:20280320
 SUMMARY:🎨 Letzter Tag: Matisse\, Picasso\, Klee: Meisterwerke aus dem Mu
@@ -2065,7 +2065,7 @@ URL:https://secretldn.com/art-exhibitions-2027-london/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c378dea6e2b8d64-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Yayoi Kusama (Amsterdam)
@@ -2080,7 +2080,7 @@ URL:https://www.e-flux.com/announcements/642670/program-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8e48b5c2122465-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🎨 Letzter Tag: Willem de Kooning at work (Amsterdam)
@@ -2095,7 +2095,7 @@ URL:https://www.rijksmuseum.nl/en/whats-on/exhibitions/now-on-view
 END:VEVENT
 BEGIN:VEVENT
 UID:be60858a2e202c37-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🎨 Letzter Tag: Whistler. Dandy and Disruptor (Amsterdam)
@@ -2112,7 +2112,7 @@ URL:https://www.vangoghmuseum.nl/en/about/news-and-press/news/20260825-high
 END:VEVENT
 BEGIN:VEVENT
 UID:2d64dde9399bcda5-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎨 Letzter Tag: Hals – Rembrandt (Haarlem)
@@ -2127,7 +2127,7 @@ URL:https://theweek.com/uk/culture-life/art/blockbuster-shows-in-europe
 END:VEVENT
 BEGIN:VEVENT
 UID:962a58097ccd1c28-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎨 Letzter Tag: Picasso – Bacon. What It Feels Like to Be Human
@@ -2143,7 +2143,7 @@ URL:https://www.vol.at/das-bringt-der-kulturherbst-in-wien/10467902
 END:VEVENT
 BEGIN:VEVENT
 UID:0171005f47a813a2-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎨 Letzter Tag: Shara Hughes (Wien)
@@ -2158,7 +2158,7 @@ URL:https://www.vienna.at/das-bringt-der-kulturherbst-in-wien/10467902
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce252943abe6b1d-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎨 Letzter Tag: Bernini – Maler und Bildhauer (Wien)
@@ -2173,7 +2173,7 @@ URL:https://theweek.com/uk/culture-life/art/blockbuster-shows-in-europe
 END:VEVENT
 BEGIN:VEVENT
 UID:dd3ec51b566f73e1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🎨 Letzter Tag: Mauritshuis ♥ Thyssen-Bornemisza (Madrid)
@@ -2188,7 +2188,7 @@ URL:https://www.museothyssen.org/en/node/6021
 END:VEVENT
 BEGIN:VEVENT
 UID:38a324bf6b86d896-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:📷 Letzter Tag: Minor White (Madrid)
@@ -2203,7 +2203,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:c8210b16a1cbf1d1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:🎨 Letzter Tag: Das freudsche Universum von Dalí (Madrid)
@@ -2218,7 +2218,7 @@ URL:https://www.esmadrid.com/en/node/66805
 END:VEVENT
 BEGIN:VEVENT
 UID:0c019a768bfa55cb-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎨 Letzter Tag: Dan Flavin (Bilbao)
@@ -2233,7 +2233,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:673cf060b1eb78ee-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:🎨 Letzter Tag: Keith Haring (Rom)
@@ -2248,7 +2248,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bc1850ba2a11d066-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:🎨 Letzter Tag: Pontormo (Rom)
@@ -2263,7 +2263,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:4c28c6767c3e56b4-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:📷 Letzter Tag: Richard Avedon: In the American West (Rom)
@@ -2278,7 +2278,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:1220a814d5ac5fd0-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎨 Letzter Tag: Marina Abramović: Historical Works and Transform
@@ -2295,7 +2295,7 @@ URL:https://elitetraveler.com/lifestyle/best-art-exhibitions-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9ed3dae486692071-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎨 Letzter Tag: Matisse. Il mondo in una stanza (Mailand)
@@ -2310,7 +2310,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ed737ce801346d37-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:🎨 Eröffnung: Basquiat. In Italian (Florenz)
@@ -2325,7 +2325,7 @@ URL:https://elitetraveler.com/lifestyle/best-art-exhibitions-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ed737ce801346d37-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280123
 DTEND;VALUE=DATE:20280124
 SUMMARY:🎨 Letzter Tag: Basquiat. In Italian (Florenz)
@@ -2340,7 +2340,7 @@ URL:https://elitetraveler.com/lifestyle/best-art-exhibitions-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:d977d3c4ad60ffad-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:🎨 Letzter Tag: Ruth Asawa (Riehen/Basel)
@@ -2355,7 +2355,7 @@ URL:https://artlovers.travel/en/exhibitions/top/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:f8bbc3442eabbf36-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎨 Eröffnung: Frida Kahlo (Riehen/Basel)
@@ -2370,7 +2370,7 @@ URL:https://www.bs.ch/veranstaltungen/sonderausstellung-frida-kahlo
 END:VEVENT
 BEGIN:VEVENT
 UID:f8bbc3442eabbf36-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:🎨 Letzter Tag: Frida Kahlo (Riehen/Basel)
@@ -2385,7 +2385,7 @@ URL:https://www.bs.ch/veranstaltungen/sonderausstellung-frida-kahlo
 END:VEVENT
 BEGIN:VEVENT
 UID:aadddea650b0f718-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:🎨 Eröffnung: Louise Bourgeois (Riehen/Basel)
@@ -2401,7 +2401,7 @@ URL:https://www.museums.ch/it/visita-al-museo/musei/mostre/louise-bourgeois
 END:VEVENT
 BEGIN:VEVENT
 UID:aadddea650b0f718-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:🎨 Letzter Tag: Louise Bourgeois (Riehen/Basel)
@@ -2417,7 +2417,7 @@ URL:https://www.museums.ch/it/visita-al-museo/musei/mostre/louise-bourgeois
 END:VEVENT
 BEGIN:VEVENT
 UID:ca9b0bfef072a82d-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎨 Letzter Tag: Maria Lassnig und Edvard Munch. Malfluss = Lebens
@@ -2433,7 +2433,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:d93f3c279deb53a8-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:🎨 Eröffnung: Wael Shawky (Zürich)
@@ -2448,7 +2448,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:d93f3c279deb53a8-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:🎨 Letzter Tag: Wael Shawky (Zürich)
@@ -2463,7 +2463,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:9409c2603d4c08f2-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:🎨 Eröffnung: Claes Oldenburg: Soft Serve (Zürich)
@@ -2478,7 +2478,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:9409c2603d4c08f2-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280312
 DTEND;VALUE=DATE:20280313
 SUMMARY:🎨 Letzter Tag: Claes Oldenburg: Soft Serve (Zürich)
@@ -2493,7 +2493,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:61fc8074b727e8b1-a@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:🎨 Eröffnung: Rembrandt und sein Kreis. The Leiden Collection (Z
@@ -2509,7 +2509,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:61fc8074b727e8b1-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20280116
 DTEND;VALUE=DATE:20280117
 SUMMARY:🎨 Letzter Tag: Rembrandt und sein Kreis. The Leiden Collection (
@@ -2525,7 +2525,7 @@ URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f254b9431665a52-e@ausstellungskalender
-DTSTAMP:20261207T005348Z
+DTSTAMP:20261207T011810Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:🎨 Letzter Tag: Tracey Emin: A Second Life (Humlebæk/Kopenhagen)
@@ -2537,5 +2537,53 @@ DESCRIPTION:Tracey Emin: A Second Life\nLouisiana Museum of Modern Art\, Hu
 CATEGORIES:Kunst
 TRANSP:TRANSPARENT
 URL:https://artlovers.travel/en/exhibitions/top/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:95d75806d428d1cc-a@ausstellungskalender
+DTSTAMP:20261207T011810Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:🎨 Eröffnung: Friedel Dzubas. Heimat finden in der Abstraktion (
+ Wiesbaden)
+LOCATION:Museum Reinhard Ernst\, Wiesbaden\, Deutschland
+DESCRIPTION:Friedel Dzubas. Heimat finden in der Abstraktion\nMuseum Reinha
+ rd Ernst\, Wiesbaden\nLaufzeit: 02.05.2027 bis 07.11.2027\nSparte: Kunst\n
+ Quelle: https://www.museum-re.de/\nTermine können sich ändern\, bitte vo
+ r dem Besuch beim Museum prüfen.
+CATEGORIES:Kunst
+TRANSP:TRANSPARENT
+URL:https://www.museum-re.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:95d75806d428d1cc-e@ausstellungskalender
+DTSTAMP:20261207T011810Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:🎨 Letzter Tag: Friedel Dzubas. Heimat finden in der Abstraktion 
+ (Wiesbaden)
+LOCATION:Museum Reinhard Ernst\, Wiesbaden\, Deutschland
+DESCRIPTION:Friedel Dzubas. Heimat finden in der Abstraktion\nMuseum Reinha
+ rd Ernst\, Wiesbaden\nLaufzeit: 02.05.2027 bis 07.11.2027\nSparte: Kunst\n
+ Quelle: https://www.museum-re.de/\nTermine können sich ändern\, bitte vo
+ r dem Besuch beim Museum prüfen.
+CATEGORIES:Kunst
+TRANSP:TRANSPARENT
+URL:https://www.museum-re.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:51a4c07719ba62bb-e@ausstellungskalender
+DTSTAMP:20261207T011810Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:🎨 Letzter Tag: Die Blauen Reiterinnen (Wiesbaden)
+LOCATION:Museum Wiesbaden\, Wiesbaden\, Deutschland
+DESCRIPTION:Die Blauen Reiterinnen\nMuseum Wiesbaden\, Wiesbaden\nLaufzeit:
+  23.10.2026 bis 21.02.2027\nSparte: Kunst\nQuelle: https://www.wiesbaden.d
+ e/kultur/kultur-erleben/museen-ausstellungen/die-blauen-reiterinnen\nTermi
+ ne können sich ändern\, bitte vor dem Besuch beim Museum prüfen.
+CATEGORIES:Kunst
+TRANSP:TRANSPARENT
+URL:https://www.wiesbaden.de/kultur/kultur-erleben/museen-ausstellungen/die
+ -blauen-reiterinnen
 END:VEVENT
 END:VCALENDAR
