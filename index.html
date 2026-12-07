@@ -119,7 +119,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet in 30 Tagen</button>
     <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Eröffnet demnächst</button>
     <button class="chip" data-zeit="vorbei" aria-pressed="false" type="button">Vorbei</button>
-    <label class="chip datechip" id="datumChip" aria-pressed="false" title="Ausstellungen, die an einem bestimmten Tag geöffnet sind">📅 An einem Tag <input type="date" id="datum" aria-label="Datum wählen"></label>
+    <label class="chip datechip" id="datumChip" aria-pressed="false" title="Ausstellungen, die an einem bestimmten Tag geöffnet sind">📅 Geöffnet am <input type="date" id="datum" aria-label="Datum wählen"></label>
   </div>
   <div class="grp"><span class="lbl">Land</span>
     <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
@@ -280,7 +280,7 @@ document.addEventListener('click',ev=>{
   if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.dataset.art){st.art=b.dataset.art}
-  else if(b.dataset.zeit){st.zeit=b.dataset.zeit}
+  else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
   else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value=''}
@@ -293,7 +293,6 @@ document.addEventListener('click',ev=>{
 });
 const dIn=document.getElementById('datum');
 dIn.addEventListener('change',()=>{st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
-document.getElementById('datumChip').addEventListener('click',()=>{if(st.datum&&st.zeit!=='datum'){st.zeit='datum';save();render()}});
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
