@@ -3168,5 +3168,55 @@
 "ende": "2026-12-13",
 "art": "Kunst",
 "quelle": "https://www.labiennaledelyon.com/en/infos-pratiques"
+},
+{
+"titel": "Les Rencontres d'Arles 2027 (58. Ausgabe, Fotofestival)",
+"ort": "Diverse Orte",
+"stadt": "Arles",
+"land": "FR",
+"start": "2027-07-05",
+"ende": "2027-10-03",
+"art": "Fotografie",
+"quelle": "https://www.jds.fr/arles/agenda/expositions-471_B"
+},
+{
+"titel": "Un imaginaire révélé. Photographie et archéologie au Louvre 1839–2026 (Rencontres d'Arles)",
+"ort": "Rencontres d'Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2027-07-05",
+"ende": "2027-10-03",
+"art": "Fotografie",
+"quelle": "https://openagenda.com/en/bicentenaire-photographie-fr/events/54697511_un-imaginaire-revele"
+},
+{
+"titel": "Gerhard Richter: Overpainted Photographs",
+"ort": "LUMA Arles, The Tower",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-05-01",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://luma.org/hubfs/LUMA%20Arles%202026%20program%20announcement_260325_EM.pdf"
+},
+{
+"titel": "Camille Henrot: In the Veins",
+"ort": "LUMA Arles, The Tower",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-05-01",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://luma.org/hubfs/LUMA%20Arles%202026%20program%20announcement_260325_EM.pdf"
+},
+{
+"titel": "Saodat Ismailova: Amanat, The Sacred Forest",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-07-04",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.luma.org/en/"
 }
 ]
