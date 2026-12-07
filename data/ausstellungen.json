@@ -3848,5 +3848,165 @@
 "ende": "2027-03-28",
 "art": "Kunst",
 "quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/"
+},
+{
+"titel": "Foto: Hans Hansen",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-04-17",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.mkg-hamburg.de/en/exhibitions/photo-hans-hansen"
+},
+{
+"titel": "Sara Sallam – Fürsorge. Fotografie neu ordnen",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-06-05",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.mkg-hamburg.de/ausstellungen/sara-sallam-fuersorge"
+},
+{
+"titel": "Hella Jongerius: Whispering Things (Design)",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-10-23",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung/hella-jongerius-whispering-things-1131802"
+},
+{
+"titel": "XULY.Bët (Design)",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Schubladenschau #4: Tanz",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2027-04-25",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Farbe bekennen. Von der SPIEGEL-Kantine in die Sammlung (Design)",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-12-03",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Contemporary Craft: Kobina Adusah",
+"ort": "Museum für Kunst und Gewerbe (MK&G)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-11-27",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Impressionismus. Deutsch-französische Begegnungen",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2027-11-14",
+"art": "Kunst",
+"quelle": "https://hamburger-kunsthalle.de/en/exhibitions/impressionism"
+},
+{
+"titel": "Making History. Hans Makart und die Salonmalerei des 19. Jahrhunderts",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2028-01-02",
+"art": "Kunst",
+"quelle": "https://www.hamburger-kunsthalle.de/en/programme?page=7"
+},
+{
+"titel": "Ich lüge, um zu weinen",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-12-09",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburger-kunsthalle.de/en/programme?page=7"
+},
+{
+"titel": "8 Geschichten aus der modernen Welt. 1915–1980",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2027-04-09",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburger-kunsthalle.de/en/programme?page=7"
+},
+{
+"titel": "Almut Heise",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2027-06-04",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Time after Time",
+"ort": "Hamburger Kunsthalle",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2027-06-25",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Joachim Ringelnatz",
+"ort": "Ernst Barlach Haus",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Eduard Bargheer – Kult, Kampf, Sport und Spiel",
+"ort": "Bargheer Museum",
+"stadt": "Hamburg",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung"
+},
+{
+"titel": "Rockybeach@Altona. Aiga Rasch und ihre Detektive (Illustration)",
+"ort": "Altonaer Museum",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-09-02",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140"
 }
 ]
