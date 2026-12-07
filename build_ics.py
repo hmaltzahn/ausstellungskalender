@@ -16,7 +16,7 @@ OUT = ROOT / "ausstellungskalender.ics"
 
 LAENDER = {"DE": "Deutschland", "FR": "Frankreich", "UK": "Großbritannien",
            "NL": "Niederlande", "AT": "Österreich", "ES": "Spanien",
-           "IT": "Italien", "CH": "Schweiz", "DK": "Dänemark", "BE": "Belgien", "LU": "Luxemburg", "PT": "Portugal"}
+           "IT": "Italien", "CH": "Schweiz", "DK": "Dänemark", "BE": "Belgien", "LU": "Luxemburg", "PT": "Portugal", "SE": "Schweden", "NO": "Norwegen", "FI": "Finnland", "CZ": "Tschechien", "PL": "Polen", "HU": "Ungarn", "GR": "Griechenland", "TR": "Türkei", "IE": "Irland", "EE": "Estland", "LV": "Lettland", "LT": "Litauen", "HR": "Kroatien", "SI": "Slowenien", "RO": "Rumänien", "BG": "Bulgarien", "RS": "Serbien", "MT": "Malta", "CY": "Zypern", "IS": "Island"}
 
 
 def esc(text):
