@@ -144,7 +144,6 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   </div>
   <div class="grp"><span class="lbl">Merkliste</span>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Nur Merkliste <span class="n" id="merkN">0</span></button>
-    <button class="more" id="merkPdf" type="button">Merkliste als PDF</button>
     <button class="more" id="merkShare" type="button">Merkliste teilen</button>
     <span class="copied" id="merkMsg" aria-live="polite"></span>
   </div>
@@ -202,6 +201,7 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
     <a class="btn small" id="shMail" href="#">E-Mail</a>
     <a class="btn small" id="shWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
     <button class="btn small" id="shCopy" type="button">Kopieren</button>
+    <button class="btn small" id="merkPdf" type="button">PDF</button>
     <button class="btn small" id="shClose" type="button">Schließen</button>
   </div>
   <p class="note" id="shMsg" aria-live="polite"></p>
@@ -297,7 +297,6 @@ function render(){
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
-  document.getElementById('merkPdf').disabled=!live.length;
   document.getElementById('merkShare').disabled=!live.length;
   const PAST=st.zeit==='vorbei';
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
@@ -339,7 +338,7 @@ dIn.addEventListener('change',()=>{st.datum=dIn.value;st.zeit=dIn.value?'datum':
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
   sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
-const msg=t=>{document.getElementById('merkMsg').textContent=t};
+const msg=t=>{document.getElementById('merkMsg').textContent=t;const s=document.getElementById('shMsg');if(s&&!document.getElementById('shareSheet').hidden)s.textContent=t};
 // ---------- Merkliste als Text teilen ----------
 let shareText='';
 function merkText(){
@@ -375,7 +374,7 @@ async function merkPdf(){
     .sort((a,b)=>(pd(a.start)||today)-(pd(b.start)||today)||(pd(a.ende)||9e15)-(pd(b.ende)||9e15));
   if(!items.length){msg('Die Merkliste ist leer.');return}
   msg('PDF wird erstellt …');
-  try{await loadJsPdf()}catch(e){msg('PDF-Bibliothek nicht erreichbar, Druckansicht wird geöffnet.');st.merk=true;render();setTimeout(()=>window.print(),300);return}
+  try{await loadJsPdf()}catch(e){msg('PDF-Bibliothek nicht erreichbar, Druckansicht wird geöffnet.');document.getElementById('shareSheet').hidden=true;st.merk=true;render();setTimeout(()=>window.print(),300);return}
   const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});
   const W=210,M=18,CW=W-2*M;let y=M;
   const KUNST=[31,69,209],FOTO=[181,116,26],INK=[20,20,20],MUTE=[107,107,102];
@@ -403,7 +402,7 @@ async function merkPdf(){
   }
   const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFontSize(8.5);doc.setTextColor(...MUTE);
     doc.text(lat(`hmaltzahn.github.io/ausstellungskalender  ·  Seite ${i} von ${n}  ·  Angaben ohne Gewähr`),M,297-9)}
-  doc.save(`Merkliste Ausstellungen ${today.toISOString().slice(0,10)}.pdf`);msg('');
+  doc.save(`Merkliste Ausstellungen ${today.toISOString().slice(0,10)}.pdf`);msg('PDF wurde heruntergeladen.');
 }
 // ---------- Installieren auf dem Home-Bildschirm ----------
 const ua=navigator.userAgent||'';
