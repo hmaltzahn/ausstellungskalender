@@ -145,6 +145,8 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="grp"><span class="lbl">Merkliste</span>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Nur Merkliste <span class="n" id="merkN">0</span></button>
     <button class="more" id="merkPdf" type="button">Merkliste als PDF</button>
+    <button class="more" id="merkShare" type="button">Merkliste teilen</button>
+    <button class="more" id="merkPaste" type="button" title="Einen geteilten Merkliste-Link hier einfügen">Link einfügen</button>
     <span class="copied" id="merkMsg" aria-live="polite"></span>
   </div>
   <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
@@ -177,7 +179,9 @@ main.band{padding-top:24px}
 .star[aria-pressed=true]{color:#e0a100}
 .card.fav{box-shadow:0 0 0 2px light-dark(#f3d36b,#7a6113)}
 .star-chip[aria-pressed=true]{background:#e0a100;border-color:#e0a100;color:#1a1400}
-#merkPdf[disabled]{opacity:.45;cursor:not-allowed}
+#merkPdf[disabled],#merkShare[disabled]{opacity:.45;cursor:not-allowed}
+.sheet ul.imp{margin:0 0 14px;padding-left:20px;max-height:40vh;overflow:auto}.sheet ul.imp li{margin:4px 0}
+.sheet .row{display:flex;flex-wrap:wrap;gap:8px}
 @media print{header,.filters,footer,.star,.acts,.bar{display:none!important}.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
 .empty{padding:48px 0;color:var(--mute);text-align:center}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
@@ -187,6 +191,11 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
   <h3 id="sheetT">Auf den Home-Bildschirm legen</h3>
   <div id="sheetBody"></div>
   <button class="btn small" id="sheetClose" type="button">Schließen</button>
+</div></div>
+<div class="sheet" id="impSheet" hidden role="dialog" aria-modal="true" aria-labelledby="impT"><div>
+  <h3 id="impT">Geteilte Merkliste</h3>
+  <div id="impBody"></div>
+  <div class="row"><button class="btn small" id="impAdd" type="button">Zu meiner Merkliste hinzufügen</button><button class="btn small" id="impRep" type="button">Meine Merkliste ersetzen</button><button class="btn small" id="impNo" type="button">Abbrechen</button></div>
 </div></div>
 <main class="band"><div class="wrap">
   <p class="count" id="count">Ausstellungen werden geladen …</p>
@@ -280,6 +289,7 @@ function render(){
   document.getElementById('merkN').textContent=live.length;
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkPdf').disabled=!live.length;
+  document.getElementById('merkShare').disabled=!merk.size;
   const PAST=st.zeit==='vorbei';
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
@@ -298,6 +308,10 @@ document.addEventListener('click',ev=>{
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
   if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
   if(b.id==='merkPdf'){merkPdf();return}
+  if(b.id==='merkShare'){merkShare();return}
+  if(b.id==='merkPaste'){const v=prompt('Geteilten Merkliste-Link hier einfügen:');if(v&&!importMerk(v))msg('In diesem Link wurde keine Merkliste gefunden.');return}
+  if(b.id==='impNo'){closeImp();return}
+  if(b.id==='impAdd'||b.id==='impRep'){if(b.id==='impRep')merk.clear();pend.forEach(k=>merk.add(k));saveMerk();const n=pend.length;closeImp();st.merk=true;save();render();msg(`${n} Ausstellung${n===1?'':'en'} übernommen.`);return}
   if(b.dataset.art){st.art=b.dataset.art}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
@@ -317,6 +331,29 @@ const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
   sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 const msg=t=>{document.getElementById('merkMsg').textContent=t};
+// ---------- Merkliste teilen / übernehmen ----------
+const hid=s=>{let h=0x811c9dc5;for(const c of s){h^=c.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)};
+let pend=[];
+function merkShare(){
+  const ids=data.filter(x=>merk.has(kid(x))).map(x=>hid(kid(x)));
+  if(!ids.length){msg('Die Merkliste ist leer.');return}
+  const url=location.origin+location.pathname+'#merk='+ids.join('.');
+  const n=ids.length,t=`Meine Merkliste: ${n} Ausstellung${n===1?'':'en'}`;
+  if(navigator.share&&(isIOS||isAndroid)){navigator.share({title:t,text:t,url}).catch(()=>{});return}
+  const done=()=>msg('Link kopiert. Auf dem anderen Gerät öffnen oder dort mit „Link einfügen“ übernehmen.');
+  try{navigator.clipboard.writeText(url).then(done,()=>prompt('Diesen Link kopieren:',url))}catch(e){prompt('Diesen Link kopieren:',url)}
+}
+function importMerk(src){
+  const m=String(src||'').match(/merk=([0-9a-z.]+)/);if(!m)return false;
+  const want=new Set(m[1].split('.').filter(Boolean));
+  const found=data.filter(x=>want.has(hid(kid(x))));
+  if(!found.length)return false;
+  pend=found.map(kid);const neu=pend.filter(k=>!merk.has(k)).length;
+  document.getElementById('impBody').innerHTML=`<p class="note">${found.length} Ausstellung${found.length===1?'':'en'}${neu<found.length?`, davon ${neu} neu für dich`:''}${want.size>found.length?`. ${want.size-found.length} sind nicht mehr im Kalender.`:''}</p><ul class="imp">${found.map(x=>`<li><b>${esc(x.titel)}</b>, ${esc(x.ort)}</li>`).join('')}</ul>`;
+  document.getElementById('impSheet').hidden=false;return true;
+}
+window.addEventListener('hashchange',()=>{if(location.hash.includes('merk=')&&data.length)importMerk(location.hash)});
+function closeImp(){document.getElementById('impSheet').hidden=true;pend=[];if(location.hash.includes('merk='))history.replaceState(null,'',location.pathname+location.search)}
 async function merkPdf(){
   const items=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)})
     .sort((a,b)=>(pd(a.start)||today)-(pd(b.start)||today)||(pd(a.ende)||9e15)-(pd(b.ende)||9e15));
@@ -409,7 +446,7 @@ sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){h
 q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
 qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
-fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();render()})
+fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();render();if(location.hash.includes('merk='))importMerk(location.hash)})
  .catch(()=>{document.getElementById('count').textContent='Die Ausstellungsdaten konnten nicht geladen werden.'});
 }
 </script>
