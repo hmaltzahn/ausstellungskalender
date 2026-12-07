@@ -1078,5 +1078,45 @@
 "ende": "2027-02-21",
 "art": "Kunst",
 "quelle": "https://www.wiesbaden.de/kultur/kultur-erleben/museen-ausstellungen/die-blauen-reiterinnen"
+},
+{
+"titel": "Jeff Wall. Leuchtkastenbilder der 1990er Jahre",
+"ort": "Sammlung Goetz",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-17",
+"ende": "2027-04-30",
+"art": "Fotografie",
+"quelle": "https://www.in-muenchen.de/?p=1110680"
+},
+{
+"titel": "Japanese Women Artists after 1945",
+"ort": "Mudam",
+"stadt": "Luxemburg",
+"land": "LU",
+"start": "2026-09-25",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6783910/preview-2026"
+},
+{
+"titel": "Fabio Mauri: Works and Actions, 1942–2009",
+"ort": "Mudam",
+"stadt": "Luxemburg",
+"land": "LU",
+"start": "2027-06-04",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6785621/preview-of-2027-programme"
+},
+{
+"titel": "Marina Abramović & MAI",
+"ort": "Mudam",
+"stadt": "Luxemburg",
+"land": "LU",
+"start": "2027-09-17",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6785621/preview-of-2027-programme"
 }
 ]
