@@ -2758,5 +2758,345 @@
 "ende": "2027-02-28",
 "art": "Kunst",
 "quelle": "https://artdaily.com/news/187743/images/close.gif"
+},
+{
+"titel": "Turner in January",
+"ort": "Scottish National Gallery (National)",
+"stadt": "Edinburgh",
+"land": "UK",
+"start": "2027-01-01",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.nationalgalleries.org/art-and-artists/features/exhibitions-opening-2027"
+},
+{
+"titel": "Surrealism",
+"ort": "National Galleries Scotland: Modern Two",
+"stadt": "Edinburgh",
+"land": "UK",
+"start": "2027-03-27",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.nationalgalleries.org/art-and-artists/features/exhibitions-opening-2027"
+},
+{
+"titel": "Woodcut Women: British Prints Inspired by Japan",
+"ort": "National Galleries Scotland: Modern Two",
+"stadt": "Edinburgh",
+"land": "UK",
+"start": "2027-05-22",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.nationalgalleries.org/art-and-artists/features/exhibitions-opening-2027"
+},
+{
+"titel": "Gwen John: Strange Beauties",
+"ort": "National Galleries Scotland: Modern Two",
+"stadt": "Edinburgh",
+"land": "UK",
+"start": null,
+"ende": "2027-01-04",
+"art": "Kunst",
+"quelle": "https://www.nationalgalleries.org/exhibition/artist-rooms-phyllida-barlow-0"
+},
+{
+"titel": "Peter Doig: Morning, Paramin",
+"ort": "National Galleries Scotland: Modern One",
+"stadt": "Edinburgh",
+"land": "UK",
+"start": null,
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.nationalgalleries.org/exhibition/artist-rooms-jenny-holzer"
+},
+{
+"titel": "William Morris: Common Paradise",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2026-12-05",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/williammorriscommonparadise/"
+},
+{
+"titel": "The Manifold of Memory: Detail Within Detail (Bagri Commission)",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2026-11-20",
+"ende": "2027-05-02",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/bagri-commission-2026/"
+},
+{
+"titel": "Performing Trees",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2025-09-30",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/performing-trees/"
+},
+{
+"titel": "Collected: Picasso, Freud, Peter Doig",
+"ort": "National Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-05-22",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/collected"
+},
+{
+"titel": "Henri Matisse – Alex Katz. Le silence de la peinture",
+"ort": "Musée Matisse",
+"stadt": "Nizza",
+"land": "FR",
+"start": "2026-10-28",
+"ende": "2027-01-18",
+"art": "Kunst",
+"quelle": "https://www.explorenicecotedazur.com/?p=95177"
+},
+{
+"titel": "Manger les images",
+"ort": "Mucem",
+"stadt": "Marseille",
+"land": "FR",
+"start": "2026-10-28",
+"ende": "2027-04-12",
+"art": "Kunst",
+"quelle": "https://mucem.org/en/exhibitions/"
+},
+{
+"titel": "À l'envers. Sens dessus dessous avec la collection du Centre Pompidou",
+"ort": "Mucem",
+"stadt": "Marseille",
+"land": "FR",
+"start": "2027-10-20",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://mucem.org/en/exhibitions/"
+},
+{
+"titel": "Joan Miró. Protestation",
+"ort": "Les Abattoirs",
+"stadt": "Toulouse",
+"land": "FR",
+"start": "2026-10-03",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://metropole.toulouse.fr/agenda/joan-miro-protestation"
+},
+{
+"titel": "Napoli tra i Borbone e la Belle Époque",
+"ort": "Museo e Real Bosco di Capodimonte",
+"stadt": "Neapel",
+"land": "IT",
+"start": "2026-11-12",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://cultura.gov.it/evento/8-dicembre-2026-apertura-festiva-al-museo-e-real-bosco-di-capodimonte"
+},
+{
+"titel": "Gordon Matta-Clark",
+"ort": "MAXXI",
+"stadt": "Rom",
+"land": "IT",
+"start": "2026-11-13",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.maxxi.art/en/progetto"
+},
+{
+"titel": "Sophie Calle. Matrimoni, Rotture e Funerali inclusi",
+"ort": "MAXXI",
+"stadt": "Rom",
+"land": "IT",
+"start": "2026-10-16",
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://arte.it/calendario-arte/roma/2027/01/26/"
+},
+{
+"titel": "Kandinsky",
+"ort": "Palazzo Bonaparte",
+"stadt": "Rom",
+"land": "IT",
+"start": "2026-09-15",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://arte.it/calendario-arte/roma/2027/01/24/"
+},
+{
+"titel": "Eva Schlegel. Falling up",
+"ort": "Kunsthaus Graz",
+"stadt": "Graz",
+"land": "AT",
+"start": "2026-10-23",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/eva-schlegel-1"
+},
+{
+"titel": "Space Race",
+"ort": "Kunsthaus Graz",
+"stadt": "Graz",
+"land": "AT",
+"start": "2026-12-11",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museum-joanneum.at/en/about-us/press/exhibitions-and-projects/event/space-race-2"
+},
+{
+"titel": "Melanie Smith. Solo una cosa era extraña, seguir pensando como antes",
+"ort": "IVAM",
+"stadt": "Valencia",
+"land": "ES",
+"start": "2026-10-07",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.visitvalencia.com/agenda-valencia/exposicion-de-melanie-smith-en-el-ivam"
+},
+{
+"titel": "Un mundo turbiamente vivo",
+"ort": "IVAM",
+"stadt": "Valencia",
+"land": "ES",
+"start": "2026-10-28",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.visitvalencia.com/agenda-valencia/exposicion-un-mundo-turbiamente-vivo-en-el-ivam"
+},
+{
+"titel": "Améfrica. Conexiones diaspóricas en la Jorge M. Pérez Collection",
+"ort": "CAAC Centro Andaluz de Arte Contemporáneo",
+"stadt": "Sevilla",
+"land": "ES",
+"start": "2026-02-26",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.meer.com/caac/es"
+},
+{
+"titel": "Charlotte Perriand. La llibertat de repensar el món",
+"ort": "Fundació Joan Miró",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-10-06",
+"ende": "2027-03-28",
+"art": "Kunst",
+"quelle": "https://www.fmirobcn.org/en/exhibitions/futures"
+},
+{
+"titel": "Picasso und die Architektur",
+"ort": "Museu Picasso",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-11-20",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://museupicassobcn.cat/en/whats-on/exhibition/picasso-and-architecture"
+},
+{
+"titel": "Aurèlia Muñoz. Ens",
+"ort": "MACBA",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-11-05",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.macba.cat/en/exhibitions/aurelia-munoz-beings/"
+},
+{
+"titel": "How to Feel Real. Art, Technology and Us",
+"ort": "MO Museum",
+"stadt": "Vilnius",
+"land": "LT",
+"start": "2026-10-10",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://mo.lt/en/ivykiai/how-to-feel-real/"
+},
+{
+"titel": "Miķelis Fišers. The Dreadful Legacy",
+"ort": "Lettisches Nationales Kunstmuseum",
+"stadt": "Riga",
+"land": "LV",
+"start": "2026-12-05",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/mikelis-fisers-the-dreadful-legacy-577"
+},
+{
+"titel": "Raimonds Staprāns. The Architecture of Silence",
+"ort": "Lettisches Nationales Kunstmuseum",
+"stadt": "Riga",
+"land": "LV",
+"start": "2026-08-14",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/raimonds-staprans-the-architecture-of-silence-576"
+},
+{
+"titel": "Kropp. Ideal, blick, frihet",
+"ort": "Göteborgs konstmuseum",
+"stadt": "Göteborg",
+"land": "SE",
+"start": "2026-03-07",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://goteborgskonstmuseum.se/?p=26810"
+},
+{
+"titel": "Tarik Kiswanson – The Passage",
+"ort": "Göteborgs konstmuseum",
+"stadt": "Göteborg",
+"land": "SE",
+"start": "2026-12-05",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://goteborgskonstmuseum.se/en/exhibitions/"
+},
+{
+"titel": "Jane Jin Kaisen: Portal (Neueröffnung Konsthall)",
+"ort": "Göteborgs Konsthall (Slakthuset)",
+"stadt": "Göteborg",
+"land": "SE",
+"start": "2027-03-20",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.goteborg.com/de/orte/kunsthalle-goeteborg-eroeffnung-20-maerz-2027"
+},
+{
+"titel": "El Greco. Der Migrant – Von der byzantinischen Ikone zum Expressionismus",
+"ort": "Muzeul Național de Artă al României (MNAR)",
+"stadt": "Bukarest",
+"land": "RO",
+"start": "2026-11-27",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://zilesinopti.ro/?p=918945"
+},
+{
+"titel": "Gregor Schneider: BAD",
+"ort": "Muzeul Național de Artă al României (MNAR)",
+"stadt": "Bukarest",
+"land": "RO",
+"start": "2026-10-24",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://zilesinopti.ro/?p=904497"
+},
+{
+"titel": "Brâncuși. Sindromul",
+"ort": "Muzeul Național de Artă al României (MNAR)",
+"stadt": "Bukarest",
+"land": "RO",
+"start": "2026-06-12",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.artrabbit.com/organisations/mnar-national-museum-of-art-of-romania?view=cur"
 }
 ]
