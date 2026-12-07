@@ -100,6 +100,9 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 .city .n{color:var(--mute);margin-left:4px;font-size:12px}
 .city[aria-pressed=true] .n{color:inherit;opacity:.7}
 .search{flex:1;min-width:200px;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px}
+.resetbtn{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--mute);font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.resetbtn.on{background:var(--foto);border-color:var(--foto);color:#fff}
+.resetbtn.on:hover{filter:brightness(1.08)}
 .more{background:none;border:0;color:var(--kunst);cursor:pointer;font-weight:600;min-height:36px}
 @media(max-width:600px){.lbl{width:100%}}
 .sbox{position:relative;flex:1;min-width:200px;display:flex}
@@ -122,7 +125,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <div class="sbox"><input class="search" id="q" type="search" placeholder="Künstler, Museum, Stadt oder Titel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
     <button class="sclear" id="qClear" type="button" aria-label="Suche löschen" hidden>✕</button>
     <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
-    <button class="more" id="reset" type="button">Filter zurücksetzen</button>
+    <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Filter zurücksetzen</button>
   </div>
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
@@ -316,6 +319,8 @@ function render(){
   renderCities();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
+  const aktiv=st.art!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
+  const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkShare').disabled=!live.length;
   const PAST=st.zeit==='vorbei';
