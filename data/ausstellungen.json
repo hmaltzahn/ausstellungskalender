@@ -3398,5 +3398,215 @@
 "ende": "2027-01-10",
 "art": "Fotografie",
 "quelle": "https://www.zpk.org/en"
+},
+{
+"titel": "Correggio. Berührend menschlich",
+"ort": "Gemäldegalerie Alte Meister (Zwinger)",
+"stadt": "Dresden",
+"land": "DE",
+"start": "2026-09-19",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/correggio-in-dresden.php"
+},
+{
+"titel": "Das große Drama. Auguste Rodin und der Streit um die Moderne",
+"ort": "Albertinum",
+"stadt": "Dresden",
+"land": "DE",
+"start": "2026-10-31",
+"ende": "2027-08-22",
+"art": "Kunst",
+"quelle": "https://albertinum.skd.museum/"
+},
+{
+"titel": "Kurt Schwitters Preis 2026: Nevin Aladağ",
+"ort": "Sprengel Museum",
+"stadt": "Hannover",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Kurt-Schwitters-Preis-Nevin-Alada%C4%9F"
+},
+{
+"titel": "Hannes Malte Mahler. Retrospektive",
+"ort": "Sprengel Museum",
+"stadt": "Hannover",
+"land": "DE",
+"start": "2026-12-05",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Hannes-Malte-Mahler-Retrospektive"
+},
+{
+"titel": "Mein lieber Schwan. Neue Sammlungspräsentation",
+"ort": "Sprengel Museum",
+"stadt": "Hannover",
+"land": "DE",
+"start": "2026-05-19",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum"
+},
+{
+"titel": "Ei Arakawa-Nash. Vier partizipative Arbeiten",
+"ort": "Kestner Gesellschaft",
+"stadt": "Hannover",
+"land": "DE",
+"start": "2026-12-12",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://kestnergesellschaft.de/en/exhibition/113"
+},
+{
+"titel": "Im Zoo. Künstlerische Perspektiven des 20. Jahrhunderts",
+"ort": "Landesmuseum Hannover",
+"stadt": "Hannover",
+"land": "DE",
+"start": "2026-06-26",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-Künstlerische-Perspektiven-des-20.-Jahrhunderts"
+},
+{
+"titel": "Remix. Photographie – Fiktion und Wahrheit (Becher, Höfer, Ruff u. a.)",
+"ort": "Kunsthalle Bremen",
+"stadt": "Bremen",
+"land": "DE",
+"start": "2026-02-25",
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-photography"
+},
+{
+"titel": "Der Dackel. Eine Ikone geht Gassi",
+"ort": "Kunsthalle Bremen",
+"stadt": "Bremen",
+"land": "DE",
+"start": "2026-10-31",
+"ende": "2027-03-28",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current"
+},
+{
+"titel": "Poul & Aase Gernes: Better Together!",
+"ort": "Weserburg Museum für moderne Kunst",
+"stadt": "Bremen",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6784948/exhibition-program-2026"
+},
+{
+"titel": "Die Blauen Reiterinnen",
+"ort": "Paula Modersohn-Becker Museum",
+"stadt": "Bremen",
+"land": "DE",
+"start": "2027-03-13",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2"
+},
+{
+"titel": "Daniel Chodowiecki zum 300. Geburtstag",
+"ort": "Staatliches Museum Schwerin",
+"stadt": "Schwerin",
+"land": "DE",
+"start": "2026-10-09",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.museum-schwerin.de/"
+},
+{
+"titel": "Life_Ticker. Bildpublizistik im 20. Jahrhundert (Capa bis McCurry)",
+"ort": "Kunsthalle Erfurt",
+"stadt": "Erfurt",
+"land": "DE",
+"start": "2026-11-29",
+"ende": "2027-02-21",
+"art": "Fotografie",
+"quelle": "https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert"
+},
+{
+"titel": "Sean Scully. Lines of Emotion",
+"ort": "Kunstmuseum Kloster Unser Lieben Frauen",
+"stadt": "Magdeburg",
+"land": "DE",
+"start": "2026-09-29",
+"ende": "2027-03-21",
+"art": "Kunst",
+"quelle": "https://kunstmuseum-magdeburg.de/"
+},
+{
+"titel": "Ein Neubeginn für Europa. 75 Jahre subjektive fotografie",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2026-11-07",
+"ende": "2027-02-14",
+"art": "Fotografie",
+"quelle": "https://www.modernegalerie.org/"
+},
+{
+"titel": "Factory of Desires. Werke aus der Sammlung LBBW",
+"ort": "Kunsthalle Mainz",
+"stadt": "Mainz",
+"land": "DE",
+"start": "2027-01-29",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-mainz.de/en/exhibitions/preview"
+},
+{
+"titel": "Annemirl Bauer. Bruch ist in der Welt",
+"ort": "DAS MINSK Kunsthaus",
+"stadt": "Potsdam",
+"land": "DE",
+"start": "2026-09-05",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://dasminsk.de/"
+},
+{
+"titel": "Expanded Horizons / Tomorrow's Ghosts. Neue fotografische Perspektiven",
+"ort": "PHOXXI – Haus der Photographie (Deichtorhallen)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2026-11-20",
+"ende": "2027-04-27",
+"art": "Fotografie",
+"quelle": "https://www.deichtorhallen.de/en/ausstellungen/"
+},
+{
+"titel": "Über die Welt hinaus. Der Blaue Reiter",
+"ort": "Lenbachhaus",
+"stadt": "München",
+"land": "DE",
+"start": "2026-03-10",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.munich.travel/artikel/kunst-kultur/ausstellungen-2026-2027"
+},
+{
+"titel": "Asia Pop",
+"ort": "NRW-Forum",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2026-09-17",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://www.visitduesseldorf.de/storys/2026/06/15/aktuelle-ausstellungen-in-duesseldorf/"
+},
+{
+"titel": "Auf zu neuen Werken! Max Slevogt, Bruno Cassirer und Max Liebermann",
+"ort": "Liebermann-Villa am Wannsee",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-10-03",
+"ende": "2027-01-18",
+"art": "Kunst",
+"quelle": "https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/"
 }
 ]
