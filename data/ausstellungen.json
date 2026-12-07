@@ -1145,9 +1145,9 @@
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-11-20",
-"ende": "2027-04-18",
+"ende": "2027-04-25",
 "art": "Fotografie",
-"quelle": "https://www.juedischesmuseum.de/en/visit/detail/out-of-the-box"
+"quelle": "https://www.museumsufer.de/en/exhibitions-events/exhibitions-on-view/"
 },
 {
 "titel": "Echoes of the Past. Gisèle Freund im Spiegel heutiger Fotografie",
@@ -1318,5 +1318,65 @@
 "ende": "2027-04-04",
 "art": "Kunst",
 "quelle": "https://www.museum-ludwig.de/fileadmin/content/00_Ausstellungen/_Medien/2026/Jahresprogramm_2026/DE_Pressemappe_Programm_2026.pdf"
+},
+{
+"titel": "Anna Hulačová. Abundantia",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-10-01",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/exhibition/anna-hulacova/"
+},
+{
+"titel": "SurFace. Über Haut",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-12-02",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://newsroom.staedelmuseum.de/system/files_force/field/file/2026/st_press_exhibition_preview_2026_outlook_2027.pdf"
+},
+{
+"titel": "Amel Bashier: Essence of Life",
+"ort": "ZOLLAMT MMK",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-09-12",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.e-flux.com/announcements/6788038/amel-bashieressence-of-life"
+},
+{
+"titel": "DEEP FIELD. Measuring the unimaginable",
+"ort": "Museum Giersch der Goethe-Universität",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-11-06",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museumsufer.de/en/exhibitions-events/exhibitions-on-view/"
+},
+{
+"titel": "Propaganda – Flooding the Zone",
+"ort": "Frankfurter Kunstverein",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://www.museumsufer.de/en/exhibitions-events/exhibitions-on-view/"
+},
+{
+"titel": "Athena, the Stage is Yours. The Parthenon Puzzle",
+"ort": "Liebieghaus Skulpturensammlung",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": null,
+"ende": "2027-07-25",
+"art": "Kunst",
+"quelle": "https://www.liebieghaus.de/en"
 }
 ]
