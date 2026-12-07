@@ -68,6 +68,10 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:bal
 @media(max-width:600px){.lbl{width:100%}}
 </style>
 <section class="filters" aria-label="Filter"><div class="frow">
+  <div class="grp"><span class="lbl">Suche</span>
+    <input class="search" id="q" type="search" placeholder="Künstler, Museum oder Titel" autocomplete="off">
+    <button class="more" id="reset" type="button">Filter zurücksetzen</button>
+  </div>
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip k" data-art="Kunst" aria-pressed="false" type="button">🎨 Kunst</button>
@@ -85,10 +89,6 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:bal
     <button class="chip" data-land="EU" aria-pressed="false" type="button">Übriges Europa</button>
   </div>
   <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
-  <div class="grp"><span class="lbl">Suche</span>
-    <input class="search" id="q" type="search" placeholder="Künstler, Museum oder Titel" autocomplete="off">
-    <button class="more" id="reset" type="button">Filter zurücksetzen</button>
-  </div>
 </div></section>
 
 <style>
