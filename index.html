@@ -91,6 +91,10 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .chip.k[aria-pressed=true]{background:var(--kunst);color:#fff}
 .chip.f[aria-pressed=true]{background:var(--foto);color:#fff}
+.datechip{display:inline-flex;align-items:center;gap:6px;padding-top:4px;padding-bottom:4px}
+.datechip input{font:inherit;color:inherit;background:transparent;border:0;border-bottom:1px dashed currentColor;padding:2px 0;min-width:8.5em;cursor:pointer;color-scheme:light dark}
+.datechip[aria-pressed=true] input{color:var(--bg)}
+.datechip[aria-pressed=true] input::-webkit-calendar-picker-indicator{filter:invert(1)}
 .cities{display:flex;flex-wrap:wrap;gap:6px;flex:1}
 .city{min-height:36px;padding:6px 12px;font-size:14px}
 .city .n{color:var(--mute);margin-left:4px;font-size:12px}
@@ -115,6 +119,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet in 30 Tagen</button>
     <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Eröffnet demnächst</button>
     <button class="chip" data-zeit="vorbei" aria-pressed="false" type="button">Vorbei</button>
+    <label class="chip datechip" id="datumChip" aria-pressed="false" title="Ausstellungen, die an einem bestimmten Tag geöffnet sind">📅 Geöffnet am <input type="date" id="datum" aria-label="Datum wählen"></label>
   </div>
   <div class="grp"><span class="lbl">Land</span>
     <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
@@ -186,7 +191,7 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',zeit:'alle',land:'alle',cities:new Set(),q:'',merk:false};
+const st={art:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
 const kid=x=>x.titel+'|'+x.ort;
 let merk=new Set();try{merk=new Set(JSON.parse(localStorage.getItem('ak-merk')||'[]'))}catch(e){}
 const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk]))}catch(e){}};
@@ -200,7 +205,8 @@ const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFul
 function match(x,ohneStadt){
   const s=pd(x.start),e=pd(x.ende);
   const past=!!(e&&e<today);
-  if(st.zeit==='vorbei'?!past:past)return false;
+  if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
+  else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
@@ -246,6 +252,9 @@ function renderCities(){
 function render(){
   document.querySelectorAll('[data-art]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.art===st.art));
   document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
+  if(st.zeit==='datum'&&!st.datum)st.zeit='alle';
+  document.getElementById('datumChip').setAttribute('aria-pressed',st.zeit==='datum');
+  const di=document.getElementById('datum');if(di.value!==st.datum)di.value=st.datum||'';
   document.querySelectorAll('[data-land]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.land===st.land));
   renderCities();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
@@ -260,9 +269,9 @@ function render(){
   if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.merk?'Deine Merkliste ist für diese Auswahl leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
-    const s=pd(x.start),e=pd(x.ende);const key=PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
+    const s=pd(x.start),e=pd(x.ende);const key=st.zeit==='datum'?'Geöffnet am '+fmt(pd(st.datum)):PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
     if(!cur||cur.k!==key){cur={k:key,items:[]};groups.push(cur)}cur.items.push(x)}
-  document.getElementById('out').innerHTML=groups.map(g=>`<h2 class="month">${g.k==='Läuft gerade'||g.k.startsWith('Beendet')?esc(g.k):'Eröffnung im '+esc(g.k)}<small>${g.items.length}</small></h2><div class="list">${g.items.map(card).join('')}</div>`).join('');
+  document.getElementById('out').innerHTML=groups.map(g=>`<h2 class="month">${g.k==='Läuft gerade'||g.k.startsWith('Beendet')||g.k.startsWith('Geöffnet')?esc(g.k):'Eröffnung im '+esc(g.k)}<small>${g.items.length}</small></h2><div class="list">${g.items.map(card).join('')}</div>`).join('');
 }
 
 document.addEventListener('click',ev=>{
@@ -274,7 +283,7 @@ document.addEventListener('click',ev=>{
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value=''}
+  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value=''}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
@@ -282,6 +291,9 @@ document.addEventListener('click',ev=>{
   else return;
   save();render();
 });
+const dIn=document.getElementById('datum');
+dIn.addEventListener('change',()=>{st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
+document.getElementById('datumChip').addEventListener('click',()=>{if(st.datum&&st.zeit!=='datum'){st.zeit='datum';save();render()}});
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
