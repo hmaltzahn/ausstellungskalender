@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ausstellungskalender</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* VOICE: ruhig, galerieweiß, präzise wie ein Museumsführer
    IDEA: eine Wandbeschriftung im Museum, Ausstellungen als Zeitbalken
@@ -28,7 +28,6 @@ button,input,select{font:inherit;color:inherit}
 
 <style>
 header.band{padding-top:clamp(16px,2.5vw,28px);padding-bottom:clamp(20px,3vw,36px);border-bottom:1px solid var(--line)}
-.util{display:flex;justify-content:flex-end;margin-bottom:clamp(12px,2vw,24px)}
 .abo{display:flex;flex-direction:column;gap:4px;align-items:flex-end;text-align:right}
 .btn{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .btn.small{min-height:36px;padding:6px 12px;font-size:14px;font-weight:500}
@@ -49,12 +48,6 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 @media(max-width:760px){.hero{grid-template-columns:1fr}.diptych .frame{height:150px}}
 </style>
 <header class="band"><div class="wrap">
-  <div class="util">
-    <div class="abo">
-      <button class="btn small" id="copyAbo" type="button" title="Abo-Adresse kopieren und in Google Kalender unter „Per URL“ einfügen">Aboadresse für Google</button>
-      <span class="copied" id="copied" aria-live="polite"></span>
-    </div>
-  </div>
   <div class="hero">
     <div>
       <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
@@ -152,6 +145,7 @@ main.band{padding-top:24px}
 @media print{header,.filters,footer,.star,.acts,.bar{display:none!important}.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
 .empty{padding:48px 0;color:var(--mute);text-align:center}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}
 </style>
 <main class="band"><div class="wrap">
   <p class="count" id="count">Ausstellungen werden geladen …</p>
@@ -159,7 +153,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 </div></main>
 
 <footer class="band"><div class="wrap">
-  Alle Angaben ohne Gewähr. Termine bitte vor dem Besuch beim Museum prüfen. Daten: <a href="data/ausstellungen.json">ausstellungen.json</a>
+  Alle Angaben ohne Gewähr. Termine bitte vor dem Besuch beim Museum prüfen. · <a href="impressum.html#abo">Google-Kalender-Abo</a> · <a href="impressum.html">Impressum &amp; Datenschutz</a>
 </div></footer>
 
 <script>
