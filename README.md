@@ -7,7 +7,7 @@ Große Kunst- und Fotografieausstellungen in Deutschland und in europäischen Me
 
 Google Kalender → „Weitere Kalender“ (+) → „Per URL“ → Adresse einfügen.
 
-- Pro Ausstellung zwei ganztägige Termine: Eröffnung und letzter Tag
+- Pro Ausstellung ein durchgehender ganztägiger Termin über die gesamte Laufzeit
 - 🎨 Kunst, 📷 Fotografie
 - Daten in `data/ausstellungen.json`, Kalender wird mit `python3 build_ics.py` erzeugt
 - Wird alle zwei Wochen neu recherchiert und aktualisiert

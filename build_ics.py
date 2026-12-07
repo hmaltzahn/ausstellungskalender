@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Erzeugt ausstellungskalender.ics aus data/ausstellungen.json.
 
-Pro Ausstellung zwei ganztägige Termine: Eröffnung und letzter Tag.
-Eröffnungen, die bereits in der Vergangenheit liegen, werden ausgelassen;
-abgelaufene Ausstellungen fallen ganz heraus.
+Pro Ausstellung ein ganztägiger Termin über die gesamte Laufzeit.
+Abgelaufene Ausstellungen fallen heraus.
 """
 import json
 import hashlib
@@ -48,13 +47,13 @@ def fmt(dt):
     return dt.strftime("%Y%m%d")
 
 
-def event(uid, summary, day, desc, location, url, stamp, cat):
+def event(uid, summary, day, desc, location, url, stamp, cat, end=None):
     lines = [
         "BEGIN:VEVENT",
         f"UID:{uid}@ausstellungskalender",
         f"DTSTAMP:{stamp}",
         f"DTSTART;VALUE=DATE:{fmt(day)}",
-        f"DTEND;VALUE=DATE:{fmt(day + timedelta(days=1))}",
+        f"DTEND;VALUE=DATE:{fmt(end or day + timedelta(days=1))}",
         f"SUMMARY:{esc(summary)}",
         f"LOCATION:{esc(location)}",
         f"DESCRIPTION:{esc(desc)}",
@@ -99,14 +98,16 @@ def main():
                 f"Laufzeit: {lauf}\nSparte: {it['art']}\n"
                 f"Quelle: {it.get('quelle', '')}\n"
                 "Termine können sich ändern, bitte vor dem Besuch beim Museum prüfen.")
-        if start and start >= today:
-            out += event(uid + "-a", f"{icon} Eröffnung: {it['titel']} ({it['stadt']})",
-                         start, desc, loc, it.get("quelle"), stamp, it["art"])
-            n += 1
-        if ende:
-            out += event(uid + "-e", f"{icon} Letzter Tag: {it['titel']} ({it['stadt']})",
-                         ende, desc, loc, it.get("quelle"), stamp, it["art"])
-            n += 1
+        # Ein durchgehender ganztägiger Termin über die gesamte Laufzeit.
+        # Fehlt der Start, beginnt der Balken heute; fehlt das Ende, nur am Eröffnungstag.
+        von = start or today
+        bis = ende or von
+        titel = f"{icon} {it['titel']} ({it['stadt']})"
+        if not ende:
+            titel += " (Ende noch offen)"
+        out += event(uid, titel, von, desc, loc, it.get("quelle"), stamp, it["art"],
+                     end=bis + timedelta(days=1))
+        n += 1
     out.append("END:VCALENDAR")
     OUT.write_text("\r\n".join(out) + "\r\n", encoding="utf-8")
     print(f"{n} Termine aus {len(items)} Ausstellungen geschrieben -> {OUT.name}")
