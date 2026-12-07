@@ -44,7 +44,7 @@ header.band{padding-top:clamp(16px,2.5vw,28px);padding-bottom:clamp(20px,3vw,36p
 .kicker b{font-weight:600;color:var(--kunst)}.kicker i{font-style:normal;font-weight:600;color:var(--foto)}
 h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:balance;letter-spacing:-.015em}
 .lead{color:var(--mute);margin:14px 0 0;max-width:52ch;text-wrap:pretty}
-.install{margin-top:16px}.install[hidden]{display:none}
+.hbtns{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.install[hidden]{display:none}
 .sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:12px}
 .sheet[hidden]{display:none}
 .sheet>div{background:var(--card);color:var(--ink);border-radius:18px;max-width:440px;width:100%;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
@@ -67,7 +67,11 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
       <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
       <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
       <p class="lead">Große Kunst- und Fotografieausstellungen, Biennalen und Festivals, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
-      <button class="btn small install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
+      <div class="hbtns">
+        <button class="btn small install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
+        <button class="btn small" id="sharePage" type="button">🔗 Seite teilen</button>
+        <span class="copied" id="sharePageMsg" aria-live="polite"></span>
+      </div>
     </div>
     <div class="diptych" aria-label="Zwei Blicke aufs Meer: ein Gemälde und eine Fotografie">
       <figure>
@@ -434,6 +438,12 @@ const ua=navigator.userAgent||'';
 const isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const isAndroid=/Android/.test(ua);
 const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+document.getElementById('sharePage').addEventListener('click',()=>{
+  const url=location.origin+location.pathname,t='Ausstellungskalender: Kunst & Fotografie in Deutschland und Europa',m=document.getElementById('sharePageMsg');
+  if(navigator.share&&(isIOS||isAndroid)){navigator.share({title:t,text:t,url}).catch(()=>{});return}
+  const ok=()=>{m.textContent='Link kopiert.';setTimeout(()=>m.textContent='',4000)};
+  try{navigator.clipboard.writeText(url).then(ok,()=>prompt('Diesen Link kopieren:',url))}catch(e){prompt('Diesen Link kopieren:',url)}
+});
 const iBtn=document.getElementById('installBtn'),sheet=document.getElementById('installSheet'),sBody=document.getElementById('sheetBody');
 let deferred=null;
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
