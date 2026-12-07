@@ -3218,5 +3218,195 @@
 "ende": "2027-01-10",
 "art": "Kunst",
 "quelle": "https://www.luma.org/en/"
+},
+{
+"titel": "Penn & Fashion (Irving Penn)",
+"ort": "Maison Européenne de la Photographie (MEP)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-09-30",
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://parisjetaime.com/eng/event/exhibition-penn-and-fashion-e2461"
+},
+{
+"titel": "Miyako Ishiuchi: Textures du temps",
+"ort": "Maison Européenne de la Photographie (MEP)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-02-03",
+"ende": "2027-04-25",
+"art": "Fotografie",
+"quelle": "https://unidivers.fr/event/miyako-ishiuchi-textures-du-temps-maison-europeenne-de-la-photographie-paris-2027-02-03t1100000100/"
+},
+{
+"titel": "Hito Steyerl",
+"ort": "Maison Européenne de la Photographie (MEP)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-06-23",
+"ende": "2027-09-19",
+"art": "Fotografie",
+"quelle": "https://unidivers.fr/event/hito-steyerl-maison-europeenne-de-la-photographie-paris-2027-06-23t1100000200/"
+},
+{
+"titel": "Zu den Sternen! Weltraum und Weltflucht seit der Moderne",
+"ort": "Arp Museum Bahnhof Rolandseck",
+"stadt": "Remagen",
+"land": "DE",
+"start": "2026-07-10",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://arpmuseum.org/media/halbjahresprogramm_2_2026_web.pdf"
+},
+{
+"titel": "Georg Baselitz: Zeit für neue Helden",
+"ort": "Kunstmuseum Schloss Derneburg (Hall Art Foundation)",
+"stadt": "Holle-Derneburg",
+"land": "DE",
+"start": "2026-05-16",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions"
+},
+{
+"titel": "Konferenz: Baselitz, Immendorff, Lüpertz, Penck",
+"ort": "Kunstmuseum Schloss Derneburg (Hall Art Foundation)",
+"stadt": "Holle-Derneburg",
+"land": "DE",
+"start": "2026-05-16",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions"
+},
+{
+"titel": "Alexandra Bircken: Silver Lining",
+"ort": "Langen Foundation (Raketenstation Hombroich)",
+"stadt": "Neuss",
+"land": "DE",
+"start": "2026-10-11",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.visitduesseldorf.de/event/alexandra-bircken-silver-lining-dce9c7699e"
+},
+{
+"titel": "Licht wird Farbe. Reisen nach Tunesien (Macke, Klee u. a.)",
+"ort": "Franz Marc Museum",
+"stadt": "Kochel am See",
+"land": "DE",
+"start": "2026-10-11",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.franz-marc-museum.de/en"
+},
+{
+"titel": "Anselm Kiefer. Alles, was der Fall ist",
+"ort": "Kunsthalle Würth",
+"stadt": "Schwäbisch Hall",
+"land": "DE",
+"start": "2026-10-16",
+"ende": "2027-10-03",
+"art": "Kunst",
+"quelle": "https://deeparrival.com/news/anselm-kiefer-pavilion-kunzelsau-kunsthalle-wurth-2026/"
+},
+{
+"titel": "Mindset Los Angeles – Frank Gehry und die Cool School",
+"ort": "Marta Herford",
+"stadt": "Herford",
+"land": "DE",
+"start": "2026-06-27",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://marta-herford.de/en/ausstellungen/mindset-los-angeles/"
+},
+{
+"titel": "Kerstin Brätsch",
+"ort": "Marta Herford",
+"stadt": "Herford",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://marta-herford.de/en/exhibitions/"
+},
+{
+"titel": "Zwischen Ordnung und Leben. Konstruktive Kunst heute",
+"ort": "Museum Ritter",
+"stadt": "Waldenbuch",
+"land": "DE",
+"start": "2026-10-25",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://www.museum-ritter.de/en/inhalt/ausstellungen/preview/between-order-and-life-constructive-art-today2510206-18042027.html"
+},
+{
+"titel": "Anatomy of Presence (Caccuri, Koch, Oliveira)",
+"ort": "Schauwerk Sindelfingen",
+"stadt": "Sindelfingen",
+"land": "DE",
+"start": "2026-09-27",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/schauwerk-sindelfingen-riesige-installationen-aus-brasilien-79496769.html"
+},
+{
+"titel": "André Malraux – L'art et l'amitié",
+"ort": "Fondation Maeght",
+"stadt": "Saint-Paul-de-Vence",
+"land": "FR",
+"start": "2026-12-05",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://cotedazurfrance.fr/offres/exposition-andre-malraux-lart-et-lamitie-saint-paul-de-vence-fr-6873950/"
+},
+{
+"titel": "Emmanuel Régent – Par n'importe quel ciel",
+"ort": "Fondation Maeght",
+"stadt": "Saint-Paul-de-Vence",
+"land": "FR",
+"start": "2026-12-05",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://cotedazurfrance.fr/offres/exposition-emmanuel-regent-par-nimporte-quel-ciel-saint-paul-de-vence-fr-6873925/"
+},
+{
+"titel": "La Nouvelle École de Paris – Une collection suisse",
+"ort": "Fondation Pierre Gianadda",
+"stadt": "Martigny",
+"land": "CH",
+"start": "2026-12-05",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.museums.ch/fr/visite-au-musee/musees/musees/fondation-pierre-gianadda-2150.html"
+},
+{
+"titel": "Roberto Burle Marx. Modernismo tropical",
+"ort": "Zentrum Paul Klee",
+"stadt": "Bern",
+"land": "CH",
+"start": "2026-10-17",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/roberto-burle-marx-modernismo-tropical-7583.html"
+},
+{
+"titel": "Fokus. Florence Henri (1893–1982)",
+"ort": "Zentrum Paul Klee",
+"stadt": "Bern",
+"land": "CH",
+"start": "2026-08-29",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/fokus-florence-henri-(1893n1982)-7586.html"
+},
+{
+"titel": "Die Analyse. Wilhelm Schürmann, Fotograf und Sammler",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-02-19",
+"ende": "2027-06-06",
+"art": "Fotografie",
+"quelle": "https://www.e-flux.com/announcements/6788640/exhibition-programme-2027"
 }
 ]
