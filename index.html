@@ -106,6 +106,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
     <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet in 30 Tagen</button>
     <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Eröffnet demnächst</button>
+    <button class="chip" data-zeit="vorbei" aria-pressed="false" type="button">Vorbei</button>
   </div>
   <div class="grp"><span class="lbl">Land</span>
     <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
@@ -136,6 +137,7 @@ main.band{padding-top:24px}
 .bar i{display:block;height:100%;background:var(--kunst)}
 .Fotografie .bar i{background:var(--foto)}
 .status{font-size:14px;color:var(--mute)}
+.card.over{opacity:.75}.card.over .bar i{background:var(--mute)}
 .status.hot{color:light-dark(#b3261e,#ff8a80);font-weight:600}
 .acts{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-top:2px}
 .acts a{color:var(--kunst);font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
@@ -183,7 +185,8 @@ const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFul
 
 function match(x,ohneStadt){
   const s=pd(x.start),e=pd(x.ende);
-  if(e&&e<today)return false;
+  const past=!!(e&&e<today);
+  if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
@@ -201,11 +204,13 @@ function card(x){
   const s=pd(x.start),e=pd(x.ende);
   let pct=0,stat='',hot=false;
   if(s&&e){pct=Math.max(0,Math.min(100,(today-s)/(e-s)*100))}
-  if(s&&s>today){const d=Math.round((s-today)/DAY);stat=d===0?'Eröffnet heute':`Eröffnet in ${d} Tag${d===1?'':'en'}`}
+  if(e&&e<today){pct=100;stat='Beendet am '+fmt(e)}
+  else if(s&&s>today){const d=Math.round((s-today)/DAY);stat=d===0?'Eröffnet heute':`Eröffnet in ${d} Tag${d===1?'':'en'}`}
   else if(e){const d=Math.round((e-today)/DAY);stat=d===0?'Heute letzter Tag':`Läuft, noch ${d} Tag${d===1?'':'e'}`;hot=d<=30}
   else stat='Läuft, Ende noch offen';
   const on=merk.has(kid(x));
-  return `<article class="card ${esc(x.art)}${on?' fav':''}">
+  const over=!!(e&&e<today);
+  return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div>
     <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
@@ -233,16 +238,17 @@ function render(){
   document.getElementById('merkN').textContent=live.length;
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkPdf').disabled=!live.length;
-  const list=data.filter(x=>match(x,false)).sort((a,b)=>{
+  const PAST=st.zeit==='vorbei';
+  const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
   if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.merk?'Deine Merkliste ist für diese Auswahl leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
-    const s=pd(x.start);const key=(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
+    const s=pd(x.start),e=pd(x.ende);const key=PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
     if(!cur||cur.k!==key){cur={k:key,items:[]};groups.push(cur)}cur.items.push(x)}
-  document.getElementById('out').innerHTML=groups.map(g=>`<h2 class="month">${g.k==='Läuft gerade'?'Läuft gerade':'Eröffnung im '+esc(g.k)}<small>${g.items.length}</small></h2><div class="list">${g.items.map(card).join('')}</div>`).join('');
+  document.getElementById('out').innerHTML=groups.map(g=>`<h2 class="month">${g.k==='Läuft gerade'||g.k.startsWith('Beendet')?esc(g.k):'Eröffnung im '+esc(g.k)}<small>${g.items.length}</small></h2><div class="list">${g.items.map(card).join('')}</div>`).join('');
 }
 
 document.addEventListener('click',ev=>{
