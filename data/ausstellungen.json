@@ -3098,5 +3098,75 @@
 "ende": "2027-03-14",
 "art": "Kunst",
 "quelle": "https://www.artrabbit.com/organisations/mnar-national-museum-of-art-of-romania?view=cur"
+},
+{
+"titel": "documenta 16",
+"ort": "documenta (Fridericianum u. a.)",
+"stadt": "Kassel",
+"land": "DE",
+"start": "2027-06-12",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://documenta.de/en/documenta-16"
+},
+{
+"titel": "Skulptur Projekte Münster 2027",
+"ort": "Öffentlicher Raum / LWL-Museum für Kunst und Kultur",
+"stadt": "Münster",
+"land": "DE",
+"start": "2027-06-13",
+"ende": "2027-10-03",
+"art": "Kunst",
+"quelle": "https://skulptur-projekte.de/en/"
+},
+{
+"titel": "Biennale Architettura 2027: Do Architecture (Architektur-Biennale)",
+"ort": "La Biennale di Venezia, Giardini / Arsenale",
+"stadt": "Venedig",
+"land": "IT",
+"start": "2027-05-08",
+"ende": "2027-11-21",
+"art": "Kunst",
+"quelle": "https://www.labiennale.org/en/architecture/2027/information"
+},
+{
+"titel": "19. Istanbul Biennale: Heart of the Storm",
+"ort": "Artİstanbul Feshane u. a.",
+"stadt": "Istanbul",
+"land": "TR",
+"start": "2027-09-18",
+"ende": "2027-11-14",
+"art": "Kunst",
+"quelle": "https://bienal.iksv.org/en/news/liu-ding-and-carol-yinghua-lu-to-curate-the-19th-istanbul-biennial"
+},
+{
+"titel": "Helsinki Biennale 2027: Unknowns",
+"ort": "Vallisaari, Esplanadi, HAM",
+"stadt": "Helsinki",
+"land": "FI",
+"start": "2027-06-06",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://www.hel.fi/en/news/helsinki-biennial-2027-unveils-new-artists"
+},
+{
+"titel": "Liverpool Biennial 2027: The Age of Magical Thinking",
+"ort": "Diverse Orte",
+"stadt": "Liverpool",
+"land": "UK",
+"start": "2027-06-05",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6787883/the-age-of-magical-thinking"
+},
+{
+"titel": "18. Biennale de Lyon: Passer d'un rêve à l'autre",
+"ort": "Les Grandes Locos u. a.",
+"stadt": "Lyon",
+"land": "FR",
+"start": "2026-09-19",
+"ende": "2026-12-13",
+"art": "Kunst",
+"quelle": "https://www.labiennaledelyon.com/en/infos-pratiques"
 }
 ]
