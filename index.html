@@ -31,10 +31,11 @@ header.band{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:balance;letter-spacing:-.01em}
 .lead{color:var(--mute);margin:8px 0 0;max-width:60ch}
-.abo{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.abo{display:flex;flex-direction:column;gap:4px;align-items:flex-end;margin-left:auto;text-align:right}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px;font-weight:500}
 .btn{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.copied{font-size:14px;color:var(--mute)}
+.copied{font-size:13px;color:var(--mute);max-width:32ch}
 </style>
 <header class="band"><div class="wrap">
   <div class="top">
@@ -43,7 +44,7 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:bal
       <p class="lead">Große Kunst- und Fotografieausstellungen, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
     </div>
     <div class="abo">
-      <button class="btn primary" id="copyAbo" type="button">Abo-Adresse kopieren</button>
+      <button class="btn small" id="copyAbo" type="button" title="Abo-Adresse kopieren und in Google Kalender unter „Per URL“ einfügen">Aboadresse für Google</button>
       <span class="copied" id="copied" aria-live="polite"></span>
     </div>
   </div>
