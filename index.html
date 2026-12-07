@@ -140,13 +140,13 @@ const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFul
   const e1=new Date(e.getTime()+DAY);
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.titel)+'&dates='+f(s)+'/'+f(e1)+'&location='+encodeURIComponent(x.ort+', '+x.stadt)+'&details='+encodeURIComponent('Quelle: '+(x.quelle||''))};
 
-function match(x){
+function match(x,ohneStadt){
   const s=pd(x.start),e=pd(x.ende);
   if(e&&e<today)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
-  if(st.cities.size&&!st.cities.has(x.stadt))return false;
+  if(!ohneStadt&&st.cities.size&&!st.cities.has(x.stadt))return false;
   const running=(!s||s<=today)&&(!e||e>=today);
   if(st.zeit==='jetzt'&&!running)return false;
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
@@ -173,8 +173,9 @@ function card(x){
 }
 
 function renderCities(){
-  const pool=data.filter(x=>{const e=pd(x.ende);return !(e&&e<today)&&(st.land==='alle'||(st.land==='DE')===(x.land==='DE'))});
+  const pool=data.filter(x=>match(x,true));
   const cnt={};pool.forEach(x=>cnt[x.stadt]=(cnt[x.stadt]||0)+1);
+  st.cities.forEach(c=>{if(!(c in cnt))cnt[c]=0});
   const names=Object.keys(cnt).sort((a,b)=>a.localeCompare(b,'de'));
   document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+
     names.map(n=>`<button class="chip city" data-city="${esc(n)}" aria-pressed="${st.cities.has(n)}" type="button">${esc(n)}<span class="n">${cnt[n]}</span></button>`).join('');
