@@ -186,7 +186,7 @@ function render(){
   document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
   document.querySelectorAll('[data-land]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.land===st.land));
   renderCities();
-  const list=data.filter(match).sort((a,b)=>{
+  const list=data.filter(x=>match(x,false)).sort((a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
