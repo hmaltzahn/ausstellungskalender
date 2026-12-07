@@ -27,25 +27,49 @@ button,input,select{font:inherit;color:inherit}
 <body>
 
 <style>
-header.band{padding-bottom:16px;border-bottom:1px solid var(--line)}
-.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:balance;letter-spacing:-.01em}
-.lead{color:var(--mute);margin:8px 0 0;max-width:60ch}
-.abo{display:flex;flex-direction:column;gap:4px;align-items:flex-end;margin-left:auto;text-align:right}
-.btn.small{min-height:36px;padding:6px 12px;font-size:14px;font-weight:500}
+header.band{padding-top:clamp(16px,2.5vw,28px);padding-bottom:clamp(20px,3vw,36px);border-bottom:1px solid var(--line)}
+.util{display:flex;justify-content:flex-end;margin-bottom:clamp(12px,2vw,24px)}
+.abo{display:flex;flex-direction:column;gap:4px;align-items:flex-end;text-align:right}
 .btn{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px;font-weight:500}
 .copied{font-size:13px;color:var(--mute);max-width:32ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:end}
+.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+.kicker b{font-weight:600;color:var(--kunst)}.kicker i{font-style:normal;font-weight:600;color:var(--foto)}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:balance;letter-spacing:-.015em}
+.lead{color:var(--mute);margin:14px 0 0;max-width:52ch;text-wrap:pretty}
+.diptych{display:grid;grid-template-columns:3fr 4fr;gap:clamp(10px,1.4vw,18px);margin:0}
+.diptych figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.diptych .frame{height:clamp(170px,22vw,280px);overflow:hidden;background:var(--chip);border-bottom:3px solid var(--kunst)}
+.diptych figure.foto .frame{border-bottom-color:var(--foto)}
+.diptych img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92);transition:transform .8s ease}
+.diptych figure:hover img{transform:scale(1.03)}
+.diptych figcaption{font-size:12.5px;line-height:1.4;color:var(--mute)}
+.diptych figcaption b{display:block;color:var(--ink);font-weight:600;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.diptych .frame{height:150px}}
 </style>
 <header class="band"><div class="wrap">
-  <div class="top">
-    <div>
-      <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
-      <p class="lead">Große Kunst- und Fotografieausstellungen, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
-    </div>
+  <div class="util">
     <div class="abo">
       <button class="btn small" id="copyAbo" type="button" title="Abo-Adresse kopieren und in Google Kalender unter „Per URL“ einfügen">Aboadresse für Google</button>
       <span class="copied" id="copied" aria-live="polite"></span>
+    </div>
+  </div>
+  <div class="hero">
+    <div>
+      <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
+      <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
+      <p class="lead">Große Kunst- und Fotografieausstellungen, Biennalen und Festivals, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
+    </div>
+    <div class="diptych" aria-label="Zwei Blicke aufs Meer: ein Gemälde und eine Fotografie">
+      <figure>
+        <div class="frame"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg" alt="Caspar David Friedrich, Der Wanderer über dem Nebelmeer: ein Mann in Rückenansicht auf einem Felsen über einer Nebellandschaft" style="object-position:50% 28%" onerror="this.closest('figure').remove()"></div>
+        <figcaption><b>Der Wanderer über dem Nebelmeer</b>Caspar David Friedrich, um 1818 · Hamburger Kunsthalle</figcaption>
+      </figure>
+      <figure class="foto">
+        <div class="frame"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/261941/619287/main-image" alt="Gustave Le Gray, Die große Welle, Sète: brechende Welle unter einem dunklen Wolkenhimmel" onerror="this.closest('figure').remove()"></div>
+        <figcaption><b>Die große Welle, Sète</b>Gustave Le Gray, 1857 · The Met, New York</figcaption>
+      </figure>
     </div>
   </div>
 </div></header>
