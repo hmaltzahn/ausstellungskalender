@@ -235,6 +235,26 @@ const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk])
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
 const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
 
+const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+const icsEsc=t=>String(t||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');
+const icsFold=l=>{const out=[];let s=l;while(s.length>72){out.push(s.slice(0,72));s=' '+s.slice(72)}out.push(s);return out.join('\r\n')};
+function icsFor(x){
+  const s=pd(x.start)||today,e=pd(x.ende)||s,e1=new Date(e.getFullYear(),e.getMonth(),e.getDate()+1);
+  let h=0;for(const c of kid(x))h=(h*31+c.codePointAt(0))>>>0;
+  const now=new Date(),st=now.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//hmaltzahn//Ausstellungskalender//DE','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
+    'UID:ak-'+h.toString(36)+'-'+ymd(s)+'@hmaltzahn.github.io','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+ymd(s),'DTEND;VALUE=DATE:'+ymd(e1),
+    'SUMMARY:'+icsEsc(x.titel),'LOCATION:'+icsEsc(x.ort+', '+x.stadt),'DESCRIPTION:'+icsEsc((x.art==='Fotografie'?'Fotografie':'Kunst')+' · '+x.ort+', '+x.stadt+(x.quelle?'\n'+x.quelle:'')),
+    ...(x.quelle?['URL:'+x.quelle]:[]),'TRANSP:TRANSPARENT','END:VEVENT','END:VCALENDAR'];
+  return L.map(icsFold).join('\r\n')+'\r\n';
+}
+function addToCal(x){
+  const txt=icsFor(x),name=(x.titel.replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,60)||'Ausstellung')+'.ics';
+  if(isIOS){location.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(txt);return}
+  const url=URL.createObjectURL(new Blob([txt],{type:'text/calendar;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+document.addEventListener('click',ev=>{const a=ev.target.closest('[data-ics]');if(!a)return;ev.preventDefault();const x=data.find(y=>kid(y)===a.dataset.ics);if(x)addToCal(x)});
 const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
   const e1=new Date(e.getTime()+DAY);
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.titel)+'&dates='+f(s)+'/'+f(e1)+'&location='+encodeURIComponent(x.ort+', '+x.stadt)+'&details='+encodeURIComponent('Quelle: '+(x.quelle||''))};
@@ -273,7 +293,7 @@ function card(x){
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
-    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" target="_blank" rel="noopener">Mehr Informationen</a>`:''}<a href="${esc(gcal(x))}" target="_blank" rel="noopener">In Google Kalender eintragen</a></div>
+    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" target="_blank" rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a></div>
   </article>`;
 }
 
