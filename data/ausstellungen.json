@@ -3608,5 +3608,75 @@
 "ende": "2027-01-18",
 "art": "Kunst",
 "quelle": "https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/"
+},
+{
+"titel": "Too Hot – Heiße Städte, neue Wege (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-06-20",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/"
+},
+{
+"titel": "MORE IS NOW! Neue tschechische Architektur + Villa Tugendhat (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-09-19",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/"
+},
+{
+"titel": "Aufmachen! Rethinking High-Rises (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-10-17",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/"
+},
+{
+"titel": "BEST HIGH-RISES. Internationaler Hochhauspreis 2026/27 (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-11-05",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.dam-online.de/en/"
+},
+{
+"titel": "DAM Preis 2027. Die 24 besten Bauten in/aus Deutschland (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-01-30",
+"ende": "2027-05-02",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/?p-page=10"
+},
+{
+"titel": "Architekturbaukästen 1890–1990. Eine Ausstellung des DAM (Architektur)",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2026-10-07",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.mak.at/"
+},
+{
+"titel": "Schatten. Kunst, Film und Medienkunst (Harun Farocki, Fiona Tan, Kara Walker u. a.)",
+"ort": "DFF – Deutsches Filminstitut & Filmmuseum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-11-18",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://www.dff.film/"
 }
 ]
