@@ -464,10 +464,10 @@
 "ort": "Museum Ludwig",
 "stadt": "Köln",
 "land": "DE",
-"start": null,
+"start": "2026-10-03",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://www.nrw-tourism.com/culture/top-exhibitions"
+"quelle": "https://www.museum-ludwig.de/en/home/exhibitions/along-the-color-line-traces-of-a-transatlantic-modernism"
 },
 {
 "titel": "In the Stream of Images: Video, Film und Fotografie von 1980 bis heute",
@@ -1268,5 +1268,55 @@
 "ende": "2027-07-11",
 "art": "Fotografie",
 "quelle": "https://www.tu-darmstadt.de/kunstforum/exhibitions/upcoming_exhibitions/this_is_when/index.de.jsp"
+},
+{
+"titel": "Jean-Marc Bustamante – Panorama",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2026-11-15",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/exhibitions"
+},
+{
+"titel": "Marc Klionsky – Freedom",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-06-13",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/exhibitions"
+},
+{
+"titel": "Heiner Meyer – Pop-Art meets Ludwig",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-09-12",
+"ende": "2027-11-07",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/exhibitions"
+},
+{
+"titel": "Man Ray: Kiki",
+"ort": "Museum Ludwig",
+"stadt": "Köln",
+"land": "DE",
+"start": "2026-10-31",
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.e-flux.com/announcements/642670/program-2026"
+},
+{
+"titel": "Lee Ufan (Wolfgang-Hahn-Preis 2026)",
+"ort": "Museum Ludwig",
+"stadt": "Köln",
+"land": "DE",
+"start": "2026-11-07",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.museum-ludwig.de/fileadmin/content/00_Ausstellungen/_Medien/2026/Jahresprogramm_2026/DE_Pressemappe_Programm_2026.pdf"
 }
 ]
