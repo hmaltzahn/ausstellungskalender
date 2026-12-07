@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausstellungskalender</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ruhig, galerieweiß, präzise wie ein Museumsführer
+   IDEA: eine Wandbeschriftung im Museum, Ausstellungen als Zeitbalken
+   PICTURE: Zeitleiste der laufenden Monate mit Balken je Ausstellung
+   COLOUR and TYPE: Weiß, Tinte, Kobaltblau für Kunst, Ocker für Fotografie; Archivo + Inter
+   LAYOUT: Kopf mit Filtern, darunter Liste nach Monaten */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121314);--card:light-dark(#fff,#1b1d1f);--ink:light-dark(#141414,#efeee9);--mute:light-dark(#6b6b66,#a3a29c);--line:light-dark(#e4e3dd,#2c2e31);--kunst:light-dark(#1f45d1,#7f9cff);--foto:light-dark(#b5741a,#e8b25c);--chip:light-dark(#f0efea,#24272a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;margin:0}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--kunst);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.band{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;text-wrap:balance;letter-spacing:-.01em}
+.lead{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.abo{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.copied{font-size:14px;color:var(--mute)}
+</style>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
+      <p class="lead">Große Kunst- und Fotografieausstellungen, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
+    </div>
+    <div class="abo">
+      <button class="btn primary" id="copyAbo" type="button">Abo-Adresse kopieren</button>
+      <span class="copied" id="copied" aria-live="polite"></span>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.filters{background:var(--bg);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
+.frow{max-width:1240px;margin:0 auto;display:grid;gap:12px}
+.grp{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-size:13px;color:var(--mute);width:72px;flex:none}
+.chip{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid transparent;background:var(--chip);cursor:pointer;font-size:15px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip.k[aria-pressed=true]{background:var(--kunst);color:#fff}
+.chip.f[aria-pressed=true]{background:var(--foto);color:#fff}
+.cities{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.city{min-height:36px;padding:6px 12px;font-size:14px}
+.city .n{color:var(--mute);margin-left:4px;font-size:12px}
+.city[aria-pressed=true] .n{color:inherit;opacity:.7}
+.search{flex:1;min-width:200px;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px}
+.more{background:none;border:0;color:var(--kunst);cursor:pointer;font-weight:600;min-height:36px}
+@media(max-width:600px){.lbl{width:100%}}
+</style>
+<section class="filters" aria-label="Filter"><div class="frow">
+  <div class="grp"><span class="lbl">Sparte</span>
+    <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
+    <button class="chip k" data-art="Kunst" aria-pressed="false" type="button">🎨 Kunst</button>
+    <button class="chip f" data-art="Fotografie" aria-pressed="false" type="button">📷 Fotografie</button>
+  </div>
+  <div class="grp"><span class="lbl">Zeitraum</span>
+    <button class="chip" data-zeit="alle" aria-pressed="true" type="button">Alle kommenden</button>
+    <button class="chip" data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
+    <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet in 30 Tagen</button>
+    <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Eröffnet demnächst</button>
+  </div>
+  <div class="grp"><span class="lbl">Land</span>
+    <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
+    <button class="chip" data-land="DE" aria-pressed="false" type="button">Deutschland</button>
+    <button class="chip" data-land="EU" aria-pressed="false" type="button">Übriges Europa</button>
+  </div>
+  <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
+  <div class="grp"><span class="lbl">Suche</span>
+    <input class="search" id="q" type="search" placeholder="Künstler, Museum oder Titel" autocomplete="off">
+    <button class="more" id="reset" type="button">Filter zurücksetzen</button>
+  </div>
+</div></section>
+
+<style>
+main.band{padding-top:24px}
+.count{color:var(--mute);margin:0 0 20px;font-size:15px}
+.month{margin:32px 0 12px;font-size:22px;font-weight:700;display:flex;gap:10px;align-items:baseline}
+.month small{font:500 14px Inter,sans-serif;color:var(--mute)}
+.list{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;border-left:5px solid var(--kunst)}
+.card.Fotografie{border-left-color:var(--foto)}
+.card h3{font-size:19px;line-height:1.25;text-wrap:balance}
+.meta{font-size:15px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+.dates{font-weight:600;font-size:15px;white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--chip);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--kunst)}
+.Fotografie .bar i{background:var(--foto)}
+.status{font-size:14px;color:var(--mute)}
+.status.hot{color:light-dark(#b3261e,#ff8a80);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-top:2px}
+.acts a{color:var(--kunst);font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.acts a:hover{text-decoration:underline}
+.empty{padding:48px 0;color:var(--mute);text-align:center}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<main class="band"><div class="wrap">
+  <p class="count" id="count">Ausstellungen werden geladen …</p>
+  <div id="out"></div>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  Alle Angaben ohne Gewähr. Termine bitte vor dem Besuch beim Museum prüfen. Daten: <a href="data/ausstellungen.json">ausstellungen.json</a>
+</div></footer>
+
+<script>
+{
+const ABO='https://raw.githubusercontent.com/hmaltzahn/ausstellungskalender/main/ausstellungskalender.ics';
+const MON=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{if(!s)return null;const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
+const DAY=864e5;
+let data=[];
+const st={art:'alle',zeit:'alle',land:'alle',cities:new Set(),q:''};
+try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
+const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
+
+const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+  const e1=new Date(e.getTime()+DAY);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.titel)+'&dates='+f(s)+'/'+f(e1)+'&location='+encodeURIComponent(x.ort+', '+x.stadt)+'&details='+encodeURIComponent('Quelle: '+(x.quelle||''))};
+
+function match(x){
+  const s=pd(x.start),e=pd(x.ende);
+  if(e&&e<today)return false;
+  if(st.art!=='alle'&&x.art!==st.art)return false;
+  if(st.land==='DE'&&x.land!=='DE')return false;
+  if(st.land==='EU'&&x.land==='DE')return false;
+  if(st.cities.size&&!st.cities.has(x.stadt))return false;
+  const running=(!s||s<=today)&&(!e||e>=today);
+  if(st.zeit==='jetzt'&&!running)return false;
+  if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
+  if(st.zeit==='neu'&&!(s&&s>today))return false;
+  if(st.q){const t=(x.titel+' '+x.ort+' '+x.stadt).toLowerCase();if(!t.includes(st.q.toLowerCase()))return false}
+  return true;
+}
+
+function card(x){
+  const s=pd(x.start),e=pd(x.ende);
+  let pct=0,stat='',hot=false;
+  if(s&&e){pct=Math.max(0,Math.min(100,(today-s)/(e-s)*100))}
+  if(s&&s>today){const d=Math.round((s-today)/DAY);stat=d===0?'Eröffnet heute':`Eröffnet in ${d} Tag${d===1?'':'en'}`}
+  else if(e){const d=Math.round((e-today)/DAY);stat=d===0?'Heute letzter Tag':`Läuft, noch ${d} Tag${d===1?'':'e'}`;hot=d<=30}
+  else stat='Läuft, Ende noch offen';
+  return `<article class="card ${esc(x.art)}">
+    <h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3>
+    <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
+    <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
+    <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
+    <div class="status${hot?' hot':''}">${esc(stat)}</div>
+    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" target="_blank" rel="noopener">Mehr Informationen</a>`:''}<a href="${esc(gcal(x))}" target="_blank" rel="noopener">In Google Kalender eintragen</a></div>
+  </article>`;
+}
+
+function renderCities(){
+  const pool=data.filter(x=>{const e=pd(x.ende);return !(e&&e<today)&&(st.land==='alle'||(st.land==='DE')===(x.land==='DE'))});
+  const cnt={};pool.forEach(x=>cnt[x.stadt]=(cnt[x.stadt]||0)+1);
+  const names=Object.keys(cnt).sort((a,b)=>a.localeCompare(b,'de'));
+  document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+
+    names.map(n=>`<button class="chip city" data-city="${esc(n)}" aria-pressed="${st.cities.has(n)}" type="button">${esc(n)}<span class="n">${cnt[n]}</span></button>`).join('');
+}
+
+function render(){
+  document.querySelectorAll('[data-art]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.art===st.art));
+  document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
+  document.querySelectorAll('[data-land]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.land===st.land));
+  renderCities();
+  const list=data.filter(match).sort((a,b)=>{
+    const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
+    return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
+  document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
+  if(!list.length){document.getElementById('out').innerHTML='<p class="empty">Keine Ausstellungen für diese Auswahl.</p>';return}
+  const groups=[];let cur=null;
+  for(const x of list){
+    const s=pd(x.start);const key=(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
+    if(!cur||cur.k!==key){cur={k:key,items:[]};groups.push(cur)}cur.items.push(x)}
+  document.getElementById('out').innerHTML=groups.map(g=>`<h2 class="month">${g.k==='Läuft gerade'?'Läuft gerade':'Eröffnung im '+esc(g.k)}<small>${g.items.length}</small></h2><div class="list">${g.items.map(card).join('')}</div>`).join('');
+}
+
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.art){st.art=b.dataset.art}
+  else if(b.dataset.zeit){st.zeit=b.dataset.zeit}
+  else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
+  else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
+  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.land='alle';st.cities.clear();st.q='';document.getElementById('q').value=''}
+  else if(b.id==='copyAbo'){
+    const done=t=>{document.getElementById('copied').textContent=t};
+    try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
+    return}
+  else return;
+  save();render();
+});
+const q=document.getElementById('q');q.value=st.q;
+q.addEventListener('input',()=>{st.q=q.value.trim();save();render()});
+
+fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;render()})
+ .catch(()=>{document.getElementById('count').textContent='Die Ausstellungsdaten konnten nicht geladen werden.'});
+}
+</script>
+</body>
+</html>
