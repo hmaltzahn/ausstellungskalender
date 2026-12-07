@@ -3,7 +3,7 @@
 Große Kunst- und Fotografieausstellungen in Deutschland und in europäischen Metropolen als abonnierbarer Kalender.
 
 **Abo-Adresse für Google Kalender:**
-`https://hmaltzahn.github.io/ausstellungskalender/ausstellungskalender.ics`
+`https://raw.githubusercontent.com/hmaltzahn/ausstellungskalender/main/ausstellungskalender.ics`
 
 Google Kalender → „Weitere Kalender“ (+) → „Per URL“ → Adresse einfügen.
 
