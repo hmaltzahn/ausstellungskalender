@@ -44,6 +44,13 @@ header.band{padding-top:clamp(16px,2.5vw,28px);padding-bottom:clamp(20px,3vw,36p
 .kicker b{font-weight:600;color:var(--kunst)}.kicker i{font-style:normal;font-weight:600;color:var(--foto)}
 h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:balance;letter-spacing:-.015em}
 .lead{color:var(--mute);margin:14px 0 0;max-width:52ch;text-wrap:pretty}
+.install{margin-top:16px}.install[hidden]{display:none}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:12px}
+.sheet[hidden]{display:none}
+.sheet>div{background:var(--card);color:var(--ink);border-radius:18px;max-width:440px;width:100%;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.sheet h3{font-size:19px;margin:0 0 10px}
+.sheet ol{padding-left:22px;margin:0 0 14px}.sheet li{margin:6px 0}
+.sheet .note{font-size:14px;color:var(--mute);margin:0 0 14px}
 .diptych{display:grid;grid-template-columns:3fr 4fr;gap:clamp(10px,1.4vw,18px);margin:0}
 .diptych figure{margin:0;display:flex;flex-direction:column;gap:8px}
 .diptych .frame{height:clamp(170px,22vw,280px);overflow:hidden;background:var(--chip);border-bottom:3px solid var(--kunst)}
@@ -60,6 +67,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
       <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
       <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
       <p class="lead">Große Kunst- und Fotografieausstellungen, Biennalen und Festivals, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
+      <button class="btn small install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
     </div>
     <div class="diptych" aria-label="Zwei Blicke aufs Meer: ein Gemälde und eine Fotografie">
       <figure>
@@ -154,6 +162,11 @@ main.band{padding-top:24px}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}
 </style>
+<div class="sheet" id="installSheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetT"><div>
+  <h3 id="sheetT">Auf den Home-Bildschirm legen</h3>
+  <div id="sheetBody"></div>
+  <button class="btn small" id="sheetClose" type="button">Schließen</button>
+</div></div>
 <main class="band"><div class="wrap">
   <p class="count" id="count">Ausstellungen werden geladen …</p>
   <div id="out"></div>
@@ -309,6 +322,30 @@ async function merkPdf(){
     doc.text(lat(`hmaltzahn.github.io/ausstellungskalender  ·  Seite ${i} von ${n}  ·  Angaben ohne Gewähr`),M,297-9)}
   doc.save(`Merkliste Ausstellungen ${today.toISOString().slice(0,10)}.pdf`);msg('');
 }
+// ---------- Installieren auf dem Home-Bildschirm ----------
+const ua=navigator.userAgent||'';
+const isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const isAndroid=/Android/.test(ua);
+const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const iBtn=document.getElementById('installBtn'),sheet=document.getElementById('installSheet'),sBody=document.getElementById('sheetBody');
+let deferred=null;
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+if(!standalone&&(isIOS||isAndroid)) iBtn.hidden=false;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone&&(isIOS||isAndroid))iBtn.hidden=false});
+window.addEventListener('appinstalled',()=>{iBtn.hidden=true;sheet.hidden=true});
+const showSheet=h=>{sBody.innerHTML=h;sheet.hidden=false};
+iBtn.addEventListener('click',async()=>{
+  if(deferred){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
+  if(isIOS){
+    const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+    showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+
+      '<ol><li>Unten auf das <b>Teilen-Symbol</b> tippen (Quadrat mit Pfeil nach oben).</li><li>Nach unten scrollen und <b>„Zum Home-Bildschirm“</b> wählen.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>');
+  }else{
+    showSheet('<ol><li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen.</li><li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen.</li><li>Mit <b>„Hinzufügen“</b> bestätigen.</li></ol>');
+  }
+});
+document.getElementById('sheetClose').addEventListener('click',()=>{sheet.hidden=true});
+sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.hidden=true});
 const q=document.getElementById('q');q.value=st.q;
 q.addEventListener('input',()=>{st.q=q.value.trim();save();render()});
 
