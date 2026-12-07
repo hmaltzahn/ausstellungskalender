@@ -102,10 +102,26 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 .search{flex:1;min-width:200px;min-height:44px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px}
 .more{background:none;border:0;color:var(--kunst);cursor:pointer;font-weight:600;min-height:36px}
 @media(max-width:600px){.lbl{width:100%}}
+.sbox{position:relative;flex:1;min-width:200px;display:flex}
+.sbox .search{padding-right:44px;width:100%}
+.search::-webkit-search-cancel-button{display:none}
+.sclear{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:var(--chip);color:var(--ink);font-size:15px;cursor:pointer;line-height:1}
+.sclear[hidden],.sugg[hidden]{display:none}
+.sugg{position:absolute;left:0;width:max(100%,min(560px,calc(100vw - 40px)));top:calc(100% + 4px);z-index:20;margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:60vh;overflow:auto}
+.sugg li{display:flex;align-items:center;gap:10px;padding:10px 10px;border-radius:8px;cursor:pointer;min-height:40px}
+.sugg li.act,.sugg li:hover{background:var(--chip)}
+.sugg .t{flex:1;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3}
+.sugg .k{font-size:12px;color:var(--mute);flex:none}
+.sugg .hd{font-size:12px;color:var(--mute);padding:6px 10px 2px;cursor:default;min-height:0}
+.sugg .hd:hover{background:none}
+.sugg .del{flex:none;border:0;background:none;color:var(--mute);font-size:15px;width:32px;height:32px;border-radius:50%;cursor:pointer}
+.sugg .del:hover{background:var(--line)}
 </style>
 <section class="filters" aria-label="Filter"><div class="frow">
   <div class="grp"><span class="lbl">Suche</span>
-    <input class="search" id="q" type="search" placeholder="Künstler, Museum oder Titel" autocomplete="off">
+    <div class="sbox"><input class="search" id="q" type="search" placeholder="Künstler, Museum, Stadt oder Titel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+    <button class="sclear" id="qClear" type="button" aria-label="Suche löschen" hidden>✕</button>
+    <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
     <button class="more" id="reset" type="button">Filter zurücksetzen</button>
   </div>
   <div class="grp"><span class="lbl">Sparte</span>
@@ -193,6 +209,9 @@ const DAY=864e5;
 let data=[];
 const st={art:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
 const kid=x=>x.titel+'|'+x.ort;
+const norm=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[^a-z0-9]+/g,' ').trim();
+const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland'};
+const hay=x=>x._h||(x._h=' '+norm(x.titel+' '+x.ort+' '+x.stadt+' '+(LNAME[x.land]||''))+' ');
 let merk=new Set();try{merk=new Set(JSON.parse(localStorage.getItem('ak-merk')||'[]'))}catch(e){}
 const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk]))}catch(e){}};
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
@@ -216,7 +235,7 @@ function match(x,ohneStadt){
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
   if(st.zeit==='neu'&&!(s&&s>today))return false;
   if(st.merk&&!merk.has(kid(x)))return false;
-  if(st.q){const t=(x.titel+' '+x.ort+' '+x.stadt).toLowerCase();if(!t.includes(st.q.toLowerCase()))return false}
+  if(st.q){const t=hay(x);if(!norm(st.q).split(' ').filter(Boolean).every(w=>t.includes(w)))return false}
   return true;
 }
 
@@ -283,7 +302,7 @@ document.addEventListener('click',ev=>{
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value=''}
+  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
@@ -357,10 +376,40 @@ iBtn.addEventListener('click',async()=>{
 });
 document.getElementById('sheetClose').addEventListener('click',()=>{sheet.hidden=true});
 sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.hidden=true});
-const q=document.getElementById('q');q.value=st.q;
-q.addEventListener('input',()=>{st.q=q.value.trim();save();render()});
+// ---------- Suche: Löschen, Vorschläge, Verlauf ----------
+const q=document.getElementById('q'),qClear=document.getElementById('qClear'),sugg=document.getElementById('sugg');
+q.value=st.q;qClear.hidden=!q.value;
+let hist=[];try{hist=JSON.parse(localStorage.getItem('ak-hist')||'[]')}catch(e){}
+const saveHist=()=>{try{localStorage.setItem('ak-hist',JSON.stringify(hist))}catch(e){}};
+const addHist=t=>{t=t.trim();if(t.length<2)return;hist=[t,...hist.filter(h=>norm(h)!==norm(t))].slice(0,5);saveHist()};
+let terms=[],act=-1,items=[];
+function buildTerms(){const m=new Map();const add=(t,k,r)=>{const n=norm(t);if(!m.has(n))m.set(n,{t,k,n,r})};
+  data.forEach(x=>{add(x.stadt,'Stadt',0);add(x.ort,'Museum',1);add(x.titel,'Ausstellung',2)});terms=[...m.values()]}
+function showSugg(){
+  const v=q.value.trim();act=-1;let html='';items=[];
+  if(!v){if(hist.length){html='<li class="hd" role="presentation">Letzte Suchen</li>'+hist.map((h,i)=>{items.push(h);return `<li role="option" data-i="${i}"><span class="k">🕘</span><span class="t">${esc(h)}</span><button class="del" type="button" data-del="${i}" aria-label="Aus Verlauf löschen">✕</button></li>`}).join('')}}
+  else if(v.length>=2){const ws=norm(v).split(' ').filter(Boolean);
+    const hits=terms.filter(o=>ws.every(w=>o.n.includes(w))).map(o=>({...o,s:(o.n.startsWith(ws[0])||o.n.includes(' '+ws[0])?0:1)*10+o.r}))
+      .sort((a,b)=>a.s-b.s||a.t.localeCompare(b.t,'de')).slice(0,8);
+    html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
+  sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
+const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
+const setQ=v=>{q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
+const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
+q.addEventListener('input',()=>{st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+q.addEventListener('focus',showSugg);
+q.addEventListener('keydown',e=>{
+  const lis=[...sugg.querySelectorAll('li[data-i]')];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(sugg.hidden)showSugg();if(!lis.length)return;e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+lis.length)%lis.length;lis.forEach((l,i)=>l.classList.toggle('act',i===act))}
+  else if(e.key==='Enter'){e.preventDefault();if(act>=0)pick(act);else{addHist(q.value);hideSugg();q.blur()}}
+  else if(e.key==='Escape'){hideSugg()}});
+sugg.addEventListener('mousedown',e=>e.preventDefault());
+sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){hist.splice(+d.dataset.del,1);saveHist();showSugg();q.focus();return}
+  const li=e.target.closest('li[data-i]');if(li)pick(+li.dataset.i)});
+q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
+qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
-fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;render()})
+fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();render()})
  .catch(()=>{document.getElementById('count').textContent='Die Ausstellungsdaten konnten nicht geladen werden.'});
 }
 </script>
