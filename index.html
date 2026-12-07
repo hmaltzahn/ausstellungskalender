@@ -339,7 +339,7 @@ iBtn.addEventListener('click',async()=>{
   if(isIOS){
     const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
     showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+
-      '<ol><li>Unten auf das <b>Teilen-Symbol</b> tippen (Quadrat mit Pfeil nach oben).</li><li>Nach unten scrollen und <b>„Zum Home-Bildschirm“</b> wählen.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>');
+      '<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nach oben). Bei der neuen Safari-Leiste zuerst auf das <b>Menü-Symbol ≡ oder •••</b> in der Adressleiste tippen, dann auf <b>„Teilen“</b>.</li><li>Nach unten wischen und <b>„Zum Home-Bildschirm“</b> wählen, ggf. unter <b>„Mehr“</b>.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>');
   }else{
     showSheet('<ol><li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen.</li><li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen.</li><li>Mit <b>„Hinzufügen“</b> bestätigen.</li></ol>');
   }
