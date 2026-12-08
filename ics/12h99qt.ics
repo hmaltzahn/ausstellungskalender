@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12h99qt-20260704@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20261124
+SUMMARY:Pascale Marthine Tayou
+LOCATION:Musée national Pablo Picasso La Guerre et la Paix\, Vallauris
+DESCRIPTION:Kunst · Musée national Pablo Picasso La Guerre et la Paix\, V
+ allauris\nhttps://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/eve
+ nement/pascale-marthine-tayou
+URL:https://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/evenement/
+ pascale-marthine-tayou
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

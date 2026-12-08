@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1j54wow-20260628@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260928
+SUMMARY:Michel Verjux. Voiles\, découpes\, traverses
+LOCATION:Musée Picasso (Château Grimaldi)\, Antibes
+DESCRIPTION:Kunst · Musée Picasso (Château Grimaldi)\, Antibes\nhttps://
+ www.antibes-juanlespins.com/information/agenda/exposition-michel-verjux-vo
+ iles-decoupes-traverses
+URL:https://www.antibes-juanlespins.com/information/agenda/exposition-miche
+ l-verjux-voiles-decoupes-traverses
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ycdzfr-20260619@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20270405
+SUMMARY:De la scène à la toile. Artistes et mondaines de la Belle Époque
+LOCATION:Musée des Beaux-Arts Jules Chéret\, Nizza
+DESCRIPTION:Kunst · Musée des Beaux-Arts Jules Chéret\, Nizza\nhttps://w
+ ww.musee-beaux-arts-nice.org/
+URL:https://www.musee-beaux-arts-nice.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

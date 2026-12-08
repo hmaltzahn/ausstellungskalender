@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ca0vvt-20261212@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270412
+SUMMARY:Jean Cocteau. Cinéma et poésie visuelle
+LOCATION:Musée Jean Cocteau – Le Bastion\, Menton
+DESCRIPTION:Kunst · Musée Jean Cocteau – Le Bastion\, Menton\nhttps://w
+ ww.museecocteaumenton.fr/
+URL:https://www.museecocteaumenton.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

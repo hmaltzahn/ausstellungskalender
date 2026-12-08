@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-184g64u-20260328@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20270131
+SUMMARY:Les jardins enchantés de Jean Cocteau
+LOCATION:Galerie des Musées (Musée Jean Cocteau)\, Menton
+DESCRIPTION:Kunst · Galerie des Musées (Musée Jean Cocteau)\, Menton\nht
+ tps://www.museecocteaumenton.fr/
+URL:https://www.museecocteaumenton.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

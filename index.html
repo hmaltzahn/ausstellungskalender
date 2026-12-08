@@ -268,7 +268,7 @@ document.addEventListener('click',ev=>{const a=ev.target.closest('a.more');if(!a
   try{sessionStorage.setItem(RKEY,JSON.stringify({st:{...st,cities:[...st.cities]},y:scrollY}))}catch(e){}});
 const kid=x=>x.titel+'|'+x.ort;
 const norm=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[^a-z0-9]+/g,' ').trim();
-const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland'};
+const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland',MC:'Monaco',LU:'Luxemburg'};
 const hay=x=>x._h||(x._h=' '+norm(x.titel+' '+x.ort+' '+x.stadt+' '+(LNAME[x.land]||''))+' ');
 let merk=new Set();try{merk=new Set(JSON.parse(localStorage.getItem('ak-merk')||'[]'))}catch(e){}
 const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk]))}catch(e){}};

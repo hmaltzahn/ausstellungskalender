@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-r54b44-20260207@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260922
+SUMMARY:Chagall à l'œuvre. Un prêt d'exception au musée
+LOCATION:Musée national Marc Chagall\, Nizza
+DESCRIPTION:Kunst · Musée national Marc Chagall\, Nizza\nhttps://musees-n
+ ationaux-alpesmaritimes.fr/chagall/
+URL:https://musees-nationaux-alpesmaritimes.fr/chagall/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

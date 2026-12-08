@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-l3m9b-20261121@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270427
+SUMMARY:Léger – Morellet. Dé-figurer la peinture
+LOCATION:Musée national Fernand Léger\, Biot
+DESCRIPTION:Kunst · Musée national Fernand Léger\, Biot\nhttps://musees-
+ nationaux-alpesmaritimes.fr/fleger/
+URL:https://musees-nationaux-alpesmaritimes.fr/fleger/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

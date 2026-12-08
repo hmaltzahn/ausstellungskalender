@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19nf91v-20261121@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270524
+SUMMARY:Bonnard. Les Collections – Les Couleurs de la mémoire
+LOCATION:Musée Bonnard\, Le Cannet
+DESCRIPTION:Kunst · Musée Bonnard\, Le Cannet\nhttps://museebonnard.fr/
+URL:https://museebonnard.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

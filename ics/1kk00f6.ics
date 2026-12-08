@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1kk00f6-20270703@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270913
+SUMMARY:Magritte. Découper. Coller.
+LOCATION:Grimaldi Forum Monaco\, Monaco
+DESCRIPTION:Kunst · Grimaldi Forum Monaco\, Monaco\nhttps://www.grimaldifo
+ rum.com/en/cultural-service-expositions
+URL:https://www.grimaldiforum.com/en/cultural-service-expositions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

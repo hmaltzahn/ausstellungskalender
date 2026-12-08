@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-h7tba0-20261016@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sabine Weiss. Une vie de photographe
+LOCATION:Musée de la Photographie Charles Nègre\, Nizza
+DESCRIPTION:Fotografie · Musée de la Photographie Charles Nègre\, Nizza\
+ nhttps://museephotographie.nice.fr/
+URL:https://museephotographie.nice.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

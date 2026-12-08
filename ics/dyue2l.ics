@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-dyue2l-20261011@hmaltzahn.github.io
+DTSTAMP:20261208T224436Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20270111
+SUMMARY:Claude Picasso. Une vie en marges
+LOCATION:Musée Picasso (Château Grimaldi)\, Antibes
+DESCRIPTION:Fotografie · Musée Picasso (Château Grimaldi)\, Antibes\nhtt
+ ps://www.antibes-juanlespins.com/
+URL:https://www.antibes-juanlespins.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

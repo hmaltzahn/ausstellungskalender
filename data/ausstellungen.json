@@ -7250,5 +7250,175 @@
 "art": "Kunst",
 "quelle": "https://www.hauserwirth.com/locations/10045-hauser-wirth-zurich",
 "galerie": true
+},
+{
+"titel": "Anne et Patrick Poirier. Mémoires des ruines",
+"ort": "Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)",
+"stadt": "Nizza",
+"land": "FR",
+"start": "2026-11-07",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.mamac-nice.org/"
+},
+{
+"titel": "Sabine Weiss. Une vie de photographe",
+"ort": "Musée de la Photographie Charles Nègre",
+"stadt": "Nizza",
+"land": "FR",
+"start": "2026-10-16",
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://museephotographie.nice.fr/"
+},
+{
+"titel": "De la scène à la toile. Artistes et mondaines de la Belle Époque",
+"ort": "Musée des Beaux-Arts Jules Chéret",
+"stadt": "Nizza",
+"land": "FR",
+"start": "2026-06-19",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.musee-beaux-arts-nice.org/"
+},
+{
+"titel": "Chagall à l'œuvre. Un prêt d'exception au musée",
+"ort": "Musée national Marc Chagall",
+"stadt": "Nizza",
+"land": "FR",
+"start": "2026-02-07",
+"ende": "2026-09-21",
+"art": "Kunst",
+"quelle": "https://musees-nationaux-alpesmaritimes.fr/chagall/"
+},
+{
+"titel": "Claude Picasso. Une vie en marges",
+"ort": "Musée Picasso (Château Grimaldi)",
+"stadt": "Antibes",
+"land": "FR",
+"start": "2026-10-11",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.antibes-juanlespins.com/"
+},
+{
+"titel": "Picasso 1945–1949. L'ère du renouveau",
+"ort": "Musée Picasso (Château Grimaldi)",
+"stadt": "Antibes",
+"land": "FR",
+"start": "2026-05-24",
+"ende": "2026-09-21",
+"art": "Kunst",
+"quelle": "https://www.antibes-juanlespins.com/"
+},
+{
+"titel": "Michel Verjux. Voiles, découpes, traverses",
+"ort": "Musée Picasso (Château Grimaldi)",
+"stadt": "Antibes",
+"land": "FR",
+"start": "2026-06-28",
+"ende": "2026-09-27",
+"art": "Kunst",
+"quelle": "https://www.antibes-juanlespins.com/information/agenda/exposition-michel-verjux-voiles-decoupes-traverses"
+},
+{
+"titel": "Victor Brauner. L'Aventure magique",
+"ort": "Nouveau Musée National de Monaco (Villa Paloma)",
+"stadt": "Monaco",
+"land": "MC",
+"start": "2026-07-03",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.nmnm.mc/en/exhibitions/"
+},
+{
+"titel": "Magritte. Découper. Coller.",
+"ort": "Grimaldi Forum Monaco",
+"stadt": "Monaco",
+"land": "MC",
+"start": "2027-07-03",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://www.grimaldiforum.com/en/cultural-service-expositions"
+},
+{
+"titel": "Bonnard. Les Collections – Les Couleurs de la mémoire",
+"ort": "Musée Bonnard",
+"stadt": "Le Cannet",
+"land": "FR",
+"start": "2026-11-21",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://museebonnard.fr/"
+},
+{
+"titel": "Bonnard – Monet",
+"ort": "Musée Bonnard",
+"stadt": "Le Cannet",
+"land": "FR",
+"start": "2027-06-19",
+"ende": "2027-10-31",
+"art": "Kunst",
+"quelle": "https://museebonnard.fr/"
+},
+{
+"titel": "Bonnard intime. Les Toilettes de Marthe",
+"ort": "Musée Bonnard",
+"stadt": "Le Cannet",
+"land": "FR",
+"start": "2026-06-27",
+"ende": "2026-10-31",
+"art": "Kunst",
+"quelle": "https://museebonnard.fr/"
+},
+{
+"titel": "Léger – Morellet. Dé-figurer la peinture",
+"ort": "Musée national Fernand Léger",
+"stadt": "Biot",
+"land": "FR",
+"start": "2026-11-21",
+"ende": "2027-04-26",
+"art": "Kunst",
+"quelle": "https://musees-nationaux-alpesmaritimes.fr/fleger/"
+},
+{
+"titel": "Léger et La Création du monde. Un ballet d'avant-garde",
+"ort": "Musée national Fernand Léger",
+"stadt": "Biot",
+"land": "FR",
+"start": "2026-06-13",
+"ende": "2026-10-12",
+"art": "Kunst",
+"quelle": "https://musees-nationaux-alpesmaritimes.fr/fleger/"
+},
+{
+"titel": "Pascale Marthine Tayou",
+"ort": "Musée national Pablo Picasso La Guerre et la Paix",
+"stadt": "Vallauris",
+"land": "FR",
+"start": "2026-07-04",
+"ende": "2026-11-23",
+"art": "Kunst",
+"quelle": "https://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/evenement/pascale-marthine-tayou"
+},
+{
+"titel": "Jean Cocteau. Cinéma et poésie visuelle",
+"ort": "Musée Jean Cocteau – Le Bastion",
+"stadt": "Menton",
+"land": "FR",
+"start": "2026-12-12",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.museecocteaumenton.fr/"
+},
+{
+"titel": "Les jardins enchantés de Jean Cocteau",
+"ort": "Galerie des Musées (Musée Jean Cocteau)",
+"stadt": "Menton",
+"land": "FR",
+"start": "2026-03-28",
+"ende": "2027-01-30",
+"art": "Kunst",
+"quelle": "https://www.museecocteaumenton.fr/"
 }
 ]
