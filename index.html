@@ -298,12 +298,12 @@ function addToCal(x){
   if(isIOS&&!standalone){location.href=fileUrl;return}
   if(isIOS||isAndroid){const F=document.getElementById('calF'),N=document.getElementById('calNote');
     const fUrl=isIOS?'x-safari-'+fileUrl:fileUrl,pref=lsGet('ak-cal');
-    if(pref==='g'){if(isAndroid){merkZurueck();location.href=gcalAndroid(x)}else window.open(gcal(x),'_blank');return}
+    if(pref==='g'){if(isAndroid){merkZurueck();location.href=gcalAndroid(x)}else location.href='x-safari-'+gcal(x);return}
     if(pref==='f'){location.href=fUrl;return}
     document.getElementById('calName').textContent=x.titel;const G=document.getElementById('calG');
-    if(isAndroid){G.href=gcalAndroid(x);G.removeAttribute('target')}else{G.href=gcal(x);G.target='_blank'}
+    if(isAndroid){G.href=gcalAndroid(x);G.removeAttribute('target')}else{G.href='x-safari-'+gcal(x);G.removeAttribute('target')}
     if(isIOS){F.href='x-safari-'+fileUrl;F.textContent='Apple Kalender';F.removeAttribute('target');
-      N.textContent='„Apple Kalender“ öffnet den Termin kurz in Safari. Dort auf „Hinzufügen“ tippen.'}
+      N.textContent='Beide Wege öffnen den Termin in Safari bzw. in der Kalender-App. Danach einfach wieder zu dieser App wechseln, sie bleibt unverändert offen.'}
     else{F.href=fileUrl;F.textContent='Andere Kalender-App';
       N.textContent='„Andere Kalender-App“ lädt eine Kalenderdatei herunter. Danach in der Download-Meldung auf „Öffnen“ tippen.'}
     document.getElementById('calSheet').hidden=false;return}
