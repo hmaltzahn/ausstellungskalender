@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-k96itf-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270329
+SUMMARY:Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026
+LOCATION:Museum Pankow\, Berlin
+DESCRIPTION:Fotografie · Museum Pankow\, Berlin\nhttps://www.berlin.de/mus
+ eum-pankow/
+URL:https://www.berlin.de/museum-pankow/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

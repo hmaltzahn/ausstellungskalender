@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vhdyz0-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sony World Photography Awards 2026 & Ute Mahler
+LOCATION:Willy-Brandt-Haus\, Berlin
+DESCRIPTION:Fotografie · Willy-Brandt-Haus\, Berlin\nhttps://www.willy-bra
+ ndt-haus.de/
+URL:https://www.willy-brandt-haus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

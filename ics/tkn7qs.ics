@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-tkn7qs-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Beat Jost. Schöne neue Welt
+LOCATION:Kornhausforum\, Bern
+DESCRIPTION:Fotografie · Kornhausforum\, Bern\nhttps://www.kornhausforum.c
+ h/
+URL:https://www.kornhausforum.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

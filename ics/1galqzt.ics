@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1galqzt-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270215
+SUMMARY:Mariana Cook. Out of Place – Out of Time
+LOCATION:Kulturstiftung Basel H. Geiger\, Basel
+DESCRIPTION:Fotografie · Kulturstiftung Basel H. Geiger\, Basel\nhttps://w
+ ww.kbhg.ch/
+URL:https://www.kbhg.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

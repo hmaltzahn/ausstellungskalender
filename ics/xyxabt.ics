@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-xyxabt-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270301
+SUMMARY:Barbara Davatz. Porträt einer Schweizer Firma & Mise en Scène. Mo
+ defotografie von der Belle Époque bis heute
+LOCATION:Textilmuseum St. Gallen\, St. Gallen
+DESCRIPTION:Fotografie · Textilmuseum St. Gallen\, St. Gallen\nhttps://www
+ .textilmuseum.ch/
+URL:https://www.textilmuseum.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3so6yv-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270308
+SUMMARY:Image und Geste. Fotografien aus der Münchner Fotoschule im Dialog
+  mit Richard Haizmann
+LOCATION:Richard-Haizmann-Museum\, Niebüll
+DESCRIPTION:Fotografie · Richard-Haizmann-Museum\, Niebüll\nhttps://www.r
+ ichard-haizmann-museum.de/
+URL:https://www.richard-haizmann-museum.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

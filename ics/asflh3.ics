@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-asflh3-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270118
+SUMMARY:Jamel Shabazz. New York Moves
+LOCATION:Kunsthaus Nürnberg\, Nürnberg
+DESCRIPTION:Fotografie · Kunsthaus Nürnberg\, Nürnberg\nhttps://www.kuns
+ tkulturquartier.de/kunsthaus
+URL:https://www.kunstkulturquartier.de/kunsthaus
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

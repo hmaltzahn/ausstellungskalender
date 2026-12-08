@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wtqrc5-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270419
+SUMMARY:Shirana Shahbazi. All at Once. An Interplay with Li Tavor
+LOCATION:Museum Kurhaus Kleve\, Kleve
+DESCRIPTION:Fotografie · Museum Kurhaus Kleve\, Kleve\nhttps://www.mkk.art
+ /
+URL:https://www.mkk.art/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

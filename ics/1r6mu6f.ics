@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1r6mu6f-20261212@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270222
+SUMMARY:Seiichi Furuya. Mémoires
+LOCATION:Camera Austria\, Graz
+DESCRIPTION:Fotografie · Camera Austria\, Graz\nhttps://camera-austria.at/
+URL:https://camera-austria.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

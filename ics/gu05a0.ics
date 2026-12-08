@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gu05a0-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Katja Ruge. To See a Beat. To Hear a Moment
+LOCATION:MOMEM – Museum of Modern Electronic Music\, Frankfurt am Main
+DESCRIPTION:Fotografie · MOMEM – Museum of Modern Electronic Music\, Fra
+ nkfurt am Main\nhttps://momem.org/
+URL:https://momem.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

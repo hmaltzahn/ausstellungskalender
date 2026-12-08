@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bubzc7-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270221
+SUMMARY:Edmund Clark. Cosmopolemos
+LOCATION:Centre de la photographie Genève (zu Gast in der Bibliothèque de
+  Genève)\, Genf
+DESCRIPTION:Fotografie · Centre de la photographie Genève (zu Gast in der
+  Bibliothèque de Genève)\, Genf\nhttps://www.centrephotogeneve.ch/
+URL:https://www.centrephotogeneve.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w68hd5-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Zanele Muholi & Eric Asamoah
+LOCATION:Foto Arsenal Wien\, Wien
+DESCRIPTION:Fotografie · Foto Arsenal Wien\, Wien\nhttps://www.foto-arsena
+ l-wien.at/
+URL:https://www.foto-arsenal-wien.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

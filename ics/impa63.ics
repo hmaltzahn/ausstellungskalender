@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-impa63-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:Gabriele Stötzer. VERbunden (Kaiserring der Stadt Goslar 2026)
+LOCATION:Mönchehaus Museum\, Goslar
+DESCRIPTION:Kunst · Mönchehaus Museum\, Goslar\nhttps://www.moenchehaus.d
+ e/
+URL:https://www.moenchehaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

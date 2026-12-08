@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1shkrvl-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270301
+SUMMARY:Circus. Lion Bischof\, Felix Burger\, Otakar Skala
+LOCATION:Kunstpalais Erlangen\, Erlangen
+DESCRIPTION:Kunst · Kunstpalais Erlangen\, Erlangen\nhttps://www.kunstpala
+ is.de/
+URL:https://www.kunstpalais.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

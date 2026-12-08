@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-72xj1r-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270110
+SUMMARY:Johnny Miller. Unequal Scenes & Salt Works
+LOCATION:Amerikahaus München\, München
+DESCRIPTION:Fotografie · Amerikahaus München\, München\nhttps://amerikah
+ aus.de/
+URL:https://amerikahaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

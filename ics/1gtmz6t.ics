@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1gtmz6t-20261211@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270426
+SUMMARY:Can You Imagine? Zu Gast am Bauhaus. Florence Henri und Alfred Ehrh
+ ardt
+LOCATION:Pinakothek der Moderne (Sammlung Moderne Kunst)\, München
+DESCRIPTION:Fotografie · Pinakothek der Moderne (Sammlung Moderne Kunst)\,
+  München\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

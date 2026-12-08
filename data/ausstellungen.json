@@ -4488,5 +4488,975 @@
 "ende": "2027-01-17",
 "art": "Kunst",
 "quelle": "https://www.antike-am-koenigsplatz.mwn.de/"
+},
+{
+"titel": "Norbert Vogel. Stadtraum",
+"ort": "Deutsche Fotothek (SLUB)",
+"stadt": "Dresden",
+"land": "DE",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.deutschefotothek.de/"
+},
+{
+"titel": "Falten! Sorbische Identitäten in der Repräsentation von Körper, Kleidung und Landschaft",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": null,
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/"
+},
+{
+"titel": "Heidi Specker. Damenzimmer-Herrenschnitt. Eine Hommage an Aenne Biermann",
+"ort": "GfZK Galerie für Zeitgenössische Kunst",
+"stadt": "Leipzig",
+"land": "DE",
+"start": null,
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://gfzk.de/"
+},
+{
+"titel": "Das Fotoarchiv Mittelmann",
+"ort": "Stadtgeschichtliches Museum Leipzig",
+"stadt": "Leipzig",
+"land": "DE",
+"start": null,
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.stadtgeschichtliches-museum-leipzig.de/"
+},
+{
+"titel": "Jürgen Beck im Meisterhaus Gropius",
+"ort": "Stiftung Bauhaus Dessau",
+"stadt": "Dessau",
+"land": "DE",
+"start": null,
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.bauhaus-dessau.de/"
+},
+{
+"titel": "15. Aenne-Biermann-Preis für deutsche Gegenwartsfotografie",
+"ort": "Museum für Angewandte Kunst Gera",
+"stadt": "Gera",
+"land": "DE",
+"start": null,
+"ende": "2027-02-14",
+"art": "Fotografie",
+"quelle": "https://www.museen-gera.de/"
+},
+{
+"titel": "Oliver Ullrich. Twisted Landscape",
+"ort": "Alfred Ehrhardt Stiftung",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-09",
+"ende": "2027-05-02",
+"art": "Fotografie",
+"quelle": "https://aestiftung.de/"
+},
+{
+"titel": "Ramona Schacht. Vom Bauhaus auf die Krim",
+"ort": "Alfred Ehrhardt Stiftung",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2026-12-20",
+"art": "Fotografie",
+"quelle": "https://aestiftung.de/"
+},
+{
+"titel": "Ostgebiete. Eine deutsch-polnische Spurensuche",
+"ort": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://www.flucht-vertreibung-versoehnung.de/"
+},
+{
+"titel": "Vivian Maier. The Self Portrait and its Double",
+"ort": "f³ – freiraum für fotografie",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-12-05",
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://fhochdrei.org/"
+},
+{
+"titel": "Thomas Billhardt",
+"ort": "Fotografiska Berlin",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-02-02",
+"art": "Fotografie",
+"quelle": "https://www.fotografiska.com/"
+},
+{
+"titel": "Lauren Greenfield",
+"ort": "Fotografiska Berlin",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-12",
+"art": "Fotografie",
+"quelle": "https://www.fotografiska.com/"
+},
+{
+"titel": "Ursula Böhmer. Travelogue",
+"ort": "Haus am Kleistpark",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-15",
+"ende": "2027-03-29",
+"art": "Fotografie",
+"quelle": "https://www.hausamkleistpark.de/"
+},
+{
+"titel": "On Landscape (u. a. Noémie Goudal, Beate Gütschow)",
+"ort": "Haus am Lützowplatz",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-03",
+"art": "Fotografie",
+"quelle": "https://www.hal-berlin.de/"
+},
+{
+"titel": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
+"ort": "Museum Pankow",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-03-28",
+"art": "Fotografie",
+"quelle": "https://www.berlin.de/museum-pankow/"
+},
+{
+"titel": "Im Rhythmus der Großstadt. 100 Jahre Fotografie und Presse in Berlin",
+"ort": "Staatsbibliothek zu Berlin",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2026-12-20",
+"art": "Fotografie",
+"quelle": "https://staatsbibliothek-berlin.de/"
+},
+{
+"titel": "Sony World Photography Awards 2026 & Ute Mahler",
+"ort": "Willy-Brandt-Haus",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://www.willy-brandt-haus.de/"
+},
+{
+"titel": "Thomas Meyer. Mauer Land",
+"ort": "Gedenkstätte Berliner Mauer (Besucherzentrum)",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.stiftung-berliner-mauer.de/"
+},
+{
+"titel": "Kunst mit Fotografie in der DDR. Ungebremste Selbstbewegungen",
+"ort": "Stadtgalerie Kiel",
+"stadt": "Kiel",
+"land": "DE",
+"start": "2026-12-12",
+"ende": "2027-02-21",
+"art": "Fotografie",
+"quelle": "https://www.kiel.de/de/kultur_freizeit/kunst/stadtgalerie.php"
+},
+{
+"titel": "Peter Brune & Friends. Hiddensee 1987–1989",
+"ort": "Kunsthalle Rostock",
+"stadt": "Rostock",
+"land": "DE",
+"start": "2026-12-13",
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://kunsthallerostock.de/"
+},
+{
+"titel": "Image und Geste. Fotografien aus der Münchner Fotoschule im Dialog mit Richard Haizmann",
+"ort": "Richard-Haizmann-Museum",
+"stadt": "Niebüll",
+"land": "DE",
+"start": null,
+"ende": "2027-03-07",
+"art": "Fotografie",
+"quelle": "https://www.richard-haizmann-museum.de/"
+},
+{
+"titel": "Art.Science.Fiction",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": null,
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.mkdw.de/"
+},
+{
+"titel": "Neue Blicke (Nicole Ahland, Joakim Eskildsen, Karoline Hjorth, Trine Søndergaard u. a.)",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": null,
+"ende": "2027-09-12",
+"art": "Fotografie",
+"quelle": "https://www.mkdw.de/"
+},
+{
+"titel": "Jürgen Strasser, Christine Steyer. Terra incognita",
+"ort": "Worpsweder Kunsthalle",
+"stadt": "Worpswede",
+"land": "DE",
+"start": null,
+"ende": "2027-03-07",
+"art": "Fotografie",
+"quelle": "https://www.worpswede-museen.de/"
+},
+{
+"titel": "Peter Rathmann. Going up the Country",
+"ort": "Stadtmuseum Schleswig",
+"stadt": "Schleswig",
+"land": "DE",
+"start": "2026-12-11",
+"ende": "2027-03-14",
+"art": "Fotografie",
+"quelle": "https://www.stadtmuseum-schleswig.de/"
+},
+{
+"titel": "Leica Oskar Barnack Award 2026",
+"ort": "Ernst Leitz Museum",
+"stadt": "Wetzlar",
+"land": "DE",
+"start": null,
+"ende": "2027-02-18",
+"art": "Fotografie",
+"quelle": "https://www.ernst-leitz-museum.de/"
+},
+{
+"titel": "Graciela Iturbide. Leica Hall of Fame",
+"ort": "Leica Galerie Wetzlar",
+"stadt": "Wetzlar",
+"land": "DE",
+"start": null,
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+},
+{
+"titel": "Veit Mette. Das ganze Leben",
+"ort": "Historisches Museum Bielefeld",
+"stadt": "Bielefeld",
+"land": "DE",
+"start": null,
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.historisches-museum-bielefeld.de/"
+},
+{
+"titel": "Gabriele Stötzer. VERbunden (Kaiserring der Stadt Goslar 2026)",
+"ort": "Mönchehaus Museum",
+"stadt": "Goslar",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.moenchehaus.de/"
+},
+{
+"titel": "Joachim Brohm. Farbe und Gebiet",
+"ort": "Kunstmuseum Kloster Unser Lieben Frauen",
+"stadt": "Magdeburg",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.kunstmuseum-magdeburg.de/"
+},
+{
+"titel": "Ruth Orkin. Die Welt im Fokus. Fotografien 1940–60",
+"ort": "Ludwiggalerie Schloss Oberhausen",
+"stadt": "Oberhausen",
+"land": "DE",
+"start": null,
+"ende": "2027-02-14",
+"art": "Fotografie",
+"quelle": "https://www.ludwiggalerie.de/"
+},
+{
+"titel": "Ágnes Lukács, Burkhard Schittny. Dignity",
+"ort": "Jüdisches Museum Westfalen",
+"stadt": "Dorsten",
+"land": "DE",
+"start": null,
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://www.jmw-dorsten.de/"
+},
+{
+"titel": "Elger Esser. Tempus pingendi",
+"ort": "Museum Ratingen",
+"stadt": "Ratingen",
+"land": "DE",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.museum-ratingen.de/"
+},
+{
+"titel": "Moritz Wondrak. Erinnerungsmacher – das Übriggebliebene 1933–45",
+"ort": "Alte Synagoge Essen",
+"stadt": "Essen",
+"land": "DE",
+"start": null,
+"ende": "2027-03-28",
+"art": "Fotografie",
+"quelle": "https://www.essen.de/alte-synagoge"
+},
+{
+"titel": "Brigitte Kraemer. Wie man lebt – wo man lebt",
+"ort": "Ruhr Museum",
+"stadt": "Essen",
+"land": "DE",
+"start": null,
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.ruhrmuseum.de/"
+},
+{
+"titel": "Katharina Kemme. Von Fremden und Freunden",
+"ort": "Zollverein",
+"stadt": "Essen",
+"land": "DE",
+"start": null,
+"ende": "2027-03-14",
+"art": "Fotografie",
+"quelle": "https://www.zollverein.de/"
+},
+{
+"titel": "Ralf Schultheiß. Begegnet. Vertraut. Fotografiert",
+"ort": "Zollverein (Kohlenwäsche)",
+"stadt": "Essen",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.zollverein.de/"
+},
+{
+"titel": "Erinnerungen aufschlagen. Fotoalben aus dem Archiv und zeitgenössische Werke",
+"ort": "Draiflessen Collection",
+"stadt": "Mettingen",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://www.draiflessen.com/"
+},
+{
+"titel": "Candida Höfer. Between",
+"ort": "Galerie Thomas Zander",
+"stadt": "Köln",
+"land": "DE",
+"start": null,
+"ende": "2027-02-19",
+"art": "Fotografie",
+"quelle": "https://www.galeriezander.com/"
+},
+{
+"titel": "Grand Hotel Parr",
+"ort": "The Photo Book Museum",
+"stadt": "Köln",
+"land": "DE",
+"start": "2027-01-16",
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://www.thephotobookmuseum.com/"
+},
+{
+"titel": "August Sander zum 150. Geburtstag",
+"ort": "Die Photographische Sammlung / SK Stiftung Kultur",
+"stadt": "Köln",
+"land": "DE",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.photographie-sk-kultur.de/"
+},
+{
+"titel": "Hans Georg Esch. Der architektonische Blick – epochal – global",
+"ort": "MAKK – Museum für Angewandte Kunst Köln",
+"stadt": "Köln",
+"land": "DE",
+"start": null,
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://museenkoeln.de/museum-fuer-angewandte-kunst/"
+},
+{
+"titel": "Shirana Shahbazi. All at Once. An Interplay with Li Tavor",
+"ort": "Museum Kurhaus Kleve",
+"stadt": "Kleve",
+"land": "DE",
+"start": null,
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://www.mkk.art/"
+},
+{
+"titel": "Katharina Sieverding im Dialog mit Joseph Beuys",
+"ort": "Museum Schloss Moyland",
+"stadt": "Bedburg-Hau",
+"land": "DE",
+"start": null,
+"ende": "2027-02-08",
+"art": "Fotografie",
+"quelle": "https://www.moyland.de/"
+},
+{
+"titel": "Berit Schneidereit. Entangled Lines × Sigmar Polke",
+"ort": "Kunsthaus NRW Kornelimünster",
+"stadt": "Aachen",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.kunsthaus.nrw/"
+},
+{
+"titel": "Herlinde Koelbl. Fadenkreuze für das Leben",
+"ort": "Kunstmuseum Bonn",
+"stadt": "Bonn",
+"land": "DE",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.kunstmuseum-bonn.de/"
+},
+{
+"titel": "Fluchtpunkt Paris. Gisèle Freund, Rogi André, Madame d'Ora",
+"ort": "LVR-LandesMuseum Bonn",
+"stadt": "Bonn",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://landesmuseum-bonn.lvr.de/"
+},
+{
+"titel": "Anna und Bernhard Blume im Dialog mit zeitgenössischer Videokunst",
+"ort": "Kunstmuseum Ahlen",
+"stadt": "Ahlen",
+"land": "DE",
+"start": null,
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.kunstmuseum-ahlen.de/"
+},
+{
+"titel": "Aus heiterem Himmel. Förderstipendien 2025/2026",
+"ort": "DZ BANK Kunststiftung",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": null,
+"ende": "2027-01-30",
+"art": "Fotografie",
+"quelle": "https://www.dzbank-kunststiftung.de/"
+},
+{
+"titel": "Katja Ruge. To See a Beat. To Hear a Moment",
+"ort": "MOMEM – Museum of Modern Electronic Music",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://momem.org/"
+},
+{
+"titel": "Wildlife Photographer of the Year",
+"ort": "Hessisches Landesmuseum Darmstadt",
+"stadt": "Darmstadt",
+"land": "DE",
+"start": "2026-12-04",
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.hlmd.de/"
+},
+{
+"titel": "Threads of Life. Corina Gertz & Hannah Maria Schmutterer",
+"ort": "Kunstforum der TU Darmstadt",
+"stadt": "Darmstadt",
+"land": "DE",
+"start": "2026-11-01",
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.tu-darmstadt.de/kunstforum/exhibitions/current_exhibitions/threads_of_life/index.de.jsp"
+},
+{
+"titel": "Deutsche Börse Photography Foundation Prize 2026 (Atwood, Gęsicka, Mahmoodian, Matić)",
+"ort": "Deutsche Börse Photography Foundation (The Cube)",
+"stadt": "Eschborn",
+"land": "DE",
+"start": null,
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://www.deutscheboersephotographyfoundation.org/"
+},
+{
+"titel": "Jamel Shabazz. New York Vibes",
+"ort": "Deutsche Börse Photography Foundation (The Cube)",
+"stadt": "Eschborn",
+"land": "DE",
+"start": null,
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://www.deutscheboersephotographyfoundation.org/"
+},
+{
+"titel": "BÄNG! Radikale Künstlerinnen aus dem Archiv Sohm",
+"ort": "Staatsgalerie",
+"stadt": "Stuttgart",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.staatsgalerie.de/"
+},
+{
+"titel": "Reiner Michelfelder. Experimentelle Fotografie der 1960er und 1970er Jahre",
+"ort": "Museum im Kleihues-Bau",
+"stadt": "Kornwestheim",
+"land": "DE",
+"start": null,
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.museen-kornwestheim.de/"
+},
+{
+"titel": "Stiftungspreis Fotokunst",
+"ort": "Kunstwerk Sammlung Klein",
+"stadt": "Eberdingen-Nussdorf",
+"land": "DE",
+"start": null,
+"ende": "2026-12-13",
+"art": "Fotografie",
+"quelle": "https://www.sammlung-klein.de/"
+},
+{
+"titel": "Rodney Smith. Die Alchemie des Lichts",
+"ort": "Kunsthalle Vogelmann",
+"stadt": "Heilbronn",
+"land": "DE",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://museen.heilbronn.de/"
+},
+{
+"titel": "Martin Parr. Parrathon",
+"ort": "Kunstmuseum Karlsruhe",
+"stadt": "Karlsruhe",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Pressebereich/Kunstmuseum_Karlsruhe_Jahresprogramm.pdf"
+},
+{
+"titel": "Markus Lüpertz",
+"ort": "Kunstmuseum Karlsruhe",
+"stadt": "Karlsruhe",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Pressebereich/Kunstmuseum_Karlsruhe_Jahresprogramm.pdf"
+},
+{
+"titel": "Mario Marino. Die Magie des Augenblicks",
+"ort": "Gesellschaft der Freunde junger Kunst",
+"stadt": "Baden-Baden",
+"land": "DE",
+"start": "2026-11-29",
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.gfjk.de/"
+},
+{
+"titel": "Peter Seidel. Ganz rein!",
+"ort": "Museum im Ritterhaus",
+"stadt": "Offenburg",
+"land": "DE",
+"start": null,
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://museum.offenburg.de/"
+},
+{
+"titel": "Tom Hegen. Terra Extract. Spuren der Menschen",
+"ort": "Museum Haus Löwenberg",
+"stadt": "Gengenbach",
+"land": "DE",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.haus-loewenberg.de/"
+},
+{
+"titel": "Johnny Miller. Unequal Scenes & Salt Works",
+"ort": "Amerikahaus München",
+"stadt": "München",
+"land": "DE",
+"start": null,
+"ende": "2027-01-09",
+"art": "Fotografie",
+"quelle": "https://amerikahaus.de/"
+},
+{
+"titel": "Can You Imagine? Zu Gast am Bauhaus. Florence Henri und Alfred Ehrhardt",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-12-11",
+"ende": "2027-04-25",
+"art": "Fotografie",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "Alfred Seiland. Ägypten: Geschichte und Modernität",
+"ort": "Staatliches Museum Ägyptischer Kunst",
+"stadt": "München",
+"land": "DE",
+"start": null,
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://smaek.de/"
+},
+{
+"titel": "Lilly Lulay. Artificial Archives (Sammlung Fotografie des Münchner Stadtmuseums zu Gast)",
+"ort": "Haus der Kunst",
+"stadt": "München",
+"land": "DE",
+"start": "2027-01-08",
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://hausderkunst.de/"
+},
+{
+"titel": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+"ort": "Stadthaus Ulm",
+"stadt": "Ulm",
+"land": "DE",
+"start": null,
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.stadthaus.ulm.de/"
+},
+{
+"titel": "Jamel Shabazz. New York Moves",
+"ort": "Kunsthaus Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": null,
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://www.kunstkulturquartier.de/kunsthaus"
+},
+{
+"titel": "Circus. Lion Bischof, Felix Burger, Otakar Skala",
+"ort": "Kunstpalais Erlangen",
+"stadt": "Erlangen",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.kunstpalais.de/"
+},
+{
+"titel": "Beyond the Sweet and Obvious. African Feminisms Refracted",
+"ort": "Iwalewahaus",
+"stadt": "Bayreuth",
+"land": "DE",
+"start": null,
+"ende": "2027-02-15",
+"art": "Fotografie",
+"quelle": "https://www.iwalewahaus.uni-bayreuth.de/"
+},
+{
+"titel": "Lichtakkord. Andreas Herzau fotografiert die Bamberger Symphoniker",
+"ort": "Villa Dessauer",
+"stadt": "Bamberg",
+"land": "DE",
+"start": null,
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://museum.bamberg.de/"
+},
+{
+"titel": "Helen Levitt. Die Strasse als Bühne",
+"ort": "Fotomuseum Winterthur",
+"stadt": "Winterthur",
+"land": "CH",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.fotomuseum.ch/"
+},
+{
+"titel": "Simone Kappeler. nature vivante",
+"ort": "Kunstmuseum Thurgau",
+"stadt": "Warth",
+"land": "CH",
+"start": null,
+"ende": "2027-02-21",
+"art": "Fotografie",
+"quelle": "https://kunstmuseum.ch/"
+},
+{
+"titel": "Barbara Davatz. Porträt einer Schweizer Firma & Mise en Scène. Modefotografie von der Belle Époque bis heute",
+"ort": "Textilmuseum St. Gallen",
+"stadt": "St. Gallen",
+"land": "CH",
+"start": null,
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.textilmuseum.ch/"
+},
+{
+"titel": "Dominik Zietlow. Nur die Berge begegnen sich nie",
+"ort": "Kunstmuseum Luzern",
+"stadt": "Luzern",
+"land": "CH",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.kunstmuseumluzern.ch/"
+},
+{
+"titel": "Prix Photoforum 2026",
+"ort": "Photoforum Pasquart",
+"stadt": "Biel",
+"land": "CH",
+"start": "2026-12-13",
+"ende": "2027-02-02",
+"art": "Fotografie",
+"quelle": "https://www.photoforumpasquart.ch/"
+},
+{
+"titel": "Die ersten Fotografien. Bis zum Beweis des Gegenteils",
+"ort": "Musée des Beaux-Arts Le Locle",
+"stadt": "Le Locle",
+"land": "CH",
+"start": null,
+"ende": "2027-02-21",
+"art": "Fotografie",
+"quelle": "https://www.mbal.ch/"
+},
+{
+"titel": "Louise Desnos. Acedia",
+"ort": "Centre de la photographie Genève (zu Gast im MEA Hospital)",
+"stadt": "Genf",
+"land": "CH",
+"start": null,
+"ende": "2027-01-06",
+"art": "Fotografie",
+"quelle": "https://www.centrephotogeneve.ch/"
+},
+{
+"titel": "Edmund Clark. Cosmopolemos",
+"ort": "Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)",
+"stadt": "Genf",
+"land": "CH",
+"start": null,
+"ende": "2027-02-20",
+"art": "Fotografie",
+"quelle": "https://www.centrephotogeneve.ch/"
+},
+{
+"titel": "Modèle animal",
+"ort": "Photo Elysée",
+"stadt": "Lausanne",
+"land": "CH",
+"start": "2026-12-04",
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://elysee.ch/"
+},
+{
+"titel": "Beat Jost. Schöne neue Welt",
+"ort": "Kornhausforum",
+"stadt": "Bern",
+"land": "CH",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://www.kornhausforum.ch/"
+},
+{
+"titel": "Mariana Cook. Out of Place – Out of Time",
+"ort": "Kulturstiftung Basel H. Geiger",
+"stadt": "Basel",
+"land": "CH",
+"start": null,
+"ende": "2027-02-14",
+"art": "Fotografie",
+"quelle": "https://www.kbhg.ch/"
+},
+{
+"titel": "Zanele Muholi & Eric Asamoah",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": null,
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.foto-arsenal-wien.at/"
+},
+{
+"titel": "Neu. Sachlich. Fotografie der 1920er-/1930er-Jahre",
+"ort": "Leopold Museum",
+"stadt": "Wien",
+"land": "AT",
+"start": null,
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.leopoldmuseum.org/"
+},
+{
+"titel": "Thomas Demand. Rooms That Dream of the Past",
+"ort": "MAK Contemporary",
+"stadt": "Wien",
+"land": "AT",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.mak.at/"
+},
+{
+"titel": "Blutregen. Fotografie und Waffenhandel",
+"ort": "Weltmuseum Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": null,
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://www.weltmuseumwien.at/"
+},
+{
+"titel": "Falsche Wahrheiten",
+"ort": "WestLicht",
+"stadt": "Wien",
+"land": "AT",
+"start": "2026-12-04",
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://www.westlicht.com/"
+},
+{
+"titel": "Vera Mercer. still life – life still",
+"ort": "Leica Galerie Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": null,
+"ende": "2027-01-09",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+},
+{
+"titel": "Inge Dick",
+"ort": "Landesgalerie Niederösterreich",
+"stadt": "Krems",
+"land": "AT",
+"start": null,
+"ende": "2027-01-24",
+"art": "Fotografie",
+"quelle": "https://www.lgnoe.at/"
+},
+{
+"titel": "Ana Maria Caballero, Claudia Larcher & 3 Blockchains, one Collection",
+"ort": "Francisco Carolinum",
+"stadt": "Linz",
+"land": "AT",
+"start": null,
+"ende": "2027-02-07",
+"art": "Fotografie",
+"quelle": "https://www.ooelkg.at/"
+},
+{
+"titel": "Seiichi Furuya. Mémoires",
+"ort": "Camera Austria",
+"stadt": "Graz",
+"land": "AT",
+"start": "2026-12-12",
+"ende": "2027-02-21",
+"art": "Fotografie",
+"quelle": "https://camera-austria.at/"
+},
+{
+"titel": "Walter Niedermayr",
+"ort": "Flatz Museum – Zentrum für Photographie",
+"stadt": "Dornbirn",
+"land": "AT",
+"start": null,
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.flatzmuseum.at/"
+},
+{
+"titel": "Jürgen Friedrich Lindemann. Unposed",
+"ort": "Leica Galerie Salzburg",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": "2026-12-10",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+},
+{
+"titel": "Richard Schabetsberger. See the Echo",
+"ort": "Leica Galerie Salzburg",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+},
+{
+"titel": "Lynsey Addario. Women in War",
+"ort": "Musée National de la Résistance et des Droits Humains",
+"stadt": "Esch-sur-Alzette",
+"land": "LU",
+"start": null,
+"ende": "2026-12-20",
+"art": "Fotografie",
+"quelle": "https://www.mnr.lu/"
+},
+{
+"titel": "Kay Walkowiak. All is but temporary & Kim Lang. Jardin Bellevue",
+"ort": "Clervaux – Cité de l'image",
+"stadt": "Clervaux",
+"land": "LU",
+"start": null,
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://www.clervauximage.lu/"
 }
 ]

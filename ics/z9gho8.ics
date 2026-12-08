@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-z9gho8-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:Walter Niedermayr
+LOCATION:Flatz Museum – Zentrum für Photographie\, Dornbirn
+DESCRIPTION:Fotografie · Flatz Museum – Zentrum für Photographie\, Dorn
+ birn\nhttps://www.flatzmuseum.at/
+URL:https://www.flatzmuseum.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14spxzv-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270405
+SUMMARY:Alfred Seiland. Ägypten: Geschichte und Modernität
+LOCATION:Staatliches Museum Ägyptischer Kunst\, München
+DESCRIPTION:Fotografie · Staatliches Museum Ägyptischer Kunst\, München\
+ nhttps://smaek.de/
+URL:https://smaek.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

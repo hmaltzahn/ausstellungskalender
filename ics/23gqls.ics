@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-23gqls-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270405
+SUMMARY:Reiner Michelfelder. Experimentelle Fotografie der 1960er und 1970e
+ r Jahre
+LOCATION:Museum im Kleihues-Bau\, Kornwestheim
+DESCRIPTION:Fotografie · Museum im Kleihues-Bau\, Kornwestheim\nhttps://ww
+ w.museen-kornwestheim.de/
+URL:https://www.museen-kornwestheim.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

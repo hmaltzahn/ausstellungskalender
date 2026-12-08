@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-m7pbgz-20261213@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270118
+SUMMARY:Peter Brune & Friends. Hiddensee 1987–1989
+LOCATION:Kunsthalle Rostock\, Rostock
+DESCRIPTION:Fotografie · Kunsthalle Rostock\, Rostock\nhttps://kunsthaller
+ ostock.de/
+URL:https://kunsthallerostock.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

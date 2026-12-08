@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10i1gku-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:Joachim Brohm. Farbe und Gebiet
+LOCATION:Kunstmuseum Kloster Unser Lieben Frauen\, Magdeburg
+DESCRIPTION:Fotografie · Kunstmuseum Kloster Unser Lieben Frauen\, Magdebu
+ rg\nhttps://www.kunstmuseum-magdeburg.de/
+URL:https://www.kunstmuseum-magdeburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

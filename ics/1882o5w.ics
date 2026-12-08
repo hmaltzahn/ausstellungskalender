@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1882o5w-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Erinnerungen aufschlagen. Fotoalben aus dem Archiv und zeitgenössi
+ sche Werke
+LOCATION:Draiflessen Collection\, Mettingen
+DESCRIPTION:Fotografie · Draiflessen Collection\, Mettingen\nhttps://www.d
+ raiflessen.com/
+URL:https://www.draiflessen.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

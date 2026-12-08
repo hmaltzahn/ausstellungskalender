@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1dp52tc-20261205@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270301
+SUMMARY:Vivian Maier. The Self Portrait and its Double
+LOCATION:f³ – freiraum für fotografie\, Berlin
+DESCRIPTION:Fotografie · f³ – freiraum für fotografie\, Berlin\nhttps:
+ //fhochdrei.org/
+URL:https://fhochdrei.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

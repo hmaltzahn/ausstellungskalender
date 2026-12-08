@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-c42z30-20261121@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270222
+SUMMARY:Markus Lüpertz
+LOCATION:Kunstmuseum Karlsruhe\, Karlsruhe
+DESCRIPTION:Kunst · Kunstmuseum Karlsruhe\, Karlsruhe\nhttps://www.karlsru
+ he.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Presse
+ bereich/Kunstmuseum_Karlsruhe_Jahresprogramm.pdf
+URL:https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Akt
+ uelles_Newsroom/Pressebereich/Kunstmuseum_Karlsruhe_Jahresprogramm.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

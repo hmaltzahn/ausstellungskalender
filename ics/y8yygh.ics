@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-y8yygh-20270115@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ursula Böhmer. Travelogue
+LOCATION:Haus am Kleistpark\, Berlin
+DESCRIPTION:Fotografie · Haus am Kleistpark\, Berlin\nhttps://www.hausamkl
+ eistpark.de/
+URL:https://www.hausamkleistpark.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

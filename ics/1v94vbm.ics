@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1v94vbm-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre
+  Welt
+LOCATION:Stadthaus Ulm\, Ulm
+DESCRIPTION:Fotografie · Stadthaus Ulm\, Ulm\nhttps://www.stadthaus.ulm.de
+ /
+URL:https://www.stadthaus.ulm.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

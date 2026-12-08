@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-qxfzka-20261101@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20270301
+SUMMARY:Threads of Life. Corina Gertz & Hannah Maria Schmutterer
+LOCATION:Kunstforum der TU Darmstadt\, Darmstadt
+DESCRIPTION:Fotografie · Kunstforum der TU Darmstadt\, Darmstadt\nhttps://
+ www.tu-darmstadt.de/kunstforum/exhibitions/current_exhibitions/threads_of_
+ life/index.de.jsp
+URL:https://www.tu-darmstadt.de/kunstforum/exhibitions/current_exhibitions/
+ threads_of_life/index.de.jsp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

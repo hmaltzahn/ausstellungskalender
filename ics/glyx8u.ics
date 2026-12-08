@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-glyx8u-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270125
+SUMMARY:Inge Dick
+LOCATION:Landesgalerie Niederösterreich\, Krems
+DESCRIPTION:Fotografie · Landesgalerie Niederösterreich\, Krems\nhttps://
+ www.lgnoe.at/
+URL:https://www.lgnoe.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

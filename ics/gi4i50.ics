@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gi4i50-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261221
+SUMMARY:Lynsey Addario. Women in War
+LOCATION:Musée National de la Résistance et des Droits Humains\, Esch-sur
+ -Alzette
+DESCRIPTION:Fotografie · Musée National de la Résistance et des Droits H
+ umains\, Esch-sur-Alzette\nhttps://www.mnr.lu/
+URL:https://www.mnr.lu/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

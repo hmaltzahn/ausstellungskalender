@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zq0jxq-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Heidi Specker. Damenzimmer-Herrenschnitt. Eine Hommage an Aenne Bie
+ rmann
+LOCATION:GfZK Galerie für Zeitgenössische Kunst\, Leipzig
+DESCRIPTION:Fotografie · GfZK Galerie für Zeitgenössische Kunst\, Leipzi
+ g\nhttps://gfzk.de/
+URL:https://gfzk.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

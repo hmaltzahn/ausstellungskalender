@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3ojg9t-20270116@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270419
+SUMMARY:Grand Hotel Parr
+LOCATION:The Photo Book Museum\, Köln
+DESCRIPTION:Fotografie · The Photo Book Museum\, Köln\nhttps://www.thepho
+ tobookmuseum.com/
+URL:https://www.thephotobookmuseum.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

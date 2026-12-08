@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-uxkl2c-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270220
+SUMMARY:Candida Höfer. Between
+LOCATION:Galerie Thomas Zander\, Köln
+DESCRIPTION:Fotografie · Galerie Thomas Zander\, Köln\nhttps://www.galeri
+ ezander.com/
+URL:https://www.galeriezander.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

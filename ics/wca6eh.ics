@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wca6eh-20270109@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270503
+SUMMARY:Oliver Ullrich. Twisted Landscape
+LOCATION:Alfred Ehrhardt Stiftung\, Berlin
+DESCRIPTION:Fotografie · Alfred Ehrhardt Stiftung\, Berlin\nhttps://aestif
+ tung.de/
+URL:https://aestiftung.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

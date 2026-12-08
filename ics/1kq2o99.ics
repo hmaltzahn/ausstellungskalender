@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1kq2o99-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Fluchtpunkt Paris. Gisèle Freund\, Rogi André\, Madame d'Ora
+LOCATION:LVR-LandesMuseum Bonn\, Bonn
+DESCRIPTION:Fotografie · LVR-LandesMuseum Bonn\, Bonn\nhttps://landesmuseu
+ m-bonn.lvr.de/
+URL:https://landesmuseum-bonn.lvr.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w567kb-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270201
+SUMMARY:Ralf Schultheiß. Begegnet. Vertraut. Fotografiert
+LOCATION:Zollverein (Kohlenwäsche)\, Essen
+DESCRIPTION:Fotografie · Zollverein (Kohlenwäsche)\, Essen\nhttps://www.z
+ ollverein.de/
+URL:https://www.zollverein.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

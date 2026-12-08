@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yn45cv-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270125
+SUMMARY:Thomas Demand. Rooms That Dream of the Past
+LOCATION:MAK Contemporary\, Wien
+DESCRIPTION:Fotografie · MAK Contemporary\, Wien\nhttps://www.mak.at/
+URL:https://www.mak.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

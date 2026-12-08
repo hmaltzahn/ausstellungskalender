@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15i9szp-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270219
+SUMMARY:Leica Oskar Barnack Award 2026
+LOCATION:Ernst Leitz Museum\, Wetzlar
+DESCRIPTION:Fotografie · Ernst Leitz Museum\, Wetzlar\nhttps://www.ernst-l
+ eitz-museum.de/
+URL:https://www.ernst-leitz-museum.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

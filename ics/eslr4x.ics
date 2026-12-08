@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-eslr4x-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270125
+SUMMARY:Rodney Smith. Die Alchemie des Lichts
+LOCATION:Kunsthalle Vogelmann\, Heilbronn
+DESCRIPTION:Fotografie · Kunsthalle Vogelmann\, Heilbronn\nhttps://museen.
+ heilbronn.de/
+URL:https://museen.heilbronn.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-on7jiu-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270104
+SUMMARY:On Landscape (u. a. Noémie Goudal\, Beate Gütschow)
+LOCATION:Haus am Lützowplatz\, Berlin
+DESCRIPTION:Fotografie · Haus am Lützowplatz\, Berlin\nhttps://www.hal-be
+ rlin.de/
+URL:https://www.hal-berlin.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
