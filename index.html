@@ -180,6 +180,8 @@ main.band{padding-top:24px}
 .acts a:hover{text-decoration:underline}
 .head{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .star{flex:none;width:40px;height:40px;margin:-8px -8px 0 0;border:0;background:none;border-radius:50%;cursor:pointer;font-size:24px;line-height:1;color:var(--mute);display:grid;place-items:center;transition:transform .15s}
+.cardbtns{flex:none;display:flex;gap:2px;margin:-8px -8px 0 0}.cardbtns .star{margin:0}
+.fwd{flex:none;width:40px;height:40px;border:0;background:none;border-radius:50%;cursor:pointer;color:var(--mute);display:grid;place-items:center;transition:transform .15s}.fwd:hover{background:var(--chip);color:var(--ink);transform:scale(1.08)}.fwd svg{width:22px;height:22px}
 .star:hover{background:var(--chip);transform:scale(1.08)}
 .star[aria-pressed=true]{color:#e0a100}
 .card.fav{box-shadow:0 0 0 2px light-dark(#f3d36b,#7a6113)}
@@ -188,9 +190,10 @@ main.band{padding-top:24px}
 .sheet ul.imp{margin:0 0 14px;padding-left:20px;max-height:40vh;overflow:auto}.sheet ul.imp li{margin:4px 0}
 .sheet .row{display:flex;flex-wrap:wrap;gap:8px}
 .sheet a.btn{color:var(--ink)}
+.sheet [hidden]{display:none!important}
 .sharetxt{width:100%;box-sizing:border-box;font:inherit;font-size:14px;line-height:1.45;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:0 0 12px;resize:vertical}
 .sheet .note:empty{display:none}.sheet #shMsg{margin:10px 0 0}
-@media print{header,.filters,footer,.star,.acts,.bar{display:none!important}.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
+@media print{header,.filters,footer,.star,.fwd,.acts,.bar{display:none!important}.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
 .empty{padding:48px 0;color:var(--mute);text-align:center}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}
@@ -299,7 +302,7 @@ function card(x){
   const on=merk.has(kid(x));
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
-    <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div>
+    <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
     <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
@@ -350,9 +353,10 @@ document.addEventListener('click',ev=>{
   if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
+  if(b.dataset.share!==undefined){const x=data.find(y=>kid(y)===b.dataset.share);if(x)oneShare(x);return}
   if(b.id==='shClose'){document.getElementById('shareSheet').hidden=true;return}
   if(b.id==='shCopy'){copyShare();return}
-  if(b.id==='shNative'){navigator.share({title:'Meine Merkliste: Ausstellungen',text:shareText}).catch(()=>{});return}
+  if(b.id==='shNative'){navigator.share({title:shareTitle,text:shareText}).catch(()=>{});return}
   if(b.dataset.art){st.art=b.dataset.art}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
@@ -373,7 +377,7 @@ function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();co
   sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 const msg=t=>{document.getElementById('merkMsg').textContent=t;const s=document.getElementById('shMsg');if(s&&!document.getElementById('shareSheet').hidden)s.textContent=t};
 // ---------- Merkliste als Text teilen ----------
-let shareText='';
+let shareText='',shareTitle='Meine Merkliste: Ausstellungen';
 function merkText(){
   const items=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)})
     .sort((a,b)=>(pd(a.start)||today)-(pd(b.start)||today)||(pd(a.ende)||9e15)-(pd(b.ende)||9e15));
@@ -387,15 +391,33 @@ function merkText(){
     lines.push('')});
   return lines.join('\n').trim();
 }
+function openShare(heading,subject,withPdf){
+  document.getElementById('shareT').textContent=heading;
+  document.getElementById('shareTxt').value=shareText;
+  document.getElementById('shareTxt').rows=withPdf?10:7;
+  document.getElementById('shMail').href='mailto:?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(shareText);
+  document.getElementById('shWa').href='https://wa.me/?text='+encodeURIComponent(shareText);
+  document.getElementById('shNative').hidden=!navigator.share;
+  document.getElementById('merkPdf').hidden=!withPdf;
+  document.getElementById('shMsg').textContent='';
+  document.getElementById('shareSheet').hidden=false;
+}
 function merkShare(){
   shareText=merkText();
   if(!shareText){msg('Die Merkliste enthält keine laufenden oder kommenden Ausstellungen.');return}
-  document.getElementById('shareTxt').value=shareText;
-  document.getElementById('shMail').href='mailto:?subject='+encodeURIComponent('Ausstellungen: meine Merkliste')+'&body='+encodeURIComponent(shareText);
-  document.getElementById('shWa').href='https://wa.me/?text='+encodeURIComponent(shareText);
-  document.getElementById('shNative').hidden=!navigator.share;
-  document.getElementById('shMsg').textContent='';
-  document.getElementById('shareSheet').hidden=false;
+  shareTitle='Meine Merkliste: Ausstellungen';
+  openShare('Merkliste teilen','Ausstellungen: meine Merkliste',true);
+}
+function oneShare(x){
+  const s=pd(x.start),e=pd(x.ende);
+  const when=s&&e?fmt(s)+' bis '+fmt(e):e?'bis '+fmt(e):s?'ab '+fmt(s):'';
+  const lines=[x.titel,x.ort+', '+x.stadt];
+  if(when)lines.push(when);
+  if(x.quelle)lines.push('Mehr Informationen: '+x.quelle);
+  lines.push('','Gefunden im Ausstellungskalender: https://hmaltzahn.github.io/ausstellungskalender/');
+  shareText=lines.join('\n');
+  shareTitle='Ausstellung: '+x.titel;
+  openShare('Ausstellung weiterleiten','Ausstellungstipp: '+x.titel,false);
 }
 document.getElementById('shareSheet').addEventListener('click',e=>{if(e.target.id==='shareSheet')e.target.hidden=true});
 function copyShare(){
