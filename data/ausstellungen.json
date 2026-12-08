@@ -4328,5 +4328,165 @@
 "ende": null,
 "art": "Kunst",
 "quelle": "https://www.kunsthalle-karlsruhe.de/en/exhibition/kunsthallekarlsruhezkm/"
+},
+{
+"titel": "Long Story Short. Eine Kunstgeschichte aus der Sammlung Brandhorst",
+"ort": "Museum Brandhorst",
+"stadt": "München",
+"land": "DE",
+"start": "2025-10-23",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.museum-brandhorst.de/"
+},
+{
+"titel": "In My Head. Künstlerische Positionen der Gegenwart (Eisenman, Euler, Frazier, Lawson, Tillmans, Walker u. a.)",
+"ort": "Museum Brandhorst",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-30",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museum-brandhorst.de/en/press-releases/in-my-head-contemporary-artistic-positions/"
+},
+{
+"titel": "Tao Schirrmachers Sammlung. Eisbach Treasures",
+"ort": "Haus der Kunst",
+"stadt": "München",
+"land": "DE",
+"start": "2026-06-26",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.hausderkunst.de/"
+},
+{
+"titel": "Die Nacht berührt die Erde. Fritz Winters Kosmos der 1930er und 40er Jahre",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-09",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "Between and Beyond. Der erweiterte Bildraum. Werke aus der Sammlung ab 1960",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-07-03",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.pinakothek.de/en/exhibition/between-and-beyond"
+},
+{
+"titel": "Dana Schutz. Trouble and Appearance",
+"ort": "Pinakothek der Moderne (Staatliche Graphische Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-07-10",
+"ende": "2027-10-04",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "Conny Maier. Searching for Paradise",
+"ort": "Pinakothek der Moderne (Staatliche Graphische Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-21",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://pinakothek-der-moderne.de/en/press"
+},
+{
+"titel": "Klarenbeek & Dros. Designers of the Unusual (Design)",
+"ort": "Pinakothek der Moderne (Die Neue Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-07-17",
+"ende": "2027-10-03",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "Robotic Worlds (Design)",
+"ort": "Pinakothek der Moderne (Die Neue Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2025-11-28",
+"ende": "2027-11-28",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "100 Jahre – 100 Objekte. 100 Jahre Die Neue Sammlung (Design)",
+"ort": "Pinakothek der Moderne (Die Neue Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2025-05-22",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/"
+},
+{
+"titel": "Air Conditioned. Architektur zwischen Behaglichkeit und Klimawandel (Architektur)",
+"ort": "Pinakothek der Moderne (Architekturmuseum der TUM)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-19",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://www.architekturmuseum.de/en/exhibitions/"
+},
+{
+"titel": "Fashion. Bruce Gilden & Martin Parr",
+"ort": "Kunstfoyer der Versicherungskammer Kulturstiftung",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-05-30",
+"art": "Fotografie",
+"quelle": "https://www.versicherungskammer-kulturstiftung.de/en/kunstfoyer/"
+},
+{
+"titel": "Spitzentreffen. Werke der Neuen Pinakothek in der Sammlung Schack",
+"ort": "Sammlung Schack (Neue Pinakothek zu Gast)",
+"stadt": "München",
+"land": "DE",
+"start": null,
+"ende": "2026-12-31",
+"art": "Kunst",
+"quelle": "https://www.pinakothek.de/en/neue-pinakothek"
+},
+{
+"titel": "Liminal Spaces. Hinterglasbilder von Fride Wirtl-Walser",
+"ort": "Bayerisches Nationalmuseum",
+"stadt": "München",
+"land": "DE",
+"start": "2026-09-24",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.bayerisches-nationalmuseum.de/"
+},
+{
+"titel": "Out of Place. Kunst und Geschichten aus den Flüchtlingslagern der Welt",
+"ort": "Museum Fünf Kontinente",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-26",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museum-fuenf-kontinente.de/"
+},
+{
+"titel": "Sammeln mit Stil. Caroline Murat, Ludwig I. und die Antike",
+"ort": "Staatliche Antikensammlungen",
+"stadt": "München",
+"land": "DE",
+"start": "2026-07-08",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.antike-am-koenigsplatz.mwn.de/"
 }
 ]
