@@ -259,6 +259,12 @@ const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'n
 const DAY=864e5;
 let data=[];
 const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
+// Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
+const SAMETAB=matchMedia('(pointer: coarse)').matches;
+const RKEY='ak-zurueck';
+addEventListener('pageshow',e=>{if(e.persisted){try{sessionStorage.removeItem(RKEY)}catch(_){}}});
+document.addEventListener('click',ev=>{const a=ev.target.closest('a.more');if(!a||!SAMETAB)return;
+  try{sessionStorage.setItem(RKEY,JSON.stringify({st:{...st,cities:[...st.cities]},y:scrollY}))}catch(e){}});
 const kid=x=>x.titel+'|'+x.ort;
 const norm=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[^a-z0-9]+/g,' ').trim();
 const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland'};
@@ -342,7 +348,7 @@ function card(x){
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
-    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" target="_blank" rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a></div>
+    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a></div>
   </article>`;
 }
 
@@ -566,7 +572,11 @@ sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){h
 q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
 qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
-fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();render()})
+fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();
+  let back=null;try{back=JSON.parse(sessionStorage.getItem(RKEY)||'null');sessionStorage.removeItem(RKEY)}catch(e){}
+  if(back&&back.st){Object.assign(st,back.st,{cities:new Set(back.st.cities||[])});const qi=document.getElementById('q');if(qi){qi.value=st.q||'';const qc=document.getElementById('qClear');if(qc)qc.hidden=!qi.value}}
+  render();
+  if(back)requestAnimationFrame(()=>scrollTo(0,back.y||0))})
  .catch(()=>{document.getElementById('count').textContent='Die Ausstellungsdaten konnten nicht geladen werden.'});
 }
 </script>
