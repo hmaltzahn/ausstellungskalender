@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8awusu-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270426
+SUMMARY:Gegen den Strom – Die Surrealistengruppe 1934–2024
+LOCATION:Nationalgalerie Prag\, Messepalast\, Prag
+DESCRIPTION:Kunst · Nationalgalerie Prag\, Messepalast\, Prag\nhttps://www
+ .prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac
+URL:https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrz
+ ni-palac
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

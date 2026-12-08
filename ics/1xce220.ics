@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1xce220-20260213@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20270111
+SUMMARY:Wahlverwandtschaften: Joan Miró und die Gegenwartskunst
+LOCATION:Museu de Serralves\, Porto
+DESCRIPTION:Kunst · Museu de Serralves\, Porto\nhttps://www.serralves.pt/e
+ n/ciclo-serralves/2602-joan-miro/
+URL:https://www.serralves.pt/en/ciclo-serralves/2602-joan-miro/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

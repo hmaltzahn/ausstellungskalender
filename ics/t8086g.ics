@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-t8086g-20261002@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270405
+SUMMARY:Neugier im Fluss. Salzburger Kunst zwischen Aufbruch und Erinnerung
+LOCATION:Museum der Moderne Salzburg\, Salzburg
+DESCRIPTION:Kunst · Museum der Moderne Salzburg\, Salzburg\nhttps://www.mu
+ seumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-salzburger-kunst-
+ zwischen-aufbruch-und-erinnerung/
+URL:https://www.museumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-
+ salzburger-kunst-zwischen-aufbruch-und-erinnerung/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-sobmjq-20260917@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20270118
+SUMMARY:Aki Sasamoto
+LOCATION:Pirelli HangarBicocca\, Mailand
+DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://www.e-flux.co
+ m/announcements/6784103/exhibition-program-2026-27
+URL:https://www.e-flux.com/announcements/6784103/exhibition-program-2026-27
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

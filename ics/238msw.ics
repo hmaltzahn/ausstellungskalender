@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-238msw-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270308
+SUMMARY:Patti Smith & Soundwalk Collective: Correspondences
+LOCATION:Triennale Milano\, Mailand
+DESCRIPTION:Kunst · Triennale Milano\, Mailand\nhttps://triennale.org/en/p
+ rogram/mostre
+URL:https://triennale.org/en/program/mostre
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

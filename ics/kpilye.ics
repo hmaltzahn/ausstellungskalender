@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kpilye-20260923@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20270111
+SUMMARY:Una força del passat
+LOCATION:CaixaForum Barcelona\, Barcelona
+DESCRIPTION:Kunst · CaixaForum Barcelona\, Barcelona\nhttps://agenda500.ba
+ rcelona.cat/en/detall/exhibition-desenfocat-un-altra-visio-de-l-art_994007
+ 63608.html
+URL:https://agenda500.barcelona.cat/en/detall/exhibition-desenfocat-un-altr
+ a-visio-de-l-art_99400763608.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

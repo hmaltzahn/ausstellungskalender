@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15xzhaw-20260925@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270201
+SUMMARY:Zbyněk Sekal – Modrý květ
+LOCATION:Nationalgalerie Prag\, Messepalast\, Prag
+DESCRIPTION:Kunst · Nationalgalerie Prag\, Messepalast\, Prag\nhttps://www
+ .prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac
+URL:https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrz
+ ni-palac
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

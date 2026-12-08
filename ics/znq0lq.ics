@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-znq0lq-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270329
+SUMMARY:Jujol\, de Perejaume
+LOCATION:MNAC – Museu Nacional d'Art de Catalunya\, Barcelona
+DESCRIPTION:Kunst · MNAC – Museu Nacional d'Art de Catalunya\, Barcelona
+ \nhttps://www.bonart.cat/en/n/46011/the-mnac-faces-its-last-exhibition-sta
+ ge-before-the-expansion-with-only-four-exhibitions
+URL:https://www.bonart.cat/en/n/46011/the-mnac-faces-its-last-exhibition-st
+ age-before-the-expansion-with-only-four-exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-g5m38p-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270518
+SUMMARY:L'era atòmica
+LOCATION:CCCB\, Barcelona
+DESCRIPTION:Kunst · CCCB\, Barcelona\nhttps://surtdecasa.cat/barcelona/age
+ nda/2026/exposicio-lera-atomica/268460
+URL:https://surtdecasa.cat/barcelona/agenda/2026/exposicio-lera-atomica/268
+ 460
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

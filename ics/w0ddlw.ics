@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-w0ddlw-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270222
+SUMMARY:Luciano Fabro. Abitare lo spazio
+LOCATION:Pirelli HangarBicocca\, Mailand
+DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://www.e-flux.co
+ m/announcements/6785492/luciano-fabroabitare-lo-spazio-inhabiting-space
+URL:https://www.e-flux.com/announcements/6785492/luciano-fabroabitare-lo-sp
+ azio-inhabiting-space
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

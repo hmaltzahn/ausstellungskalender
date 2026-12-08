@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nvpisi-20260403@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20270208
+SUMMARY:Stano Filko. 12 Chakras of Becoming
+LOCATION:Museum der Moderne Salzburg\, Salzburg
+DESCRIPTION:Kunst · Museum der Moderne Salzburg\, Salzburg\nhttps://www.mu
+ seumdermoderne.at/en/exhibitions/
+URL:https://www.museumdermoderne.at/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

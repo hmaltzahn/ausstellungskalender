@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1x94i65-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20280111
+SUMMARY:A truly immense journey (Eröffnungsausstellung)
+LOCATION:Kanal – Centre Pompidou\, Brüssel
+DESCRIPTION:Kunst · Kanal – Centre Pompidou\, Brüssel\nhttps://www.cent
+ repompidou.fr/en/lieu/kanal-centre-pompidou
+URL:https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

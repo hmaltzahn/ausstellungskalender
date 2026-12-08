@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-seksub-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bonjour Monsieur Gauguin! Post-Impressionisten und Symbolisten
+LOCATION:Museum der Schönen Künste (Szépművészeti Múzeum)\, Budapest
+DESCRIPTION:Kunst · Museum der Schönen Künste (Szépművészeti Múzeum)
+ \, Budapest\nhttps://hungaryunlocked.com/gauguin-exhibition-budapest-2026/
+URL:https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

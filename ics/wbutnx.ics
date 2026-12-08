@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wbutnx-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134525Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270125
+SUMMARY:Erika Rössing (1903–1977): Die Einsamkeit der Dinge
+LOCATION:Lentos Kunstmuseum\, Linz
+DESCRIPTION:Kunst · Lentos Kunstmuseum\, Linz\nhttps://www.tips.at/nachric
+ hten/linz/kultur/737563-lentos-entdeckt-die-kuenstlerin-erika-roessing-neu
+URL:https://www.tips.at/nachrichten/linz/kultur/737563-lentos-entdeckt-die-
+ kuenstlerin-erika-roessing-neu
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

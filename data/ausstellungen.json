@@ -2451,26 +2451,6 @@
 "quelle": "https://gulbenkian.pt/"
 },
 {
-"titel": "Jenny Holzer: Afinidades Electivas",
-"ort": "Museu de Serralves",
-"stadt": "Porto",
-"land": "PT",
-"start": null,
-"ende": "2027-01-31",
-"art": "Kunst",
-"quelle": "https://www.serralves.pt/"
-},
-{
-"titel": "Lee Ufan",
-"ort": "Fundação de Serralves (Casa und Park)",
-"stadt": "Porto",
-"land": "PT",
-"start": null,
-"ende": "2027-01-31",
-"art": "Kunst",
-"quelle": "https://www.serralves.pt/"
-},
-{
 "titel": "Jaroslav Čermák: Mythen der europäischen Realität",
 "ort": "Prague City Gallery (Stadtbibliothek)",
 "stadt": "Prag",
@@ -6697,26 +6677,6 @@
 "quelle": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/museumstickets.php"
 },
 {
-"titel": "Remix: Photographie – Fiktion und Wahrheit",
-"ort": "Kunsthalle Bremen",
-"stadt": "Bremen",
-"land": "DE",
-"start": "2026-02-25",
-"ende": "2027-02-28",
-"art": "Fotografie",
-"quelle": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-photography"
-},
-{
-"titel": "Vanguardistas. 100 Jahre lateinamerikanische Künstlerinnen",
-"ort": "Bundeskunsthalle",
-"stadt": "Bonn",
-"land": "DE",
-"start": "2026-12-04",
-"ende": "2027-03-29",
-"art": "Kunst",
-"quelle": "https://www.bundeskunsthalle.de/en/exhibitions"
-},
-{
 "titel": "Kate Newby – I'm asking",
 "ort": "Museum Folkwang",
 "stadt": "Essen",
@@ -6725,26 +6685,6 @@
 "ende": "2027-04-18",
 "art": "Kunst",
 "quelle": "https://www.museum-folkwang.de/en/exhibition/kate-newby-im-asking"
-},
-{
-"titel": "Die Analyse. Wilhelm Schürmann, Fotograf und Sammler",
-"ort": "Museum Folkwang",
-"stadt": "Essen",
-"land": "DE",
-"start": "2027-02-19",
-"ende": "2027-06-06",
-"art": "Fotografie",
-"quelle": "https://www.e-flux.com/announcements/6788640/exhibition-programme-2027"
-},
-{
-"titel": "Wangechi Mutu – To soothe your Golden gilt",
-"ort": "Museum Folkwang",
-"stadt": "Essen",
-"land": "DE",
-"start": "2027-06-04",
-"ende": "2027-09-19",
-"art": "Kunst",
-"quelle": "https://www.e-flux.com/announcements/6788640/exhibition-programme-2027"
 },
 {
 "titel": "Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen in Leipzig",
@@ -6785,5 +6725,245 @@
 "ende": "2028-02-27",
 "art": "Fotografie",
 "quelle": "https://mdbk.de/en/exhibitions/"
+},
+{
+"titel": "Aki Sasamoto",
+"ort": "Pirelli HangarBicocca",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-09-17",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6784103/exhibition-program-2026-27"
+},
+{
+"titel": "Luciano Fabro. Abitare lo spazio",
+"ort": "Pirelli HangarBicocca",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-10-08",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6785492/luciano-fabroabitare-lo-spazio-inhabiting-space"
+},
+{
+"titel": "Patti Smith & Soundwalk Collective: Correspondences",
+"ort": "Triennale Milano",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-11-26",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://triennale.org/en/program/mostre"
+},
+{
+"titel": "Costantino Nivola. Scolpire il vento",
+"ort": "Triennale Milano",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-11-11",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.arte.it/calendario-arte/roma/mostra-botero-98959"
+},
+{
+"titel": "Angelica e Élisabeth. L'età delle donne pittrici",
+"ort": "Gallerie d'Italia",
+"stadt": "Neapel",
+"land": "IT",
+"start": "2026-11-06",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://www.arte.it/art-calendar/2023/09"
+},
+{
+"titel": "Jujol, de Perejaume",
+"ort": "MNAC – Museu Nacional d'Art de Catalunya",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-11-26",
+"ende": "2027-03-28",
+"art": "Kunst",
+"quelle": "https://www.bonart.cat/en/n/46011/the-mnac-faces-its-last-exhibition-stage-before-the-expansion-with-only-four-exhibitions"
+},
+{
+"titel": "L'era atòmica",
+"ort": "CCCB",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-11-26",
+"ende": "2027-05-17",
+"art": "Kunst",
+"quelle": "https://surtdecasa.cat/barcelona/agenda/2026/exposicio-lera-atomica/268460"
+},
+{
+"titel": "Una força del passat",
+"ort": "CaixaForum Barcelona",
+"stadt": "Barcelona",
+"land": "ES",
+"start": "2026-09-23",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://agenda500.barcelona.cat/en/detall/exhibition-desenfocat-un-altra-visio-de-l-art_99400763608.html"
+},
+{
+"titel": "NGP 230 let – 230 Jahre Nationalgalerie",
+"ort": "Nationalgalerie Prag, Messepalast",
+"stadt": "Prag",
+"land": "CZ",
+"start": "2026-03-27",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
+},
+{
+"titel": "Zbyněk Sekal – Modrý květ",
+"ort": "Nationalgalerie Prag, Messepalast",
+"stadt": "Prag",
+"land": "CZ",
+"start": "2026-09-25",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
+},
+{
+"titel": "Gegen den Strom – Die Surrealistengruppe 1934–2024",
+"ort": "Nationalgalerie Prag, Messepalast",
+"stadt": "Prag",
+"land": "CZ",
+"start": "2026-11-26",
+"ende": "2027-04-25",
+"art": "Kunst",
+"quelle": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
+},
+{
+"titel": "Bonjour Monsieur Gauguin! Post-Impressionisten und Symbolisten",
+"ort": "Museum der Schönen Künste (Szépművészeti Múzeum)",
+"stadt": "Budapest",
+"land": "HU",
+"start": "2026-10-30",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/"
+},
+{
+"titel": "Du bist im Herzen der Veränderung. Surrealismus und Antifaschismus",
+"ort": "Muzeum Sztuki Nowoczesnej",
+"stadt": "Warschau",
+"land": "PL",
+"start": "2026-06-26",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.pap.pl/aktualnosci/muzeum-sztuki-nowoczesnej-nowa-wystawa-o-surrealizmie-i-antyfaszyzmie-wideo"
+},
+{
+"titel": "Sem Palavras (Sammlungsausstellung)",
+"ort": "CAM – Centro de Arte Moderna Gulbenkian",
+"stadt": "Lissabon",
+"land": "PT",
+"start": "2027-03-13",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.dn.pt/cultura/de-amadeo-a-william-kentridge-as-apostas-do-centro-de-arte-moderna-para-2027"
+},
+{
+"titel": "Jenny Holzer: Wrong Answers",
+"ort": "Museu de Serralves",
+"stadt": "Porto",
+"land": "PT",
+"start": "2026-06-18",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026"
+},
+{
+"titel": "Alice Neel: Beautifully Imperfect",
+"ort": "Museu de Serralves",
+"stadt": "Porto",
+"land": "PT",
+"start": "2026-07-16",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026"
+},
+{
+"titel": "Lee Ufan: Fragments of Infinity",
+"ort": "Museu de Serralves",
+"stadt": "Porto",
+"land": "PT",
+"start": "2026-10-16",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026"
+},
+{
+"titel": "Anri Sala: Fallen Vision",
+"ort": "Museu de Serralves",
+"stadt": "Porto",
+"land": "PT",
+"start": "2026-11-27",
+"ende": "2027-04-25",
+"art": "Kunst",
+"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026"
+},
+{
+"titel": "Wahlverwandtschaften: Joan Miró und die Gegenwartskunst",
+"ort": "Museu de Serralves",
+"stadt": "Porto",
+"land": "PT",
+"start": "2026-02-13",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.serralves.pt/en/ciclo-serralves/2602-joan-miro/"
+},
+{
+"titel": "A truly immense journey (Eröffnungsausstellung)",
+"ort": "Kanal – Centre Pompidou",
+"stadt": "Brüssel",
+"land": "BE",
+"start": "2026-11-28",
+"ende": "2028-01-10",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou"
+},
+{
+"titel": "Stano Filko. 12 Chakras of Becoming",
+"ort": "Museum der Moderne Salzburg",
+"stadt": "Salzburg",
+"land": "AT",
+"start": "2026-04-03",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/"
+},
+{
+"titel": "Neugier im Fluss. Salzburger Kunst zwischen Aufbruch und Erinnerung",
+"ort": "Museum der Moderne Salzburg",
+"stadt": "Salzburg",
+"land": "AT",
+"start": "2026-10-02",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-salzburger-kunst-zwischen-aufbruch-und-erinnerung/"
+},
+{
+"titel": "Katrin Plavčak: Painting Reality in Surreal Times",
+"ort": "Lentos Kunstmuseum",
+"stadt": "Linz",
+"land": "AT",
+"start": "2026-09-18",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.creativeaustria.at/en/2026/08/13/katrin-plavcak-painting-reality-in-surreal-times-lentos-kunstmuseum-linz/"
+},
+{
+"titel": "Erika Rössing (1903–1977): Die Einsamkeit der Dinge",
+"ort": "Lentos Kunstmuseum",
+"stadt": "Linz",
+"land": "AT",
+"start": null,
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.tips.at/nachrichten/linz/kultur/737563-lentos-entdeckt-die-kuenstlerin-erika-roessing-neu"
 }
 ]
