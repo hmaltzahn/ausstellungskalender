@@ -4208,5 +4208,125 @@
 "ende": null,
 "art": "Kunst",
 "quelle": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo"
+},
+{
+"titel": "Hair. Geschichten von Macht und Leidenschaft",
+"ort": "Augustinermuseum",
+"stadt": "Freiburg",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://museen.freiburg.de/,Len/museums/am-en/temporary-exhibitions-am"
+},
+{
+"titel": "Max Klinger. Radierungen und Zeichnungen aus dem Museum der bildenden Künste Leipzig",
+"ort": "Augustinermuseum",
+"stadt": "Freiburg",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://museen.freiburg.de/,Len/museums/am-en/temporary-exhibitions-am"
+},
+{
+"titel": "Freundschaftsspiel: Nizza gegen Freiburg",
+"ort": "Museum für Neue Kunst",
+"stadt": "Freiburg",
+"land": "DE",
+"start": "2026-10-30",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://museen.freiburg.de/museums/mnk-en"
+},
+{
+"titel": "Sammlungssatellit #10: Emma Talbot. Psyche",
+"ort": "Kaiser Wilhelm Museum (Kunstmuseen Krefeld)",
+"stadt": "Krefeld",
+"land": "DE",
+"start": "2026-05-17",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Sammlungssatellit-10-Emma-Talbot"
+},
+{
+"titel": "Schöne Anarchie. Johan Thorn Prikker und seine Zeit",
+"ort": "Kaiser Wilhelm Museum (Kunstmuseen Krefeld)",
+"stadt": "Krefeld",
+"land": "DE",
+"start": "2026-05-17",
+"ende": "2027-08-31",
+"art": "Kunst",
+"quelle": "https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Schoene-Anarchie-Johan-Thorn-Prikker-Und-Seine-Zeit"
+},
+{
+"titel": "Art x Craft. HLHE Dialog",
+"ort": "Haus Esters (Kunstmuseen Krefeld)",
+"stadt": "Krefeld",
+"land": "DE",
+"start": "2026-10-04",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://kunstmuseenkrefeld.de/en/Exhibitions/Preview"
+},
+{
+"titel": "Zerfallende Wirklichkeiten. Jaap van den Ende, Ralph Fleck, Caroline von Grone",
+"ort": "Situation Kunst (für Max Imdahl)",
+"stadt": "Bochum",
+"land": "DE",
+"start": "2026-09-20",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://situation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirklichkeiten/Einladung_Zerfallende_Wirklichkeiten.pdf"
+},
+{
+"titel": "Jiří Georg Dokoupil. Baroque Bubbles",
+"ort": "Schaezlerpalais",
+"stadt": "Augsburg",
+"land": "DE",
+"start": "2026-10-23",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://kunstsammlungen-museen.augsburg.de/en/baroque-bubbles"
+},
+{
+"titel": "Von Turner bis van Gogh. Meisterwerke der Neuen Pinakothek",
+"ort": "Alte Pinakothek (Neue Pinakothek zu Gast)",
+"stadt": "München",
+"land": "DE",
+"start": "2024-12-18",
+"ende": "2026-12-31",
+"art": "Kunst",
+"quelle": "https://www.pinakothek.de/en/from-turner-to-van-gogh"
+},
+{
+"titel": "Menschenbilder. Italienische Fotografie des 19. Jahrhunderts aus der Sammlung Siegert",
+"ort": "Alte Pinakothek (Neue Pinakothek zu Gast)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-13",
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.pinakothek.de/en/images-of-people-siegert-collection"
+},
+{
+"titel": "World Press Photo Exhibition 2026",
+"ort": "Landesmuseum Kunst & Kultur (Schloss)",
+"stadt": "Oldenburg",
+"land": "DE",
+"start": "2027-02-13",
+"ende": "2027-03-07",
+"art": "Fotografie",
+"quelle": "https://www.worldpressphoto.org/calendar/2026/oldenburg-germany"
+},
+{
+"titel": "Kunsthalle Karlsruhe im ZKM. Sammlungspräsentation",
+"ort": "ZKM (Ausweichquartier der Staatlichen Kunsthalle Karlsruhe)",
+"stadt": "Karlsruhe",
+"land": "DE",
+"start": "2023-04-29",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-karlsruhe.de/en/exhibition/kunsthallekarlsruhezkm/"
 }
 ]
