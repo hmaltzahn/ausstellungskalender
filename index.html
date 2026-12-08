@@ -298,9 +298,10 @@ function addToCal(x){
   if(isIOS&&!standalone){location.href=fileUrl;return}
   if(isIOS||isAndroid){const F=document.getElementById('calF'),N=document.getElementById('calNote');
     const fUrl=isIOS?'x-safari-'+fileUrl:fileUrl,pref=lsGet('ak-cal');
-    if(pref==='g'){window.open(gcal(x),'_blank');return}
+    if(pref==='g'){if(isAndroid){merkZurueck();location.href=gcalAndroid(x)}else window.open(gcal(x),'_blank');return}
     if(pref==='f'){location.href=fUrl;return}
-    document.getElementById('calName').textContent=x.titel;document.getElementById('calG').href=gcal(x);
+    document.getElementById('calName').textContent=x.titel;const G=document.getElementById('calG');
+    if(isAndroid){G.href=gcalAndroid(x);G.removeAttribute('target')}else{G.href=gcal(x);G.target='_blank'}
     if(isIOS){F.href='x-safari-'+fileUrl;F.textContent='Apple Kalender';F.removeAttribute('target');
       N.textContent='„Apple Kalender“ öffnet den Termin kurz in Safari. Dort auf „Hinzufügen“ tippen.'}
     else{F.href=fileUrl;F.textContent='Andere Kalender-App';
@@ -310,6 +311,11 @@ function addToCal(x){
   const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
 }
 document.addEventListener('click',ev=>{const a=ev.target.closest('[data-ics]');if(!a)return;ev.preventDefault();const x=data.find(y=>kid(y)===a.dataset.ics);if(x)addToCal(x)});
+// Android: Termin direkt an die Google-Kalender-App übergeben (kein leeres Browserfenster);
+// ohne App öffnet sich Google Kalender im Browser im selben Fenster, der Zurück-Pfeil führt zurück.
+const gcalAndroid=x=>{const u=gcal(x);return 'intent://'+u.replace(/^https:\/\//,'')+'#Intent;scheme=https;package=com.google.android.calendar;S.browser_fallback_url='+encodeURIComponent(u)+';end'};
+const merkZurueck=()=>{try{sessionStorage.setItem(RKEY,JSON.stringify({st:{...st,cities:[...st.cities]},y:scrollY}))}catch(e){}};
+document.addEventListener('click',ev=>{if(ev.target.closest('#calG')&&isAndroid)merkZurueck()});
 const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
   const e1=new Date(e.getTime()+DAY);
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.titel)+'&dates='+f(s)+'/'+f(e1)+'&location='+encodeURIComponent(x.ort+', '+x.stadt)+'&details='+encodeURIComponent('Quelle: '+(x.quelle||''))};
