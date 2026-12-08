@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-f34a0o-20260924@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Ann Lislegaard: ANIMOID
+LOCATION:ARKEN Museum for Samtidskunst\, Ishøj/Kopenhagen
+DESCRIPTION:Kunst · ARKEN Museum for Samtidskunst\, Ishøj/Kopenhagen\nhtt
+ ps://via.ritzau.dk/pressemeddelelse/15134730/arken-abner-den-forste-store-
+ udstilling-med-ann-lislegaard?publisherId=13560756
+URL:https://via.ritzau.dk/pressemeddelelse/15134730/arken-abner-den-forste-
+ store-udstilling-med-ann-lislegaard?publisherId=13560756
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

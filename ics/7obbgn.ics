@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7obbgn-20261124@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270308
+SUMMARY:Nan Goldin: You Never Did Anything Wrong
+LOCATION:Hayward Gallery\, London
+DESCRIPTION:Fotografie · Hayward Gallery\, London\nhttps://www.southbankce
+ ntre.co.uk/press/the-southbank-centres-hayward-gallery-announces-major-exh
+ ibition-by-nan-goldin/
+URL:https://www.southbankcentre.co.uk/press/the-southbank-centres-hayward-g
+ allery-announces-major-exhibition-by-nan-goldin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

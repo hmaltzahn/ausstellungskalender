@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1m1crro-20270604@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270920
+SUMMARY:Wangechi Mutu – To soothe your Golden gilt
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.e-flux.com/announ
+ cements/6788640/exhibition-programme-2027
+URL:https://www.e-flux.com/announcements/6788640/exhibition-programme-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

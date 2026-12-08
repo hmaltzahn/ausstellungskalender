@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1hkkpc6-20261002@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270405
+SUMMARY:Es Devlin
+LOCATION:Design Museum\, London
+DESCRIPTION:Kunst · Design Museum\, London\nhttps://www.timeout.com/london
+ /news/autumn-2026-museum-exhibitions-preview-091826
+URL:https://www.timeout.com/london/news/autumn-2026-museum-exhibitions-prev
+ iew-091826
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

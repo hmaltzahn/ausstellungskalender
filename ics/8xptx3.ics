@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8xptx3-20261015@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270118
+SUMMARY:Thyssen-Bornemisza ❤ Mauritshuis – Meisterwerke aus Madrid
+LOCATION:Mauritshuis\, Den Haag
+DESCRIPTION:Kunst · Mauritshuis\, Den Haag\nhttps://www.mauritshuis.nl/en/
+ what-s-on/exhibitions/thyssen-bornemisza
+URL:https://www.mauritshuis.nl/en/what-s-on/exhibitions/thyssen-bornemisza
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

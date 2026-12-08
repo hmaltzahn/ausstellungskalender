@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1oy41j7-20261124@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270308
+SUMMARY:Hans Baldung Grien
+LOCATION:Museo Nacional del Prado\, Madrid
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.bonart.
+ cat/en/n/46086/the-prado-in-2026-art-history-and-experiences-that-invite-y
+ ou-to-look-more-slowly
+URL:https://www.bonart.cat/en/n/46086/the-prado-in-2026-art-history-and-exp
+ eriences-that-invite-you-to-look-more-slowly
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

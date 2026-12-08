@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-24m6yb-20260423@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20270301
+SUMMARY:Wilhelm Kåge & Shōji Hamada
+LOCATION:Nationalmuseum\, Stockholm
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.mynewsdesk.com
+ /nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2026-3411867
+URL:https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-
+ nationalmuseum-2026-3411867
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10tkakj-20251203@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20270201
+SUMMARY:Zum Mondjahr des Pferdes
+LOCATION:Museum für Ostasiatische Kunst\, Köln
+DESCRIPTION:Kunst · Museum für Ostasiatische Kunst\, Köln\nhttps://musee
+ nkoeln.de/portal/current-exhibitions?Inst=9
+URL:https://museenkoeln.de/portal/current-exhibitions?Inst=9
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wlri33-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Kurt Schwitters
+LOCATION:Musée national Picasso\, Paris
+DESCRIPTION:Kunst · Musée national Picasso\, Paris\nhttps://75.agendacult
+ urel.fr/exposition/rodin-selon-rilke.html
+URL:https://75.agendaculturel.fr/exposition/rodin-selon-rilke.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

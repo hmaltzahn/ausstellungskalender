@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vtb6na-20260612@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20270419
+SUMMARY:Kate Newby – I'm asking
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/en/exhibition/kate-newby-im-asking
+URL:https://www.museum-folkwang.de/en/exhibition/kate-newby-im-asking
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

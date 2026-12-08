@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n9s1dg-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270125
+SUMMARY:Simone Fattal. Des villes au fond d'un lac
+LOCATION:Musée d'Art Moderne de Paris\, Paris
+DESCRIPTION:Kunst · Musée d'Art Moderne de Paris\, Paris\nhttps://www.jds
+ .fr/paris/expos/musee-rodin-1616006_A
+URL:https://www.jds.fr/paris/expos/musee-rodin-1616006_A
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

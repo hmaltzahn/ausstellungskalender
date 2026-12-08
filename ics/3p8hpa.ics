@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3p8hpa-20260910@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20270712
+SUMMARY:The Bayeux Tapestry
+LOCATION:British Museum\, London
+DESCRIPTION:Kunst · British Museum\, London\nhttps://www.britishmuseum.org
+ /events
+URL:https://www.britishmuseum.org/events
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

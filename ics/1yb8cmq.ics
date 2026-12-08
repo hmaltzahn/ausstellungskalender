@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yb8cmq-20261017@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270118
+SUMMARY:Gregor Schneider: Haus u r 2026
+LOCATION:Kunsthalle Düsseldorf\, Düsseldorf
+DESCRIPTION:Kunst · Kunsthalle Düsseldorf\, Düsseldorf\nhttps://www.visi
+ tduesseldorf.de/en/calendar-of-events/gregor-schneider-house-u-r-2026-7e14
+ 2c31ce
+URL:https://www.visitduesseldorf.de/en/calendar-of-events/gregor-schneider-
+ house-u-r-2026-7e142c31ce
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

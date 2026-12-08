@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vmgqkj-20261001@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270401
+SUMMARY:The Power of Fashion in the Roman Empire
+LOCATION:Ny Carlsberg Glyptotek\, Kopenhagen
+DESCRIPTION:Kunst · Ny Carlsberg Glyptotek\, Kopenhagen\nhttps://artdaily.
+ com/news/187905
+URL:https://artdaily.com/news/187905
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

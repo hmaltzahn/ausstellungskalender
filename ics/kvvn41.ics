@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kvvn41-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270330
+SUMMARY:Franz West
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Kunst · Albertina Modern\, Wien\nhttps://albertina.at/en/alber
+ tina-modern/exhibitions/franz-west/
+URL:https://albertina.at/en/albertina-modern/exhibitions/franz-west/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

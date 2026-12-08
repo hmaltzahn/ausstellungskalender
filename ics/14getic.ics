@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14getic-20260704@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20270104
+SUMMARY:Reflections on Fashion – 75 Jahre Modesammlung
+LOCATION:Kunstmuseum Den Haag\, Den Haag
+DESCRIPTION:Kunst · Kunstmuseum Den Haag\, Den Haag\nhttps://denhaag.com/n
+ l/node/35072
+URL:https://denhaag.com/nl/node/35072
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

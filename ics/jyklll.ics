@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jyklll-20261022@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ibrahim Mahama. Le Temps des récoltes
+LOCATION:Fondation Cartier pour l'art contemporain\, Paris
+DESCRIPTION:Kunst · Fondation Cartier pour l'art contemporain\, Paris\nhtt
+ ps://www.fondationcartier.com/programme/exposition/le-temps-des-recoltes-i
+ brahim-mahama
+URL:https://www.fondationcartier.com/programme/exposition/le-temps-des-reco
+ ltes-ibrahim-mahama
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

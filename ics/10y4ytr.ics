@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10y4ytr-20270910@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20280131
+SUMMARY:Mondrian: Boogie Woogie – Die letzten Jahre in New York
+LOCATION:Kunstmuseum Den Haag\, Den Haag
+DESCRIPTION:Kunst · Kunstmuseum Den Haag\, Den Haag\nhttps://denhaag.com/n
+ l/agenda/mondriaan-boogie-woogie-zijn-laatste-jaren-in-new-york
+URL:https://denhaag.com/nl/agenda/mondriaan-boogie-woogie-zijn-laatste-jare
+ n-in-new-york
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

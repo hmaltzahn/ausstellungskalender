@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-qfbsh3-20270925@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20280313
+SUMMARY:Nicolas Party
+LOCATION:Museum Voorlinden\, Wassenaar
+DESCRIPTION:Kunst · Museum Voorlinden\, Wassenaar\nhttps://whichmuseum.com
+ /exhibition/nicolas-party-voorlinden-24043
+URL:https://whichmuseum.com/exhibition/nicolas-party-voorlinden-24043
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

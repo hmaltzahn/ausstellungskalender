@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3p3pnq-20260606@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20270402
+SUMMARY:Ayoung Kim: Delivery Dancer – Time Curves
+LOCATION:Van Abbemuseum\, Eindhoven
+DESCRIPTION:Kunst · Van Abbemuseum\, Eindhoven\nhttps://vanabbemuseum.nl/e
+ n/see-and-do/online/the-van-abbemuseum-launches-system-thinkers
+URL:https://vanabbemuseum.nl/en/see-and-do/online/the-van-abbemuseum-launch
+ es-system-thinkers
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

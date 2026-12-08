@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-nmkw33-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270315
+SUMMARY:New Light 1: Ani Schulze – The Convent of Pleasure
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:Kunst · Groninger Museum\, Groningen\nhttps://www.groningermus
+ eum.nl/en/art/exhibitions/new-light-1-ani-schulze-the-convent-of-pleasure
+URL:https://www.groningermuseum.nl/en/art/exhibitions/new-light-1-ani-schul
+ ze-the-convent-of-pleasure
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

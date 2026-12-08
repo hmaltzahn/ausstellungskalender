@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17dv0pn-20261024@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270301
+SUMMARY:Signac – Symphony of Colours
+LOCATION:Kunsthal Rotterdam\, Rotterdam
+DESCRIPTION:Kunst · Kunsthal Rotterdam\, Rotterdam\nhttps://www.kunsthal.n
+ l/en/plan-your-visit/exhibitions
+URL:https://www.kunsthal.nl/en/plan-your-visit/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17vh4ec-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Rising Voices: Contemporary Art from Asia\, Australia and the Pacif
+ ic
+LOCATION:V&A South Kensington\, London
+DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.vam.ac.uk/w
+ hatson/2027/09/24/day
+URL:https://www.vam.ac.uk/whatson/2027/09/24/day
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

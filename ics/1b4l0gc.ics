@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1b4l0gc-20261010@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jenny Montigny (1875–1937)
+LOCATION:MSK – Museum voor Schone Kunsten\, Gent
+DESCRIPTION:Kunst · MSK – Museum voor Schone Kunsten\, Gent\nhttps://www
+ .vrt.be/vrtnws/nl/2026/07/02/jenny-montigny-gent-msk-tentoonstelling/
+URL:https://www.vrt.be/vrtnws/nl/2026/07/02/jenny-montigny-gent-msk-tentoon
+ stelling/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

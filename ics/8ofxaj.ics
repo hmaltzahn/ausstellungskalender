@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8ofxaj-20270113@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270503
+SUMMARY:Dina Vierny\, l'art et la liberté
+LOCATION:Musée Maillol\, Paris
+DESCRIPTION:Kunst · Musée Maillol\, Paris\nhttps://museemaillol.com/exhib
+ itions
+URL:https://museemaillol.com/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

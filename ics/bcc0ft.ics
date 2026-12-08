@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bcc0ft-20261014@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20270222
+SUMMARY:William Eggleston
+LOCATION:The Photographers' Gallery\, London
+DESCRIPTION:Fotografie · The Photographers' Gallery\, London\nhttps://thep
+ hotographersgallery.org.uk/taxonomy/term/22?page=1
+URL:https://thephotographersgallery.org.uk/taxonomy/term/22?page=1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

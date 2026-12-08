@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gwn5gv-20261015@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270208
+SUMMARY:Winfred Gaul. Werke aus der Sammlung Kemp
+LOCATION:Kunstpalast\, Düsseldorf
+DESCRIPTION:Kunst · Kunstpalast\, Düsseldorf\nhttps://www.kunstpalast.de/
+ en/event/winfred-gaul/
+URL:https://www.kunstpalast.de/en/event/winfred-gaul/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

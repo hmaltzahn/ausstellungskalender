@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7u4jo7-20270318@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270830
+SUMMARY:Lul Krag og Rosendal
+LOCATION:Nasjonalmuseet\, Oslo
+DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://kommunikasjon.ntb.no/pr
+ essemelding/19117208/frida-kahlo-inntar-nasjonalmuseet-i-2027?publisherId=
+ 17849085
+URL:https://kommunikasjon.ntb.no/pressemelding/19117208/frida-kahlo-inntar-
+ nasjonalmuseet-i-2027?publisherId=17849085
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

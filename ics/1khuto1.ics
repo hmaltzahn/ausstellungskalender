@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1khuto1-20260911@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20270125
+SUMMARY:Éternel Tintoret
+LOCATION:Musée Jacquemart-André\, Paris
+DESCRIPTION:Kunst · Musée Jacquemart-André\, Paris\nhttps://www.musee-ja
+ cquemart-andre.com/en/timeless-tintoretto
+URL:https://www.musee-jacquemart-andre.com/en/timeless-tintoretto
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

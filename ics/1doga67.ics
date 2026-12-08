@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1doga67-20261112@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270426
+SUMMARY:Arnulf Rainer
+LOCATION:Albertina\, Wien
+DESCRIPTION:Kunst · Albertina\, Wien\nhttps://albertina.at/en/exhibitions/
+ arnulf-rainer-2026/
+URL:https://albertina.at/en/exhibitions/arnulf-rainer-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

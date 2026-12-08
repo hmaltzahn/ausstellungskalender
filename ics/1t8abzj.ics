@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1t8abzj-20270220@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270531
+SUMMARY:Queer Belgian Art. Neue Perspektiven auf die Kunst der südlichen N
+ iederlande (1400–1950)
+LOCATION:MSK – Museum voor Schone Kunsten\, Gent
+DESCRIPTION:Kunst · MSK – Museum voor Schone Kunsten\, Gent\nhttps://msk
+ gent.be/en/exhibitions/queer-belgian-art
+URL:https://mskgent.be/en/exhibitions/queer-belgian-art
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

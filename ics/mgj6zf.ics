@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-mgj6zf-20261014@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20270222
+SUMMARY:Light & Magic: The Birth of Art Photography
+LOCATION:Tate Modern\, London
+DESCRIPTION:Fotografie · Tate Modern\, London\nhttps://www.tate.org.uk/pre
+ ss/press-releases/light--magic-the-birth-of-art-photography
+URL:https://www.tate.org.uk/press/press-releases/light--magic-the-birth-of-
+ art-photography
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

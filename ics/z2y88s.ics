@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-z2y88s-20261024@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270208
+SUMMARY:Maya Inès Touam – Belongings
+LOCATION:Huis Marseille\, Amsterdam
+DESCRIPTION:Fotografie · Huis Marseille\, Amsterdam\nhttps://huismarseille
+ .nl/en/
+URL:https://huismarseille.nl/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

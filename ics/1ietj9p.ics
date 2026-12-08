@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ietj9p-20270305@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270705
+SUMMARY:Histoires de paysages. De Monet à Hockney
+LOCATION:Musée de Grenoble\, Grenoble
+DESCRIPTION:Kunst · Musée de Grenoble\, Grenoble\nhttps://marmottan.fr/en
+ /
+URL:https://marmottan.fr/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

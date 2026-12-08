@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-s1fj1v-20261127@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270405
+SUMMARY:Nel segno di Leonardo. Allievi e seguaci a Milano
+LOCATION:Gallerie d'Italia\, Mailand
+DESCRIPTION:Kunst · Gallerie d'Italia\, Mailand\nhttps://www.arte.it/calen
+ dario-arte/roma/mostra-racconti-di-luce-un-viaggio-immersivo-nella-storia-
+ della-galleria-borghese-104119
+URL:https://www.arte.it/calendario-arte/roma/mostra-racconti-di-luce-un-via
+ ggio-immersivo-nella-storia-della-galleria-borghese-104119
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1as2hb1-20270930@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20280306
+SUMMARY:Lynda Benglis
+LOCATION:Tate Modern\, London
+DESCRIPTION:Kunst · Tate Modern\, London\nhttps://www.tate.org.uk/whats-on
+ /tate-modern/lynda-benglis
+URL:https://www.tate.org.uk/whats-on/tate-modern/lynda-benglis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

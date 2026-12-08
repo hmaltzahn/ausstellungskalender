@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fe5qti-20261211@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270412
+SUMMARY:Marwan Magroun: Dag Nederland
+LOCATION:Nederlands Fotomuseum\, Rotterdam
+DESCRIPTION:Fotografie · Nederlands Fotomuseum\, Rotterdam\nhttps://nederl
+ andsfotomuseum.nl/en/nu-te-zien/
+URL:https://nederlandsfotomuseum.nl/en/nu-te-zien/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

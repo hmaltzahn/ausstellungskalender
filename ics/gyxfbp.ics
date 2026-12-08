@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gyxfbp-20260512@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tate Britain Commission 2026: Zineb Sedira
+LOCATION:Tate Britain\, London
+DESCRIPTION:Kunst · Tate Britain\, London\nhttps://fadmagazine.com/?p=3212
+ 25
+URL:https://fadmagazine.com/?p=321225
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

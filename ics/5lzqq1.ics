@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5lzqq1-20270529@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20280207
+SUMMARY:Sculpture in Clay: British Ceramics 1985 to Now
+LOCATION:V&A South Kensington\, London
+DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.countryandt
+ ownhouse.com/culture/va-2025-exhibitions/
+URL:https://www.countryandtownhouse.com/culture/va-2025-exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-w1uqj2-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270104
+SUMMARY:Frida: The Making of an Icon
+LOCATION:Tate Modern\, London
+DESCRIPTION:Kunst · Tate Modern\, London\nhttps://www.tate.org.uk/whats-on
+ /tate-modern/frida-kahlo-the-making-of-an-icon
+URL:https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-
+ an-icon
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

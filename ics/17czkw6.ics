@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17czkw6-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270215
+SUMMARY:The 90s: Art and Fashion
+LOCATION:Tate Britain\, London
+DESCRIPTION:Kunst · Tate Britain\, London\nhttps://www.tate.org.uk/press/p
+ ress-releases/the-90s-art-and-fashion
+URL:https://www.tate.org.uk/press/press-releases/the-90s-art-and-fashion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

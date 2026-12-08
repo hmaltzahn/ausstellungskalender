@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11cu41j-20270525@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270906
+SUMMARY:David Shrigley
+LOCATION:Dulwich Picture Gallery\, London
+DESCRIPTION:Kunst · Dulwich Picture Gallery\, London\nhttps://www.dulwichp
+ icturegallery.org.uk/whats-on/exhibitions/
+URL:https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

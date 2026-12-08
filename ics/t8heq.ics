@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-t8heq-20261007@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20270119
+SUMMARY:Remember Me. Meisterwerke der Fotografie aus der Pinault Collection
+LOCATION:Bourse de Commerce – Pinault Collection\, Paris
+DESCRIPTION:Fotografie · Bourse de Commerce – Pinault Collection\, Paris
+ \nhttps://www.pinaultcollection.com/en/node/2174
+URL:https://www.pinaultcollection.com/en/node/2174
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

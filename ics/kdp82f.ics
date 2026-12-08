@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kdp82f-20261204@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270330
+SUMMARY:Vanguardistas. 100 Jahre lateinamerikanische Künstlerinnen
+LOCATION:Bundeskunsthalle\, Bonn
+DESCRIPTION:Kunst · Bundeskunsthalle\, Bonn\nhttps://www.bundeskunsthalle.
+ de/en/exhibitions
+URL:https://www.bundeskunsthalle.de/en/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

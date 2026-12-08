@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w1rnrt-20271125@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20280228
+SUMMARY:Ursula Arnold
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Fotografie · Museum der bildenden Künste\, Leipzig\nhttps://m
+ dbk.de/en/exhibitions/
+URL:https://mdbk.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

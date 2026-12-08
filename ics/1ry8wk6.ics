@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ry8wk6-20270424@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20280124
+SUMMARY:South Asia Now: Fashion. Art. Design.
+LOCATION:V&A East Museum\, London
+DESCRIPTION:Kunst · V&A East Museum\, London\nhttps://www.countryandtownho
+ use.com/culture/va-2025-exhibitions/
+URL:https://www.countryandtownhouse.com/culture/va-2025-exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10hkzqx-20261013@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ricardo de Madrazo (1852–1917): Zeichnungen und Aquarelle
+LOCATION:Museo Nacional del Prado\, Madrid
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.esmadri
+ d.com/node/108245
+URL:https://www.esmadrid.com/node/108245
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

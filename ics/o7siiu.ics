@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-o7siiu-20260530@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20270111
+SUMMARY:Chambres d'Amis wird 40
+LOCATION:S.M.A.K.\, Gent
+DESCRIPTION:Kunst · S.M.A.K.\, Gent\nhttps://smak.be/en/exhibitions/40-jaa
+ r-chambres-damis
+URL:https://smak.be/en/exhibitions/40-jaar-chambres-damis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

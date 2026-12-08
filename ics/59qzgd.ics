@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-59qzgd-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270118
+SUMMARY:Die Antwerpener Sechs
+LOCATION:MoMu – Modemuseum Antwerpen\, Antwerpen
+DESCRIPTION:Kunst · MoMu – Modemuseum Antwerpen\, Antwerpen\nhttps://www
+ .vrt.be/vrtnws/nl/2026/06/05/zomervakantie-expo-waarnaartoe-tentoonstellin
+ g-juli-augustus-202/
+URL:https://www.vrt.be/vrtnws/nl/2026/06/05/zomervakantie-expo-waarnaartoe-
+ tentoonstelling-juli-augustus-202/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

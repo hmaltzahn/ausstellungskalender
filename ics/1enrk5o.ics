@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1enrk5o-20261007@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20270215
+SUMMARY:Inji Efflatoun: The Poetics of Justice
+LOCATION:Whitechapel Gallery\, London
+DESCRIPTION:Kunst · Whitechapel Gallery\, London\nhttps://www.whitechapelg
+ allery.org/?p=61131
+URL:https://www.whitechapelgallery.org/?p=61131
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

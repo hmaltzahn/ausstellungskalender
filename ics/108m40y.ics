@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-108m40y-20260828@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20270201
+SUMMARY:Rot – Meisterwerke der chinesischen Lackkunst
+LOCATION:Museum Rietberg\, Zürich
+DESCRIPTION:Kunst · Museum Rietberg\, Zürich\nhttps://www.museums.ch/it/v
+ isita-al-museo/musei/mostre/rot-n-meisterwerke-der-chinesischen-lackkunst-
+ 8613.html
+URL:https://www.museums.ch/it/visita-al-museo/musei/mostre/rot-n-meisterwer
+ ke-der-chinesischen-lackkunst-8613.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

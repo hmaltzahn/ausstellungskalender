@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gbx81r-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270322
+SUMMARY:Italian Renaissance woodcuts
+LOCATION:British Museum\, London
+DESCRIPTION:Kunst · British Museum\, London\nhttps://www.britishmuseum.org
+ /exhibitions-events?gad_source=1
+URL:https://www.britishmuseum.org/exhibitions-events?gad_source=1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

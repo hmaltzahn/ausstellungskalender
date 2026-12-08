@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-39vrbr-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270301
+SUMMARY:Franz Gertsch. Blow-Up (Teil II)
+LOCATION:Museum Franz Gertsch\, Burgdorf
+DESCRIPTION:Kunst · Museum Franz Gertsch\, Burgdorf\nhttps://www.kunstmuse
+ umbern.ch/en/press
+URL:https://www.kunstmuseumbern.ch/en/press
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

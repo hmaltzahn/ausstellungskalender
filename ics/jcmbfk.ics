@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jcmbfk-20261105@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270322
+SUMMARY:Henri Cartier-Bresson
+LOCATION:Caumont – Centre d'Art\, Aix-en-Provence
+DESCRIPTION:Fotografie · Caumont – Centre d'Art\, Aix-en-Provence\nhttps
+ ://www.caumont-centredart.com/en/henri-cartier-bresson
+URL:https://www.caumont-centredart.com/en/henri-cartier-bresson
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

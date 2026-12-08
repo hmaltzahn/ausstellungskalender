@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-9xac65-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270301
+SUMMARY:Fokus Grafik: Der Sammler Maximilian Speck von Sternburg #1
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
+ e/en/exhibitions/
+URL:https://mdbk.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

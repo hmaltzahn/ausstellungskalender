@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-f4fflp-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270405
+SUMMARY:Fronti opposti. Arte italiana tra Guttuso e Vedova
+LOCATION:Mart\, Rovereto
+DESCRIPTION:Kunst · Mart\, Rovereto\nhttps://www.arte.it/calendario-arte/r
+ oma/mostra-racconti-di-luce-un-viaggio-immersivo-nella-storia-della-galler
+ ia-borghese-104119
+URL:https://www.arte.it/calendario-arte/roma/mostra-racconti-di-luce-un-via
+ ggio-immersivo-nella-storia-della-galleria-borghese-104119
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

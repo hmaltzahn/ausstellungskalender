@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6eeo9x-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270405
+SUMMARY:Cameron Rowland
+LOCATION:mumok\, Wien
+DESCRIPTION:Kunst · mumok\, Wien\nhttps://www.mumok.at/en/press/press-rele
+ ases/connections-that-carry-the-future-1
+URL:https://www.mumok.at/en/press/press-releases/connections-that-carry-the
+ -future-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

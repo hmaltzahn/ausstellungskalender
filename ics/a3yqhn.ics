@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-a3yqhn-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270510
+SUMMARY:The Architect & The Housewife
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:Kunst · Groninger Museum\, Groningen\nhttps://www.groningermus
+ eum.nl/en/art/exhibitions/the-architect-the-housewife-cleaning-the-house-b
+ uilding-the-future
+URL:https://www.groningermuseum.nl/en/art/exhibitions/the-architect-the-hou
+ sewife-cleaning-the-house-building-the-future
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

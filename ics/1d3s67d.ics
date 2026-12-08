@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1d3s67d-20260923@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20270309
+SUMMARY:Eli Cortiñas. La máquina sueña con humo
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://www.esmadrid.com/
+ node/109505
+URL:https://www.esmadrid.com/node/109505
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

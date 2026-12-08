@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-uyalnz-20260620@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20270208
+SUMMARY:Terminal Piece
+LOCATION:mumok\, Wien
+DESCRIPTION:Kunst · mumok\, Wien\nhttps://www.mumok.at/en/exhibitions/term
+ inal-piece
+URL:https://www.mumok.at/en/exhibitions/terminal-piece
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

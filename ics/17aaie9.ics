@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17aaie9-20261001@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270201
+SUMMARY:Korea
+LOCATION:British Museum\, London
+DESCRIPTION:Kunst · British Museum\, London\nhttps://www.britishmuseum.org
+ /about-us/press/press-releases/announcing-korea-exhibition
+URL:https://www.britishmuseum.org/about-us/press/press-releases/announcing-
+ korea-exhibition
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

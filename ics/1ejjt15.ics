@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ejjt15-20261020@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270118
+SUMMARY:Hokusai: Thirty-six Views of Mount Fuji
+LOCATION:Dulwich Picture Gallery\, London
+DESCRIPTION:Kunst · Dulwich Picture Gallery\, London\nhttps://www.dulwichp
+ icturegallery.org.uk/whats-on/
+URL:https://www.dulwichpicturegallery.org.uk/whats-on/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

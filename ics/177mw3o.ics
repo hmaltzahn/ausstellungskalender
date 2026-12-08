@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-177mw3o-20270313@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20280103
+SUMMARY:Punk to Pop
+LOCATION:V&A South Kensington\, London
+DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.timeout.com
+ /london/news/v-and-a-museums-london-programme-2027-071626
+URL:https://www.timeout.com/london/news/v-and-a-museums-london-programme-20
+ 27-071626
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

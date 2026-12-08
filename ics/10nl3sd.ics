@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10nl3sd-20270326@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270823
+SUMMARY:Sonia Boyce
+LOCATION:Tate Britain\, London
+DESCRIPTION:Kunst · Tate Britain\, London\nhttps://www.tate.org.uk/whats-o
+ n?daterange=next30
+URL:https://www.tate.org.uk/whats-on?daterange=next30
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

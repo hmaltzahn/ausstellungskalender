@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-lcm3me-20260327@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20270322
+SUMMARY:WORN – Kleidung mit Geschichte
+LOCATION:Rijksmuseum\, Amsterdam
+DESCRIPTION:Kunst · Rijksmuseum\, Amsterdam\nhttps://www.rijksmuseum.nl/en
+ /whats-on/exhibitions/now-on-view
+URL:https://www.rijksmuseum.nl/en/whats-on/exhibitions/now-on-view
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

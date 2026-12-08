@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lbe4b4-20261021@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20270215
+SUMMARY:Tous les feux\, les fleurs (Herbst-/Wintersaison)
+LOCATION:Palais de Tokyo\, Paris
+DESCRIPTION:Kunst · Palais de Tokyo\, Paris\nhttps://parisjetaime.com/even
+ ement/saison-automne-hiver-expositions-palais-de-tokyo-paris-e2647
+URL:https://parisjetaime.com/evenement/saison-automne-hiver-expositions-pal
+ ais-de-tokyo-paris-e2647
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-hit9pf-20270315@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270531
+SUMMARY:Woman Painter
+LOCATION:Galleria Borghese\, Rom
+DESCRIPTION:Kunst · Galleria Borghese\, Rom\nhttps://www.visitoslo.com/no/
+ event/w-o-m-a-n-painter
+URL:https://www.visitoslo.com/no/event/w-o-m-a-n-painter
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

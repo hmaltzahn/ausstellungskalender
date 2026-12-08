@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19jel6w-20270218@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270920
+SUMMARY:Women as Technology
+LOCATION:Nationalmuseum\, Stockholm
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.mynewsdesk.com
+ /nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2027-3479118
+URL:https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-
+ nationalmuseum-2027-3479118
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nrdmwj-20261017@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270222
+SUMMARY:Museum as Sundial
+LOCATION:Van Abbemuseum\, Eindhoven
+DESCRIPTION:Kunst · Van Abbemuseum\, Eindhoven\nhttps://www.e-flux.com/ann
+ ouncements/6787788/museum-as-sundial
+URL:https://www.e-flux.com/announcements/6787788/museum-as-sundial
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

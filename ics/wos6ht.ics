@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wos6ht-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270215
+SUMMARY:Chez Matisse – Meisterwerke aus dem Centre Pompidou
+LOCATION:H'ART Museum\, Amsterdam
+DESCRIPTION:Kunst · H'ART Museum\, Amsterdam\nhttps://www.hartmuseum.nl/en
+ /exhibitions/chez-matisse/
+URL:https://www.hartmuseum.nl/en/exhibitions/chez-matisse/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

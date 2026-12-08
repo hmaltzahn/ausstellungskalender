@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1aei2mq-20261201@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270329
+SUMMARY:Mariana de Austria
+LOCATION:Museo Nacional del Prado\, Madrid
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.esmadri
+ d.com/agenda/mariana-austria-museo-prado
+URL:https://www.esmadrid.com/agenda/mariana-austria-museo-prado
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

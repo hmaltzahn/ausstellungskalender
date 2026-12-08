@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1clo90c-20270202@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270510
+SUMMARY:Jacqueline Marval: When in Paris
+LOCATION:Dulwich Picture Gallery\, London
+DESCRIPTION:Kunst · Dulwich Picture Gallery\, London\nhttps://www.dulwichp
+ icturegallery.org.uk/whats-on/collection
+URL:https://www.dulwichpicturegallery.org.uk/whats-on/collection
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1splc1c-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270308
+SUMMARY:Rob Hornstra & Arnold van Bruggen: Plastic Sea\, Perfect Storm
+LOCATION:Kunsthal Rotterdam\, Rotterdam
+DESCRIPTION:Fotografie · Kunsthal Rotterdam\, Rotterdam\nhttps://www.kunst
+ hal.nl/en/plan-your-visit/exhibitions
+URL:https://www.kunsthal.nl/en/plan-your-visit/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

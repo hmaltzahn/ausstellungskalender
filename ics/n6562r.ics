@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-n6562r-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Dynamic Grids
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Kunst · Albertina Modern\, Wien\nhttps://albertina.at/en/alber
+ tina-modern/exhibitions/
+URL:https://albertina.at/en/albertina-modern/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

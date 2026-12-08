@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-176wi4g-20271008@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20280117
+SUMMARY:Altmeisterzeichnungen aus der Königlichen Bibliothek (KBR)
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://www.brusselstimes.com/24018
+ 70/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme
+URL:https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-art
+ s-unveils-its-2027-programme
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

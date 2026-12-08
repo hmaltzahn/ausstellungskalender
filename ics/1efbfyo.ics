@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1efbfyo-20260924@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20270201
+SUMMARY:Histoires de paysages. De Monet à Hockney (1890–2026)
+LOCATION:Musée Marmottan Monet\, Paris
+DESCRIPTION:Kunst · Musée Marmottan Monet\, Paris\nhttps://www.marmottan.
+ fr/en/expositions/histoires-de-paysages/
+URL:https://www.marmottan.fr/en/expositions/histoires-de-paysages/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

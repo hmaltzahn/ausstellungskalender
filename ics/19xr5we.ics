@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19xr5we-20261203@hmaltzahn.github.io
+DTSTAMP:20261208T134200Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20270330
+SUMMARY:Metis. Ole Jørgen Ness
+LOCATION:Nasjonalmuseet\, Oslo
+DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://www.nasjonalmuseet.no/e
+ n/news/2026/program-2026/
+URL:https://www.nasjonalmuseet.no/en/news/2026/program-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
