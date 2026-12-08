@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-md00k9-20261019@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261220
+SUMMARY:Calder. François Premier
+LOCATION:Hauser & Wirth Paris\, Paris
+DESCRIPTION:Kunst · Hauser & Wirth Paris\, Paris\nhttps://www.hauserwirth.
+ com/hauser-wirth-exhibitions
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

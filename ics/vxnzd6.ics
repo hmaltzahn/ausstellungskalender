@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vxnzd6-20261107@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270131
+SUMMARY:Irving Penn. L'Essence du portrait
+LOCATION:Thaddaeus Ropac (Paris Marais)\, Paris
+DESCRIPTION:Fotografie · Thaddaeus Ropac (Paris Marais)\, Paris\nhttps://r
+ opac.net/exhibitions/804-irving-penn/
+URL:https://ropac.net/exhibitions/804-irving-penn/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

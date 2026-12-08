@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-56xphm-20261013@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261219
+SUMMARY:Georg Baselitz. The Heroes 1965–66
+LOCATION:Thaddaeus Ropac (Ely House)\, London
+DESCRIPTION:Kunst · Thaddaeus Ropac (Ely House)\, London\nhttps://ropac.ne
+ t/exhibitions/
+URL:https://ropac.net/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

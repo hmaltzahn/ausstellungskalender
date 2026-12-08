@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-rengtf-20261019@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jordan Casteel. Winter Sun
+LOCATION:Thaddaeus Ropac (Paris Marais)\, Paris
+DESCRIPTION:Kunst · Thaddaeus Ropac (Paris Marais)\, Paris\nhttps://ropac.
+ net/exhibitions/
+URL:https://ropac.net/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1e9sixz-20260924@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20261213
+SUMMARY:This Is Still Not a Pipe. The Afterlife of Magritte
+LOCATION:Gagosian (Grosvenor Hill)\, London
+DESCRIPTION:Kunst · Gagosian (Grosvenor Hill)\, London\nhttps://gagosian.c
+ om/exhibitions/
+URL:https://gagosian.com/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5jo9qr-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261220
+SUMMARY:Sara Cwynar. Elephant
+LOCATION:Esther Schipper\, Berlin
+DESCRIPTION:Kunst · Esther Schipper\, Berlin\nhttps://www.estherschipper.c
+ om/exhibitions/
+URL:https://www.estherschipper.com/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

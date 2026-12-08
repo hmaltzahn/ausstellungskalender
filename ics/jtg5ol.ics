@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jtg5ol-20261120@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270117
+SUMMARY:Louise Giovanelli. In the Light of False Suns
+LOCATION:White Cube (Mason's Yard)\, London
+DESCRIPTION:Kunst · White Cube (Mason's Yard)\, London\nhttps://www.whitec
+ ube.com/locations/white-cube-masons-yard
+URL:https://www.whitecube.com/locations/white-cube-masons-yard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

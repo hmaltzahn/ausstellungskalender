@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jynvd4-20260904@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20270110
+SUMMARY:Louise Bourgeois
+LOCATION:Galerie Karsten Greve\, Köln
+DESCRIPTION:Kunst · Galerie Karsten Greve\, Köln\nhttps://galerie-karsten
+ -greve.com/en/exhibitions/new6a45048745491307311360-louise-bougeois
+URL:https://galerie-karsten-greve.com/en/exhibitions/new6a45048745491307311
+ 360-louise-bougeois
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

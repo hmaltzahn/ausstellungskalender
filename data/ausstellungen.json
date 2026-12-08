@@ -7085,5 +7085,170 @@
 "ende": "2027-03-14",
 "art": "Kunst",
 "quelle": "https://www.landesmuseum-mainz.de/veranstaltungen"
+},
+{
+"titel": "Thomas Scheibitz. Figuren unter Einfluss",
+"ort": "Sprüth Magers",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2026-12-19",
+"art": "Kunst",
+"quelle": "https://spruethmagers.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Sara Cwynar. Elephant",
+"ort": "Esther Schipper",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-11-06",
+"ende": "2026-12-19",
+"art": "Kunst",
+"quelle": "https://www.estherschipper.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Louise Bourgeois",
+"ort": "Galerie Karsten Greve",
+"stadt": "Köln",
+"land": "DE",
+"start": "2026-09-04",
+"ende": "2027-01-09",
+"art": "Kunst",
+"quelle": "https://galerie-karsten-greve.com/en/exhibitions/new6a45048745491307311360-louise-bougeois",
+"galerie": true
+},
+{
+"titel": "Rudolf Stingel",
+"ort": "Gagosian (rue de Castiglione)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-22",
+"ende": "2027-01-09",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Lee Krasner. Works from the 1960s",
+"ort": "Gagosian (rue de Ponthieu)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-19",
+"ende": "2026-12-18",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Irving Penn. L'Essence du portrait",
+"ort": "Thaddaeus Ropac (Paris Marais)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-11-07",
+"ende": "2027-01-30",
+"art": "Fotografie",
+"quelle": "https://ropac.net/exhibitions/804-irving-penn/",
+"galerie": true
+},
+{
+"titel": "Jordan Casteel. Winter Sun",
+"ort": "Thaddaeus Ropac (Paris Marais)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-19",
+"ende": "2026-12-23",
+"art": "Kunst",
+"quelle": "https://ropac.net/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Calder. François Premier",
+"ort": "Hauser & Wirth Paris",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-19",
+"ende": "2026-12-19",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions",
+"galerie": true
+},
+{
+"titel": "Philippe Cognée",
+"ort": "Galerie Templon (rue Beaubourg)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-07",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://www.templon.com/",
+"galerie": true
+},
+{
+"titel": "Chiharu Shiota",
+"ort": "Galerie Templon (rue du Grenier Saint-Lazare)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-09",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://www.templon.com/",
+"galerie": true
+},
+{
+"titel": "Georg Baselitz. The Heroes 1965–66",
+"ort": "Thaddaeus Ropac (Ely House)",
+"stadt": "London",
+"land": "UK",
+"start": "2026-10-13",
+"ende": "2026-12-18",
+"art": "Kunst",
+"quelle": "https://ropac.net/exhibitions/",
+"galerie": true
+},
+{
+"titel": "This Is Still Not a Pipe. The Afterlife of Magritte",
+"ort": "Gagosian (Grosvenor Hill)",
+"stadt": "London",
+"land": "UK",
+"start": "2026-09-24",
+"ende": "2026-12-12",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Louise Giovanelli. In the Light of False Suns",
+"ort": "White Cube (Mason's Yard)",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-20",
+"ende": "2027-01-16",
+"art": "Kunst",
+"quelle": "https://www.whitecube.com/locations/white-cube-masons-yard",
+"galerie": true
+},
+{
+"titel": "Emma Kunz",
+"ort": "Hauser & Wirth Somerset",
+"stadt": "Bruton",
+"land": "UK",
+"start": "2026-11-07",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions",
+"galerie": true
+},
+{
+"titel": "George Segal",
+"ort": "Hauser & Wirth (Limmatstrasse)",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2026-09-25",
+"ende": "2026-12-19",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/locations/10045-hauser-wirth-zurich",
+"galerie": true
 }
 ]

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pf8kbr-20260925@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20261220
+SUMMARY:George Segal
+LOCATION:Hauser & Wirth (Limmatstrasse)\, Zürich
+DESCRIPTION:Kunst · Hauser & Wirth (Limmatstrasse)\, Zürich\nhttps://www.
+ hauserwirth.com/locations/10045-hauser-wirth-zurich
+URL:https://www.hauserwirth.com/locations/10045-hauser-wirth-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

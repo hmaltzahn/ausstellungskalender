@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qvlj69-20261019@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261219
+SUMMARY:Lee Krasner. Works from the 1960s
+LOCATION:Gagosian (rue de Ponthieu)\, Paris
+DESCRIPTION:Kunst · Gagosian (rue de Ponthieu)\, Paris\nhttps://gagosian.c
+ om/exhibitions/
+URL:https://gagosian.com/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

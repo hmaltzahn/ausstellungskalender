@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nqclqm-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261220
+SUMMARY:Thomas Scheibitz. Figuren unter Einfluss
+LOCATION:Sprüth Magers\, Berlin
+DESCRIPTION:Kunst · Sprüth Magers\, Berlin\nhttps://spruethmagers.com/exh
+ ibitions/
+URL:https://spruethmagers.com/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

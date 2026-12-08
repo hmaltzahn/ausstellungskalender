@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14ncapj-20270107@hmaltzahn.github.io
+DTSTAMP:20261208T154535Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270228
+SUMMARY:Philippe Cognée
+LOCATION:Galerie Templon (rue Beaubourg)\, Paris
+DESCRIPTION:Kunst · Galerie Templon (rue Beaubourg)\, Paris\nhttps://www.t
+ emplon.com/
+URL:https://www.templon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
