@@ -323,6 +323,8 @@ const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFul
 function match(x,ohneStadt,ohneLand){
   const s=pd(x.start),e=pd(x.ende);
   const past=!!(e&&e<today);
+  // Merkliste hat Vorrang: alle gemerkten, noch nicht beendeten Ausstellungen zeigen, gesetzte Filter werden übergangen
+  if(st.merk)return merk.has(kid(x))&&!past;
   if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
   else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
@@ -336,7 +338,6 @@ function match(x,ohneStadt,ohneLand){
   if(st.zeit==='jetzt'&&!running)return false;
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
   if(st.zeit==='neu'&&!(s&&s>today))return false;
-  if(st.merk&&!merk.has(kid(x)))return false;
   if(st.q){const t=hay(x);if(!norm(st.q).split(' ').filter(Boolean).every(w=>t.includes(w)))return false}
   return true;
 }
@@ -415,12 +416,12 @@ function render(){
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkShare').disabled=!live.length;
-  const PAST=st.zeit==='vorbei';
+  const PAST=st.zeit==='vorbei'&&!st.merk;
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
-  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.merk?'Deine Merkliste ist für diese Auswahl leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
+  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
     const s=pd(x.start),e=pd(x.ende);const key=st.zeit==='datum'?'Geöffnet am '+fmt(pd(st.datum)):PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
