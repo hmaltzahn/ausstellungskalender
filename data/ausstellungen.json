@@ -4008,5 +4008,205 @@
 "ende": "2027-03-14",
 "art": "Kunst",
 "quelle": "https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140"
+},
+{
+"titel": "Ronnie Wood. The Artist",
+"ort": "Neues Kunstmuseum Tübingen",
+"stadt": "Tübingen",
+"land": "DE",
+"start": "2026-10-22",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.eventim.de/artist/ronnie-wood-the-artist/"
+},
+{
+"titel": "Lars Eidinger. Present Perfect. Im Dialog mit der Sammlung",
+"ort": "Kunsthalle Tübingen",
+"stadt": "Tübingen",
+"land": "DE",
+"start": "2026-10-10",
+"ende": "2027-02-28",
+"art": "Fotografie",
+"quelle": "https://kunsthalle-tuebingen.de/en/current-exhibition/"
+},
+{
+"titel": "Tell Me Where Home Is",
+"ort": "Kunstmuseum Wolfsburg",
+"stadt": "Wolfsburg",
+"land": "DE",
+"start": "2026-09-19",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseum.de/en/exhibition/tell-me-where-home-is/"
+},
+{
+"titel": "François Jacob. Auf der Bühne des Ungefähren",
+"ort": "Kunstmuseum Wolfsburg",
+"stadt": "Wolfsburg",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseum.de/en/exhibition/francois-jacob/"
+},
+{
+"titel": "Mythos. Von Göttern zu Superheldinnen",
+"ort": "Kunstsammlungen am Theaterplatz",
+"stadt": "Chemnitz",
+"land": "DE",
+"start": "2026-10-03",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/"
+},
+{
+"titel": "Allegorien des Lebens. Ursula Mattheuer-Neustädt und Wolfgang Mattheuer",
+"ort": "Kunstsammlungen am Theaterplatz",
+"stadt": "Chemnitz",
+"land": "DE",
+"start": "2026-10-03",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/allegorien-des-lebens/"
+},
+{
+"titel": "Schichtwechsel. Karl Heinz Jakob und Henrike Naumann",
+"ort": "Kunstsammlungen am Theaterplatz",
+"stadt": "Chemnitz",
+"land": "DE",
+"start": "2026-10-31",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/haeuser/kunstsammlungen-am-theaterplatz/"
+},
+{
+"titel": "Mia Oberländer. Mind the Gap II",
+"ort": "Staatliche Kunsthalle Karlsruhe",
+"stadt": "Karlsruhe",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-karlsruhe.de/en/exhibition/mia-oberlaender/"
+},
+{
+"titel": "Richard Paul Lohse. Retrospektive",
+"ort": "Wilhelm-Hack-Museum",
+"stadt": "Ludwigshafen",
+"land": "DE",
+"start": "2026-11-14",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohse"
+},
+{
+"titel": "Schön & streng. Die Macht des Ornaments",
+"ort": "Von der Heydt-Museum",
+"stadt": "Wuppertal",
+"land": "DE",
+"start": "2026-10-11",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://en.von-der-heydt-museum.de/exhibitions/beautiful-strict-the-power-of-ornament/"
+},
+{
+"titel": "Museum A bis Z. Von Anfang bis Zukunft",
+"ort": "Von der Heydt-Museum",
+"stadt": "Wuppertal",
+"land": "DE",
+"start": "2025-01-11",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://en.von-der-heydt-museum.de/exhibitions/museum-a-to-zfrom-the-beginning-to-the-future/"
+},
+{
+"titel": "Iván Argote. Hier Zusammen",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2028-01-30",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/exhibitions"
+},
+{
+"titel": "REBELLINNEN",
+"ort": "Kunsthalle Emden",
+"stadt": "Emden",
+"land": "DE",
+"start": "2026-10-03",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://kunsthalle-emden.de/"
+},
+{
+"titel": "Große Buchstaben, grelle Farben. Schrift als Kunst",
+"ort": "Kunsthalle Emden",
+"stadt": "Emden",
+"land": "DE",
+"start": "2026-08-15",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://kunsthalle-emden.de/ausstellungen/grosse-buchstaben-grelle-farben"
+},
+{
+"titel": "Bilder, die wir lieben. 40 Jahre Kunsthalle Emden",
+"ort": "Kunsthalle Emden",
+"stadt": "Emden",
+"land": "DE",
+"start": "2026-04-26",
+"ende": "2027-05-02",
+"art": "Kunst",
+"quelle": "https://kunsthalle-emden.de/"
+},
+{
+"titel": "Danner-Preis-Ausstellung 2026",
+"ort": "Neues Museum Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-11-13",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.nmn.de/en/program/ausstellungen/danner-preis-ausstellung-2026.htm"
+},
+{
+"titel": "Andreas Oehlert. Paper Moon",
+"ort": "Kunsthalle Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-10-31",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.nuernberg.de/imperia/md/pressemitteilungen/dokumente/kunsthalle_andreas_oehlert_paper_moon_leporello.pdf"
+},
+{
+"titel": "Nezaket Ekici. Was bleibt, was wird (MO_Kunstpreis 2026)",
+"ort": "Museum Ostwall im Dortmunder U",
+"stadt": "Dortmund",
+"land": "DE",
+"start": "2026-10-11",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html"
+},
+{
+"titel": "Martin Bruno Schmid. Umbau – Einbau – Rückbau (repeat!)",
+"ort": "Kunstmuseum Heidenheim",
+"stadt": "Heidenheim",
+"land": "DE",
+"start": "2026-09-20",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://kunstmuseum-heidenheim.de/wp-content/uploads/2026/08/Flyer-M.B.Schmid_6S.pdf"
+},
+{
+"titel": "Mater. Gonzalo Borondo",
+"ort": "Museum Villa Stuck",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-29",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo"
 }
 ]
