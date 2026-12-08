@@ -215,7 +215,7 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
     <a class="btn small" id="calF" href="#">Andere Kalender-App</a>
     <button class="btn small" id="calClose" type="button">Schließen</button>
   </div>
-  <p class="note">„Andere Kalender-App“ lädt eine Kalenderdatei herunter. Danach in der Download-Meldung auf „Öffnen“ tippen.</p>
+  <p class="note" id="calNote"></p>
 </div></div>
 <div class="sheet" id="shareSheet" hidden role="dialog" aria-modal="true" aria-labelledby="shareT"><div>
   <h3 id="shareT">Merkliste teilen</h3>
@@ -276,9 +276,14 @@ function khash(x){let h=0;for(const c of kid(x))h=(h*31+c.codePointAt(0))>>>0;re
 function addToCal(x){
   const txt=icsFor(x),name=(x.titel.replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,60)||'Ausstellung')+'.ics';
   const fileUrl=new URL('ics/'+khash(x)+'.ics',location.href).href;
-  if(isIOS){if(standalone)window.open(fileUrl,'_blank');else location.href=fileUrl;return}
-  if(isAndroid){document.getElementById('calName').textContent=x.titel;document.getElementById('calG').href=gcal(x);
-    document.getElementById('calF').href=fileUrl;document.getElementById('calSheet').hidden=false;return}
+  if(isIOS&&!standalone){location.href=fileUrl;return}
+  if(isIOS||isAndroid){const F=document.getElementById('calF'),N=document.getElementById('calNote');
+    document.getElementById('calName').textContent=x.titel;document.getElementById('calG').href=gcal(x);
+    if(isIOS){F.href='x-safari-'+fileUrl;F.textContent='Apple Kalender';F.removeAttribute('target');
+      N.textContent='„Apple Kalender“ öffnet den Termin kurz in Safari. Dort auf „Hinzufügen“ tippen.'}
+    else{F.href=fileUrl;F.textContent='Andere Kalender-App';
+      N.textContent='„Andere Kalender-App“ lädt eine Kalenderdatei herunter. Danach in der Download-Meldung auf „Öffnen“ tippen.'}
+    document.getElementById('calSheet').hidden=false;return}
   const url=URL.createObjectURL(new Blob([txt],{type:'text/calendar;charset=utf-8'}));
   const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
 }
