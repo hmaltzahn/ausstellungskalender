@@ -38,18 +38,6 @@ ol{padding-left:22px}li{margin:4px 0}
 <h1>Impressum &amp; Datenschutz</h1>
 <p class="mute">Privates, nicht kommerzielles Angebot für persönliche und familiäre Zwecke. Keine Werbung, keine Einnahmen.</p>
 
-<h2 id="abo">Google-Kalender-Abo</h2>
-<div class="box">
-<p style="margin-top:0">Mit dieser Adresse lässt sich der Ausstellungskalender in Google Kalender (oder jedem anderen Kalenderprogramm) abonnieren. Er aktualisiert sich danach automatisch.</p>
-<div class="url" id="aboUrl">https://raw.githubusercontent.com/hmaltzahn/ausstellungskalender/main/ausstellungskalender.ics</div>
-<button class="btn" id="copyAbo" type="button">Abo-Adresse kopieren</button><span id="copied" aria-live="polite"></span>
-<ol>
-<li>Google Kalender im Browser öffnen.</li>
-<li>Links neben „Weitere Kalender“ auf <b>+</b> klicken und <b>„Per URL“</b> wählen.</li>
-<li>Die kopierte Adresse einfügen und auf <b>„Kalender hinzufügen“</b> klicken.</li>
-</ol>
-<p class="mute" style="margin-bottom:0">Google lädt abonnierte Kalender in eigenen Abständen neu, das kann bis zu einem Tag dauern.</p>
-</div>
 
 <h2>Verantwortlich</h2>
 <p>Helmuth von Maltzahn<br>
@@ -79,11 +67,5 @@ E-Mail: <a href="mailto:h.vm@gmx.de">h.vm@gmx.de</a></p>
 
 <p class="mute" style="margin-top:48px">Stand: Dezember 2026</p>
 </div>
-<script>
-document.getElementById('copyAbo').addEventListener('click',()=>{
-  const u=document.getElementById('aboUrl').textContent.trim(),o=document.getElementById('copied');
-  try{navigator.clipboard.writeText(u).then(()=>o.textContent='Kopiert.',()=>o.textContent='Bitte Adresse markieren und kopieren.')}catch(e){o.textContent='Bitte Adresse markieren und kopieren.'}
-});
-</script>
 </body>
 </html>
