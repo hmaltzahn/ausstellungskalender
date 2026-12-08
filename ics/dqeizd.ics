@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-dqeizd-20270321@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270816
+SUMMARY:Flüsse. Das Recht zu fließen
+LOCATION:Museum Sinclair-Haus\, Bad Homburg
+DESCRIPTION:Kunst · Museum Sinclair-Haus\, Bad Homburg\nhttps://www.museum
+ sufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
+URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorscha
+ u-ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

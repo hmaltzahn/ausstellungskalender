@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-2mf6ln-20271022@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20280117
+SUMMARY:Rembrandt und sein Kreis. The Leiden Collection
+LOCATION:Kunsthaus Zürich\, Zürich
+DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://kunsthaus.ch/en/b
+ esuch-planen/ausstellungen/
+URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

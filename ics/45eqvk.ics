@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-45eqvk-20271119@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20280320
+SUMMARY:Matisse\, Picasso\, Klee: Meisterwerke aus dem Museum Berggruen
+LOCATION:Royal Academy of Arts\, London
+DESCRIPTION:Kunst · Royal Academy of Arts\, London\nhttps://www.royalacade
+ my.org.uk/article/2027-annual-programme
+URL:https://www.royalacademy.org.uk/article/2027-annual-programme
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

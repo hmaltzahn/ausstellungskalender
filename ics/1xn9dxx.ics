@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1xn9dxx-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270301
+SUMMARY:Jaroslav Čermák: Mythen der europäischen Realität
+LOCATION:Prague City Gallery (Stadtbibliothek)\, Prag
+DESCRIPTION:Kunst · Prague City Gallery (Stadtbibliothek)\, Prag\nhttps://
+ www.ghmp.cz/
+URL:https://www.ghmp.cz/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

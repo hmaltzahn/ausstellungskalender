@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1r9ralr-20261031@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270215
+SUMMARY:Andreas Oehlert. Paper Moon
+LOCATION:Kunsthalle Nürnberg\, Nürnberg
+DESCRIPTION:Kunst · Kunsthalle Nürnberg\, Nürnberg\nhttps://www.nuernber
+ g.de/imperia/md/pressemitteilungen/dokumente/kunsthalle_andreas_oehlert_pa
+ per_moon_leporello.pdf
+URL:https://www.nuernberg.de/imperia/md/pressemitteilungen/dokumente/kunsth
+ alle_andreas_oehlert_paper_moon_leporello.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

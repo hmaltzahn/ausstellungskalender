@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1oxb0h0-20260329@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20270111
+SUMMARY:Michael Armitage. The Promise of Change
+LOCATION:Palazzo Grassi\, Venedig
+DESCRIPTION:Kunst · Palazzo Grassi\, Venedig\nhttps://www.pinaultcollectio
+ n.com/palazzograssi/en/home
+URL:https://www.pinaultcollection.com/palazzograssi/en/home
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

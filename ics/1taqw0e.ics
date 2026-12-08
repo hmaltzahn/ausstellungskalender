@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1taqw0e-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bonjour Monsieur Gauguin
+LOCATION:Museum der Bildenden Künste\, Budapest
+DESCRIPTION:Kunst · Museum der Bildenden Künste\, Budapest\nhttps://www.s
+ zepmuveszeti.hu/
+URL:https://www.szepmuveszeti.hu/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

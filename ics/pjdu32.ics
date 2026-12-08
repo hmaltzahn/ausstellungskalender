@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pjdu32-20260915@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270201
+SUMMARY:Auguste Bartholdi. La Liberté éclairant le monde
+LOCATION:Musée d'Orsay\, Paris
+DESCRIPTION:Kunst · Musée d'Orsay\, Paris\nhttps://www.musee-orsay.fr/fr/
+ programme/agenda/expositions
+URL:https://www.musee-orsay.fr/fr/programme/agenda/expositions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-b2thsf-20270301@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Cosmopolitans
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/
+URL:https://www.emst.gr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

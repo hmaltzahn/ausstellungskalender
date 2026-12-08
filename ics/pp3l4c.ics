@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pp3l4c-20260708@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20270118
+SUMMARY:Sammeln mit Stil. Caroline Murat\, Ludwig I. und die Antike
+LOCATION:Staatliche Antikensammlungen\, München
+DESCRIPTION:Kunst · Staatliche Antikensammlungen\, München\nhttps://www.a
+ ntike-am-koenigsplatz.mwn.de/
+URL:https://www.antike-am-koenigsplatz.mwn.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

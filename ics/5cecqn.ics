@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5cecqn-20250617@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20270901
+SUMMARY:Frankfurt went West. Mickey Bohnacker: Fotografien 1945–1965
+LOCATION:Institut für Stadtgeschichte\, Frankfurt am Main
+DESCRIPTION:Fotografie · Institut für Stadtgeschichte\, Frankfurt am Main
+ \nhttps://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle
+ -ausstellungen/
+URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
+ e-ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

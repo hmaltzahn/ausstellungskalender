@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ucl24b-20261112@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270405
+SUMMARY:Dan Flavin
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/
+URL:https://www.guggenheim-bilbao.eus/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

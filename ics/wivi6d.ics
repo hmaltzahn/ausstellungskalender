@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wivi6d-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tony Rizzi: Work Hard\, Don't Lie\, and Try Not to Hurt Anybody
+LOCATION:Fotografie Forum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Fotografie · Fotografie Forum Frankfurt\, Frankfurt am Main\nh
+ ttps://fffrankfurt.com/
+URL:https://fffrankfurt.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

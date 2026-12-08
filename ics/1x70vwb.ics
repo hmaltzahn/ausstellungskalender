@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1x70vwb-20261004@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20270308
+SUMMARY:Art x Craft. HLHE Dialog
+LOCATION:Haus Esters (Kunstmuseen Krefeld)\, Krefeld
+DESCRIPTION:Kunst · Haus Esters (Kunstmuseen Krefeld)\, Krefeld\nhttps://k
+ unstmuseenkrefeld.de/en/Exhibitions/Preview
+URL:https://kunstmuseenkrefeld.de/en/Exhibitions/Preview
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

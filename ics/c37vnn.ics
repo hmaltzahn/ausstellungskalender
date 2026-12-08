@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-c37vnn-20260517@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20270901
+SUMMARY:Schöne Anarchie. Johan Thorn Prikker und seine Zeit
+LOCATION:Kaiser Wilhelm Museum (Kunstmuseen Krefeld)\, Krefeld
+DESCRIPTION:Kunst · Kaiser Wilhelm Museum (Kunstmuseen Krefeld)\, Krefeld\
+ nhttps://kunstmuseenkrefeld.de/en/Exhibitions/2026/Schoene-Anarchie-Johan-
+ Thorn-Prikker-Und-Seine-Zeit
+URL:https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Schoene-Anarchie-Joha
+ n-Thorn-Prikker-Und-Seine-Zeit
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

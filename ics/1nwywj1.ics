@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nwywj1-20270225@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270628
+SUMMARY:Monet: Painting Time
+LOCATION:Tate Modern\, London
+DESCRIPTION:Kunst · Tate Modern\, London\nhttps://www.tate.org.uk/whats-on
+ /tate-modern/monet
+URL:https://www.tate.org.uk/whats-on/tate-modern/monet
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

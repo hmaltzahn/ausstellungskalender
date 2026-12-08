@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-103wsb0-20260915@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270111
+SUMMARY:Daniel Chodowiecki 1726–1801
+LOCATION:Gemäldegalerie\, Berlin
+DESCRIPTION:Kunst · Gemäldegalerie\, Berlin\nhttps://www.smb.museum/ausst
+ ellungen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

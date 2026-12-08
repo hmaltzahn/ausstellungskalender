@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1kur428-20261009@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270201
+SUMMARY:Richard Avedon: In the American West
+LOCATION:Palazzo delle Esposizioni\, Rom
+DESCRIPTION:Fotografie · Palazzo delle Esposizioni\, Rom\nhttps://www.pala
+ zzoesposizioni.it/
+URL:https://www.palazzoesposizioni.it/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

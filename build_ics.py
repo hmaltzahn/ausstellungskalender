@@ -111,6 +111,50 @@ def main():
     out.append("END:VCALENDAR")
     OUT.write_text("\r\n".join(out) + "\r\n", encoding="utf-8")
     print(f"{n} Termine aus {len(items)} Ausstellungen geschrieben -> {OUT.name}")
+    einzeldateien(items, today, stamp)
+
+
+def kid_hash(it):
+    """Gleicher Hash wie kid() in index.html: (h*31+Codepunkt) mod 2^32, Basis 36."""
+    h = 0
+    for c in f"{it['titel']}|{it['ort']}":
+        h = (h * 31 + ord(c)) & 0xFFFFFFFF
+    digits = "0123456789abcdefghijklmnopqrstuvwxyz"
+    s = ""
+    while True:
+        h, r = divmod(h, 36)
+        s = digits[r] + s
+        if not h:
+            return s
+
+
+def einzeldateien(items, today, stamp):
+    """Eine .ics-Datei pro Ausstellung unter ics/ für „In Kalender eintragen“ auf dem Handy."""
+    ziel = ROOT / "ics"
+    ziel.mkdir(exist_ok=True)
+    neu = set()
+    for it in items:
+        start, ende = d(it.get("start")), d(it.get("ende"))
+        von = start or today
+        bis = ende or von
+        h = kid_hash(it)
+        art = "Fotografie" if it["art"] == "Fotografie" else "Kunst"
+        desc = f"{art} · {it['ort']}, {it['stadt']}" + (f"\n{it['quelle']}" if it.get("quelle") else "")
+        lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hmaltzahn//Ausstellungskalender//DE",
+                 "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
+                 f"UID:ak-{h}-{fmt(von)}@hmaltzahn.github.io", f"DTSTAMP:{stamp}",
+                 f"DTSTART;VALUE=DATE:{fmt(von)}", f"DTEND;VALUE=DATE:{fmt(bis + timedelta(days=1))}",
+                 f"SUMMARY:{esc(it['titel'])}", f"LOCATION:{esc(it['ort'] + ', ' + it['stadt'])}",
+                 f"DESCRIPTION:{esc(desc)}"]
+        if it.get("quelle"):
+            lines.append(f"URL:{it['quelle']}")
+        lines += ["TRANSP:TRANSPARENT", "END:VEVENT", "END:VCALENDAR"]
+        name = f"{h}.ics"
+        (ziel / name).write_text("\r\n".join(fold(l) for l in lines) + "\r\n", encoding="utf-8")
+        neu.add(name)
+    for f in ziel.glob("*.ics"):
+        if f.name not in neu:
+            f.unlink()
 
 
 if __name__ == "__main__":

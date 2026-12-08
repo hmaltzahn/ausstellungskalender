@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-strhyb-20261016@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270226
+SUMMARY:Photography in Flux. 20 Years C/O Berlin Talent Award
+LOCATION:BlackBox (Alexander Tutsek-Stiftung)\, München
+DESCRIPTION:Fotografie · BlackBox (Alexander Tutsek-Stiftung)\, München\n
+ https://www.alexander-tutsek-stiftung.de/
+URL:https://www.alexander-tutsek-stiftung.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

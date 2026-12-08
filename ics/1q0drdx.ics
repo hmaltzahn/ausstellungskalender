@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1q0drdx-20260704@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20270111
+SUMMARY:Saodat Ismailova: Amanat\, The Sacred Forest
+LOCATION:LUMA Arles\, Arles
+DESCRIPTION:Kunst · LUMA Arles\, Arles\nhttps://www.luma.org/en/
+URL:https://www.luma.org/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

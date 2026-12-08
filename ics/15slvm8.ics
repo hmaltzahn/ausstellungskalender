@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15slvm8-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270119
+SUMMARY:Auf zu neuen Werken! Max Slevogt\, Bruno Cassirer und Max Lieberman
+ n
+LOCATION:Liebermann-Villa am Wannsee\, Berlin
+DESCRIPTION:Kunst · Liebermann-Villa am Wannsee\, Berlin\nhttps://www.berl
+ in.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-an
+ d-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/
+URL:https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevog
+ t-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

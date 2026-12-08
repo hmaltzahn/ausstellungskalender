@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-v4f9ry-20270904@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20280124
+SUMMARY:Böcklin. Jenseits des Mythos
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /en/exhibitions/2027/boecklin
+URL:https://kunstmuseumbasel.ch/en/exhibitions/2027/boecklin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

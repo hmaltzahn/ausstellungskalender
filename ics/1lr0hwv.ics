@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lr0hwv-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270308
+SUMMARY:Along the Color Line
+LOCATION:Museum Ludwig\, Köln
+DESCRIPTION:Kunst · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.de/en
+ /home/exhibitions/along-the-color-line-traces-of-a-transatlantic-modernism
+URL:https://www.museum-ludwig.de/en/home/exhibitions/along-the-color-line-t
+ races-of-a-transatlantic-modernism
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

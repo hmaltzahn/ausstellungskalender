@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1oucaim-20260918@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20270121
+SUMMARY:Nadav Kander: The Edge of Things
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:Fotografie · Foam\, Amsterdam\nhttps://www.foam.org/
+URL:https://www.foam.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

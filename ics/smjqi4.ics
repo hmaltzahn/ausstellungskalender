@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-smjqi4-20260930@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20270118
+SUMMARY:Penn & Fashion (Irving Penn)
+LOCATION:Maison Européenne de la Photographie (MEP)\, Paris
+DESCRIPTION:Fotografie · Maison Européenne de la Photographie (MEP)\, Par
+ is\nhttps://www.mep-fr.org/
+URL:https://www.mep-fr.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

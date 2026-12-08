@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1gwlihw-20261120@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270308
+SUMMARY:Picasso und die Architektur
+LOCATION:Museu Picasso\, Barcelona
+DESCRIPTION:Kunst · Museu Picasso\, Barcelona\nhttps://museupicassobcn.cat
+ /en/whats-on/exhibition/picasso-and-architecture
+URL:https://museupicassobcn.cat/en/whats-on/exhibition/picasso-and-architec
+ ture
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

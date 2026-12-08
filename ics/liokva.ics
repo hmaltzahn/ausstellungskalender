@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-liokva-20270612@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270920
+SUMMARY:documenta 16
+LOCATION:documenta (Fridericianum u. a.)\, Kassel
+DESCRIPTION:Kunst · documenta (Fridericianum u. a.)\, Kassel\nhttps://docu
+ menta.de/en/documenta-16
+URL:https://documenta.de/en/documenta-16
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

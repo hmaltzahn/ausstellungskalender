@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5revx3-20261121@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270315
+SUMMARY:Peggy Guggenheim in London
+LOCATION:Royal Academy of Arts\, London
+DESCRIPTION:Kunst · Royal Academy of Arts\, London\nhttps://www.guggenheim
+ -venice.it/en/whats-on/exhibitions/peggy-guggenheim-in-london-the-making-o
+ f-a-collector/
+URL:https://www.guggenheim-venice.it/en/whats-on/exhibitions/peggy-guggenhe
+ im-in-london-the-making-of-a-collector/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

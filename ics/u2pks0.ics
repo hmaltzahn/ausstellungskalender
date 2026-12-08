@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-u2pks0-20261204@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270510
+SUMMARY:Stanley Greene. Photography as Revolt
+LOCATION:Jeu de Paume – Tours\, Tours
+DESCRIPTION:Fotografie · Jeu de Paume – Tours\, Tours\nhttps://jeudepaum
+ e.org/en/?p=294
+URL:https://jeudepaume.org/en/?p=294
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

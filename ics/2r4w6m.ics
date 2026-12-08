@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-2r4w6m-20261016@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270503
+SUMMARY:Renoir\, Monet\, Toulouse-Lautrec\, Cézanne – Sammlung Scharf
+LOCATION:Palazzo Ducale\, Genua
+DESCRIPTION:Kunst · Palazzo Ducale\, Genua\nhttps://palazzoducale.genova.i
+ t/
+URL:https://palazzoducale.genova.it/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

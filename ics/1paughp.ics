@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1paughp-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270308
+SUMMARY:Propaganda – Flooding the Zone
+LOCATION:Frankfurter Kunstverein\, Frankfurt am Main
+DESCRIPTION:Kunst · Frankfurter Kunstverein\, Frankfurt am Main\nhttps://w
+ ww.fkv.de/
+URL:https://www.fkv.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

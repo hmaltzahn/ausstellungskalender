@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-16oknp6-20270613@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270809
+SUMMARY:Marc Klionsky – Freedom
+LOCATION:Ludwig Museum\, Koblenz
+DESCRIPTION:Kunst · Ludwig Museum\, Koblenz\nhttps://ludwigmuseum.org/en/e
+ xhibitions
+URL:https://ludwigmuseum.org/en/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

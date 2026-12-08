@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ojiwoi-20260917@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20270118
+SUMMARY:Beyond Paper Plane. Außergewöhnliche Bilderbuchkunst aus Tschechi
+ en
+LOCATION:Struwwelpeter Museum\, Frankfurt am Main
+DESCRIPTION:Kunst · Struwwelpeter Museum\, Frankfurt am Main\nhttps://www.
+ museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen
+ /
+URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
+ e-ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

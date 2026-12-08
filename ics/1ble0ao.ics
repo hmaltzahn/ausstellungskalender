@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ble0ao-20261107@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270405
+SUMMARY:Lee Ufan (Wolfgang-Hahn-Preis 2026)
+LOCATION:Museum Ludwig\, Köln
+DESCRIPTION:Kunst · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.de/fi
+ leadmin/content/00_Ausstellungen/_Medien/2026/Jahresprogramm_2026/DE_Press
+ emappe_Programm_2026.pdf
+URL:https://www.museum-ludwig.de/fileadmin/content/00_Ausstellungen/_Medien
+ /2026/Jahresprogramm_2026/DE_Pressemappe_Programm_2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ay628g-20270606@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270920
+SUMMARY:Helsinki Biennale 2027: Unknowns
+LOCATION:Vallisaari\, Esplanadi\, HAM\, Helsinki
+DESCRIPTION:Kunst · Vallisaari\, Esplanadi\, HAM\, Helsinki\nhttps://www.h
+ el.fi/en/news/helsinki-biennial-2027-unveils-new-artists
+URL:https://www.hel.fi/en/news/helsinki-biennial-2027-unveils-new-artists
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

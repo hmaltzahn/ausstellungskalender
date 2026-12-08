@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mxw2qh-20260501@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20270111
+SUMMARY:CHANEL Commission: Lina Lapelytė
+LOCATION:Hamburger Bahnhof\, Berlin
+DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museum/aus
+ stellungen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

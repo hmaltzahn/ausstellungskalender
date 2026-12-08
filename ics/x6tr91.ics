@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-x6tr91-20261023@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270301
+SUMMARY:Jiří Georg Dokoupil. Baroque Bubbles
+LOCATION:Schaezlerpalais\, Augsburg
+DESCRIPTION:Kunst · Schaezlerpalais\, Augsburg\nhttps://kunstsammlungen-mu
+ seen.augsburg.de/en/baroque-bubbles
+URL:https://kunstsammlungen-museen.augsburg.de/en/baroque-bubbles
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

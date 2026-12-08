@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ei0k4m-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20280103
+SUMMARY:Making History. Hans Makart und die Salonmalerei des 19. Jahrhunder
+ ts
+LOCATION:Hamburger Kunsthalle\, Hamburg
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/en/programme?page=7
+URL:https://www.hamburger-kunsthalle.de/en/programme?page=7
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

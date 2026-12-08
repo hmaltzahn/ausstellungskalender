@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-qq0psi-20270130@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270503
+SUMMARY:DAM Preis 2027. Die 24 besten Bauten in/aus Deutschland (Architektu
+ r)
+LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
+ nhttps://dam-online.de/en/?p-page=10
+URL:https://dam-online.de/en/?p-page=10
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

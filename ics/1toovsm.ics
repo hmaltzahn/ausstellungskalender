@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1toovsm-20271028@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20280327
+SUMMARY:Lorna Simpson (Wolfgang-Hahn-Preis 2027)
+LOCATION:Museum Ludwig\, Köln
+DESCRIPTION:Kunst · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.de/en
+ /home/exhibitions/2027
+URL:https://www.museum-ludwig.de/en/home/exhibitions/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

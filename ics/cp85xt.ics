@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-cp85xt-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270301
+SUMMARY:Freundschaftsspiel: Nizza gegen Freiburg
+LOCATION:Museum für Neue Kunst\, Freiburg
+DESCRIPTION:Kunst · Museum für Neue Kunst\, Freiburg\nhttps://museen.frei
+ burg.de/museums/mnk-en
+URL:https://museen.freiburg.de/museums/mnk-en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

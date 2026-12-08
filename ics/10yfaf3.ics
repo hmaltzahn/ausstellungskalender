@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10yfaf3-20270611@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20271115
+SUMMARY:Yves Saint Laurent and Photography
+LOCATION:Museum für Fotografie\, Berlin
+DESCRIPTION:Fotografie · Museum für Fotografie\, Berlin\nhttps://www.smb.
+ museum/ausstellungen/vorschau/
+URL:https://www.smb.museum/ausstellungen/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

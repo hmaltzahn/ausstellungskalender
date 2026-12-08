@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-i68g6m-20261205@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270419
+SUMMARY:Miķelis Fišers. The Dreadful Legacy
+LOCATION:Lettisches Nationales Kunstmuseum\, Riga
+DESCRIPTION:Kunst · Lettisches Nationales Kunstmuseum\, Riga\nhttps://lnmm
+ .gov.lv/en/latvian-national-museum-of-art/exhibitions/mikelis-fisers-the-d
+ readful-legacy-577
+URL:https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/mikel
+ is-fisers-the-dreadful-legacy-577
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

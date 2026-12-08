@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18y2ydx-20261202@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270405
+SUMMARY:Bernini – Maler und Bildhauer
+LOCATION:Kunsthistorisches Museum\, Wien
+DESCRIPTION:Kunst · Kunsthistorisches Museum\, Wien\nhttps://www.khm.at/
+URL:https://www.khm.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

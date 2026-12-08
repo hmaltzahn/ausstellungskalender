@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ardnnl-20260424@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20270412
+SUMMARY:Skulptural. Die neuen Galerien
+LOCATION:Hamburger Kunsthalle\, Hamburg
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/
+URL:https://www.hamburger-kunsthalle.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

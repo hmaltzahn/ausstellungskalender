@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7a9ojc-20260923@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cézanne et nous
+LOCATION:Grand Palais\, Paris
+DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/
+URL:https://www.grandpalais.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

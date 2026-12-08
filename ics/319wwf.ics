@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-319wwf-20271127@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20280508
+SUMMARY:Soheila Sokhanvari: Paradise Lost
+LOCATION:Museum Frieder Burda\, Baden-Baden
+DESCRIPTION:Kunst · Museum Frieder Burda\, Baden-Baden\nhttps://www.museum
+ -frieder-burda.de/en/archiv
+URL:https://www.museum-frieder-burda.de/en/archiv
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1m9eyjn-20261203@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Farbe bekennen. Von der SPIEGEL-Kantine in die Sammlung (Design)
+LOCATION:Museum für Kunst und Gewerbe (MK&G)\, Hamburg
+DESCRIPTION:Kunst · Museum für Kunst und Gewerbe (MK&G)\, Hamburg\nhttps:
+ //www.hamburg.de/kultur/ausstellung
+URL:https://www.hamburg.de/kultur/ausstellung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

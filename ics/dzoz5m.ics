@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-dzoz5m-20260925@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270125
+SUMMARY:Broken. La forza del frammento in scultura
+LOCATION:Palazzo Strozzi\, Florenz
+DESCRIPTION:Kunst · Palazzo Strozzi\, Florenz\nhttps://www.palazzostrozzi.
+ org/
+URL:https://www.palazzostrozzi.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

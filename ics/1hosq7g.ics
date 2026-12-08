@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1hosq7g-20260815@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20270301
+SUMMARY:Große Buchstaben\, grelle Farben. Schrift als Kunst
+LOCATION:Kunsthalle Emden\, Emden
+DESCRIPTION:Kunst · Kunsthalle Emden\, Emden\nhttps://kunsthalle-emden.de/
+ ausstellungen/grosse-buchstaben-grelle-farben
+URL:https://kunsthalle-emden.de/ausstellungen/grosse-buchstaben-grelle-farb
+ en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

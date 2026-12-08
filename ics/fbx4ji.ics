@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fbx4ji-20260929@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20270322
+SUMMARY:Sean Scully. Lines of Emotion
+LOCATION:Kunstmuseum Kloster Unser Lieben Frauen\, Magdeburg
+DESCRIPTION:Kunst · Kunstmuseum Kloster Unser Lieben Frauen\, Magdeburg\nh
+ ttps://kunstmuseum-magdeburg.de/
+URL:https://kunstmuseum-magdeburg.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

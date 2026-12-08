@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-i6lo43-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270412
+SUMMARY:Allegorien des Lebens. Ursula Mattheuer-Neustädt und Wolfgang Matt
+ heuer
+LOCATION:Kunstsammlungen am Theaterplatz\, Chemnitz
+DESCRIPTION:Kunst · Kunstsammlungen am Theaterplatz\, Chemnitz\nhttps://ww
+ w.kunstsammlungen-chemnitz.de/en/ausstellungen/allegorien-des-lebens/
+URL:https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/allegorien-des
+ -lebens/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

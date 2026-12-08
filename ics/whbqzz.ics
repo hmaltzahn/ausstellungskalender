@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-whbqzz-20250111@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20270111
+SUMMARY:Museum A bis Z. Von Anfang bis Zukunft
+LOCATION:Von der Heydt-Museum\, Wuppertal
+DESCRIPTION:Kunst · Von der Heydt-Museum\, Wuppertal\nhttps://en.von-der-h
+ eydt-museum.de/exhibitions/museum-a-to-zfrom-the-beginning-to-the-future/
+URL:https://en.von-der-heydt-museum.de/exhibitions/museum-a-to-zfrom-the-be
+ ginning-to-the-future/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

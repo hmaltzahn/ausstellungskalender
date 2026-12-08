@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pafs3-20270129@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270524
+SUMMARY:Factory of Desires. Werke aus der Sammlung LBBW
+LOCATION:Kunsthalle Mainz\, Mainz
+DESCRIPTION:Kunst · Kunsthalle Mainz\, Mainz\nhttps://www.kunsthalle-mainz
+ .de/en/exhibitions/preview
+URL:https://www.kunsthalle-mainz.de/en/exhibitions/preview
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

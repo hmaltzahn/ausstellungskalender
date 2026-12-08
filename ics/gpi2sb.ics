@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gpi2sb-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270802
+SUMMARY:XULY.Bët (Design)
+LOCATION:Museum für Kunst und Gewerbe (MK&G)\, Hamburg
+DESCRIPTION:Kunst · Museum für Kunst und Gewerbe (MK&G)\, Hamburg\nhttps:
+ //www.hamburg.de/kultur/ausstellung
+URL:https://www.hamburg.de/kultur/ausstellung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

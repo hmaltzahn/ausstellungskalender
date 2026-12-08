@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12i38w8-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270419
+SUMMARY:Tracey Emin: A Second Life
+LOCATION:Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen
+DESCRIPTION:Kunst · Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen\
+ nhttps://louisiana.dk/
+URL:https://louisiana.dk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

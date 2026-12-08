@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qe8qp8-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270412
+SUMMARY:Poul & Aase Gernes: Better Together!
+LOCATION:Weserburg Museum für moderne Kunst\, Bremen
+DESCRIPTION:Kunst · Weserburg Museum für moderne Kunst\, Bremen\nhttps://
+ www.e-flux.com/announcements/6784948/exhibition-program-2026
+URL:https://www.e-flux.com/announcements/6784948/exhibition-program-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

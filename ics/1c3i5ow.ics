@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1c3i5ow-20270212@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270517
+SUMMARY:Rubens and the World
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/overview/exhibi
+ tions
+URL:https://kmska.be/en/overview/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

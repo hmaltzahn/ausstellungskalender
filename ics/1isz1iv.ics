@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1isz1iv-20260910@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kreuzberg: Kunst und Migration seit 1960
+LOCATION:Gropius Bau\, Berlin
+DESCRIPTION:Kunst · Gropius Bau\, Berlin\nhttps://www.berlinerfestspiele.d
+ e/gropius-bau
+URL:https://www.berlinerfestspiele.de/gropius-bau
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

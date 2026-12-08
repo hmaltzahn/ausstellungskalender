@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15zmt57-20270205@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270510
+SUMMARY:Wu Tsang
+LOCATION:Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main
+DESCRIPTION:Kunst · Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main\nht
+ tps://www.schirn.de/en/program/
+URL:https://www.schirn.de/en/program/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

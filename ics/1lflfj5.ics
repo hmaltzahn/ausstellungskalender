@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lflfj5-20271012@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20280424
+SUMMARY:Die Künstlerinnen des Blauen Reiter
+LOCATION:Lenbachhaus\, München
+DESCRIPTION:Kunst · Lenbachhaus\, München\nhttps://www.lenbachhaus.de/
+URL:https://www.lenbachhaus.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

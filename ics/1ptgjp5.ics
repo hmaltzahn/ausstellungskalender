@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ptgjp5-20260516@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:Konferenz: Baselitz\, Immendorff\, Lüpertz\, Penck
+LOCATION:Kunstmuseum Schloss Derneburg (Hall Art Foundation)\, Holle-Derneb
+ urg
+DESCRIPTION:Kunst · Kunstmuseum Schloss Derneburg (Hall Art Foundation)\, 
+ Holle-Derneburg\nhttps://hallartfoundation.org/kunstmuseum-schloss-dernebu
+ rg/exhibitions
+URL:https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

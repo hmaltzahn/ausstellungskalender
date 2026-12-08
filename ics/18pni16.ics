@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18pni16-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270301
+SUMMARY:Hals – Rembrandt
+LOCATION:Frans Hals Museum\, Haarlem
+DESCRIPTION:Kunst · Frans Hals Museum\, Haarlem\nhttps://www.franshalsmuse
+ um.nl/
+URL:https://www.franshalsmuseum.nl/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

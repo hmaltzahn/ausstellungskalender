@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1e6sftp-20270321@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20271122
+SUMMARY:Tadao Ando und Mono-ha
+LOCATION:Punta della Dogana\, Venedig
+DESCRIPTION:Kunst · Punta della Dogana\, Venedig\nhttps://www.pinaultcolle
+ ction.com/palazzograssi/en/home
+URL:https://www.pinaultcollection.com/palazzograssi/en/home
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

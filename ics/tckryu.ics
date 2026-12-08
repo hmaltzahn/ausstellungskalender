@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-tckryu-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270118
+SUMMARY:MORE IS NOW! Neue tschechische Architektur + Villa Tugendhat (Archi
+ tektur)
+LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
+ nhttps://dam-online.de/en/veranstaltungen/category/ausstellung-en/
+URL:https://dam-online.de/en/veranstaltungen/category/ausstellung-en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

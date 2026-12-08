@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ve8b2q-20261007@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20270118
+SUMMARY:Melanie Smith. Solo una cosa era extraña\, seguir pensando como an
+ tes
+LOCATION:IVAM\, Valencia
+DESCRIPTION:Kunst · IVAM\, Valencia\nhttps://www.ivam.es/
+URL:https://www.ivam.es/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

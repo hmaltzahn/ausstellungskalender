@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1saxhn5-20261023@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270330
+SUMMARY:Eva Schlegel. Falling up
+LOCATION:Kunsthaus Graz\, Graz
+DESCRIPTION:Kunst · Kunsthaus Graz\, Graz\nhttps://www.museum-joanneum.at/
+ en/kunsthaus-graz/our-programme/exhibitions/event/eva-schlegel-1
+URL:https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibiti
+ ons/event/eva-schlegel-1
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

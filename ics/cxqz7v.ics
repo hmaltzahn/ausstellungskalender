@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-cxqz7v-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270329
+SUMMARY:Oliver Beer – Resonance Project: The Cave
+LOCATION:Kiasma\, Helsinki
+DESCRIPTION:Kunst · Kiasma\, Helsinki\nhttps://kiasma.fi/
+URL:https://kiasma.fi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

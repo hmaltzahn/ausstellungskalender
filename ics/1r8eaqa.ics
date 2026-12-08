@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1r8eaqa-20261023@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270222
+SUMMARY:Barcelona moderna. Von Gaudí bis Picasso
+LOCATION:Kunsthalle München\, München
+DESCRIPTION:Kunst · Kunsthalle München\, München\nhttps://www.kunsthalle
+ -muc.de/
+URL:https://www.kunsthalle-muc.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

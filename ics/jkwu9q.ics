@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jkwu9q-20260417@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20270111
+SUMMARY:Foto: Hans Hansen
+LOCATION:Museum für Kunst und Gewerbe (MK&G)\, Hamburg
+DESCRIPTION:Fotografie · Museum für Kunst und Gewerbe (MK&G)\, Hamburg\nh
+ ttps://www.mkg-hamburg.de/en/exhibitions/photo-hans-hansen
+URL:https://www.mkg-hamburg.de/en/exhibitions/photo-hans-hansen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

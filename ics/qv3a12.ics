@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-qv3a12-20261011@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20270215
+SUMMARY:Schön & streng. Die Macht des Ornaments
+LOCATION:Von der Heydt-Museum\, Wuppertal
+DESCRIPTION:Kunst · Von der Heydt-Museum\, Wuppertal\nhttps://en.von-der-h
+ eydt-museum.de/exhibitions/beautiful-strict-the-power-of-ornament/
+URL:https://en.von-der-heydt-museum.de/exhibitions/beautiful-strict-the-pow
+ er-of-ornament/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

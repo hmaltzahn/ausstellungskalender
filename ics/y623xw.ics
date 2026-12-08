@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-y623xw-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270205
+SUMMARY:Life Reimagined
+LOCATION:Leica Gallery Barcelona\, Barcelona
+DESCRIPTION:Fotografie · Leica Gallery Barcelona\, Barcelona\nhttps://leic
+ a-camera.com/en-US/leica-galleries-program?page=0
+URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

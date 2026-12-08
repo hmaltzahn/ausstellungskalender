@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n7nrdq-20271105@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20280501
+SUMMARY:Taryn Simon: Father Country I Do Love You
+LOCATION:Hamburger Bahnhof\, Berlin
+DESCRIPTION:Fotografie · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museu
+ m/museen-einrichtungen/nationalgalerie/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/nationalgalerie/ausstellung
+ en/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-h3278w-20270515@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Marc Chagall
+LOCATION:Stedelijk Museum\, Amsterdam
+DESCRIPTION:Kunst · Stedelijk Museum\, Amsterdam\nhttps://www.stedelijk.nl
+ /en/exhibitions/marc-chagall-en
+URL:https://www.stedelijk.nl/en/exhibitions/marc-chagall-en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

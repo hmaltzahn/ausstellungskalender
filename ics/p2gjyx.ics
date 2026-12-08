@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-p2gjyx-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270330
+SUMMARY:Fucina degli Angeli. Peggy Guggenheim e il vetro artistico
+LOCATION:Peggy Guggenheim Collection\, Venedig
+DESCRIPTION:Kunst · Peggy Guggenheim Collection\, Venedig\nhttps://www.gug
+ genheim-venice.it/it/mostre-eventi/mostre/lygia-clark/
+URL:https://www.guggenheim-venice.it/it/mostre-eventi/mostre/lygia-clark/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

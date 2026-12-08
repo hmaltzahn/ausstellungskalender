@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1xow864-20261105@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270330
+SUMMARY:Aurèlia Muñoz. Ens
+LOCATION:MACBA\, Barcelona
+DESCRIPTION:Kunst · MACBA\, Barcelona\nhttps://www.macba.cat/en/exhibition
+ s/aurelia-munoz-beings/
+URL:https://www.macba.cat/en/exhibitions/aurelia-munoz-beings/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

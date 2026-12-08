@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1omqyln-20270918@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20271115
+SUMMARY:19. Istanbul Biennale: Heart of the Storm
+LOCATION:Artİstanbul Feshane u. a.\, Istanbul
+DESCRIPTION:Kunst · Artİstanbul Feshane u. a.\, Istanbul\nhttps://bienal.
+ iksv.org/en/news/liu-ding-and-carol-yinghua-lu-to-curate-the-19th-istanbul
+ -biennial
+URL:https://bienal.iksv.org/en/news/liu-ding-and-carol-yinghua-lu-to-curate
+ -the-19th-istanbul-biennial
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

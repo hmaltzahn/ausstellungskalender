@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-45cqjl-20261010@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270117
+SUMMARY:Personal Perspectives – 50 Jahre Leica Galerien
+LOCATION:Leica Galerie Düsseldorf\, Düsseldorf
+DESCRIPTION:Fotografie · Leica Galerie Düsseldorf\, Düsseldorf\nhttps://
+ leica-camera.com/de-DE/leica-galleries-program
+URL:https://leica-camera.com/de-DE/leica-galleries-program
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

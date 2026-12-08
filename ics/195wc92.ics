@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-195wc92-20270408@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270823
+SUMMARY:Wolfgang Mattheuer: Innen\, außen und ich
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
+ e/exhibitions
+URL:https://mdbk.de/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

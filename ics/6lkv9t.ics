@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6lkv9t-20261218@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270503
+SUMMARY:Im Schatten des Surrealismus (Giger\, Beksiński\, Lynch)
+LOCATION:Sammlung Scharf-Gerstenberg\, Berlin
+DESCRIPTION:Kunst · Sammlung Scharf-Gerstenberg\, Berlin\nhttps://www.smb.
+ museum/ausstellungen/vorschau/
+URL:https://www.smb.museum/ausstellungen/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

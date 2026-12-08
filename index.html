@@ -207,6 +207,16 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
   <div id="sheetBody"></div>
   <button class="btn small" id="sheetClose" type="button">Schließen</button>
 </div></div>
+<div class="sheet" id="calSheet" hidden role="dialog" aria-modal="true" aria-labelledby="calT"><div>
+  <h3 id="calT">In Kalender eintragen</h3>
+  <p class="note" id="calName" style="margin:0 0 12px"></p>
+  <div class="row">
+    <a class="btn small" id="calG" href="#" target="_blank" rel="noopener">Google Kalender</a>
+    <a class="btn small" id="calF" href="#">Andere Kalender-App</a>
+    <button class="btn small" id="calClose" type="button">Schließen</button>
+  </div>
+  <p class="note">„Andere Kalender-App“ lädt eine Kalenderdatei herunter. Danach in der Download-Meldung auf „Öffnen“ tippen.</p>
+</div></div>
 <div class="sheet" id="shareSheet" hidden role="dialog" aria-modal="true" aria-labelledby="shareT"><div>
   <h3 id="shareT">Merkliste teilen</h3>
   <textarea class="sharetxt" id="shareTxt" readonly rows="10" aria-label="Merkliste als Text"></textarea>
@@ -262,9 +272,13 @@ function icsFor(x){
     ...(x.quelle?['URL:'+x.quelle]:[]),'TRANSP:TRANSPARENT','END:VEVENT','END:VCALENDAR'];
   return L.map(icsFold).join('\r\n')+'\r\n';
 }
+function khash(x){let h=0;for(const c of kid(x))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)}
 function addToCal(x){
   const txt=icsFor(x),name=(x.titel.replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,60)||'Ausstellung')+'.ics';
-  if(isIOS){location.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(txt);return}
+  const fileUrl=new URL('ics/'+khash(x)+'.ics',location.href).href;
+  if(isIOS){if(standalone)window.open(fileUrl,'_blank');else location.href=fileUrl;return}
+  if(isAndroid){document.getElementById('calName').textContent=x.titel;document.getElementById('calG').href=gcal(x);
+    document.getElementById('calF').href=fileUrl;document.getElementById('calSheet').hidden=false;return}
   const url=URL.createObjectURL(new Blob([txt],{type:'text/calendar;charset=utf-8'}));
   const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
 }
@@ -354,6 +368,7 @@ document.addEventListener('click',ev=>{
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
   if(b.dataset.share!==undefined){const x=data.find(y=>kid(y)===b.dataset.share);if(x)oneShare(x);return}
+  if(b.id==='calClose'){document.getElementById('calSheet').hidden=true;return}
   if(b.id==='shClose'){document.getElementById('shareSheet').hidden=true;return}
   if(b.id==='shCopy'){copyShare();return}
   if(b.id==='shNative'){navigator.share({title:shareTitle,text:shareText}).catch(()=>{});return}
@@ -419,6 +434,7 @@ function oneShare(x){
   shareTitle='Ausstellung: '+x.titel;
   openShare('Ausstellung weiterleiten','Ausstellungstipp: '+x.titel,false);
 }
+document.getElementById('calSheet').addEventListener('click',e=>{if(e.target.id==='calSheet'||e.target.closest('#calG,#calF'))document.getElementById('calSheet').hidden=true});
 document.getElementById('shareSheet').addEventListener('click',e=>{if(e.target.id==='shareSheet')e.target.hidden=true});
 function copyShare(){
   const ta=document.getElementById('shareTxt'),ok=()=>{document.getElementById('shMsg').textContent='Kopiert. Jetzt in E-Mail, WhatsApp oder eine Nachricht einfügen.'};

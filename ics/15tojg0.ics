@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15tojg0-20261006@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270201
+SUMMARY:Mary Cassatt. Le choix de l'indépendance
+LOCATION:Musée d'Orsay\, Paris
+DESCRIPTION:Kunst · Musée d'Orsay\, Paris\nhttps://www.musee-orsay.fr/fr/
+ programme/agenda/expositions/mary-cassatt-lindependante
+URL:https://www.musee-orsay.fr/fr/programme/agenda/expositions/mary-cassatt
+ -lindependante
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

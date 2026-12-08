@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17izd4o-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270405
+SUMMARY:Richard Paul Lohse. Retrospektive
+LOCATION:Wilhelm-Hack-Museum\, Ludwigshafen
+DESCRIPTION:Kunst · Wilhelm-Hack-Museum\, Ludwigshafen\nhttps://www.wilhel
+ mhack.museum/en/exhibitions/preview/richard-paul-lohse
+URL:https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohs
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

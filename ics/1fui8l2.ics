@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fui8l2-20261015@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270208
+SUMMARY:Hilma af Klint: Artist and Visionary
+LOCATION:National Gallery of Ireland\, Dublin
+DESCRIPTION:Kunst · National Gallery of Ireland\, Dublin\nhttps://www.nati
+ onalgallery.ie/
+URL:https://www.nationalgallery.ie/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vhkkr0-20270924@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Philipp Otto Runge. Romantisch. Radikal. Modern
+LOCATION:Hamburger Kunsthalle\, Hamburg
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/de/ausstellungsvorschau
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungsvorschau
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

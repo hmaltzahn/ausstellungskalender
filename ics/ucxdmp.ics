@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ucxdmp-20260829@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20270111
+SUMMARY:Fokus. Florence Henri (1893–1982)
+LOCATION:Zentrum Paul Klee\, Bern
+DESCRIPTION:Fotografie · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/en
+URL:https://www.zpk.org/en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

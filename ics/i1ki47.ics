@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-i1ki47-20270304@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270719
+SUMMARY:Verner Panton – World of Colours
+LOCATION:Kunstgewerbemuseum\, Berlin
+DESCRIPTION:Kunst · Kunstgewerbemuseum\, Berlin\nhttps://www.smb.museum/mu
+ seen-einrichtungen/kulturforum/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/v
+ orschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

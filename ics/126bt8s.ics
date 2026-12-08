@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-126bt8s-20261126@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270405
+SUMMARY:Liaisons françaises. Französische Malerei in Bayern
+LOCATION:Alte Pinakothek\, München
+DESCRIPTION:Kunst · Alte Pinakothek\, München\nhttps://www.pinakothek.de/
+URL:https://www.pinakothek.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

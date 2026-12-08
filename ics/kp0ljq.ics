@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kp0ljq-20270903@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20280124
+SUMMARY:M.K. Čiurlionis. Von einer anderen Welt
+LOCATION:Alte Nationalgalerie\, Berlin
+DESCRIPTION:Kunst · Alte Nationalgalerie\, Berlin\nhttps://www.smb.museum/
+ museen-einrichtungen/museumsinsel-berlin/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstel
+ lungen/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

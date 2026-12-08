@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-nnu8to-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270111
+SUMMARY:Correggio. Berührend menschlich
+LOCATION:Gemäldegalerie Alte Meister (Zwinger)\, Dresden
+DESCRIPTION:Kunst · Gemäldegalerie Alte Meister (Zwinger)\, Dresden\nhttp
+ s://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/corregg
+ io-in-dresden.php
+URL:https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/
+ correggio-in-dresden.php
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

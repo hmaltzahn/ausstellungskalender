@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5wmstv-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270223
+SUMMARY:The Exhibition of a Dream
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Lissabon
+DESCRIPTION:Kunst · CAM – Centro de Arte Moderna Gulbenkian\, Lissabon\n
+ https://gulbenkian.pt/
+URL:https://gulbenkian.pt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

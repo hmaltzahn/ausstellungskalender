@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-p9s4j3-20270903@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20280529
+SUMMARY:Hans Op de Beeck
+LOCATION:Hamburger Bahnhof\, Berlin
+DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museum/mus
+ een-einrichtungen/nationalgalerie/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/nationalgalerie/ausstellung
+ en/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

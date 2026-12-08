@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-howdds-20261009@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270628
+SUMMARY:Next Door (Olafur Eliasson u. a.)
+LOCATION:Hamburger Bahnhof\, Berlin
+DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museum/aus
+ stellungen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1b950hl-20261024@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270301
+SUMMARY:Edith Tudor Hart: Zwischen Fotografie und Spionage
+LOCATION:Palazzo Pepoli\, Bologna
+DESCRIPTION:Fotografie · Palazzo Pepoli\, Bologna\nhttps://www.arte.it/cal
+ endario-arte/2027/02/20/
+URL:https://www.arte.it/calendario-arte/2027/02/20/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

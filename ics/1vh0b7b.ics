@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vh0b7b-20271001@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280131
+SUMMARY:Georgia O'Keeffe: Ghost Ranch
+LOCATION:The Courtauld Gallery\, London
+DESCRIPTION:Kunst · The Courtauld Gallery\, London\nhttps://courtauld.ac.u
+ k/
+URL:https://courtauld.ac.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

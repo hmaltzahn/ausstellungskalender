@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1k1ltqw-20261120@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270207
+SUMMARY:Nomi Baumgartl: OBSERVER
+LOCATION:Leica Galerie Heidelberg\, Heidelberg
+DESCRIPTION:Fotografie · Leica Galerie Heidelberg\, Heidelberg\nhttps://le
+ ica-camera.com/en-US/leica-galleries-program?page=0
+URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

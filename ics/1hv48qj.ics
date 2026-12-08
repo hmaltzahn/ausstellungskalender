@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1hv48qj-20261017@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270315
+SUMMARY:Jan Håfström
+LOCATION:Moderna Museet\, Stockholm
+DESCRIPTION:Kunst · Moderna Museet\, Stockholm\nhttps://www.modernamuseet.
+ se/stockholm/en/?p=172335
+URL:https://www.modernamuseet.se/stockholm/en/?p=172335
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

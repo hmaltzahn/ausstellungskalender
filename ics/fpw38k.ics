@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fpw38k-20230429@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:Kunsthalle Karlsruhe im ZKM. Sammlungspräsentation
+LOCATION:ZKM (Ausweichquartier der Staatlichen Kunsthalle Karlsruhe)\, Karl
+ sruhe
+DESCRIPTION:Kunst · ZKM (Ausweichquartier der Staatlichen Kunsthalle Karls
+ ruhe)\, Karlsruhe\nhttps://www.kunsthalle-karlsruhe.de/en/exhibition/kunst
+ hallekarlsruhezkm/
+URL:https://www.kunsthalle-karlsruhe.de/en/exhibition/kunsthallekarlsruhezk
+ m/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

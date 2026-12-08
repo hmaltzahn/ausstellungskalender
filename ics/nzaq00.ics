@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-nzaq00-20260424@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20280101
+SUMMARY:Intermezzo. Revisiting Helmut Newton
+LOCATION:Museum für Fotografie / Helmut Newton Stiftung\, Berlin
+DESCRIPTION:Fotografie · Museum für Fotografie / Helmut Newton Stiftung\,
+  Berlin\nhttps://www.smb.museum/ausstellungen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zjv87i-20261118@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270405
+SUMMARY:Marina Abramović: Historical Works and Transforming Energy
+LOCATION:Galleria Nazionale d'Arte Moderna\, Rom
+DESCRIPTION:Kunst · Galleria Nazionale d'Arte Moderna\, Rom\nhttps://lagal
+ lerianazionale.com/
+URL:https://lagallerianazionale.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

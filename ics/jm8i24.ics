@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jm8i24-20270401@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270712
+SUMMARY:West: Art from the Edge of Ireland
+LOCATION:National Gallery of Ireland\, Dublin
+DESCRIPTION:Kunst · National Gallery of Ireland\, Dublin\nhttps://www.nati
+ onalgallery.ie/
+URL:https://www.nationalgallery.ie/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

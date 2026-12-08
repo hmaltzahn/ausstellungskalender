@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ztfteh-20260911@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20270315
+SUMMARY:Musée sentimental (mit dem Centre Pompidou)
+LOCATION:Musée des Beaux-Arts\, Lyon
+DESCRIPTION:Kunst · Musée des Beaux-Arts\, Lyon\nhttps://www.centrepompid
+ ou.fr/en/offre-aux-professionnels/espace-presse/musee-sentimental
+URL:https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse
+ /musee-sentimental
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

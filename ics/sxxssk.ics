@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-sxxssk-20261106@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270222
+SUMMARY:Nach Damaskus … Karl Ernst Osthaus und die Künste der islamische
+ n Welt
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/de/ausstellungen
+URL:https://www.museum-folkwang.de/de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

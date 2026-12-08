@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pvuvji-20261121@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270330
+SUMMARY:François Jacob. Auf der Bühne des Ungefähren
+LOCATION:Kunstmuseum Wolfsburg\, Wolfsburg
+DESCRIPTION:Kunst · Kunstmuseum Wolfsburg\, Wolfsburg\nhttps://www.kunstmu
+ seum.de/en/exhibition/francois-jacob/
+URL:https://www.kunstmuseum.de/en/exhibition/francois-jacob/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

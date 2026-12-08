@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1s59iyn-20260918@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20270201
+SUMMARY:Erika Giovanna Klien. Alles ist Bewegung
+LOCATION:Unteres Belvedere\, Wien
+DESCRIPTION:Kunst · Unteres Belvedere\, Wien\nhttps://www.belvedere.at/
+URL:https://www.belvedere.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

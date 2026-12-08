@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-a6tj57-20261204@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270330
+SUMMARY:Avant-Guardistas. Lateinamerikanische Künstlerinnen von Frida Kahl
+ o bis heute
+LOCATION:Bundeskunsthalle\, Bonn
+DESCRIPTION:Kunst · Bundeskunsthalle\, Bonn\nhttps://www.bundeskunsthalle.
+ de/
+URL:https://www.bundeskunsthalle.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

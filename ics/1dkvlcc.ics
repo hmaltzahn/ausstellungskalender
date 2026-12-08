@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1dkvlcc-20261009@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270309
+SUMMARY:Gustave Fayet. Icônes de l'art moderne
+LOCATION:Fondation Louis Vuitton\, Paris
+DESCRIPTION:Kunst · Fondation Louis Vuitton\, Paris\nhttps://www.fondation
+ louisvuitton.fr/
+URL:https://www.fondationlouisvuitton.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

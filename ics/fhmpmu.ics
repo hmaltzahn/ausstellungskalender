@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fhmpmu-20260814@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20270118
+SUMMARY:Raimonds Staprāns. The Architecture of Silence
+LOCATION:Lettisches Nationales Kunstmuseum\, Riga
+DESCRIPTION:Kunst · Lettisches Nationales Kunstmuseum\, Riga\nhttps://lnmm
+ .gov.lv/en/latvian-national-museum-of-art/exhibitions/raimonds-staprans-th
+ e-architecture-of-silence-576
+URL:https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/raimo
+ nds-staprans-the-architecture-of-silence-576
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

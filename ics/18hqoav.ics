@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18hqoav-20250522@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20270531
+SUMMARY:100 Jahre – 100 Objekte. 100 Jahre Die Neue Sammlung (Design)
+LOCATION:Pinakothek der Moderne (Die Neue Sammlung)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Die Neue Sammlung)\, München\
+ nhttps://www.pinakothek-der-moderne.de/en/exhibitions/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

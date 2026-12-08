@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n6t9er-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270207
+SUMMARY:La Collection: Revoir Picasso
+LOCATION:Musée national Picasso\, Paris
+DESCRIPTION:Kunst · Musée national Picasso\, Paris\nhttps://www.museepica
+ ssoparis.fr/
+URL:https://www.museepicassoparis.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

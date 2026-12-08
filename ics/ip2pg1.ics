@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ip2pg1-20271204@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20280424
+SUMMARY:Andy Warhol – Photographs
+LOCATION:Museum Ludwig\, Köln
+DESCRIPTION:Fotografie · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.
+ de/en/home/exhibitions/2027
+URL:https://www.museum-ludwig.de/en/home/exhibitions/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

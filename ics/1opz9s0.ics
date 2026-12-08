@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1opz9s0-20261002@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270117
+SUMMARY:Luca Locatelli: FUTURE STUDIES
+LOCATION:Leica Gallery Milano\, Mailand
+DESCRIPTION:Fotografie · Leica Gallery Milano\, Mailand\nhttps://leica-cam
+ era.com/de/leica-galleries-program
+URL:https://leica-camera.com/de/leica-galleries-program
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

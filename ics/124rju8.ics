@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-124rju8-20270320@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Jane Jin Kaisen: Portal (Neueröffnung Konsthall)
+LOCATION:Göteborgs Konsthall (Slakthuset)\, Göteborg
+DESCRIPTION:Kunst · Göteborgs Konsthall (Slakthuset)\, Göteborg\nhttps:/
+ /goteborgskonsthall.se/
+URL:https://goteborgskonsthall.se/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1h0ybl7-20261120@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270426
+SUMMARY:OUT OF THE BOX: Gisèle Freund
+LOCATION:Jüdisches Museum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Fotografie · Jüdisches Museum Frankfurt\, Frankfurt am Main\n
+ https://www.juedischesmuseum.de/
+URL:https://www.juedischesmuseum.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

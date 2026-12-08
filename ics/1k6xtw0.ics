@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1k6xtw0-20271002@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20280131
+SUMMARY:Piero della Francesca
+LOCATION:The National Gallery\, London
+DESCRIPTION:Kunst · The National Gallery\, London\nhttps://www.nationalgal
+ lery.org.uk/
+URL:https://www.nationalgallery.org.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ep1mrh-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270118
+SUMMARY:Tell Me Where Home Is
+LOCATION:Kunstmuseum Wolfsburg\, Wolfsburg
+DESCRIPTION:Kunst · Kunstmuseum Wolfsburg\, Wolfsburg\nhttps://www.kunstmu
+ seum.de/en/exhibition/tell-me-where-home-is/
+URL:https://www.kunstmuseum.de/en/exhibition/tell-me-where-home-is/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

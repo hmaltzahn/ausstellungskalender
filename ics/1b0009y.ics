@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1b0009y-20270528@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270913
+SUMMARY:Jonathan Meese: GESAMTKUNSTWERK „ERZBUCH“
+LOCATION:Kulturforum\, Berlin
+DESCRIPTION:Kunst · Kulturforum\, Berlin\nhttps://www.smb.museum/museen-ei
+ nrichtungen/kulturforum/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/v
+ orschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

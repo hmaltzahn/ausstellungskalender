@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fj9bc6-20271126@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20280424
+SUMMARY:Die Kunst zu sehen. Zeitgenössische Fotografie und die Alten Meist
+ er
+LOCATION:Gemäldegalerie\, Berlin
+DESCRIPTION:Fotografie · Gemäldegalerie\, Berlin\nhttps://www.smb.museum/
+ museen-einrichtungen/kulturforum/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/v
+ orschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

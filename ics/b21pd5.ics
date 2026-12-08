@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-b21pd5-20261118@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270726
+SUMMARY:Athena\, the Stage is Yours. The Parthenon Puzzle
+LOCATION:Liebieghaus Skulpturensammlung\, Frankfurt am Main
+DESCRIPTION:Kunst · Liebieghaus Skulpturensammlung\, Frankfurt am Main\nht
+ tps://www.liebieghaus.de/en
+URL:https://www.liebieghaus.de/en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

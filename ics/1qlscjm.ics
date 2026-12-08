@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qlscjm-20270522@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270906
+SUMMARY:Woodcut Women: British Prints Inspired by Japan
+LOCATION:National Galleries Scotland: Modern Two\, Edinburgh
+DESCRIPTION:Kunst · National Galleries Scotland: Modern Two\, Edinburgh\nh
+ ttps://www.nationalgalleries.org/art-and-artists/features/exhibitions-open
+ ing-2027
+URL:https://www.nationalgalleries.org/art-and-artists/features/exhibitions-
+ opening-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

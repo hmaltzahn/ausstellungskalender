@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1jy9mev-20261016@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sophie Calle. Matrimoni\, Rotture e Funerali inclusi
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Fotografie · MAXXI\, Rom\nhttps://www.maxxi.art/
+URL:https://www.maxxi.art/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

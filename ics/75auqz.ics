@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-75auqz-20261031@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270329
+SUMMARY:Der Dackel. Eine Ikone geht Gassi
+LOCATION:Kunsthalle Bremen\, Bremen
+DESCRIPTION:Kunst · Kunsthalle Bremen\, Bremen\nhttps://www.kunsthalle-bre
+ men.de/en/view/exhibitions/list/current
+URL:https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

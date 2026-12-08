@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bu2owq-20270409@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270920
+SUMMARY:Rembrandt: Radical Printmaker
+LOCATION:Royal Academy of Arts\, London
+DESCRIPTION:Kunst · Royal Academy of Arts\, London\nhttps://www.royalacade
+ my.org.uk/exhibition/rembrandt
+URL:https://www.royalacademy.org.uk/exhibition/rembrandt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

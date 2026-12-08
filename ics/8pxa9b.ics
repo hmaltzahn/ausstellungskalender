@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8pxa9b-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jörg Immendorff. Retrospektive
+LOCATION:Kunstpalast\, Düsseldorf
+DESCRIPTION:Kunst · Kunstpalast\, Düsseldorf\nhttps://www.kunstpalast.de/
+URL:https://www.kunstpalast.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

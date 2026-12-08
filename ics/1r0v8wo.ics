@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1r0v8wo-20261029@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Mater. Gonzalo Borondo
+LOCATION:Museum Villa Stuck\, München
+DESCRIPTION:Kunst · Museum Villa Stuck\, München\nhttps://www.muenchen.de
+ /veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo
+URL:https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mat
+ er-gonzalo-borondo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gu3qgp-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270222
+SUMMARY:Kurt Schwitters Preis 2026: Nevin Aladağ
+LOCATION:Sprengel Museum\, Hannover
+DESCRIPTION:Kunst · Sprengel Museum\, Hannover\nhttps://www.hannover.de/Ve
+ ranstaltungskalender/Ausstellungen/Sprengel-Museum/Kurt-Schwitters-Preis-N
+ evin-Alada%C4%9F
+URL:https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-M
+ useum/Kurt-Schwitters-Preis-Nevin-Alada%C4%9F
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

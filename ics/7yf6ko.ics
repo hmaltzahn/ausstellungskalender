@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7yf6ko-20270219@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270607
+SUMMARY:Wilhelm Schürmann: The Analysis
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Fotografie · Museum Folkwang\, Essen\nhttps://www.museum-folkw
+ ang.de/de/ausstellungen
+URL:https://www.museum-folkwang.de/de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

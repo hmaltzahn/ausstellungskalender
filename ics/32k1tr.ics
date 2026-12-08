@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-32k1tr-20260519@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20270531
+SUMMARY:Mein lieber Schwan. Neue Sammlungspräsentation
+LOCATION:Sprengel Museum\, Hannover
+DESCRIPTION:Kunst · Sprengel Museum\, Hannover\nhttps://www.hannover.de/Ve
+ ranstaltungskalender/Ausstellungen/Sprengel-Museum
+URL:https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-M
+ useum
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

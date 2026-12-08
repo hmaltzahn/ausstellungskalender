@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yyy1m8-20270203@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270426
+SUMMARY:Miyako Ishiuchi: Textures du temps
+LOCATION:Maison Européenne de la Photographie (MEP)\, Paris
+DESCRIPTION:Fotografie · Maison Européenne de la Photographie (MEP)\, Par
+ is\nhttps://www.mep-fr.org/
+URL:https://www.mep-fr.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

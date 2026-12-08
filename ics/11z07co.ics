@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11z07co-20270226@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270810
+SUMMARY:Paint it all! 2
+LOCATION:Berlinische Galerie\, Berlin
+DESCRIPTION:Kunst · Berlinische Galerie\, Berlin\nhttps://berlinischegaler
+ ie.de/ausstellungen/vorschau/
+URL:https://berlinischegalerie.de/ausstellungen/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

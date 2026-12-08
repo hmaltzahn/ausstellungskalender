@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-45qyuz-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270208
+SUMMARY:Eduard Bargheer – Kult\, Kampf\, Sport und Spiel
+LOCATION:Bargheer Museum\, Hamburg
+DESCRIPTION:Kunst · Bargheer Museum\, Hamburg\nhttps://www.hamburg.de/kult
+ ur/ausstellung
+URL:https://www.hamburg.de/kultur/ausstellung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

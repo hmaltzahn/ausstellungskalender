@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-135xz0p-20270313@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270830
+SUMMARY:Die Blauen Reiterinnen
+LOCATION:Paula Modersohn-Becker Museum\, Bremen
+DESCRIPTION:Kunst · Paula Modersohn-Becker Museum\, Bremen\nhttps://www.mu
+ seen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2
+URL:https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiteri
+ nnen-2
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

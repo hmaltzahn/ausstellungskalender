@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ftiasn-20260916@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20270128
+SUMMARY:Andy Warhol: Line and Image
+LOCATION:Musée du Luxembourg\, Paris
+DESCRIPTION:Kunst · Musée du Luxembourg\, Paris\nhttps://museeduluxembour
+ g.fr/
+URL:https://museeduluxembourg.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

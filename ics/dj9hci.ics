@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-dj9hci-20261205@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270614
+SUMMARY:André Malraux – L'art et l'amitié
+LOCATION:Fondation Maeght\, Saint-Paul-de-Vence
+DESCRIPTION:Kunst · Fondation Maeght\, Saint-Paul-de-Vence\nhttps://www.fo
+ ndation-maeght.com/
+URL:https://www.fondation-maeght.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

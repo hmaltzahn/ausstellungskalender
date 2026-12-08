@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ot89qo-20260910@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20270308
+SUMMARY:Maurizio Cattelan. NIGHT
+LOCATION:Neue Nationalgalerie\, Berlin
+DESCRIPTION:Kunst · Neue Nationalgalerie\, Berlin\nhttps://www.smb.museum/
+ ausstellungen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

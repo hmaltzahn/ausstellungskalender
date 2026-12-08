@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7pfeca-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270215
+SUMMARY:Women Artists of the ALBERTINA
+LOCATION:Albertina\, Wien
+DESCRIPTION:Kunst · Albertina\, Wien\nhttps://www.albertina.at/en/exhibiti
+ ons/women-artists-of-the-albertina/
+URL:https://www.albertina.at/en/exhibitions/women-artists-of-the-albertina/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

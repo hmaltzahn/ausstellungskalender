@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10he1ey-20270424@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270830
+SUMMARY:Katharina Sieverding. Retrospektive
+LOCATION:Neue Nationalgalerie\, Berlin
+DESCRIPTION:Fotografie · Neue Nationalgalerie\, Berlin\nhttps://www.smb.mu
+ seum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausste
+ llungen/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

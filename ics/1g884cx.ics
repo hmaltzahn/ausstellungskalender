@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1g884cx-20260425@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20270118
+SUMMARY:Fritz Scholder
+LOCATION:TOWER MMK\, Frankfurt am Main
+DESCRIPTION:Kunst · TOWER MMK\, Frankfurt am Main\nhttps://www.museumsufer
+ .de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
+ e-ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

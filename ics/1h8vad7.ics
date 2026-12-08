@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1h8vad7-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270412
+SUMMARY:Thomas Schütte
+LOCATION:K21 Kunstsammlung NRW\, Düsseldorf
+DESCRIPTION:Kunst · K21 Kunstsammlung NRW\, Düsseldorf\nhttps://www.kunst
+ sammlung.de/en/press/
+URL:https://www.kunstsammlung.de/en/press/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

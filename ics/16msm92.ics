@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-16msm92-20270320@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20271001
+SUMMARY:Andy Warhol and drawings (1949–1961). A love affair
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/overview/exhibi
+ tions
+URL:https://kmska.be/en/overview/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

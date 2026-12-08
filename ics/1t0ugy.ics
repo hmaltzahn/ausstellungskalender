@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1t0ugy-20260530@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20270118
+SUMMARY:Gilbert & George. Drifters
+LOCATION:Kröller-Müller Museum\, Otterlo
+DESCRIPTION:Kunst · Kröller-Müller Museum\, Otterlo\nhttps://www.kroller
+ muller.nl/en/what-s-on
+URL:https://www.krollermuller.nl/en/what-s-on
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

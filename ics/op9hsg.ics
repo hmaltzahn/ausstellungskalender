@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-op9hsg-20270219@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Simply the Best! Klassische Moderne der Staatsgalerie im Kunstgebä
+ ude
+LOCATION:Kunstgebäude am Schlossplatz\, Stuttgart
+DESCRIPTION:Kunst · Kunstgebäude am Schlossplatz\, Stuttgart\nhttps://www
+ .staatsgalerie.de/
+URL:https://www.staatsgalerie.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wtarfv-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20280131
+SUMMARY:Iván Argote. Hier Zusammen
+LOCATION:Ludwig Forum für Internationale Kunst\, Aachen
+DESCRIPTION:Kunst · Ludwig Forum für Internationale Kunst\, Aachen\nhttps
+ ://ludwigforum.de/en/exhibitions
+URL:https://ludwigforum.de/en/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

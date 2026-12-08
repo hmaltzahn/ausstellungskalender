@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ocd2ih-20261211@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270531
+SUMMARY:Space Race
+LOCATION:Kunsthaus Graz\, Graz
+DESCRIPTION:Kunst · Kunsthaus Graz\, Graz\nhttps://www.museum-joanneum.at/
+ en/about-us/press/exhibitions-and-projects/event/space-race-2
+URL:https://www.museum-joanneum.at/en/about-us/press/exhibitions-and-projec
+ ts/event/space-race-2
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

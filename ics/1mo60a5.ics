@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mo60a5-20261107@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270222
+SUMMARY:Die Impressionisten. Monet\, Morisot\, Renoir und ihr Netzwerk
+LOCATION:Museum Barberini\, Potsdam
+DESCRIPTION:Kunst · Museum Barberini\, Potsdam\nhttps://www.museum-barberi
+ ni.de/en/
+URL:https://www.museum-barberini.de/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

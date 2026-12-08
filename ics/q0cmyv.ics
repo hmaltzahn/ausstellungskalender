@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-q0cmyv-20261129@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270222
+SUMMARY:Life_Ticker. Bildpublizistik im 20. Jahrhundert (Capa bis McCurry)
+LOCATION:Kunsthalle Erfurt\, Erfurt
+DESCRIPTION:Fotografie · Kunsthalle Erfurt\, Erfurt\nhttps://www.uni-erfur
+ t.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikatio
+ nswissenschaft/newsdetail/ausstellung-life-ticker-bildpublizistik-im-20-ja
+ hrhundert
+URL:https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren
+ /medien-und-kommunikationswissenschaft/newsdetail/ausstellung-life-ticker-
+ bildpublizistik-im-20-jahrhundert
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

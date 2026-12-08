@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-31vtt-20270101@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Turner in January
+LOCATION:Scottish National Gallery (National)\, Edinburgh
+DESCRIPTION:Kunst · Scottish National Gallery (National)\, Edinburgh\nhttp
+ s://www.nationalgalleries.org/art-and-artists/features/exhibitions-opening
+ -2027
+URL:https://www.nationalgalleries.org/art-and-artists/features/exhibitions-
+ opening-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

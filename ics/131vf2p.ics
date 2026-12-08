@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-131vf2p-20261209@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270809
+SUMMARY:Schatten. Kunst\, Film und Medienkunst (Harun Farocki\, Fiona Tan\,
+  Kara Walker u. a.)
+LOCATION:DFF – Deutsches Filminstitut & Filmmuseum\, Frankfurt am Main
+DESCRIPTION:Kunst · DFF – Deutsches Filminstitut & Filmmuseum\, Frankfur
+ t am Main\nhttps://www.dff.film/
+URL:https://www.dff.film/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

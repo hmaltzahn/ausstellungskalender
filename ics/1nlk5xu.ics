@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nlk5xu-20260924@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20270118
+SUMMARY:Liminal Spaces. Hinterglasbilder von Fride Wirtl-Walser
+LOCATION:Bayerisches Nationalmuseum\, München
+DESCRIPTION:Kunst · Bayerisches Nationalmuseum\, München\nhttps://www.bay
+ erisches-nationalmuseum.de/
+URL:https://www.bayerisches-nationalmuseum.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-c6h7r0-20241218@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20270101
+SUMMARY:Von Turner bis van Gogh. Meisterwerke der Neuen Pinakothek
+LOCATION:Alte Pinakothek (Neue Pinakothek zu Gast)\, München
+DESCRIPTION:Kunst · Alte Pinakothek (Neue Pinakothek zu Gast)\, München\n
+ https://www.pinakothek.de/en/from-turner-to-van-gogh
+URL:https://www.pinakothek.de/en/from-turner-to-van-gogh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

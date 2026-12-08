@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bnqhzn-20260930@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20270126
+SUMMARY:Monet. Peindre le temps
+LOCATION:Musée de l'Orangerie\, Paris
+DESCRIPTION:Kunst · Musée de l'Orangerie\, Paris\nhttps://www.musee-orang
+ erie.fr/
+URL:https://www.musee-orangerie.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

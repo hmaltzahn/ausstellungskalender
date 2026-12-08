@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1l0q11n-20261002@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270215
+SUMMARY:Expedition: Finno-Ugrians and the Power of Images
+LOCATION:Kumu\, Tallinn
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/
+URL:https://kumu.ekm.ee/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

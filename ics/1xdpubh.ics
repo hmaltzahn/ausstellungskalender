@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1xdpubh-20261114@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270315
+SUMMARY:Mia Oberländer. Mind the Gap II
+LOCATION:Staatliche Kunsthalle Karlsruhe\, Karlsruhe
+DESCRIPTION:Kunst · Staatliche Kunsthalle Karlsruhe\, Karlsruhe\nhttps://w
+ ww.kunsthalle-karlsruhe.de/en/exhibition/mia-oberlaender/
+URL:https://www.kunsthalle-karlsruhe.de/en/exhibition/mia-oberlaender/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bip6zb-20260225@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20270301
+SUMMARY:Remix. Photographie – Fiktion und Wahrheit (Becher\, Höfer\, Ruf
+ f u. a.)
+LOCATION:Kunsthalle Bremen\, Bremen
+DESCRIPTION:Fotografie · Kunsthalle Bremen\, Bremen\nhttps://www.kunsthall
+ e-bremen.de/en/view/exhibitions/exb-page/remix-photography
+URL:https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-pho
+ tography
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

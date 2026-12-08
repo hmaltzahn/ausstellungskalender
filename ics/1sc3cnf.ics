@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1sc3cnf-20261028@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20270413
+SUMMARY:Manger les images
+LOCATION:Mucem\, Marseille
+DESCRIPTION:Kunst · Mucem\, Marseille\nhttps://mucem.org/en/exhibitions/
+URL:https://mucem.org/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19xyipd-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270301
+SUMMARY:Robert Ryman: The Real Thing
+LOCATION:Barbican Art Gallery\, London
+DESCRIPTION:Kunst · Barbican Art Gallery\, London\nhttps://www.barbican.or
+ g.uk/whats-on/art-design
+URL:https://www.barbican.org.uk/whats-on/art-design
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

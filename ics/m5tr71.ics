@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-m5tr71-20261119@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270524
+SUMMARY:Air Conditioned. Architektur zwischen Behaglichkeit und Klimawandel
+  (Architektur)
+LOCATION:Pinakothek der Moderne (Architekturmuseum der TUM)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Architekturmuseum der TUM)\, M
+ ünchen\nhttps://www.architekturmuseum.de/en/exhibitions/
+URL:https://www.architekturmuseum.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

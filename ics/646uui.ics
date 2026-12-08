@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-646uui-20261025@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20270419
+SUMMARY:Zwischen Ordnung und Leben. Konstruktive Kunst heute
+LOCATION:Museum Ritter\, Waldenbuch
+DESCRIPTION:Kunst · Museum Ritter\, Waldenbuch\nhttps://www.museum-ritter.
+ de/en/inhalt/ausstellungen/preview/between-order-and-life-constructive-art
+ -today2510206-18042027.html
+URL:https://www.museum-ritter.de/en/inhalt/ausstellungen/preview/between-or
+ der-and-life-constructive-art-today2510206-18042027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

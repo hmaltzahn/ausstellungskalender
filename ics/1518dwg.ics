@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1518dwg-20261028@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20270119
+SUMMARY:Henri Matisse – Alex Katz. Le silence de la peinture
+LOCATION:Musée Matisse\, Nizza
+DESCRIPTION:Kunst · Musée Matisse\, Nizza\nhttps://www.musee-matisse-nice
+ .org/
+URL:https://www.musee-matisse-nice.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nbvfie-20270124@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270524
+SUMMARY:Paul McCartney: Photographs 1963–64. Eyes of the Storm
+LOCATION:Fotografiska Berlin\, Berlin
+DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://www.fotogra
+ fiska.com/
+URL:https://www.fotografiska.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

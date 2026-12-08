@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14uz1aa-20270415@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270830
+SUMMARY:Characters of Fashion
+LOCATION:Barbican Art Gallery\, London
+DESCRIPTION:Kunst · Barbican Art Gallery\, London\nhttps://www.barbican.or
+ g.uk/whats-on/art-design
+URL:https://www.barbican.org.uk/whats-on/art-design
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

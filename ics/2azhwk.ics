@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-2azhwk-20270605@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270920
+SUMMARY:Liverpool Biennial 2027: The Age of Magical Thinking
+LOCATION:Diverse Orte\, Liverpool
+DESCRIPTION:Kunst · Diverse Orte\, Liverpool\nhttps://www.biennial.com/
+URL:https://www.biennial.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

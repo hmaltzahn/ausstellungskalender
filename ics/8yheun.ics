@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8yheun-20260915@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270215
+SUMMARY:Kandinsky
+LOCATION:Palazzo Bonaparte\, Rom
+DESCRIPTION:Kunst · Palazzo Bonaparte\, Rom\nhttps://www.mostrepalazzobona
+ parte.it/
+URL:https://www.mostrepalazzobonaparte.it/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

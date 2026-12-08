@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vqx7au-20260626@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tao Schirrmachers Sammlung. Eisbach Treasures
+LOCATION:Haus der Kunst\, München
+DESCRIPTION:Kunst · Haus der Kunst\, München\nhttps://www.hausderkunst.de
+ /
+URL:https://www.hausderkunst.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

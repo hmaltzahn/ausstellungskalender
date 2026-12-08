@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rxu2c8-20260307@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kropp. Ideal\, blick\, frihet
+LOCATION:Göteborgs konstmuseum\, Göteborg
+DESCRIPTION:Kunst · Göteborgs konstmuseum\, Göteborg\nhttps://goteborgsk
+ onstmuseum.se/?p=26810
+URL:https://goteborgskonstmuseum.se/?p=26810
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

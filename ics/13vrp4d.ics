@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-13vrp4d-20270213@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270308
+SUMMARY:World Press Photo Exhibition 2026
+LOCATION:Landesmuseum Kunst & Kultur (Schloss)\, Oldenburg
+DESCRIPTION:Fotografie · Landesmuseum Kunst & Kultur (Schloss)\, Oldenburg
+ \nhttps://www.worldpressphoto.org/calendar/2026/oldenburg-germany
+URL:https://www.worldpressphoto.org/calendar/2026/oldenburg-germany
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

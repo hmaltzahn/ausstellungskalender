@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-13ec2o-20261010@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270301
+SUMMARY:Lars Eidinger. Present Perfect. Im Dialog mit der Sammlung
+LOCATION:Kunsthalle Tübingen\, Tübingen
+DESCRIPTION:Fotografie · Kunsthalle Tübingen\, Tübingen\nhttps://kunstha
+ lle-tuebingen.de/en/current-exhibition/
+URL:https://kunsthalle-tuebingen.de/en/current-exhibition/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

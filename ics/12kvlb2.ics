@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12kvlb2-20271007@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20280221
+SUMMARY:David Hockney
+LOCATION:Tate Britain\, London
+DESCRIPTION:Kunst · Tate Britain\, London\nhttps://www.tate.org.uk/press/p
+ ress-releases/tate-announces-2027-exhibition-programme
+URL:https://www.tate.org.uk/press/press-releases/tate-announces-2027-exhibi
+ tion-programme
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

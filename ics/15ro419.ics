@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15ro419-20261024@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270315
+SUMMARY:Gregor Schneider: BAD
+LOCATION:Muzeul Național de Artă al României (MNAR)\, Bukarest
+DESCRIPTION:Kunst · Muzeul Național de Artă al României (MNAR)\, Bukare
+ st\nhttps://www.mnar.arts.ro/
+URL:https://www.mnar.arts.ro/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

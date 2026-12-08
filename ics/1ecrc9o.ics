@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ecrc9o-20270122@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270426
+SUMMARY:Pablo Bronstein. Ur-Utz
+LOCATION:Palazzo Bentivoglio\, Bologna
+DESCRIPTION:Kunst · Palazzo Bentivoglio\, Bologna\nhttps://www.arte.it/cal
+ endario-arte/2027/02/18/
+URL:https://www.arte.it/calendario-arte/2027/02/18/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

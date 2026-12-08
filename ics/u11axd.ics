@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-u11axd-20261003@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270201
+SUMMARY:Renoir and Love
+LOCATION:The National Gallery\, London
+DESCRIPTION:Kunst · The National Gallery\, London\nhttps://www.nationalgal
+ lery.org.uk/exhibitions?promo=203599
+URL:https://www.nationalgallery.org.uk/exhibitions?promo=203599
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15djpka-20270603@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270712
+SUMMARY:RAY Triennale 2027: THIS IS WHEN …
+LOCATION:TU Kunstforum Darmstadt\, Darmstadt
+DESCRIPTION:Fotografie · TU Kunstforum Darmstadt\, Darmstadt\nhttps://www.
+ tu-darmstadt.de/kunstforum/exhibitions/upcoming_exhibitions/this_is_when/i
+ ndex.de.jsp
+URL:https://www.tu-darmstadt.de/kunstforum/exhibitions/upcoming_exhibitions
+ /this_is_when/index.de.jsp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

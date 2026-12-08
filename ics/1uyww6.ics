@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1uyww6-20260917@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20270524
+SUMMARY:Asia Pop
+LOCATION:NRW-Forum\, Düsseldorf
+DESCRIPTION:Kunst · NRW-Forum\, Düsseldorf\nhttps://www.visitduesseldorf.
+ de/storys/2026/06/15/aktuelle-ausstellungen-in-duesseldorf/
+URL:https://www.visitduesseldorf.de/storys/2026/06/15/aktuelle-ausstellunge
+ n-in-duesseldorf/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

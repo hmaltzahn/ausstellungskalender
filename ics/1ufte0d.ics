@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ufte0d-20270613@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20271004
+SUMMARY:Skulptur Projekte Münster 2027
+LOCATION:Öffentlicher Raum / LWL-Museum für Kunst und Kultur\, Münster
+DESCRIPTION:Kunst · Öffentlicher Raum / LWL-Museum für Kunst und Kultur\
+ , Münster\nhttps://skulptur-projekte.de/en/
+URL:https://skulptur-projekte.de/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

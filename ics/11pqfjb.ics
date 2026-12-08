@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11pqfjb-20261020@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270111
+SUMMARY:Stan Douglas. Parallax
+LOCATION:Jeu de Paume\, Paris
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/
+URL:https://jeudepaume.org/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

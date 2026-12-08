@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pxqe7n-20270131@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270518
+SUMMARY:Frida Kahlo
+LOCATION:Fondation Beyeler\, Riehen/Basel
+DESCRIPTION:Kunst · Fondation Beyeler\, Riehen/Basel\nhttps://www.bs.ch/ve
+ ranstaltungen/sonderausstellung-frida-kahlo
+URL:https://www.bs.ch/veranstaltungen/sonderausstellung-frida-kahlo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

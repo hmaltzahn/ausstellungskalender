@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w5pjfx-20260919@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270208
+SUMMARY:Van Gogh\, Hodler und ein Cabriolet. Die Sammlerin Gertrud Dübi-M
+ üller
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /
+URL:https://kunstmuseumbasel.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

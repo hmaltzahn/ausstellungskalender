@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6xqqc4-20270514@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20280110
+SUMMARY:Transmodernisms: Emily Carr
+LOCATION:Hamburger Bahnhof\, Berlin
+DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museum/mus
+ een-einrichtungen/nationalgalerie/ausstellungen/vorschau/
+URL:https://www.smb.museum/museen-einrichtungen/nationalgalerie/ausstellung
+ en/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

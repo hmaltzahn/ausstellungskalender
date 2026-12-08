@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-skxo6w-20261001@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270105
+SUMMARY:Yoshitoshi. Master of the Moon
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:Kunst · Van Gogh Museum\, Amsterdam\nhttps://www.vangoghmuseum
+ .nl/
+URL:https://www.vangoghmuseum.nl/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

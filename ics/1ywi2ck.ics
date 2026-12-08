@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ywi2ck-20261013@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20270201
+SUMMARY:Menschenbilder. Italienische Fotografie des 19. Jahrhunderts aus de
+ r Sammlung Siegert
+LOCATION:Alte Pinakothek (Neue Pinakothek zu Gast)\, München
+DESCRIPTION:Fotografie · Alte Pinakothek (Neue Pinakothek zu Gast)\, Münc
+ hen\nhttps://www.pinakothek.de/en/images-of-people-siegert-collection
+URL:https://www.pinakothek.de/en/images-of-people-siegert-collection
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

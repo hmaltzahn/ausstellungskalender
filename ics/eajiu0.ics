@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-eajiu0-20261128@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270315
+SUMMARY:Max Klinger. Radierungen und Zeichnungen aus dem Museum der bildend
+ en Künste Leipzig
+LOCATION:Augustinermuseum\, Freiburg
+DESCRIPTION:Kunst · Augustinermuseum\, Freiburg\nhttps://museen.freiburg.d
+ e/\,Len/museums/am-en/temporary-exhibitions-am
+URL:https://museen.freiburg.de/,Len/museums/am-en/temporary-exhibitions-am
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

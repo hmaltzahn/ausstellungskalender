@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-42r2i3-20270705@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20271004
+SUMMARY:Un imaginaire révélé. Photographie et archéologie au Louvre 183
+ 9–2026 (Rencontres d'Arles)
+LOCATION:Rencontres d'Arles\, Arles
+DESCRIPTION:Fotografie · Rencontres d'Arles\, Arles\nhttps://www.rencontre
+ s-arles.com/
+URL:https://www.rencontres-arles.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

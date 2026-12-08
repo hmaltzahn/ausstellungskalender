@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1kqo8zl-20261119@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270405
+SUMMARY:Verschlusssache. Mittelalterliche Schränke und ihre heiligen Konte
+ xte
+LOCATION:Dommuseum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Kunst · Dommuseum Frankfurt\, Frankfurt am Main\nhttps://www.m
+ useumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
+ e-ausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

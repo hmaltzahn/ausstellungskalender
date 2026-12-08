@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-s1x3kq-20261120@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270517
+SUMMARY:Diane Severin Nguyen. Powerless
+LOCATION:Haus der Kunst\, München
+DESCRIPTION:Kunst · Haus der Kunst\, München\nhttps://hausderkunst.de/
+URL:https://hausderkunst.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

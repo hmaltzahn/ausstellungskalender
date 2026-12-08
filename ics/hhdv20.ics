@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-hhdv20-20260517@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20270125
+SUMMARY:Sammlungssatellit #10: Emma Talbot. Psyche
+LOCATION:Kaiser Wilhelm Museum (Kunstmuseen Krefeld)\, Krefeld
+DESCRIPTION:Kunst · Kaiser Wilhelm Museum (Kunstmuseen Krefeld)\, Krefeld\
+ nhttps://kunstmuseenkrefeld.de/en/Exhibitions/2026/Sammlungssatellit-10-Em
+ ma-Talbot
+URL:https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Sammlungssatellit-10-
+ Emma-Talbot
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

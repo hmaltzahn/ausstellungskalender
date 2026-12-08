@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-25xbx-20261031@hmaltzahn.github.io
+DTSTAMP:20261208T112254Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270201
+SUMMARY:Schichtwechsel. Karl Heinz Jakob und Henrike Naumann
+LOCATION:Kunstsammlungen am Theaterplatz\, Chemnitz
+DESCRIPTION:Kunst · Kunstsammlungen am Theaterplatz\, Chemnitz\nhttps://ww
+ w.kunstsammlungen-chemnitz.de/en/haeuser/kunstsammlungen-am-theaterplatz/
+URL:https://www.kunstsammlungen-chemnitz.de/en/haeuser/kunstsammlungen-am-t
+ heaterplatz/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
