@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ktgxbi-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261219
+SUMMARY:Barbara Klemm. China 1985
+LOCATION:Galerie Peter Sillem\, Frankfurt am Main
+DESCRIPTION:Fotografie · Galerie Peter Sillem\, Frankfurt am Main\nhttps:/
+ /ocula.com/art-galleries/galerie-peter-sillem/exhibitions/barbara-klemm-ch
+ ina-1985/
+URL:https://ocula.com/art-galleries/galerie-peter-sillem/exhibitions/barbar
+ a-klemm-china-1985/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

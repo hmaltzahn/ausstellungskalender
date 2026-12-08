@@ -144,6 +144,11 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-zeit="vorbei" aria-pressed="false" type="button">Vorbei</button>
     <label class="chip datechip" id="datumChip" aria-pressed="false" title="Ausstellungen, die an einem bestimmten Tag geöffnet sind">📅 Geöffnet am <input type="date" id="datum" aria-label="Datum wählen"></label>
   </div>
+  <div class="grp"><span class="lbl">Ort</span>
+    <button class="chip" data-typ="alle" aria-pressed="true" type="button">Alle</button>
+    <button class="chip" data-typ="museum" aria-pressed="false" type="button">🏛 Museen &amp; Institutionen</button>
+    <button class="chip" data-typ="galerie" aria-pressed="false" type="button">🖼 Galerien</button>
+  </div>
   <div class="grp"><span class="lbl">Land</span>
     <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip" data-land="DE" aria-pressed="false" type="button">Deutschland</button>
@@ -168,6 +173,7 @@ main.band{padding-top:24px}
 .card h3{font-size:19px;line-height:1.25;text-wrap:balance}
 .meta{font-size:15px;color:var(--mute)}
 .meta b{color:var(--ink);font-weight:600}
+.gtag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--mute);font-size:12px;font-weight:600;letter-spacing:.02em;vertical-align:2px}
 .dates{font-weight:600;font-size:15px;white-space:nowrap}
 .bar{height:6px;border-radius:3px;background:var(--chip);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--kunst)}
@@ -251,7 +257,7 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
+const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
 const kid=x=>x.titel+'|'+x.ort;
 const norm=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[^a-z0-9]+/g,' ').trim();
 const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland'};
@@ -305,6 +311,8 @@ function match(x,ohneStadt){
   if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
   else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
+  if(st.typ==='galerie'&&!x.galerie)return false;
+  if(st.typ==='museum'&&x.galerie)return false;
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
   if(!ohneStadt&&st.cities.size&&!st.cities.has(x.stadt))return false;
@@ -329,7 +337,7 @@ function card(x){
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
-    <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
+    <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${x.galerie?' <span class="gtag" title="Kommerzielle Galerie">Galerie</span>':''}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
@@ -348,6 +356,7 @@ function renderCities(){
 
 function render(){
   document.querySelectorAll('[data-art]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.art===st.art));
+  document.querySelectorAll('[data-typ]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.typ===(st.typ||'alle')));
   document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
   if(st.zeit==='datum'&&!st.datum)st.zeit='alle';
   document.getElementById('datumChip').setAttribute('aria-pressed',st.zeit==='datum');
@@ -356,7 +365,7 @@ function render(){
   renderCities();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
-  const aktiv=st.art!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
+  const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkShare').disabled=!live.length;
@@ -385,10 +394,11 @@ document.addEventListener('click',ev=>{
   if(b.id==='shCopy'){copyShare();return}
   if(b.id==='shNative'){navigator.share({title:shareTitle,text:shareText}).catch(()=>{});return}
   if(b.dataset.art){st.art=b.dataset.art}
+  else if(b.dataset.typ){st.typ=b.dataset.typ}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
@@ -412,7 +422,7 @@ function merkText(){
   const lines=['Meine Merkliste: Ausstellungen',''];
   items.forEach(x=>{const s=pd(x.start),e=pd(x.ende);
     lines.push('• '+x.titel);
-    lines.push('  '+x.ort+', '+x.stadt);
+    lines.push('  '+x.ort+(x.galerie?' (Galerie)':'')+', '+x.stadt);
     lines.push('  '+(s&&s>today?fmt(s)+' bis '+fmt(e):'bis '+fmt(e)));
     if(x.quelle)lines.push('  '+x.quelle);
     lines.push('')});
@@ -438,7 +448,7 @@ function merkShare(){
 function oneShare(x){
   const s=pd(x.start),e=pd(x.ende);
   const when=s&&e?fmt(s)+' bis '+fmt(e):e?'bis '+fmt(e):s?'ab '+fmt(s):'';
-  const lines=[x.titel,x.ort+', '+x.stadt];
+  const lines=[x.titel,x.ort+(x.galerie?' (Galerie)':'')+', '+x.stadt];
   if(when)lines.push(when);
   if(x.quelle)lines.push('Mehr Informationen: '+x.quelle);
   lines.push('','Gefunden im Ausstellungskalender: https://hmaltzahn.github.io/ausstellungskalender/');
@@ -480,7 +490,7 @@ async function merkPdf(){
     doc.setTextColor(...INK);doc.text(tl,M+5,y);y+=tl.length*5.4;
     doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(...col);
     doc.text(x.art==='Fotografie'?'FOTOGRAFIE':'KUNST',M+5,y);
-    doc.setTextColor(...INK);doc.text(lat(`${x.ort}, ${x.stadt}`),M+5+(x.art==='Fotografie'?24:13),y);y+=5.2;
+    doc.setTextColor(...INK);doc.text(lat(`${x.ort}${x.galerie?' (Galerie)':''}, ${x.stadt}`),M+5+(x.art==='Fotografie'?24:13),y);y+=5.2;
     let stat;if(s&&s>today){const d=Math.round((s-today)/DAY);stat=`eröffnet in ${d} Tag${d===1?'':'en'}`}
       else if(e){const d=Math.round((e-today)/DAY);stat=`läuft, noch ${d} Tag${d===1?'':'e'}`}else stat='läuft, Ende offen';
     doc.setTextColor(...MUTE);doc.text(lat(`${s?fmt(s)+' bis '+fmt(e):'bis '+fmt(e)}  ·  ${stat}`),M+5,y);y+=5.2;

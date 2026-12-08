@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-20iign-20270115@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270228
+SUMMARY:Peter Piller
+LOCATION:Capitain Petzel\, Berlin
+DESCRIPTION:Fotografie · Capitain Petzel\, Berlin\nhttps://www.capitainpet
+ zel.de/
+URL:https://www.capitainpetzel.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

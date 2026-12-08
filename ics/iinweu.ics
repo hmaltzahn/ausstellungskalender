@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-iinweu-20270123@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270321
+SUMMARY:Charles Fréger. Silhouettes
+LOCATION:Van der Grinten Galerie\, Düsseldorf
+DESCRIPTION:Fotografie · Van der Grinten Galerie\, Düsseldorf\nhttps://va
+ ndergrintengalerie.com/en/exhibitions
+URL:https://vandergrintengalerie.com/en/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

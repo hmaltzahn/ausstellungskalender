@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wrkkcq-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270110
+SUMMARY:Robert Mapplethorpe & Troy Brauntuch
+LOCATION:Mai 36 Galerie\, Zürich
+DESCRIPTION:Fotografie · Mai 36 Galerie\, Zürich\nhttps://www.mai36.com/
+URL:https://www.mai36.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

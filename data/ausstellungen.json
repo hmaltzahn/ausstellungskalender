@@ -1157,7 +1157,8 @@
 "start": "2026-10-30",
 "ende": "2027-02-10",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "Donata Wenders: Reading Time – Photographs and Moving Images",
@@ -1167,7 +1168,8 @@
 "start": "2026-10-30",
 "ende": "2027-01-23",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "Erwin Fieger: Ein Pionier der Farbfotografie",
@@ -1177,7 +1179,8 @@
 "start": "2026-10-23",
 "ende": "2027-01-16",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "multiple realities: Fotografische Serien zwischen Symmetrie und Spiegelung",
@@ -1187,7 +1190,8 @@
 "start": "2026-10-17",
 "ende": "2027-01-09",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Jasper Doest: MEET BOB",
@@ -1197,7 +1201,8 @@
 "start": "2027-01-16",
 "ende": "2027-04-10",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "Personal Perspectives – 50 Jahre Leica Galerien",
@@ -1207,7 +1212,8 @@
 "start": "2026-10-10",
 "ende": "2027-01-16",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Nomi Baumgartl: OBSERVER",
@@ -1217,7 +1223,8 @@
 "start": "2026-11-20",
 "ende": "2027-02-06",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "David Bailey: Time After Time",
@@ -1227,7 +1234,8 @@
 "start": "2026-11-11",
 "ende": "2027-01-14",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "Luca Locatelli: FUTURE STUDIES",
@@ -1237,7 +1245,8 @@
 "start": "2026-10-02",
 "ende": "2027-01-16",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de/leica-galleries-program"
+"quelle": "https://leica-camera.com/de/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Life Reimagined",
@@ -1247,7 +1256,8 @@
 "start": "2026-10-30",
 "ende": "2027-02-04",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "Alex Webb: Selections",
@@ -1257,7 +1267,8 @@
 "start": "2026-10-31",
 "ende": "2027-02-06",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0"
+"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"galerie": true
 },
 {
 "titel": "RAY Triennale 2027: THIS IS WHEN …",
@@ -4757,7 +4768,8 @@
 "start": null,
 "ende": null,
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Veit Mette. Das ganze Leben",
@@ -4877,7 +4889,8 @@
 "start": null,
 "ende": "2027-02-19",
 "art": "Fotografie",
-"quelle": "https://www.galeriezander.com/"
+"quelle": "https://www.galeriezander.com/",
+"galerie": true
 },
 {
 "titel": "Grand Hotel Parr",
@@ -5377,7 +5390,8 @@
 "start": null,
 "ende": "2027-01-09",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Inge Dick",
@@ -5427,7 +5441,8 @@
 "start": null,
 "ende": "2026-12-10",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Richard Schabetsberger. See the Echo",
@@ -5437,7 +5452,8 @@
 "start": null,
 "ende": null,
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program"
+"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"galerie": true
 },
 {
 "titel": "Lynsey Addario. Women in War",
@@ -5458,5 +5474,126 @@
 "ende": null,
 "art": "Fotografie",
 "quelle": "https://www.clervauximage.lu/"
+},
+{
+"titel": "David Yarrow",
+"ort": "Camera Work",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-16",
+"art": "Fotografie",
+"quelle": "https://www.camerawork.de/",
+"galerie": true
+},
+{
+"titel": "Brassaï. Retrospektive",
+"ort": "Galerie Berinson",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-01-12",
+"art": "Fotografie",
+"quelle": "https://berinson.de/",
+"galerie": true
+},
+{
+"titel": "Nothing Quite Happens (Zofia Kulik, KwieKulik, Katarzyna Kozyra, Janne Lehtinen, Paweł Książek)",
+"ort": "Persons Projects",
+"stadt": "Berlin",
+"land": "DE",
+"start": null,
+"ende": "2027-02-27",
+"art": "Fotografie",
+"quelle": "https://www.personsprojects.com/",
+"galerie": true
+},
+{
+"titel": "Peter Piller",
+"ort": "Capitain Petzel",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-15",
+"ende": "2027-02-27",
+"art": "Fotografie",
+"quelle": "https://www.capitainpetzel.de/",
+"galerie": true
+},
+{
+"titel": "August Sander. Facetten eines Werkes – Landschaft. Architektur. Portrait.",
+"ort": "Galerie Julian Sander",
+"stadt": "Köln",
+"land": "DE",
+"start": null,
+"ende": "2026-12-19",
+"art": "Fotografie",
+"quelle": "https://www.galeriejuliansander.de/",
+"galerie": true
+},
+{
+"titel": "Miron Zownir. Italy",
+"ort": "Galerie Bene Taschen",
+"stadt": "Köln",
+"land": "DE",
+"start": "2026-11-29",
+"ende": "2027-02-06",
+"art": "Fotografie",
+"quelle": "https://www.benetaschen.com/",
+"galerie": true
+},
+{
+"titel": "Charles Fréger. Silhouettes",
+"ort": "Van der Grinten Galerie",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-01-23",
+"ende": "2027-03-20",
+"art": "Fotografie",
+"quelle": "https://vandergrintengalerie.com/en/exhibitions",
+"galerie": true
+},
+{
+"titel": "Barbara Klemm. China 1985",
+"ort": "Galerie Peter Sillem",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": null,
+"ende": "2026-12-18",
+"art": "Fotografie",
+"quelle": "https://ocula.com/art-galleries/galerie-peter-sillem/exhibitions/barbara-klemm-china-1985/",
+"galerie": true
+},
+{
+"titel": "Christiane Feser. Wendungen",
+"ort": "Galerie Anita Beckers",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": null,
+"ende": "2027-01-23",
+"art": "Fotografie",
+"quelle": "https://www.anitabeckers.com/",
+"galerie": true
+},
+{
+"titel": "Robert Mapplethorpe & Troy Brauntuch",
+"ort": "Mai 36 Galerie",
+"stadt": "Zürich",
+"land": "CH",
+"start": null,
+"ende": "2027-01-09",
+"art": "Fotografie",
+"quelle": "https://www.mai36.com/",
+"galerie": true
+},
+{
+"titel": "Ola Kolehmainen",
+"ort": "Galerie Nikolaus Ruzicska",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": "2027-01-08",
+"art": "Fotografie",
+"quelle": "https://www.ruzicska.com/",
+"galerie": true
 }
 ]

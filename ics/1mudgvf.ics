@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mudgvf-20261208@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270113
+SUMMARY:Brassaï. Retrospektive
+LOCATION:Galerie Berinson\, Berlin
+DESCRIPTION:Fotografie · Galerie Berinson\, Berlin\nhttps://berinson.de/
+URL:https://berinson.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

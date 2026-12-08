@@ -94,7 +94,7 @@ def main():
         lauf = (f"{start.strftime('%d.%m.%Y') if start else 'läuft bereits'}"
                 f" bis {ende.strftime('%d.%m.%Y') if ende else 'auf Weiteres'}")
         icon = "📷" if it["art"] == "Fotografie" else "🎨"
-        desc = (f"{it['titel']}\n{it['ort']}, {it['stadt']}\n"
+        desc = (f"{it['titel']}\n{it['ort']}{' (Galerie)' if it.get('galerie') else ''}, {it['stadt']}\n"
                 f"Laufzeit: {lauf}\nSparte: {it['art']}\n"
                 f"Quelle: {it.get('quelle', '')}\n"
                 "Termine können sich ändern, bitte vor dem Besuch beim Museum prüfen.")

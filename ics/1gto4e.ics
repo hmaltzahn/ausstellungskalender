@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1gto4e-20261129@hmaltzahn.github.io
+DTSTAMP:20261208T114912Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270207
+SUMMARY:Miron Zownir. Italy
+LOCATION:Galerie Bene Taschen\, Köln
+DESCRIPTION:Fotografie · Galerie Bene Taschen\, Köln\nhttps://www.benetas
+ chen.com/
+URL:https://www.benetaschen.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
