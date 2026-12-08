@@ -7055,5 +7055,35 @@
 "ende": "2027-01-10",
 "art": "Kunst",
 "quelle": "https://www.museumgeorgschaefer.de/Ausstellungen"
+},
+{
+"titel": "Freund*innenschaft",
+"ort": "Kunsthalle Mainz",
+"stadt": "Mainz",
+"land": "DE",
+"start": "2026-08-21",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-mainz.de/en/exhibitions/current"
+},
+{
+"titel": "Work in Progress. Life for a Masterpiece – Friedemann Hahn sieht Vincent van Gogh",
+"ort": "Landesmuseum Mainz",
+"stadt": "Mainz",
+"land": "DE",
+"start": "2026-11-19",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.landesmuseum-mainz.de/veranstaltungen"
+},
+{
+"titel": "Daniel Nikolaus Chodowiecki",
+"ort": "Landesmuseum Mainz (Graphische Sammlung)",
+"stadt": "Mainz",
+"land": "DE",
+"start": "2026-12-02",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.landesmuseum-mainz.de/veranstaltungen"
 }
 ]

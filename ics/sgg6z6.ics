@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-sgg6z6-20261119@hmaltzahn.github.io
+DTSTAMP:20261208T143627Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270222
+SUMMARY:Work in Progress. Life for a Masterpiece – Friedemann Hahn sieht 
+ Vincent van Gogh
+LOCATION:Landesmuseum Mainz\, Mainz
+DESCRIPTION:Kunst · Landesmuseum Mainz\, Mainz\nhttps://www.landesmuseum-m
+ ainz.de/veranstaltungen
+URL:https://www.landesmuseum-mainz.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

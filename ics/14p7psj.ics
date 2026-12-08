@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14p7psj-20260821@hmaltzahn.github.io
+DTSTAMP:20261208T143627Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20270111
+SUMMARY:Freund*innenschaft
+LOCATION:Kunsthalle Mainz\, Mainz
+DESCRIPTION:Kunst · Kunsthalle Mainz\, Mainz\nhttps://www.kunsthalle-mainz
+ .de/en/exhibitions/current
+URL:https://www.kunsthalle-mainz.de/en/exhibitions/current
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-16q8k2j-20261202@hmaltzahn.github.io
+DTSTAMP:20261208T143627Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270315
+SUMMARY:Daniel Nikolaus Chodowiecki
+LOCATION:Landesmuseum Mainz (Graphische Sammlung)\, Mainz
+DESCRIPTION:Kunst · Landesmuseum Mainz (Graphische Sammlung)\, Mainz\nhttp
+ s://www.landesmuseum-mainz.de/veranstaltungen
+URL:https://www.landesmuseum-mainz.de/veranstaltungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
