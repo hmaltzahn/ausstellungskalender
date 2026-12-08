@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1tep4rv-20260611@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:South by Southeast. Re-Orienting the Collection
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/articles/south-by-southeast
+URL:https://www.emst.gr/en/articles/south-by-southeast
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

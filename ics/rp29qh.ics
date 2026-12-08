@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-rp29qh-20251112@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20261001
+SUMMARY:Changing Grounds – Stories Beyond the Record
+LOCATION:Nationalgalerie – Alexandros Soutsos Museum\, Athen
+DESCRIPTION:Kunst · Nationalgalerie – Alexandros Soutsos Museum\, Athen\
+ nhttps://www.nationalgallery.gr/en/exhibitions/changing-grounds-stories-be
+ yond-the-record-the-national-gallery-archive/
+URL:https://www.nationalgallery.gr/en/exhibitions/changing-grounds-stories-
+ beyond-the-record-the-national-gallery-archive/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

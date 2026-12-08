@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jpprpi-20260623@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20261101
+SUMMARY:Nari Ward: Until That Day
+LOCATION:DESTE Foundation Project Space (Slaughterhouse)\, Hydra
+DESCRIPTION:Kunst · DESTE Foundation Project Space (Slaughterhouse)\, Hydr
+ a\nhttps://deste.gr/hydra/nari-ward/
+URL:https://deste.gr/hydra/nari-ward/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

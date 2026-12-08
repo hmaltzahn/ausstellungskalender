@@ -7420,5 +7420,408 @@
 "ende": "2027-01-30",
 "art": "Kunst",
 "quelle": "https://www.museecocteaumenton.fr/"
+},
+{
+"titel": "Despina Meimaroglou. This Is Not a Movie",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-12-10",
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://www.emst.gr/en/exhibitions-en/despina-meimaroglou-this-is-not-a-movie"
+},
+{
+"titel": "Hera Büyüktaşçıyan. Antiphonies",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-12-10",
+"ende": "2027-10-03",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/hera-buyuktasciyan-antiphonies"
+},
+{
+"titel": "Stephen Antonakos. Journey",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-12-10",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/stephen-antonakos-journey"
+},
+{
+"titel": "An Ode to Things. Niki Kanagini. Retrospektive",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-04-02",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/niki-kanagini-an-ode-to-things-retrospective"
+},
+{
+"titel": "Margarita Athanasiou. Voices",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-11",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/articles/margarita-athanasiou-voices-2025"
+},
+{
+"titel": "South by Southeast. Re-Orienting the Collection",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-11",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/articles/south-by-southeast"
+},
+{
+"titel": "George Lappas. Spotlight",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-11",
+"ende": "2026-11-08",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/george-lappas-spotlight"
+},
+{
+"titel": "Jani Christou: Enantiodromia",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-04-02",
+"ende": "2026-11-08",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/jani-christou-enantiodromia"
+},
+{
+"titel": "Stathis Logothetis: Earth to Earth",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-04-02",
+"ende": "2026-11-08",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/stathis-logothetis-earth-to-earth"
+},
+{
+"titel": "Being – Connecting – Existing. Werke aus der EMST-Sammlung",
+"ort": "Städtische Kunstgalerie Chania",
+"stadt": "Chania",
+"land": "GR",
+"start": "2026-11-21",
+"ende": "2027-05-16",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/being-relating-existing-works-from-the-emst-collection"
+},
+{
+"titel": "William Kentridge: Imitate the Sleep of Stones. Orpheus und Eurydike",
+"ort": "Archäologisches Nationalmuseum",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-30",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.namuseum.gr/en/"
+},
+{
+"titel": "Belle Époque",
+"ort": "Basil & Elise Goulandris Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-31",
+"ende": "2027-02-15",
+"art": "Kunst",
+"quelle": "https://goulandris.gr/en/visit/be-athens"
+},
+{
+"titel": "Jannis Psychopedis: Landscapes of Memory. The Ones I Kept",
+"ort": "Basil & Elise Goulandris Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-05-20",
+"ende": "2026-10-04",
+"art": "Kunst",
+"quelle": "https://goulandris.gr/en/exhibition/jannis-psychopedis"
+},
+{
+"titel": "From Monet to Warhol. Drei Generationen, eine Sammlung",
+"ort": "Basil & Elise Goulandris Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2025-12-06",
+"ende": "2026-04-11",
+"art": "Kunst",
+"quelle": "https://goulandris.gr/en/exhibition/from-monet-to-warhol"
+},
+{
+"titel": "Germaine Richier (1902–1959). Conversations",
+"ort": "Museum of Contemporary Art (Goulandris Foundation)",
+"stadt": "Andros",
+"land": "GR",
+"start": "2026-06-14",
+"ende": "2026-09-27",
+"art": "Kunst",
+"quelle": "https://goulandris.gr/en/exhibition/germaine-richier"
+},
+{
+"titel": "Cahiers d'Art. 100 Jahre",
+"ort": "Benaki Museum (Koumbari)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-14",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.benaki.org/"
+},
+{
+"titel": "People Power. Platon",
+"ort": "Benaki Museum (Pireos 138)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-11-05",
+"ende": "2027-01-31",
+"art": "Fotografie",
+"quelle": "https://www.benaki.org/"
+},
+{
+"titel": "Alekos Levidis: Malerei 1961–2026. Lebenslanges Spiel",
+"ort": "Benaki Museum (Pireos 138)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-08",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.benaki.org/"
+},
+{
+"titel": "Aleksandra Waliszewska: Irruption of Antiquity",
+"ort": "Benaki Museum (Koumbari)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-03",
+"ende": "2026-09-27",
+"art": "Kunst",
+"quelle": "https://www.benaki.org/"
+},
+{
+"titel": "Alexis Akrithakis. A Line like a Wave",
+"ort": "Benaki Museum (Pireos 138)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-02-12",
+"ende": "2026-05-24",
+"art": "Kunst",
+"quelle": "https://www.benaki.org/"
+},
+{
+"titel": "Jeff Koons: ‚Venus' Lespugue",
+"ort": "Museum für Kykladische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-03-20",
+"ende": "2026-09-28",
+"art": "Kunst",
+"quelle": "https://cycladic.gr/en/ektheseis/jeff-koons-afroditi-tou-lespugue/"
+},
+{
+"titel": "Barbara Kruger: Untitled (Pride and Contempt)",
+"ort": "Stavros Niarchos Foundation Cultural Center",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-04-28",
+"ende": "2026-11-01",
+"art": "Kunst",
+"quelle": "https://www.snfcc.org/en"
+},
+{
+"titel": "Kylie Manning: In an Overcast Sky",
+"ort": "B. & M. Theocharakis Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-06",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://thf.gr/en/"
+},
+{
+"titel": "Stephen Antonakos: Vectors of Time and Space",
+"ort": "B. & M. Theocharakis Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-03-18",
+"ende": "2026-07-31",
+"art": "Kunst",
+"quelle": "https://thf.gr/en/exhibition/stephen-antonakos-vectors-of-time-and-space-2/"
+},
+{
+"titel": "Yorgos Lanthimos: Photographs",
+"ort": "Onassis Stegi",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-03-07",
+"ende": "2026-05-17",
+"art": "Fotografie",
+"quelle": "https://www.onassis.org/whats-on/yorgos-lanthimos-photographs"
+},
+{
+"titel": "Tilda Swinton – Ongoing",
+"ort": "Onassis Ready",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-05-17",
+"ende": "2026-06-28",
+"art": "Kunst",
+"quelle": "https://www.onassis.org/whats-on/ongoing-tilda-swinton"
+},
+{
+"titel": "Céleste Boursier-Mougenot: clinamen",
+"ort": "Onassis Mandra",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-09-25",
+"ende": "2026-12-06",
+"art": "Kunst",
+"quelle": "https://www.onassis.org/news/onassis-stegi-new-season-starts-with-world-premieres-music-theater-and-new-venues"
+},
+{
+"titel": "Die Welt der Avantgarde. Stadt, Natur, Universum, Mensch (Sammlung Costakis)",
+"ort": "Nationalgalerie – Alexandros Soutsos Museum",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-04-15",
+"ende": "2026-09-27",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.gr/en/exhibitions/the-avant-garde-world-city-nature-universe-human/"
+},
+{
+"titel": "Changing Grounds – Stories Beyond the Record",
+"ort": "Nationalgalerie – Alexandros Soutsos Museum",
+"stadt": "Athen",
+"land": "GR",
+"start": "2025-11-12",
+"ende": "2026-09-30",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.gr/en/exhibitions/changing-grounds-stories-beyond-the-record-the-national-gallery-archive/"
+},
+{
+"titel": "Alekos Fassianos. Under the Summer Sun",
+"ort": "Nationalgalerie, Außenstelle Korfu",
+"stadt": "Korfu",
+"land": "GR",
+"start": "2026-06-26",
+"ende": "2027-01-11",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.gr/en/?p=251342"
+},
+{
+"titel": "Nari Ward: Until That Day",
+"ort": "DESTE Foundation Project Space (Slaughterhouse)",
+"stadt": "Hydra",
+"land": "GR",
+"start": "2026-06-23",
+"ende": "2026-10-31",
+"art": "Kunst",
+"quelle": "https://deste.gr/hydra/nari-ward/"
+},
+{
+"titel": "László Moholy-Nagy. Light Play",
+"ort": "MOMus – Museum für Fotografie",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-06-13",
+"ende": "2026-11-15",
+"art": "Fotografie",
+"quelle": "https://backend.momus.gr/en/exhibitions/laszlo-moholy-nagy-light-play"
+},
+{
+"titel": "Drei Wege: Constantine Manos, Nikos Economopoulos, Enri Canaj",
+"ort": "MOMus – Museum für Fotografie",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-02-19",
+"ende": "2026-05-24",
+"art": "Fotografie",
+"quelle": "https://momus.gr/en/museum/thessaloniki-museum-photography"
+},
+{
+"titel": "Orestis Pangalos. Works, graffiti, archive",
+"ort": "MOMus – Experimental Center for the Arts",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-08-27",
+"ende": "2026-10-04",
+"art": "Kunst",
+"quelle": "https://www.momus.gr/en/exhibitions/orestis-pagkalos-erga-gkrafiti-arheio"
+},
+{
+"titel": "9. Thessaloniki Biennale: everything must change",
+"ort": "MOMus – Museum für zeitgenössische Kunst",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-05-23",
+"ende": "2026-07-05",
+"art": "Kunst",
+"quelle": "https://www.momus.gr/en/museum/museum-contemporary-art"
+},
+{
+"titel": "Manousakis, Piteri, Tsatsayas: Drei Künstler aus dem Museum, das nie entstand",
+"ort": "Teloglion Foundation of Arts",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-03-04",
+"ende": "2026-05-18",
+"art": "Kunst",
+"quelle": "https://www.teloglion.gr/"
+},
+{
+"titel": "Nikos Alexiou: The Fragile Traces of Symbols",
+"ort": "Museum für zeitgenössische Kunst Kreta",
+"stadt": "Rethymno",
+"land": "GR",
+"start": "2026-05-09",
+"ende": "2026-11-06",
+"art": "Kunst",
+"quelle": "https://cca.gr/"
+},
+{
+"titel": "Rachel Feinstein – Fates",
+"ort": "Gagosian Athen",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-09-24",
+"ende": "2027-01-09",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/",
+"galerie": true
+},
+{
+"titel": "Urs Fischer: Eugène Atget",
+"ort": "Gagosian Athen",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-09",
+"ende": "2026-09-12",
+"art": "Kunst",
+"quelle": "https://gagosian.com/press/press-releases/download/2026/gagosian-to-exhibit-new-large-scale-paintings-by-urs-fischer-in-athens/",
+"galerie": true
+},
+{
+"titel": "Tom Wesselmann: Seascapes, Still Lifes, and Nudes",
+"ort": "Gagosian Athen",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-03-17",
+"ende": "2026-05-30",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/",
+"galerie": true
 }
 ]

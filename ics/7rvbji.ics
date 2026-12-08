@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7rvbji-20260320@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260929
+SUMMARY:Jeff Koons: ‚Venus' Lespugue
+LOCATION:Museum für Kykladische Kunst\, Athen
+DESCRIPTION:Kunst · Museum für Kykladische Kunst\, Athen\nhttps://cycladi
+ c.gr/en/ektheseis/jeff-koons-afroditi-tou-lespugue/
+URL:https://cycladic.gr/en/ektheseis/jeff-koons-afroditi-tou-lespugue/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

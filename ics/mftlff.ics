@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-mftlff-20260827@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20261005
+SUMMARY:Orestis Pangalos. Works\, graffiti\, archive
+LOCATION:MOMus – Experimental Center for the Arts\, Thessaloniki
+DESCRIPTION:Kunst · MOMus – Experimental Center for the Arts\, Thessalon
+ iki\nhttps://www.momus.gr/en/exhibitions/orestis-pagkalos-erga-gkrafiti-ar
+ heio
+URL:https://www.momus.gr/en/exhibitions/orestis-pagkalos-erga-gkrafiti-arhe
+ io
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

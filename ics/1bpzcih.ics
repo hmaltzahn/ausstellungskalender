@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bpzcih-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:Alekos Levidis: Malerei 1961–2026. Lebenslanges Spiel
+LOCATION:Benaki Museum (Pireos 138)\, Athen
+DESCRIPTION:Kunst · Benaki Museum (Pireos 138)\, Athen\nhttps://www.benaki
+ .org/
+URL:https://www.benaki.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fo1gkh-20260611@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20261109
+SUMMARY:George Lappas. Spotlight
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/exhibitions-en/george-lappas-spotlight
+URL:https://www.emst.gr/en/exhibitions-en/george-lappas-spotlight
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

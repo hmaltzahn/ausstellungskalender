@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-flons-20261006@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270222
+SUMMARY:Kylie Manning: In an Overcast Sky
+LOCATION:B. & M. Theocharakis Foundation\, Athen
+DESCRIPTION:Kunst · B. & M. Theocharakis Foundation\, Athen\nhttps://thf.g
+ r/en/
+URL:https://thf.gr/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

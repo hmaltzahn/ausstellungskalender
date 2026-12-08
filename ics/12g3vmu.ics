@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12g3vmu-20260402@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20270215
+SUMMARY:An Ode to Things. Niki Kanagini. Retrospektive
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/exhibitions-en/niki-kanagini-an-ode-to-thing
+ s-retrospective
+URL:https://www.emst.gr/en/exhibitions-en/niki-kanagini-an-ode-to-things-re
+ trospective
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

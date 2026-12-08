@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ey8odu-20260212@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260525
+SUMMARY:Alexis Akrithakis. A Line like a Wave
+LOCATION:Benaki Museum (Pireos 138)\, Athen
+DESCRIPTION:Kunst · Benaki Museum (Pireos 138)\, Athen\nhttps://www.benaki
+ .org/
+URL:https://www.benaki.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

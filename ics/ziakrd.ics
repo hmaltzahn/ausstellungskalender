@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ziakrd-20260626@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20270112
+SUMMARY:Alekos Fassianos. Under the Summer Sun
+LOCATION:Nationalgalerie\, Außenstelle Korfu\, Korfu
+DESCRIPTION:Kunst · Nationalgalerie\, Außenstelle Korfu\, Korfu\nhttps://
+ www.nationalgallery.gr/en/?p=251342
+URL:https://www.nationalgallery.gr/en/?p=251342
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

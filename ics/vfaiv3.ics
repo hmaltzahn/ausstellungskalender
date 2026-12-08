@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vfaiv3-20260517@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260629
+SUMMARY:Tilda Swinton – Ongoing
+LOCATION:Onassis Ready\, Athen
+DESCRIPTION:Kunst · Onassis Ready\, Athen\nhttps://www.onassis.org/whats-o
+ n/ongoing-tilda-swinton
+URL:https://www.onassis.org/whats-on/ongoing-tilda-swinton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

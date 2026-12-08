@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1jsrbqn-20251206@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20260412
+SUMMARY:From Monet to Warhol. Drei Generationen\, eine Sammlung
+LOCATION:Basil & Elise Goulandris Foundation\, Athen
+DESCRIPTION:Kunst · Basil & Elise Goulandris Foundation\, Athen\nhttps://g
+ oulandris.gr/en/exhibition/from-monet-to-warhol
+URL:https://goulandris.gr/en/exhibition/from-monet-to-warhol
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

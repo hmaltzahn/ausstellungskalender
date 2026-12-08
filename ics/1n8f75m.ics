@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n8f75m-20261210@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270419
+SUMMARY:Despina Meimaroglou. This Is Not a Movie
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Fotografie · EMST – Nationalmuseum für zeitgenössische Kun
+ st\, Athen\nhttps://www.emst.gr/en/exhibitions-en/despina-meimaroglou-this
+ -is-not-a-movie
+URL:https://www.emst.gr/en/exhibitions-en/despina-meimaroglou-this-is-not-a
+ -movie
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

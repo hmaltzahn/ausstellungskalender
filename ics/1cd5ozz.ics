@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1cd5ozz-20261210@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20271004
+SUMMARY:Hera Büyüktaşçıyan. Antiphonies
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/exhibitions-en/hera-buyuktasciyan-antiphonie
+ s
+URL:https://www.emst.gr/en/exhibitions-en/hera-buyuktasciyan-antiphonies
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-z6zztn-20261031@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270216
+SUMMARY:Belle Époque
+LOCATION:Basil & Elise Goulandris Foundation\, Athen
+DESCRIPTION:Kunst · Basil & Elise Goulandris Foundation\, Athen\nhttps://g
+ oulandris.gr/en/visit/be-athens
+URL:https://goulandris.gr/en/visit/be-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

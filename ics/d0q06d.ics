@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-d0q06d-20260924@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20270110
+SUMMARY:Rachel Feinstein – Fates
+LOCATION:Gagosian Athen\, Athen
+DESCRIPTION:Kunst · Gagosian Athen\, Athen\nhttps://gagosian.com/exhibitio
+ ns/
+URL:https://gagosian.com/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

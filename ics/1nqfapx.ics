@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nqfapx-20261105@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270201
+SUMMARY:People Power. Platon
+LOCATION:Benaki Museum (Pireos 138)\, Athen
+DESCRIPTION:Fotografie · Benaki Museum (Pireos 138)\, Athen\nhttps://www.b
+ enaki.org/
+URL:https://www.benaki.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

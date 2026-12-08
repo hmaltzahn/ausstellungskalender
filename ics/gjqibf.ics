@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gjqibf-20260304@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260519
+SUMMARY:Manousakis\, Piteri\, Tsatsayas: Drei Künstler aus dem Museum\, da
+ s nie entstand
+LOCATION:Teloglion Foundation of Arts\, Thessaloniki
+DESCRIPTION:Kunst · Teloglion Foundation of Arts\, Thessaloniki\nhttps://w
+ ww.teloglion.gr/
+URL:https://www.teloglion.gr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19xg3gi-20260318@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260801
+SUMMARY:Stephen Antonakos: Vectors of Time and Space
+LOCATION:B. & M. Theocharakis Foundation\, Athen
+DESCRIPTION:Kunst · B. & M. Theocharakis Foundation\, Athen\nhttps://thf.g
+ r/en/exhibition/stephen-antonakos-vectors-of-time-and-space-2/
+URL:https://thf.gr/en/exhibition/stephen-antonakos-vectors-of-time-and-spac
+ e-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

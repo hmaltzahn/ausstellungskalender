@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pi6ewt-20260520@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20261005
+SUMMARY:Jannis Psychopedis: Landscapes of Memory. The Ones I Kept
+LOCATION:Basil & Elise Goulandris Foundation\, Athen
+DESCRIPTION:Kunst · Basil & Elise Goulandris Foundation\, Athen\nhttps://g
+ oulandris.gr/en/exhibition/jannis-psychopedis
+URL:https://goulandris.gr/en/exhibition/jannis-psychopedis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

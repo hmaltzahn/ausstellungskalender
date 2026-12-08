@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ur8lfr-20260428@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20261102
+SUMMARY:Barbara Kruger: Untitled (Pride and Contempt)
+LOCATION:Stavros Niarchos Foundation Cultural Center\, Athen
+DESCRIPTION:Kunst · Stavros Niarchos Foundation Cultural Center\, Athen\nh
+ ttps://www.snfcc.org/en
+URL:https://www.snfcc.org/en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

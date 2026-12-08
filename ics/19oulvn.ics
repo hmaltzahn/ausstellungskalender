@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19oulvn-20260219@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260525
+SUMMARY:Drei Wege: Constantine Manos\, Nikos Economopoulos\, Enri Canaj
+LOCATION:MOMus – Museum für Fotografie\, Thessaloniki
+DESCRIPTION:Fotografie · MOMus – Museum für Fotografie\, Thessaloniki\n
+ https://momus.gr/en/museum/thessaloniki-museum-photography
+URL:https://momus.gr/en/museum/thessaloniki-museum-photography
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

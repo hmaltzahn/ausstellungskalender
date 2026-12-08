@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-a2z50a-20260509@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20261107
+SUMMARY:Nikos Alexiou: The Fragile Traces of Symbols
+LOCATION:Museum für zeitgenössische Kunst Kreta\, Rethymno
+DESCRIPTION:Kunst · Museum für zeitgenössische Kunst Kreta\, Rethymno\nh
+ ttps://cca.gr/
+URL:https://cca.gr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

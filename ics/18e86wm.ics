@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18e86wm-20260609@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260913
+SUMMARY:Urs Fischer: Eugène Atget
+LOCATION:Gagosian Athen\, Athen
+DESCRIPTION:Kunst · Gagosian Athen\, Athen\nhttps://gagosian.com/press/pre
+ ss-releases/download/2026/gagosian-to-exhibit-new-large-scale-paintings-by
+ -urs-fischer-in-athens/
+URL:https://gagosian.com/press/press-releases/download/2026/gagosian-to-exh
+ ibit-new-large-scale-paintings-by-urs-fischer-in-athens/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

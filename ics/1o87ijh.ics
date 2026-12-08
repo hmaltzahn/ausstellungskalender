@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1o87ijh-20261030@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270125
+SUMMARY:William Kentridge: Imitate the Sleep of Stones. Orpheus und Eurydik
+ e
+LOCATION:Archäologisches Nationalmuseum\, Athen
+DESCRIPTION:Kunst · Archäologisches Nationalmuseum\, Athen\nhttps://www.n
+ amuseum.gr/en/
+URL:https://www.namuseum.gr/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

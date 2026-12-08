@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yfag3s-20260523@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260706
+SUMMARY:9. Thessaloniki Biennale: everything must change
+LOCATION:MOMus – Museum für zeitgenössische Kunst\, Thessaloniki
+DESCRIPTION:Kunst · MOMus – Museum für zeitgenössische Kunst\, Thessal
+ oniki\nhttps://www.momus.gr/en/museum/museum-contemporary-art
+URL:https://www.momus.gr/en/museum/museum-contemporary-art
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

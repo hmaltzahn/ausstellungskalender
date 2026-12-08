@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gp9rff-20260614@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260928
+SUMMARY:Germaine Richier (1902–1959). Conversations
+LOCATION:Museum of Contemporary Art (Goulandris Foundation)\, Andros
+DESCRIPTION:Kunst · Museum of Contemporary Art (Goulandris Foundation)\, A
+ ndros\nhttps://goulandris.gr/en/exhibition/germaine-richier
+URL:https://goulandris.gr/en/exhibition/germaine-richier
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

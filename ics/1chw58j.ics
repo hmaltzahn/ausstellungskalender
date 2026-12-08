@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1chw58j-20260307@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260518
+SUMMARY:Yorgos Lanthimos: Photographs
+LOCATION:Onassis Stegi\, Athen
+DESCRIPTION:Fotografie · Onassis Stegi\, Athen\nhttps://www.onassis.org/wh
+ ats-on/yorgos-lanthimos-photographs
+URL:https://www.onassis.org/whats-on/yorgos-lanthimos-photographs
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

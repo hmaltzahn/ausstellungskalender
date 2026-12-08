@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ky5snt-20260611@hmaltzahn.github.io
+DTSTAMP:20261208T230828Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20270215
+SUMMARY:Margarita Athanasiou. Voices
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/articles/margarita-athanasiou-voices-2025
+URL:https://www.emst.gr/en/articles/margarita-athanasiou-voices-2025
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
