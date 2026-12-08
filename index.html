@@ -160,6 +160,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="more" id="merkShare" type="button">Merkliste teilen</button>
     <span class="copied" id="merkMsg" aria-live="polite"></span>
   </div>
+  <div class="grp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
   <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
 </div></section>
 
@@ -259,7 +260,7 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',cities:new Set(),q:'',merk:false};
+const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',cities:new Set(),q:'',merk:false};
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 const RKEY='ak-zurueck';
@@ -313,7 +314,7 @@ const gcal=x=>{const s=pd(x.start)||today,e=pd(x.ende)||s;const f=d=>`${d.getFul
   const e1=new Date(e.getTime()+DAY);
   return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.titel)+'&dates='+f(s)+'/'+f(e1)+'&location='+encodeURIComponent(x.ort+', '+x.stadt)+'&details='+encodeURIComponent('Quelle: '+(x.quelle||''))};
 
-function match(x,ohneStadt){
+function match(x,ohneStadt,ohneLand){
   const s=pd(x.start),e=pd(x.ende);
   const past=!!(e&&e<today);
   if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
@@ -323,6 +324,7 @@ function match(x,ohneStadt){
   if(st.typ==='museum'&&x.galerie)return false;
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
+  if(!ohneLand&&st.land==='EU'&&st.lk&&x.land!==st.lk)return false;
   if(!ohneStadt&&st.cities.size&&!st.cities.has(x.stadt))return false;
   const running=(!s||s<=today)&&(!e||e>=today);
   if(st.zeit==='jetzt'&&!running)return false;
@@ -353,6 +355,23 @@ function card(x){
   </article>`;
 }
 
+const LANDNAME={FR:'Frankreich',UK:'Großbritannien',NL:'Niederlande',AT:'Österreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Dänemark',BE:'Belgien',LU:'Luxemburg',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Türkei',IE:'Irland',EE:'Estland',LV:'Lettland',LT:'Litauen',HR:'Kroatien',SI:'Slowenien',RO:'Rumänien',BG:'Bulgarien',RS:'Serbien',MT:'Malta',CY:'Zypern',IS:'Island',MC:'Monaco'};
+let alleLaender=false;
+const TOP_LAENDER=8;
+function renderLands(){
+  const grp=document.getElementById('lkGrp');
+  if(st.land!=='EU'){grp.style.display='none';st.lk='';return}
+  grp.style.display='';
+  const cnt={};data.filter(x=>match(x,true,true)).forEach(x=>cnt[x.land]=(cnt[x.land]||0)+1);
+  if(st.lk&&!(st.lk in cnt))cnt[st.lk]=0;
+  const sorted=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||(LANDNAME[a]||a).localeCompare(LANDNAME[b]||b,'de'));
+  const viele=sorted.length>TOP_LAENDER+2;
+  let codes=(!viele||alleLaender)?sorted:sorted.slice(0,TOP_LAENDER);
+  if(st.lk&&!codes.includes(st.lk))codes=codes.concat(st.lk);
+  const chip=c=>`<button class="chip city" data-lk="${c}" aria-pressed="${st.lk===c}" type="button">${esc(LANDNAME[c]||c)}<span class="n">${cnt[c]}</span></button>`;
+  const mehr=viele?`<button class="chip more-cities" id="moreLands" type="button" aria-expanded="${alleLaender}">${alleLaender?'▴ Weniger anzeigen':`▾ Alle ${sorted.length} Länder`}</button>`:'';
+  document.getElementById('lks').innerHTML=`<button class="chip city" data-lk="" aria-pressed="${!st.lk}" type="button">Alle Länder</button>`+codes.map(chip).join('')+mehr;
+}
 let alleStaedte=false;
 const TOP_STAEDTE=12;
 function renderCities(){
@@ -382,6 +401,7 @@ function render(){
   document.getElementById('datumChip').setAttribute('aria-pressed',st.zeit==='datum');
   const di=document.getElementById('datum');if(di.value!==st.datum)di.value=st.datum||'';
   document.querySelectorAll('[data-land]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.land===st.land));
+  renderLands();
   renderCities();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
@@ -416,10 +436,12 @@ document.addEventListener('click',ev=>{
   if(b.dataset.art){st.art=b.dataset.art}
   else if(b.dataset.typ){st.typ=b.dataset.typ}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
-  else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
+  else if(b.dataset.land){st.land=b.dataset.land;st.lk='';st.cities.clear()}
+  else if(b.id==='moreLands'){alleLaender=!alleLaender;renderLands();return}
+  else if(b.dataset.lk!==undefined){const c=b.dataset.lk;st.lk=(!c||st.lk===c)?'':c;st.cities.clear()}
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
