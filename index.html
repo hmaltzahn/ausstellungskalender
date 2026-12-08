@@ -155,7 +155,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-land="DE" aria-pressed="false" type="button">Deutschland</button>
     <button class="chip" data-land="EU" aria-pressed="false" type="button">Übriges Europa</button>
   </div>
-  <div class="grp"><span class="lbl">Merkliste</span>
+  <div class="grp merkgrp"><span class="lbl">Merkliste</span>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Nur Merkliste <span class="n" id="merkN">0</span></button>
     <button class="more" id="merkShare" type="button">Merkliste teilen</button>
     <button class="more" id="merkClear" type="button">Merkliste leeren</button>
@@ -167,6 +167,9 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 
 <style>
 main.band{padding-top:24px}
+.merkhint{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:#fff6d6;border:1px solid #e9cf7a;border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:#3b3214}
+.merkhint[hidden]{display:none}
+body.merk-on .filters .grp:not(.merkgrp),body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
 .count{color:var(--mute);margin:0 0 20px;font-size:15px}
 .month{margin:32px 0 12px;font-size:22px;font-weight:700;display:flex;gap:10px;align-items:baseline}
 .month small{font:500 14px Inter,sans-serif;color:var(--mute)}
@@ -243,6 +246,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <p class="note" id="shMsg" aria-live="polite"></p>
 </div></div>
 <main class="band"><div class="wrap">
+  <div class="merkhint" id="merkHint" hidden><span>★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.</span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
   <p class="count" id="count">Ausstellungen werden geladen …</p>
   <div id="out"></div>
 </div></main>
@@ -416,6 +420,7 @@ function render(){
   const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
+  document.getElementById('merkHint').hidden=!st.merk;document.body.classList.toggle('merk-on',!!st.merk);
   document.getElementById('merkShare').disabled=!live.length;
   document.getElementById('merkClear').disabled=!merk.size;
   const PAST=st.zeit==='vorbei'&&!st.merk;
@@ -435,6 +440,8 @@ document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
   if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
+  if(b.id==='merkExit'){st.merk=false;save();render();return}
+  if(st.merk&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined))st.merk=false;
   if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
@@ -460,7 +467,7 @@ document.addEventListener('click',ev=>{
   save();render();
 });
 const dIn=document.getElementById('datum');
-dIn.addEventListener('change',()=>{st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
+dIn.addEventListener('change',()=>{st.merk=false;st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
@@ -603,9 +610,9 @@ function showSugg(){
     html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
   sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
 const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
-const setQ=v=>{q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
+const setQ=v=>{if(v)st.merk=false;q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
 const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
-q.addEventListener('input',()=>{st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+q.addEventListener('input',()=>{st.merk=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
 q.addEventListener('focus',showSugg);
 q.addEventListener('keydown',e=>{
   const lis=[...sugg.querySelectorAll('li[data-i]')];
