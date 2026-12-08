@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ctnekb-20271009@hmaltzahn.github.io
+DTSTAMP:20261208T143035Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20280214
+SUMMARY:Social Fabric. Soziales Gewebe
+LOCATION:Kunsthalle Jesuitenkirche\, Aschaffenburg
+DESCRIPTION:Kunst · Kunsthalle Jesuitenkirche\, Aschaffenburg\nhttps://www
+ .museen-aschaffenburg.de/Start/khj/EN_index_1003_1510.html?tMkI=khj&nAK=10
+ 82&mkn=0
+URL:https://www.museen-aschaffenburg.de/Start/khj/EN_index_1003_1510.html?t
+ MkI=khj&nAK=1082&mkn=0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

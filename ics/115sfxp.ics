@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-115sfxp-20270213@hmaltzahn.github.io
+DTSTAMP:20261208T143035Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270518
+SUMMARY:Harry Hachmeister
+LOCATION:Museum im Kulturspeicher (MiK)\, Würzburg
+DESCRIPTION:Kunst · Museum im Kulturspeicher (MiK)\, Würzburg\nhttps://ww
+ w.kulturspeicher.de/ausstellungen/wechselausstellungen/index.html
+URL:https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/index.
+ html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

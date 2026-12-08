@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wuscrj-20260430@hmaltzahn.github.io
+DTSTAMP:20261208T143035Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20270211
+SUMMARY:A European Collection. Meisterwerke aus dem Khanenko-Museum in Kyji
+ w
+LOCATION:Christian Schad Museum\, Aschaffenburg
+DESCRIPTION:Kunst · Christian Schad Museum\, Aschaffenburg\nhttps://www.mu
+ seen-aschaffenburg.de/Christian-Schad-Museum/EN_index_1081.html
+URL:https://www.museen-aschaffenburg.de/Christian-Schad-Museum/EN_index_108
+ 1.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
