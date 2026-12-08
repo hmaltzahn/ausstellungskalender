@@ -199,6 +199,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}
 .totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 14px;border:0;border-radius:22px;background:var(--ink);color:var(--bg);font:600 14px/1 Inter,system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
+footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .totop span{font-size:18px;line-height:1}
 @media print{.totop{display:none}}
 </style>
@@ -216,6 +217,7 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
     <button class="btn small" id="calClose" type="button">Schließen</button>
   </div>
   <p class="note" id="calNote"></p>
+  <label class="note" style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="checkbox" id="calRemember" checked> Diese Wahl merken und künftig direkt öffnen</label>
 </div></div>
 <div class="sheet" id="shareSheet" hidden role="dialog" aria-modal="true" aria-labelledby="shareT"><div>
   <h3 id="shareT">Merkliste teilen</h3>
@@ -236,7 +238,7 @@ footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{
 </div></main>
 
 <footer class="band"><div class="wrap">
-  Alle Angaben ohne Gewähr. Termine bitte vor dem Besuch beim Museum prüfen. · <a href="impressum.html#abo">Google-Kalender-Abo</a> · <a href="impressum.html">Impressum &amp; Datenschutz</a>
+  Alle Angaben ohne Gewähr. Termine bitte vor dem Besuch beim Museum prüfen. · <a href="impressum.html#abo">Google-Kalender-Abo</a> · <a href="impressum.html">Impressum &amp; Datenschutz</a><span id="calResetWrap" hidden> · <a href="#" id="calReset">Kalender-Wahl ändern</a></span>
 </div></footer>
 
 <script>
@@ -272,12 +274,17 @@ function icsFor(x){
     ...(x.quelle?['URL:'+x.quelle]:[]),'TRANSP:TRANSPARENT','END:VEVENT','END:VCALENDAR'];
   return L.map(icsFold).join('\r\n')+'\r\n';
 }
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+const calResetShow=()=>{const w=document.getElementById('calResetWrap');if(w)w.hidden=!lsGet('ak-cal')};
 function khash(x){let h=0;for(const c of kid(x))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)}
 function addToCal(x){
   const txt=icsFor(x),name=(x.titel.replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,60)||'Ausstellung')+'.ics';
   const fileUrl=new URL('ics/'+khash(x)+'.ics',location.href).href;
   if(isIOS&&!standalone){location.href=fileUrl;return}
   if(isIOS||isAndroid){const F=document.getElementById('calF'),N=document.getElementById('calNote');
+    const fUrl=isIOS?'x-safari-'+fileUrl:fileUrl,pref=lsGet('ak-cal');
+    if(pref==='g'){window.open(gcal(x),'_blank');return}
+    if(pref==='f'){location.href=fUrl;return}
     document.getElementById('calName').textContent=x.titel;document.getElementById('calG').href=gcal(x);
     if(isIOS){F.href='x-safari-'+fileUrl;F.textContent='Apple Kalender';F.removeAttribute('target');
       N.textContent='„Apple Kalender“ öffnet den Termin kurz in Safari. Dort auf „Hinzufügen“ tippen.'}
@@ -439,7 +446,12 @@ function oneShare(x){
   shareTitle='Ausstellung: '+x.titel;
   openShare('Ausstellung weiterleiten','Ausstellungstipp: '+x.titel,false);
 }
-document.getElementById('calSheet').addEventListener('click',e=>{if(e.target.id==='calSheet'||e.target.closest('#calG,#calF'))document.getElementById('calSheet').hidden=true});
+document.getElementById('calSheet').addEventListener('click',e=>{const a=e.target.closest('#calG,#calF');
+  if(a&&document.getElementById('calRemember').checked){lsSet('ak-cal',a.id==='calG'?'g':'f');calResetShow()}
+  if(e.target.id==='calSheet'||a)document.getElementById('calSheet').hidden=true});
+document.getElementById('calReset').addEventListener('click',e=>{e.preventDefault();lsSet('ak-cal',null);calResetShow();alertMsg()});
+function alertMsg(){const w=document.getElementById('calResetWrap');w.hidden=false;w.textContent=' · Kalender-Wahl zurückgesetzt';setTimeout(()=>{w.innerHTML=' · <a href="#" id="calReset">Kalender-Wahl ändern</a>';w.hidden=true;document.getElementById('calReset').addEventListener('click',e=>{e.preventDefault();lsSet('ak-cal',null);calResetShow();alertMsg()})},2500)}
+calResetShow();
 document.getElementById('shareSheet').addEventListener('click',e=>{if(e.target.id==='shareSheet')e.target.hidden=true});
 function copyShare(){
   const ta=document.getElementById('shareTxt'),ok=()=>{document.getElementById('shMsg').textContent='Kopiert. Jetzt in E-Mail, WhatsApp oder eine Nachricht einfügen.'};
