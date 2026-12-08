@@ -194,6 +194,10 @@ main.band{padding-top:24px}
 .empty{padding:48px 0;color:var(--mute);text-align:center}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer a{color:var(--kunst);font-weight:600;text-decoration:none}footer a:hover{text-decoration:underline}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:6px;height:44px;padding:0 16px 0 14px;border:0;border-radius:22px;background:var(--ink);color:var(--bg);font:600 14px/1 Inter,system-ui,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.25);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop span{font-size:18px;line-height:1}
+@media print{.totop{display:none}}
 </style>
 <div class="sheet" id="installSheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetT"><div>
   <h3 id="sheetT">Auf den Home-Bildschirm legen</h3>
@@ -499,6 +503,13 @@ qClear.addEventListener('click',()=>{setQ('');q.focus()});
 fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();render()})
  .catch(()=>{document.getElementById('count').textContent='Die Ausstellungsdaten konnten nicht geladen werden.'});
 }
+</script>
+<button class="totop" id="totop" type="button" aria-label="Nach oben"><span>↑</span>Nach oben</button>
+<script>
+(function(){const b=document.getElementById('totop');let t=0;
+function u(){b.classList.toggle('show',scrollY>innerHeight*1.2)}
+addEventListener('scroll',()=>{if(!t){t=requestAnimationFrame(()=>{t=0;u()})}},{passive:true});u();
+b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'})});})();
 </script>
 </body>
 </html>
