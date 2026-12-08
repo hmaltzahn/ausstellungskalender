@@ -158,6 +158,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="grp"><span class="lbl">Merkliste</span>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Nur Merkliste <span class="n" id="merkN">0</span></button>
     <button class="more" id="merkShare" type="button">Merkliste teilen</button>
+    <button class="more" id="merkClear" type="button">Merkliste leeren</button>
     <span class="copied" id="merkMsg" aria-live="polite"></span>
   </div>
   <div class="grp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
@@ -416,6 +417,7 @@ function render(){
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   document.getElementById('merkShare').disabled=!live.length;
+  document.getElementById('merkClear').disabled=!merk.size;
   const PAST=st.zeit==='vorbei'&&!st.merk;
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
@@ -433,6 +435,7 @@ document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
   if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
+  if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
   if(b.dataset.share!==undefined){const x=data.find(y=>kid(y)===b.dataset.share);if(x)oneShare(x);return}
