@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-h4hsjz-20260529@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260901
+SUMMARY:Athens Photo World: Die Fußball-WM 1930–2026 (Associated Press)
+LOCATION:Nationalgarten (Open Air)\, Athen
+DESCRIPTION:Fotografie · Nationalgarten (Open Air)\, Athen\nhttps://www.ap
+ w.gr/en/
+URL:https://www.apw.gr/en/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vzmjsm-20261008@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270201
+SUMMARY:Danae Stratou: AFALES | NAVELS
+LOCATION:annexM – Megaron Athener Konzerthaus\, Athen
+DESCRIPTION:Kunst · annexM – Megaron Athener Konzerthaus\, Athen\nhttps:
+ //www.megaron.gr/en/event/annech-m-danae-stratou-afales-navels/
+URL:https://www.megaron.gr/en/event/annech-m-danae-stratou-afales-navels/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

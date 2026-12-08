@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8fozy7-20251006@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20251006
+DTEND;VALUE=DATE:20261101
+SUMMARY:Michael Rakowitz: Lamassu of Nineveh
+LOCATION:Akropolismuseum (Garten\, Westflügel)\, Athen
+DESCRIPTION:Kunst · Akropolismuseum (Garten\, Westflügel)\, Athen\nhttps:
+ //www.theacropolismuseum.gr/en/node/26651
+URL:https://www.theacropolismuseum.gr/en/node/26651
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

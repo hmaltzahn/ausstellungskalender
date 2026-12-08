@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1inabd4-20260610@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260727
+SUMMARY:Athens Photo Festival 2026
+LOCATION:Benaki Museum (Pireos 138)\, Athen
+DESCRIPTION:Fotografie · Benaki Museum (Pireos 138)\, Athen\nhttps://photo
+ festival.gr/aphf26/
+URL:https://photofestival.gr/aphf26/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

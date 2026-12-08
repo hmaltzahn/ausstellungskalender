@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-224hi6-20260327@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260701
+SUMMARY:Together\, Visible (MOMus – Museum für Fotografie)
+LOCATION:Stavros Niarchos Park (Open Air\, SNFCC)\, Athen
+DESCRIPTION:Fotografie · Stavros Niarchos Park (Open Air\, SNFCC)\, Athen\
+ nhttps://www.momus.gr/en/exhibitions/mazi-orates
+URL:https://www.momus.gr/en/exhibitions/mazi-orates
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

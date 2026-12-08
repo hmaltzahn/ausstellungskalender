@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-paoygq-20260926@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20261130
+SUMMARY:Photometria 2026 – 18. Internationales Fotofestival
+LOCATION:Photometria Photography Center und weitere Orte\, Ioannina
+DESCRIPTION:Fotografie · Photometria Photography Center und weitere Orte\,
+  Ioannina\nhttps://www.photometria.gr/en/program26/
+URL:https://www.photometria.gr/en/program26/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rbba4y-20260618@hmaltzahn.github.io
+DTSTAMP:20261208T232218Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20261127
+SUMMARY:Gen X: Tales from the Forgotten Generation (Sammlung Dakis Joannou)
+LOCATION:DESTE Foundation for Contemporary Art\, Athen
+DESCRIPTION:Kunst · DESTE Foundation for Contemporary Art\, Athen\nhttps:/
+ /deste.gr/
+URL:https://deste.gr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

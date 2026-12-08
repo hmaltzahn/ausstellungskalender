@@ -7823,5 +7823,85 @@
 "art": "Kunst",
 "quelle": "https://gagosian.com/exhibitions/",
 "galerie": true
+},
+{
+"titel": "Athens Photo Festival 2026",
+"ort": "Benaki Museum (Pireos 138)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-10",
+"ende": "2026-07-26",
+"art": "Fotografie",
+"quelle": "https://photofestival.gr/aphf26/"
+},
+{
+"titel": "Photometria 2026 – 18. Internationales Fotofestival",
+"ort": "Photometria Photography Center und weitere Orte",
+"stadt": "Ioannina",
+"land": "GR",
+"start": "2026-09-26",
+"ende": "2026-11-29",
+"art": "Fotografie",
+"quelle": "https://www.photometria.gr/en/program26/"
+},
+{
+"titel": "Athens Photo World: Die Fußball-WM 1930–2026 (Associated Press)",
+"ort": "Nationalgarten (Open Air)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-05-29",
+"ende": "2026-08-31",
+"art": "Fotografie",
+"quelle": "https://www.apw.gr/en/"
+},
+{
+"titel": "Together, Visible (MOMus – Museum für Fotografie)",
+"ort": "Stavros Niarchos Park (Open Air, SNFCC)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-03-27",
+"ende": "2026-06-30",
+"art": "Fotografie",
+"quelle": "https://www.momus.gr/en/exhibitions/mazi-orates"
+},
+{
+"titel": "Michael Rakowitz: What You Leave Behind Is Not What Is Engraved",
+"ort": "Altes Akropolismuseum (NEON)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-11-23",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://neon.org.gr/"
+},
+{
+"titel": "Michael Rakowitz: Lamassu of Nineveh",
+"ort": "Akropolismuseum (Garten, Westflügel)",
+"stadt": "Athen",
+"land": "GR",
+"start": "2025-10-06",
+"ende": "2026-10-31",
+"art": "Kunst",
+"quelle": "https://www.theacropolismuseum.gr/en/node/26651"
+},
+{
+"titel": "Gen X: Tales from the Forgotten Generation (Sammlung Dakis Joannou)",
+"ort": "DESTE Foundation for Contemporary Art",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-06-18",
+"ende": "2026-11-26",
+"art": "Kunst",
+"quelle": "https://deste.gr/"
+},
+{
+"titel": "Danae Stratou: AFALES | NAVELS",
+"ort": "annexM – Megaron Athener Konzerthaus",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-08",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.megaron.gr/en/event/annech-m-danae-stratou-afales-navels/"
 }
 ]
