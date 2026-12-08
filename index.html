@@ -100,6 +100,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 .datechip[aria-pressed=true] input{color:var(--bg)}
 .datechip[aria-pressed=true] input::-webkit-calendar-picker-indicator{filter:invert(1)}
 .cities{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.chip.more-cities{background:transparent;border-style:dashed;opacity:.85}
 .city{min-height:36px;padding:6px 12px;font-size:14px}
 .city .n{color:var(--mute);margin-left:4px;font-size:12px}
 .city[aria-pressed=true] .n{color:inherit;opacity:.7}
@@ -352,13 +353,25 @@ function card(x){
   </article>`;
 }
 
+let alleStaedte=false;
+const TOP_STAEDTE=12;
 function renderCities(){
   const pool=data.filter(x=>match(x,true));
   const cnt={};pool.forEach(x=>cnt[x.stadt]=(cnt[x.stadt]||0)+1);
   st.cities.forEach(c=>{if(!(c in cnt))cnt[c]=0});
-  const names=Object.keys(cnt).sort((a,b)=>a.localeCompare(b,'de'));
-  document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+
-    names.map(n=>`<button class="chip city" data-city="${esc(n)}" aria-pressed="${st.cities.has(n)}" type="button">${esc(n)}<span class="n">${cnt[n]}</span></button>`).join('');
+  const alpha=Object.keys(cnt).sort((a,b)=>a.localeCompare(b,'de'));
+  const viele=alpha.length>TOP_STAEDTE+3;
+  let names;
+  if(!viele||alleStaedte){names=alpha}
+  else{
+    // Die größten Städte nach Anzahl, gewählte Städte bleiben immer sichtbar
+    const top=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b,'de')).slice(0,TOP_STAEDTE);
+    st.cities.forEach(c=>{if(!top.includes(c))top.push(c)});
+    names=top;
+  }
+  const chip=n=>`<button class="chip city" data-city="${esc(n)}" aria-pressed="${st.cities.has(n)}" type="button">${esc(n)}<span class="n">${cnt[n]}</span></button>`;
+  const mehr=viele?`<button class="chip more-cities" id="moreCities" type="button" aria-expanded="${alleStaedte}">${alleStaedte?'▴ Weniger anzeigen':`▾ Alle ${alpha.length} Städte`}</button>`:'';
+  document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+names.map(chip).join('')+mehr;
 }
 
 function render(){
@@ -404,6 +417,7 @@ document.addEventListener('click',ev=>{
   else if(b.dataset.typ){st.typ=b.dataset.typ}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
   else if(b.dataset.land){st.land=b.dataset.land;st.cities.clear()}
+  else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
   else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.id==='copyAbo'){
