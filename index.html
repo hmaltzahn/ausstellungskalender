@@ -173,7 +173,7 @@ main.band{padding-top:24px}
 .card h3{font-size:19px;line-height:1.25;text-wrap:balance}
 .meta{font-size:15px;color:var(--mute)}
 .meta b{color:var(--ink);font-weight:600}
-.gtag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--mute);font-size:12px;font-weight:600;letter-spacing:.02em;vertical-align:2px}
+.otyp{display:inline-block;width:1.4em;margin-right:4px;font-size:15px;line-height:1;text-align:center}
 .dates{font-weight:600;font-size:15px;white-space:nowrap}
 .bar{height:6px;border-radius:3px;background:var(--chip);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--kunst)}
@@ -337,7 +337,7 @@ function card(x){
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
-    <div class="meta"><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${x.galerie?' <span class="gtag" title="Kommerzielle Galerie">Galerie</span>':''}</div>
+    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼':'🏛'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
