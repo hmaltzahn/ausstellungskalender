@@ -656,7 +656,7 @@ const IOS_STEPS='<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nac
 async function showInstall(){
   if(deferred&&!standalone){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
   if(standalone||!(isIOS||isAndroid)){
-    showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS+'<p class="note">Tipp: Über „Kalender weiterempfehlen“ im Menü lässt sich der Link verschicken.</p>');return}
+    showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS);return}
   if(isIOS){
     const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
     showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+IOS_STEPS);
