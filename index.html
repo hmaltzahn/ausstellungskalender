@@ -338,6 +338,8 @@ let data=[];
 const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',cities:new Set(),q:'',merk:false};
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
+// Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
+const routeUrl=x=>{const z=encodeURIComponent(x.ort+', '+x.stadt);return isIOS?'https://maps.apple.com/?daddr='+z:'https://www.google.com/maps/dir/?api=1&destination='+z};
 const RKEY='ak-zurueck';
 addEventListener('pageshow',e=>{if(e.persisted){try{sessionStorage.removeItem(RKEY)}catch(_){}}});
 document.addEventListener('click',ev=>{const a=ev.target.closest('a.more');if(!a||!SAMETAB)return;
@@ -468,7 +470,7 @@ function card(x){
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
-    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a></div>
+    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a><a href="${esc(routeUrl(x))}" class="route"${isIOS?'':' target="_blank"'} rel="noopener" aria-label="Route zu ${esc(x.ort)} in der Karten-App">🧭 Route</a></div>
   </article>`;
 }
 
