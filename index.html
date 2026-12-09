@@ -171,6 +171,10 @@ main.band{padding-top:24px}
 .merkhint{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:#fff6d6;border:1px solid #e9cf7a;border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:#3b3214}
 .merkhint[hidden]{display:none}
 body.merk-on #filterBody,body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
+.merkhint.neunew{background:#eef7ee;border-color:#9fcf9f;color:#173b17}
+.neutag{display:inline-block;background:#2e7d32;color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:2px 6px;vertical-align:middle}
+.sheet .lbl2{font-weight:700;margin:14px 0 6px}
+.newslist{list-style:none;padding:0;margin:0 0 14px;max-height:34vh;overflow:auto}.newslist li{padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}.newslist .d{color:var(--mute);font-size:13px;margin-right:6px}.newslist .n{color:#2e7d32;font-weight:700;font-size:12px;margin-left:6px}
 .merkhint.watchnew{background:#e8f1ff;border-color:#9dbbe8;color:#14284a}
 .merkhint .row{display:flex;gap:8px}
 .watchq{display:block;margin:-6px 0 12px;padding:0;font-size:15px}.watchq[hidden]{display:none}
@@ -246,6 +250,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 <div class="sheet" id="menuSheet" hidden role="dialog" aria-modal="true" aria-labelledby="menuT"><div>
   <h3 id="menuT">Menü</h3>
   <div class="menu">
+    <button class="mi" id="miNeu" type="button">✨ Neu im Kalender &amp; in der App <span class="badge" id="miNeuN" hidden></span></button>
     <button class="mi" id="miWatch" type="button">🔔 Künstler beobachten <span class="badge" id="miWatchN" hidden></span></button>
     <button class="mi" id="merkShare" type="button">★ Merkliste verschicken</button>
     <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
@@ -256,6 +261,15 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   </div>
   <p class="note" id="sharePageMsg" aria-live="polite"></p>
   <button class="btn small" id="menuClose" type="button">Schließen</button>
+</div></div>
+<div class="sheet" id="neuSheet" hidden role="dialog" aria-modal="true" aria-labelledby="neuT"><div>
+  <h3 id="neuT">✨ Neu</h3>
+  <p class="lbl2">Neu im Kalender</p>
+  <p class="note" id="neuKal"></p>
+  <button class="btn small" id="neuShow" type="button">Neue Ausstellungen anzeigen</button>
+  <p class="lbl2">Neu in der App</p>
+  <ul class="newslist" id="newsList"></ul>
+  <button class="btn small" id="neuClose" type="button">Schließen</button>
 </div></div>
 <div class="sheet" id="watchSheet" hidden role="dialog" aria-modal="true" aria-labelledby="watchT"><div>
   <h3 id="watchT">🔔 Künstler beobachten</h3>
@@ -290,6 +304,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <p class="note" id="shMsg" aria-live="polite"></p>
 </div></div>
 <main class="band"><div class="wrap">
+  <div class="merkhint neunew" id="neuHint" hidden><span id="neuHintT"></span><span class="row"><button class="btn small" id="neuView" type="button">Ansehen</button><button class="btn small" id="neuDismiss" type="button" aria-label="Hinweis schließen">✕</button></span></div>
   <div class="merkhint watchnew" id="watchHint" hidden><span id="watchHintT"></span><span class="row"><button class="btn small" id="watchView" type="button">Ansehen</button><button class="btn small" id="watchDismiss" type="button" aria-label="Hinweis schließen">✕</button></span></div>
   <div class="merkhint" id="merkHint" hidden><span id="merkHintT"></span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
   <button class="more watchq" id="watchQ" type="button" hidden></button>
@@ -336,6 +351,16 @@ const watchMatch=x=>watch.some(n=>hitName(x,n));
 const watchHits=()=>data.filter(x=>isLive(x)&&watchMatch(x));
 const newHits=()=>watchHits().filter(x=>!seen.has(kid(x)));
 const isWatched=n=>watch.some(w=>norm(w)===norm(n));
+// ---------- Neu im Kalender & in der App ----------
+const GRUNDBESTAND='2026-12-01';let news=[];
+let neuerNutzer=false;try{neuerNutzer=!localStorage.getItem('ak-filter')&&!localStorage.getItem('ak-news-seen')&&!localStorage.getItem('ak-merk')}catch(e){}
+let neuSeen=new Set();try{neuSeen=new Set(JSON.parse(localStorage.getItem('ak-neu-seen')||'[]'))}catch(e){}
+const saveNeu=()=>{try{localStorage.setItem('ak-neu-seen',JSON.stringify([...neuSeen]))}catch(e){}};
+const neuGrenze=()=>{const d=new Date(today);d.setDate(d.getDate()-16);return d.toISOString().slice(0,10)};
+const isNeu=x=>!!x.erfasst&&x.erfasst>GRUNDBESTAND&&x.erfasst>=neuGrenze();
+const neuItems=()=>data.filter(x=>isLive(x)&&isNeu(x));
+const neuUnseen=()=>neuItems().filter(x=>!neuSeen.has(kid(x)));
+const newsUnseen=()=>{const l=lsGet('ak-news-seen')||'';return news.filter(n=>n.datum>l)};
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
 const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
 
@@ -389,6 +414,7 @@ function match(x,ohneStadt,ohneLand){
   // Merkliste hat Vorrang: alle gemerkten, noch nicht beendeten Ausstellungen zeigen, gesetzte Filter werden übergangen
   if(st.merk)return merk.has(kid(x))&&!past;
   if(st.watch)return watchMatch(x)&&!past;
+  if(st.neu)return isNeu(x)&&!past;
   if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
   else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
@@ -417,7 +443,7 @@ function card(x){
   const on=merk.has(kid(x));
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
-    <div class="head"><h3>${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
+    <div class="head"><h3>${isNeu(x)?'<span class="neutag">Neu</span> ':''}${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
     <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
@@ -480,26 +506,32 @@ function render(){
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   if(st.watch&&!watch.length)st.watch=false;
-  const mode=st.merk||st.watch;
+  const mode=st.merk||st.watch||st.neu;
   document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!mode);
-  document.getElementById('merkHintT').innerHTML=st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
+  document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
   if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
   const nh=newHits().length;
   document.getElementById('watchHint').hidden=!nh||mode;
   document.getElementById('watchHintT').innerHTML='🔔 <b>'+nh+' neue Ausstellung'+(nh===1?'':'en')+'</b> deiner beobachteten Künstler im Kalender';
-  document.getElementById('menuDot').hidden=!nh;const wn=document.getElementById('miWatchN');wn.hidden=!nh;wn.textContent=nh+' neu';
+  if(st.neu){let ch=false;for(const x of neuItems()){if(!neuSeen.has(kid(x))){neuSeen.add(kid(x));ch=true}}if(ch)saveNeu()}
+  const nu=neuUnseen().length,nn=newsUnseen().length;
+  const NH=document.getElementById('neuHint');NH.hidden=!(nu||nn)||mode;
+  document.getElementById('neuHintT').innerHTML='✨ <b>Neu seit deinem letzten Besuch:</b> '+[nu?nu+' Ausstellung'+(nu===1?'':'en'):'',nn?nn+' Neuigkeit'+(nn===1?'':'en')+' in der App':''].filter(Boolean).join(' · ');
+  const mn=document.getElementById('miNeuN');mn.hidden=!(nu||nn);mn.textContent=(nu+nn)+' neu';
+  document.getElementById('menuDot').hidden=!(nh||nu||nn);
+  const wn=document.getElementById('miWatchN');wn.hidden=!nh;wn.textContent=nh+' neu';
   const wq=document.getElementById('watchQ');const qv=(st.q||'').trim();
   wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv));wq.textContent='🔔 „'+qv+'“ beobachten';
   const nf=(st.art!=='alle')+((st.typ||'alle')!=='alle')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
   document.getElementById('fCount').textContent=nf?' ('+nf+')':'';document.getElementById('filterToggle').classList.toggle('on',nf>0);
   document.getElementById('merkShare').disabled=!live.length;
   document.getElementById('merkClear').disabled=!merk.size;
-  const PAST=st.zeit==='vorbei'&&!st.merk&&!st.watch;
+  const PAST=st.zeit==='vorbei'&&!st.merk&&!st.watch&&!st.neu;
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
-  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
+  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.':st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
     const s=pd(x.start),e=pd(x.ende);const key=st.zeit==='datum'?'Geöffnet am '+fmt(pd(st.datum)):PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
@@ -510,10 +542,10 @@ function render(){
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
-  if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;save();render();return}
-  if(b.id==='merkExit'){st.merk=false;st.watch=false;save();render();return}
-  if((st.merk||st.watch)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false}
-  if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;st.watch=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
+  if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;st.neu=false;save();render();return}
+  if(b.id==='merkExit'){st.merk=false;st.watch=false;st.neu=false;save();render();return}
+  if((st.merk||st.watch||st.neu)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false;st.neu=false}
+  if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;st.watch=false;st.neu=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
   if(b.dataset.share!==undefined){const x=data.find(y=>kid(y)===b.dataset.share);if(x)oneShare(x);return}
@@ -538,7 +570,7 @@ document.addEventListener('click',ev=>{
   save();render();
 });
 const dIn=document.getElementById('datum');
-dIn.addEventListener('change',()=>{st.merk=false;st.watch=false;st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
+dIn.addEventListener('change',()=>{st.merk=false;st.watch=false;st.neu=false;st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
@@ -685,9 +717,9 @@ function showSugg(){
     html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
   sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
 const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
-const setQ=v=>{if(v){st.merk=false;st.watch=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
+const setQ=v=>{if(v){st.merk=false;st.watch=false;st.neu=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
 const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
-q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.neu=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
 q.addEventListener('focus',showSugg);
 q.addEventListener('keydown',e=>{
   const lis=[...sugg.querySelectorAll('li[data-i]')];
@@ -700,6 +732,23 @@ sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){h
 q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
 qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
+// ---------- Neu-Fenster ----------
+const neuS=document.getElementById('neuSheet');
+const fmtD=d=>{const [y,m,t]=d.split('-');return +t+'.'+(+m)+'.'+y};
+function openNeu(){
+  const n=neuItems().length,last=lsGet('ak-news-seen')||'';
+  document.getElementById('neuKal').textContent=n?n+' Ausstellung'+(n===1?' ist':'en sind')+' in den letzten zwei Wochen dazugekommen.':'In den letzten zwei Wochen ist noch nichts Neues dazugekommen. Der Kalender wird am 1. und 15. jedes Monats aktualisiert.';
+  document.getElementById('neuShow').hidden=!n;
+  document.getElementById('newsList').innerHTML=news.slice(0,8).map(x=>`<li><span class="d">${fmtD(x.datum)}</span>${esc(x.text)}${x.datum>last?'<span class="n">neu</span>':''}</li>`).join('')||'<li>Noch keine Neuigkeiten.</li>';
+  if(news.length)lsSet('ak-news-seen',news[0].datum);
+  neuS.hidden=false;render();
+}
+document.getElementById('miNeu').addEventListener('click',openNeu);
+document.getElementById('neuView').addEventListener('click',openNeu);
+document.getElementById('neuClose').addEventListener('click',()=>{neuS.hidden=true});
+neuS.addEventListener('click',e=>{if(e.target===neuS)neuS.hidden=true});
+document.getElementById('neuShow').addEventListener('click',()=>{neuS.hidden=true;st.neu=true;st.merk=false;st.watch=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
+document.getElementById('neuDismiss').addEventListener('click',()=>{neuItems().forEach(x=>neuSeen.add(kid(x)));saveNeu();if(news.length)lsSet('ak-news-seen',news[0].datum);render()});
 // ---------- Menü, Filter ein-/ausklappen, Künstler beobachten ----------
 const menuS=document.getElementById('menuSheet'),watchS=document.getElementById('watchSheet');
 document.getElementById('menuBtn').addEventListener('click',()=>{menuS.hidden=false});
@@ -727,11 +776,13 @@ document.getElementById('watchClose').addEventListener('click',()=>{watchS.hidde
 watchS.addEventListener('click',e=>{if(e.target===watchS){watchS.hidden=true;return}
   const d=e.target.closest('[data-wdel]');if(d){const n=watch.splice(+d.dataset.wdel,1)[0];saveWatch();wMsg.textContent='„'+n+'“ wird nicht mehr beobachtet.';renderWatch();render()}});
 document.getElementById('watchForm').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('watchIn');if(addWatch(i.value))i.value=''});
-document.getElementById('watchShow').addEventListener('click',()=>{watchS.hidden=true;st.watch=true;st.merk=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
-document.getElementById('watchView').addEventListener('click',()=>{st.watch=true;st.merk=false;save();render()});
+document.getElementById('watchShow').addEventListener('click',()=>{watchS.hidden=true;st.watch=true;st.merk=false;st.neu=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
+document.getElementById('watchView').addEventListener('click',()=>{st.watch=true;st.merk=false;st.neu=false;save();render()});
 document.getElementById('watchDismiss').addEventListener('click',()=>{newHits().forEach(x=>seen.add(kid(x)));saveWatch();render()});
 document.getElementById('watchQ').addEventListener('click',()=>{const v=(st.q||'').trim();if(addWatch(v)){const m=document.getElementById('merkMsg');m.textContent='🔔 „'+v+'“ wird beobachtet';setTimeout(()=>m.textContent='',3500)}});
+fetch('data/neuigkeiten.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{news=j.sort((a,b)=>b.datum.localeCompare(a.datum));if(neuerNutzer&&news.length)lsSet('ak-news-seen',news[0].datum);if(data.length)render()}).catch(()=>{});
 fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();
+  if(neuerNutzer){neuItems().forEach(x=>neuSeen.add(kid(x)));saveNeu()}
   let back=null;try{back=JSON.parse(sessionStorage.getItem(RKEY)||'null');sessionStorage.removeItem(RKEY)}catch(e){}
   if(back&&back.st){Object.assign(st,back.st,{cities:new Set(back.st.cities||[])});const qi=document.getElementById('q');if(qi){qi.value=st.q||'';const qc=document.getElementById('qClear');if(qc)qc.hidden=!qi.value}}
   render();

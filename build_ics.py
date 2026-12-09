@@ -70,6 +70,13 @@ def main():
     today = date.today()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     items = json.loads(DATA.read_text(encoding="utf-8"))
+    # Erfassungsdatum: Neue Einträge ohne "erfasst" bekommen das heutige Datum
+    # (für „Neu im Kalender“ auf der Webseite).
+    neu = [x for x in items if not x.get("erfasst")]
+    if neu:
+        for x in neu:
+            x["erfasst"] = today.isoformat()
+        DATA.write_text(json.dumps(items, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     out = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",

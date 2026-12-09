@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-13jf1j3-20261208@hmaltzahn.github.io
-DTSTAMP:20261208T232218Z
-DTSTART;VALUE=DATE:20261208
+UID:ak-13jf1j3-20261209@hmaltzahn.github.io
+DTSTAMP:20261209T111006Z
+DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270118
 SUMMARY:Hans Georg Esch. Der architektonische Blick – epochal – global
 LOCATION:MAKK – Museum für Angewandte Kunst Köln\, Köln
