@@ -1,7 +1,26 @@
 [
-{"datum":"2026-12-09","text":"Neues Menü oben rechts: Merkliste verschicken oder leeren, Kalender weiterempfehlen, App installieren."},
-{"datum":"2026-12-09","text":"Künstler beobachten: Namen eintragen und beim Öffnen sehen, wenn neue Ausstellungen dazukommen."},
-{"datum":"2026-12-09","text":"Griechenland ist dabei: Athen, Thessaloniki, Inseln, dazu Fotofestivals wie Photometria und das Athens Photo Festival."},
-{"datum":"2026-12-09","text":"Auf dem Handy lassen sich die Filter einklappen, und die Merkliste hat Vorrang vor gesetzten Filtern."},
-{"datum":"2026-12-09","text":"Neues App-Symbol und „Neu im Kalender“ für alles, was seit dem letzten Besuch hinzugekommen ist."}
+ {
+  "datum": "2026-12-09",
+  "text": "Der Balken auf den Kacheln zeigt jetzt die verbleibende Zeit: voll bei 90 Tagen oder mehr, je kürzer der Balken, desto näher das Ende."
+ },
+ {
+  "datum": "2026-12-09",
+  "text": "Neues Menü oben rechts: Merkliste verschicken oder leeren, Kalender weiterempfehlen, App installieren."
+ },
+ {
+  "datum": "2026-12-09",
+  "text": "Künstler beobachten: Namen eintragen und beim Öffnen sehen, wenn neue Ausstellungen dazukommen."
+ },
+ {
+  "datum": "2026-12-09",
+  "text": "Griechenland ist dabei: Athen, Thessaloniki, Inseln, dazu Fotofestivals wie Photometria und das Athens Photo Festival."
+ },
+ {
+  "datum": "2026-12-09",
+  "text": "Auf dem Handy lassen sich die Filter einklappen, und die Merkliste hat Vorrang vor gesetzten Filtern."
+ },
+ {
+  "datum": "2026-12-09",
+  "text": "Neues App-Symbol und „Neu im Kalender“ für alles, was seit dem letzten Besuch hinzugekommen ist."
+ }
 ]

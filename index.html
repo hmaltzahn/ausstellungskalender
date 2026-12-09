@@ -435,8 +435,10 @@ function match(x,ohneStadt,ohneLand){
 function card(x){
   const s=pd(x.start),e=pd(x.ende);
   let pct=0,stat='',hot=false;
-  if(s&&e){pct=Math.max(0,Math.min(100,(today-s)/(e-s)*100))}
-  if(e&&e<today){pct=100;stat='Beendet am '+fmt(e)}
+  const RESTSKALA=90; // Balken = verbleibende Tage, voll ab 90 Tagen
+  if(e&&e>=today&&!(s&&s>today)){pct=Math.max(2,Math.min(100,Math.round((e-today)/DAY)/RESTSKALA*100))}
+  else if(!e&&!(s&&s>today)){pct=100}
+  if(e&&e<today){pct=0;stat='Beendet am '+fmt(e)}
   else if(s&&s>today){const d=Math.round((s-today)/DAY);stat=d===0?'Eröffnet heute':`Eröffnet in ${d} Tag${d===1?'':'en'}`}
   else if(e){const d=Math.round((e-today)/DAY);stat=d===0?'Heute letzter Tag':`Läuft, noch ${d} Tag${d===1?'':'e'}`;hot=d<=30}
   else stat='Läuft, Ende noch offen';
@@ -446,7 +448,7 @@ function card(x){
     <div class="head"><h3>${isNeu(x)?'<span class="neutag">Neu</span> ':''}${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
     <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
-    <div class="bar" aria-hidden="true"><i style="width:${pct.toFixed(0)}%"></i></div>
+    <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
     <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a></div>
   </article>`;
