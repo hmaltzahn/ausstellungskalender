@@ -44,7 +44,9 @@ header.band{padding-top:clamp(16px,2.5vw,28px);padding-bottom:clamp(20px,3vw,36p
 .kicker b{font-weight:600;color:var(--kunst)}.kicker i{font-style:normal;font-weight:600;color:var(--foto)}
 h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:balance;letter-spacing:-.015em}
 .lead{color:var(--mute);margin:14px 0 0;max-width:52ch;text-wrap:pretty}
-.hbtns{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.install[hidden]{display:none}
+.hbtns{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.install[hidden]{display:none}.hbtns[hidden]{display:none}
+.install-hero{background:var(--kunst);color:#fff;border-color:var(--kunst);font-weight:600;min-height:46px;padding:10px 18px;font-size:16px}
+.note-i{font-size:13px;color:var(--mute)}
 .sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:12px}
 .sheet[hidden]{display:none}
 .sheet>div{background:var(--card);color:var(--ink);border-radius:18px;max-width:440px;width:100%;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
@@ -68,6 +70,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
       <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
       <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
       <p class="lead">Große Kunst- und Fotografieausstellungen, Biennalen und Festivals, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
+      <div class="hbtns" id="installHeroWrap" hidden><button class="btn install-hero" id="installHero" type="button">📲 Als App installieren</button><span class="note-i">Auf den Home-Bildschirm legen: kostenlos, ohne App Store, in 3 Schritten.</span></div>
     </div>
     <div class="diptych" aria-label="Zwei Blicke aufs Meer: ein Gemälde und eine Fotografie">
       <figure>
@@ -245,7 +248,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     <button class="mi" id="miWatch" type="button">🔔 Künstler beobachten <span class="badge" id="miWatchN" hidden></span></button>
     <button class="mi" id="merkShare" type="button">★ Merkliste teilen</button>
     <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
-    <button class="mi install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
+    <button class="mi" id="installBtn" type="button">📲 Als App auf den Home-Bildschirm</button>
     <button class="mi" id="sharePage" type="button">🔗 Seite teilen</button>
     <button class="mi" id="miCalReset" type="button" hidden>📅 Kalender-Wahl zurücksetzen</button>
     <a class="mi" href="impressum.html">ℹ️ Impressum &amp; Datenschutz</a>
@@ -643,20 +646,24 @@ document.getElementById('sharePage').addEventListener('click',()=>{
 const iBtn=document.getElementById('installBtn'),sheet=document.getElementById('installSheet'),sBody=document.getElementById('sheetBody');
 let deferred=null;
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
-if(!standalone&&(isIOS||isAndroid)) iBtn.hidden=false;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone&&(isIOS||isAndroid))iBtn.hidden=false});
-window.addEventListener('appinstalled',()=>{iBtn.hidden=true;sheet.hidden=true});
+const iHero=document.getElementById('installHeroWrap');
+if(!standalone&&(isIOS||isAndroid))iHero.hidden=false;
+if(standalone||!(isIOS||isAndroid))iBtn.textContent='📲 So kommt die App auf den Home-Bildschirm';
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone&&(isIOS||isAndroid))iHero.hidden=false});
+window.addEventListener('appinstalled',()=>{iHero.hidden=true;sheet.hidden=true});
 const showSheet=h=>{sBody.innerHTML=h;sheet.hidden=false};
-iBtn.addEventListener('click',async()=>{
-  if(deferred){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
+const IOS_STEPS='<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nach oben). Bei der neuen Safari-Leiste zuerst auf das <b>Menü-Symbol ≡ oder •••</b> in der Adressleiste tippen, dann auf <b>„Teilen“</b>.</li><li>Nach unten wischen und <b>„Zum Home-Bildschirm“</b> wählen, ggf. unter <b>„Mehr“</b>.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>',AND_STEPS='<ol><li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen.</li><li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen.</li><li>Mit <b>„Hinzufügen“</b> bestätigen.</li></ol>';
+async function showInstall(){
+  if(deferred&&!standalone){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
+  if(standalone||!(isIOS||isAndroid)){
+    showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS+'<p class="note">Tipp: Über „Seite teilen“ im Menü lässt sich der Link verschicken.</p>');return}
   if(isIOS){
     const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
-    showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+
-      '<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nach oben). Bei der neuen Safari-Leiste zuerst auf das <b>Menü-Symbol ≡ oder •••</b> in der Adressleiste tippen, dann auf <b>„Teilen“</b>.</li><li>Nach unten wischen und <b>„Zum Home-Bildschirm“</b> wählen, ggf. unter <b>„Mehr“</b>.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>');
-  }else{
-    showSheet('<ol><li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen.</li><li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen.</li><li>Mit <b>„Hinzufügen“</b> bestätigen.</li></ol>');
-  }
-});
+    showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+IOS_STEPS);
+  }else showSheet(AND_STEPS);
+}
+iBtn.addEventListener('click',showInstall);
+document.getElementById('installHero').addEventListener('click',showInstall);
 document.getElementById('sheetClose').addEventListener('click',()=>{sheet.hidden=true});
 sheet.addEventListener('click',e=>{if(e.target===sheet)sheet.hidden=true});
 // ---------- Suche: Löschen, Vorschläge, Verlauf ----------
