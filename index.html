@@ -133,6 +133,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   </div>
   <div class="grp toprow">
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Merkliste <span class="n" id="merkN">0</span></button>
+    <button class="chip near-chip" id="nearBtn" aria-pressed="false" type="button" title="Ausstellungen in deiner Nähe">📍 Nähe</button>
     <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="true" aria-controls="filterBody">Filter<span class="fc" id="fCount"></span> <span class="car" aria-hidden="true">▾</span></button>
     <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
     <span class="copied" id="merkMsg" aria-live="polite"></span>
@@ -156,13 +157,13 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-typ="museum" aria-pressed="false" type="button"><span class="emo">🏛️</span> Museen &amp; Institutionen</button>
     <button class="chip" data-typ="galerie" aria-pressed="false" type="button"><span class="emo">🖼️</span> Galerien</button>
   </div>
-  <div class="grp"><span class="lbl">Land</span>
+  <div class="grp lgrp"><span class="lbl">Land</span>
     <button class="chip" data-land="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip" data-land="DE" aria-pressed="false" type="button">Deutschland</button>
     <button class="chip" data-land="EU" aria-pressed="false" type="button">Übriges Europa</button>
   </div>
-  <div class="grp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
-  <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
+  <div class="grp lgrp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
+  <div class="grp cgrp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
   </div>
 </div></section>
 
@@ -190,6 +191,13 @@ body.merk-on #filterBody,body.merk-on .filters .sbox{opacity:.45;transition:opac
 .wlist .wn{flex:1}.wlist .wc{font-size:13px;color:var(--mute)}
 .wlist button{border:0;background:none;color:var(--mute);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:15px}
 .toprow{gap:8px}
+#merkMsg:empty{display:none}
+@media(max-width:380px){.toprow{gap:6px}.toprow .chip,.toprow .resetbtn{padding-left:8px!important;padding-right:8px!important}}
+.near-chip[aria-pressed=true]{background:#2f6fd6;border-color:#2f6fd6;color:#fff}
+.merkhint.nearhint{background:#e8f1ff;border-color:#9dbbe8;color:#14284a;flex-wrap:wrap}
+.nearR{display:flex;gap:6px;flex-wrap:wrap}.nearR .chip.small{padding:4px 10px;font-size:14px}.nearR .chip[aria-pressed=true]{background:#14284a;border-color:#14284a;color:#fff}
+.dist{color:#2f6fd6;font-weight:700;white-space:nowrap;margin-left:6px}
+body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{opacity:.45}
 .ftoggle .fc{margin-left:4px;font-weight:700}.ftoggle.on{border-color:var(--ink)}
 .ftoggle .car{display:inline-block;transition:transform .2s}.ftoggle[aria-expanded=false] .car{transform:rotate(-90deg)}
 #filterBody{display:grid;gap:12px}#filterBody[hidden]{display:none}
@@ -306,6 +314,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 <main class="band"><div class="wrap">
   <div class="merkhint neunew" id="neuHint" hidden><span id="neuHintT"></span><span class="row"><button class="btn small" id="neuView" type="button">Ansehen</button><button class="btn small" id="neuDismiss" type="button" aria-label="Hinweis schließen">✕</button></span></div>
   <div class="merkhint watchnew" id="watchHint" hidden><span id="watchHintT"></span><span class="row"><button class="btn small" id="watchView" type="button">Ansehen</button><button class="btn small" id="watchDismiss" type="button" aria-label="Hinweis schließen">✕</button></span></div>
+  <div class="merkhint nearhint" id="nearHint" hidden><span id="nearHintT"></span><span class="row nearR"><button class="chip small" data-r="25" type="button">25 km</button><button class="chip small" data-r="50" type="button">50 km</button><button class="chip small" data-r="100" type="button">100 km</button><button class="chip small" data-r="250" type="button">250 km</button></span><button class="btn small" id="nearExit" type="button">✕ Nähe beenden</button></div>
   <div class="merkhint" id="merkHint" hidden><span id="merkHintT"></span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
   <button class="more watchq" id="watchQ" type="button" hidden></button>
   <p class="count" id="count">Ausstellungen werden geladen …</p>
@@ -362,6 +371,12 @@ const neuItems=()=>data.filter(x=>isLive(x)&&isNeu(x));
 const neuUnseen=()=>neuItems().filter(x=>!neuSeen.has(kid(x)));
 const newsUnseen=()=>{const l=lsGet('ak-news-seen')||'';return news.filter(n=>n.datum>l)};
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
+// ---------- In meiner Nähe (Standort bleibt nur im Speicher dieser Seite) ----------
+let orte={},near=null;
+fetch('data/orte.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{orte=j}).catch(()=>{});
+const distKm=x=>{if(!near)return null;const c=orte[x.stadt+'|'+x.land];if(!c)return null;const R=6371,r=Math.PI/180,dl=(c[0]-near.lat)*r,dn=(c[1]-near.lon)*r;
+  const a=Math.sin(dl/2)**2+Math.cos(near.lat*r)*Math.cos(c[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(a))};
+const fmtKm=d=>d<5?'unter 5 km':Math.round(d)+' km';
 const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
 
 const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
@@ -420,10 +435,13 @@ function match(x,ohneStadt,ohneLand){
   if(st.art!=='alle'&&x.art!==st.art)return false;
   if(st.typ==='galerie'&&!x.galerie)return false;
   if(st.typ==='museum'&&x.galerie)return false;
+  if(near){const d=distKm(x);if(d==null||d>near.r)return false}
+  else{
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
   if(!ohneLand&&st.land==='EU'&&st.lk&&x.land!==st.lk)return false;
   if(!ohneStadt&&st.cities.size&&!st.cities.has(x.stadt))return false;
+  }
   const running=(!s||s<=today)&&(!e||e>=today);
   if(st.zeit==='jetzt'&&!running)return false;
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
@@ -446,7 +464,7 @@ function card(x){
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${isNeu(x)?'<span class="neutag">Neu</span> ':''}${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
-    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}</div>
+    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${near&&distKm(x)!=null?'<span class="dist">📍 '+fmtKm(distKm(x))+'</span>':''}</div>
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
@@ -504,11 +522,15 @@ function render(){
   renderCities();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
-  const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
+  const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk||!!near;
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   if(st.watch&&!watch.length)st.watch=false;
   const mode=st.merk||st.watch||st.neu;
+  const nb=document.getElementById('nearBtn');nb.setAttribute('aria-pressed',!!near&&!mode);
+  document.getElementById('nearHint').hidden=!near||mode;document.body.classList.toggle('near-on',!!near&&!mode);
+  if(near){document.getElementById('nearHintT').innerHTML='📍 <b>Im Umkreis von '+near.r+' km</b> um deinen Standort, die nächsten zuerst (Luftlinie). Land und Stadt sind so lange pausiert.';
+    document.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.r===near.r))}
   document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!mode);
   document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
   if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
@@ -531,6 +553,9 @@ function render(){
   const PAST=st.zeit==='vorbei'&&!st.merk&&!st.watch&&!st.neu;
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
+    const ma=ka.getFullYear()*12+ka.getMonth()+(ka>today?1:0)*1e4,mb=kb.getFullYear()*12+kb.getMonth()+(kb>today?1:0)*1e4;
+    if(near&&!mode&&ma!==mb)return ma-mb;
+    if(near&&!mode){const da=distKm(a),db=distKm(b);if(Math.round(da)!==Math.round(db))return da-db}
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
   if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.':st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
@@ -544,6 +569,10 @@ function render(){
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
+  if(b.id==='nearBtn'){if(near&&!(st.merk||st.watch||st.neu)){near=null;render();return}startNear();return}
+  if(b.id==='nearExit'){near=null;render();return}
+  if(b.dataset.r){if(near){near.r=+b.dataset.r;render()}return}
+  if(near&&(b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined))near=null;
   if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;st.neu=false;save();render();return}
   if(b.id==='merkExit'){st.merk=false;st.watch=false;st.neu=false;save();render();return}
   if((st.merk||st.watch||st.neu)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false;st.neu=false}
@@ -563,7 +592,7 @@ document.addEventListener('click',ev=>{
   else if(b.dataset.lk!==undefined){const c=b.dataset.lk;st.lk=(!c||st.lk===c)?'':c;st.cities.clear()}
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.cities.clear();st.q='';st.merk=false;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
@@ -734,6 +763,21 @@ sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){h
 q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
 qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
+// ---------- Standort abfragen ----------
+function nearMsg(t){const m=document.getElementById('merkMsg');m.textContent=t;clearTimeout(nearMsg.t);nearMsg.t=setTimeout(()=>{m.textContent=''},7000)}
+function startNear(){
+  if(!('geolocation' in navigator)){nearMsg('Dein Browser kann den Standort nicht bestimmen.');return}
+  const nb=document.getElementById('nearBtn');nb.textContent='📍 Suche…';
+  navigator.geolocation.getCurrentPosition(pos=>{
+    nb.textContent='📍 Nähe';
+    near={lat:pos.coords.latitude,lon:pos.coords.longitude,r:near?near.r:50};
+    st.merk=false;st.watch=false;st.neu=false;render();
+    document.getElementById('nearHint').scrollIntoView({block:'start',behavior:'smooth'});
+  },err=>{
+    nb.textContent='📍 Nähe';
+    nearMsg(err.code===1?(isIOS?'Standort nicht freigegeben. Ändern unter Einstellungen › Datenschutz › Ortungsdienste › Safari-Websites.':'Standort nicht freigegeben. Bitte in den Browser-Einstellungen erlauben.'):'Standort konnte gerade nicht bestimmt werden. Bitte noch einmal versuchen.');
+  },{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
+}
 // ---------- Neu-Fenster ----------
 const neuS=document.getElementById('neuSheet');
 const fmtD=d=>{const [y,m,t]=d.split('-');return +t+'.'+(+m)+'.'+y};

@@ -1,6 +1,10 @@
 [
  {
   "datum": "2026-12-09",
+  "text": "📍 Neu: „Nähe“ zeigt alle Ausstellungen im Umkreis von 25, 50, 100 oder 250 km um deinen Standort, die nächsten zuerst."
+ },
+ {
+  "datum": "2026-12-09",
   "text": "Der Balken auf den Kacheln zeigt jetzt die verbleibende Zeit: voll bei 90 Tagen oder mehr, je kürzer der Balken, desto näher das Ende."
  },
  {

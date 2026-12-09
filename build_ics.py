@@ -66,10 +66,52 @@ def event(uid, summary, day, desc, location, url, stamp, cat, end=None):
     return [fold(l) for l in lines]
 
 
+
+def orte_ergaenzen(items):
+    """Koordinaten neuer Städte für "In meiner Nähe" in data/orte.json nachtragen (Stadtmitte, Luftlinie)."""
+    pfad = ROOT / "data" / "orte.json"
+    try:
+        orte = json.loads(pfad.read_text(encoding="utf-8"))
+    except Exception:
+        orte = {}
+    fehlend = sorted({(x["stadt"], x["land"]) for x in items} - {tuple(k.split("|", 1)) for k in orte})
+    if not fehlend:
+        return
+    try:
+        import geonamescache
+    except ImportError:
+        import subprocess, sys
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "geonamescache"], capture_output=True)
+        try:
+            import geonamescache
+        except ImportError:
+            print("Hinweis: Koordinaten fehlen für", fehlend)
+            return
+    idx = {}
+    for c in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
+        for n in [c["name"]] + c.get("alternatenames", []):
+            idx.setdefault((n.lower(), c["countrycode"]), []).append(c)
+    rest = []
+    for stadt, land in fehlend:
+        kand = []
+        for teil in [stadt] + re.split(r"[/,]| am | an der ", stadt):
+            kand = idx.get((teil.strip().lower(), {"UK": "GB"}.get(land, land)))
+            if kand:
+                break
+        if kand:
+            c = max(kand, key=lambda c: c["population"])
+            orte[f"{stadt}|{land}"] = [round(c["latitude"], 4), round(c["longitude"], 4)]
+        else:
+            rest.append((stadt, land))
+    pfad.write_text(json.dumps(dict(sorted(orte.items())), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    if rest:
+        print("Hinweis: Bitte Koordinaten [Breite, Länge] in data/orte.json ergänzen für", rest)
+
 def main():
     today = date.today()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     items = json.loads(DATA.read_text(encoding="utf-8"))
+    orte_ergaenzen(items)
     # Erfassungsdatum: Neue Einträge ohne "erfasst" bekommen das heutige Datum
     # (für „Neu im Kalender“ auf der Webseite).
     neu = [x for x in items if not x.get("erfasst")]
