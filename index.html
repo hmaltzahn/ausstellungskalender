@@ -264,6 +264,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
     <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
     <button class="mi" id="installBtn" type="button">📲 Als App auf den Home-Bildschirm</button>
     <button class="mi" id="sharePage" type="button">💌 Kalender weiterempfehlen</button>
+    <button class="mi" id="miMapReset" type="button" hidden>🧭 Karten-App ändern</button>
     <button class="mi" id="miCalReset" type="button" hidden>📅 Kalender-Wahl zurücksetzen</button>
     <a class="mi" href="impressum.html">ℹ️ Impressum &amp; Datenschutz</a>
   </div>
@@ -286,6 +287,16 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <ul class="wlist" id="watchList"></ul>
   <p class="note" id="watchMsg" aria-live="polite"></p>
   <div class="row"><button class="btn small" id="watchShow" type="button">Ihre Ausstellungen anzeigen</button><button class="btn small" id="watchClose" type="button">Schließen</button></div>
+</div></div>
+<div class="sheet" id="mapSheet" hidden role="dialog" aria-modal="true" aria-labelledby="mapT"><div>
+  <h3 id="mapT">🧭 Route öffnen mit …</h3>
+  <p class="note" id="mapName" style="margin:0 0 12px"></p>
+  <div class="row">
+    <a class="btn small" id="mapA" href="#" rel="noopener">Apple Karten</a>
+    <a class="btn small" id="mapG" href="#" rel="noopener">Google Maps</a>
+    <button class="btn small" id="mapClose" type="button">Schließen</button>
+  </div>
+  <p class="note">Deine Wahl wird gemerkt. Ändern kannst du sie jederzeit im Menü unter „🧭 Karten-App ändern“.</p>
 </div></div>
 <div class="sheet" id="calSheet" hidden role="dialog" aria-modal="true" aria-labelledby="calT"><div>
   <h3 id="calT">In Kalender eintragen</h3>
@@ -339,7 +350,10 @@ const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',cities:ne
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 // Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
-const routeUrl=x=>{const z=encodeURIComponent(x.ort+', '+x.stadt);return isIOS?'https://maps.apple.com/?daddr='+z:'https://www.google.com/maps/dir/?api=1&destination='+z};
+const appleRoute=x=>'https://maps.apple.com/?daddr='+encodeURIComponent(x.ort+', '+x.stadt);
+const googleRoute=x=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(x.ort+', '+x.stadt);
+// iPhone: Karten-App einmal wählen (ak-map: a = Apple Karten, g = Google Maps); andere Geräte immer Google Maps
+const routeUrl=x=>isIOS&&lsGet('ak-map')!=='g'?appleRoute(x):googleRoute(x);
 const RKEY='ak-zurueck';
 addEventListener('pageshow',e=>{if(e.persisted){try{sessionStorage.removeItem(RKEY)}catch(_){}}});
 document.addEventListener('click',ev=>{const a=ev.target.closest('a.more');if(!a||!SAMETAB)return;
@@ -470,7 +484,7 @@ function card(x){
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
-    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a><a href="${esc(routeUrl(x))}" class="route"${isIOS?'':' target="_blank"'} rel="noopener" aria-label="Route zu ${esc(x.ort)} in der Karten-App">🧭 Route</a></div>
+    <div class="acts">${x.quelle?`<a href="${esc(x.quelle)}" class="more"${SAMETAB?'':' target="_blank"'} rel="noopener">Mehr Informationen</a>`:''}<a href="#" data-ics="${esc(kid(x))}">In Kalender eintragen</a><a href="${esc(routeUrl(x))}" data-route="${esc(kid(x))}" class="route"${isIOS?'':' target="_blank"'} rel="noopener" aria-label="Route zu ${esc(x.ort)} in der Karten-App">🧭 Route</a></div>
   </article>`;
 }
 
@@ -803,6 +817,17 @@ document.getElementById('menuBtn').addEventListener('click',()=>{menuS.hidden=fa
 document.getElementById('menuClose').addEventListener('click',()=>{menuS.hidden=true});
 menuS.addEventListener('click',e=>{if(e.target===menuS||e.target.closest('.mi')&&e.target.closest('.mi').id!=='sharePage')menuS.hidden=true});
 document.getElementById('miCalReset').addEventListener('click',()=>{lsSet('ak-cal',null);calResetShow()});
+// ---------- Karten-App für „Route“ (nur iPhone/iPad) ----------
+const mapResetShow=()=>{document.getElementById('miMapReset').hidden=!(isIOS&&lsGet('ak-map'))};mapResetShow();
+document.getElementById('miMapReset').addEventListener('click',()=>{lsSet('ak-map',null);mapResetShow();render()});
+document.addEventListener('click',e=>{const a=e.target.closest('a.route');if(!a||!isIOS||lsGet('ak-map'))return;
+  const x=data.find(y=>kid(y)===a.dataset.route);if(!x)return;e.preventDefault();
+  document.getElementById('mapName').textContent=x.ort+', '+x.stadt;
+  document.getElementById('mapA').href=appleRoute(x);document.getElementById('mapG').href=googleRoute(x);
+  document.getElementById('mapSheet').hidden=false},true);
+document.getElementById('mapSheet').addEventListener('click',e=>{const a=e.target.closest('#mapA,#mapG');
+  if(a){lsSet('ak-map',a.id==='mapG'?'g':'a');mapResetShow();setTimeout(render,500)}
+  if(a||e.target.id==='mapSheet'||e.target.id==='mapClose')document.getElementById('mapSheet').hidden=true});
 const fT=document.getElementById('filterToggle'),fB=document.getElementById('filterBody');
 const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o))};
 setFOpen(lsGet('ak-fopen')==='1'||!matchMedia('(max-width:760px)').matches);
