@@ -246,10 +246,10 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <h3 id="menuT">Menü</h3>
   <div class="menu">
     <button class="mi" id="miWatch" type="button">🔔 Künstler beobachten <span class="badge" id="miWatchN" hidden></span></button>
-    <button class="mi" id="merkShare" type="button">★ Merkliste teilen</button>
+    <button class="mi" id="merkShare" type="button">★ Merkliste verschicken</button>
     <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
     <button class="mi" id="installBtn" type="button">📲 Als App auf den Home-Bildschirm</button>
-    <button class="mi" id="sharePage" type="button">🔗 Seite teilen</button>
+    <button class="mi" id="sharePage" type="button">💌 Kalender weiterempfehlen</button>
     <button class="mi" id="miCalReset" type="button" hidden>📅 Kalender-Wahl zurücksetzen</button>
     <a class="mi" href="impressum.html">ℹ️ Impressum &amp; Datenschutz</a>
   </div>
@@ -276,7 +276,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <label class="note" style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="checkbox" id="calRemember" checked> Diese Wahl merken und künftig direkt öffnen</label>
 </div></div>
 <div class="sheet" id="shareSheet" hidden role="dialog" aria-modal="true" aria-labelledby="shareT"><div>
-  <h3 id="shareT">Merkliste teilen</h3>
+  <h3 id="shareT">Merkliste verschicken</h3>
   <textarea class="sharetxt" id="shareTxt" readonly rows="10" aria-label="Merkliste als Text"></textarea>
   <div class="row">
     <button class="btn small" id="shNative" type="button" hidden>Teilen …</button>
@@ -573,7 +573,7 @@ function merkShare(){
   shareText=merkText();
   if(!shareText){msg('Die Merkliste enthält keine laufenden oder kommenden Ausstellungen.');return}
   shareTitle='Meine Merkliste: Ausstellungen';
-  openShare('Merkliste teilen','Ausstellungen: meine Merkliste',true);
+  openShare('Merkliste verschicken','Ausstellungen: meine Merkliste',true);
 }
 function oneShare(x){
   const s=pd(x.start),e=pd(x.ende);
@@ -656,7 +656,7 @@ const IOS_STEPS='<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nac
 async function showInstall(){
   if(deferred&&!standalone){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
   if(standalone||!(isIOS||isAndroid)){
-    showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS+'<p class="note">Tipp: Über „Seite teilen“ im Menü lässt sich der Link verschicken.</p>');return}
+    showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS+'<p class="note">Tipp: Über „Kalender weiterempfehlen“ im Menü lässt sich der Link verschicken.</p>');return}
   if(isIOS){
     const safari=/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
     showSheet((safari?'':'<p class="note">Das funktioniert auf dem iPhone nur in <b>Safari</b>. Bitte diese Seite in Safari öffnen.</p>')+IOS_STEPS);
