@@ -61,17 +61,13 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 .diptych figcaption b{display:block;color:var(--ink);font-weight:600;font-size:13px}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.diptych .frame{height:150px}}
 </style>
+<button class="menubtn" id="menuBtn" type="button" aria-haspopup="dialog" aria-label="Menü öffnen">☰ Menü<span class="dot" id="menuDot" hidden></span></button>
 <header class="band"><div class="wrap">
   <div class="hero">
     <div>
       <p class="kicker"><b>Kunst</b> &amp; <i>Fotografie</i> · Ausstellungskalender</p>
       <h1>Kunst&shy;ausstellungen in Deutschland und Europa</h1>
       <p class="lead">Große Kunst- und Fotografieausstellungen, Biennalen und Festivals, alle zwei Wochen neu recherchiert. Filtere nach Stadt, Sparte und Zeitraum.</p>
-      <div class="hbtns">
-        <button class="btn small install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
-        <button class="btn small" id="sharePage" type="button">🔗 Seite teilen</button>
-        <span class="copied" id="sharePageMsg" aria-live="polite"></span>
-      </div>
     </div>
     <div class="diptych" aria-label="Zwei Blicke aufs Meer: ein Gemälde und eine Fotografie">
       <figure>
@@ -130,8 +126,14 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <div class="sbox"><input class="search" id="q" type="search" placeholder="Künstler, Museum, Stadt oder Titel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
     <button class="sclear" id="qClear" type="button" aria-label="Suche löschen" hidden>✕</button>
     <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
-    <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Filter zurücksetzen</button>
   </div>
+  <div class="grp toprow">
+    <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Merkliste <span class="n" id="merkN">0</span></button>
+    <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="true" aria-controls="filterBody">Filter<span class="fc" id="fCount"></span> <span class="car" aria-hidden="true">▾</span></button>
+    <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
+    <span class="copied" id="merkMsg" aria-live="polite"></span>
+  </div>
+  <div id="filterBody">
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip k" data-art="Kunst" aria-pressed="false" type="button">🎨 Kunst</button>
@@ -155,21 +157,37 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-land="DE" aria-pressed="false" type="button">Deutschland</button>
     <button class="chip" data-land="EU" aria-pressed="false" type="button">Übriges Europa</button>
   </div>
-  <div class="grp merkgrp"><span class="lbl">Merkliste</span>
-    <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Nur Merkliste <span class="n" id="merkN">0</span></button>
-    <button class="more" id="merkShare" type="button">Merkliste teilen</button>
-    <button class="more" id="merkClear" type="button">Merkliste leeren</button>
-    <span class="copied" id="merkMsg" aria-live="polite"></span>
-  </div>
   <div class="grp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
   <div class="grp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
+  </div>
 </div></section>
 
 <style>
 main.band{padding-top:24px}
 .merkhint{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:#fff6d6;border:1px solid #e9cf7a;border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:#3b3214}
 .merkhint[hidden]{display:none}
-body.merk-on .filters .grp:not(.merkgrp),body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
+body.merk-on #filterBody,body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
+.merkhint.watchnew{background:#e8f1ff;border-color:#9dbbe8;color:#14284a}
+.merkhint .row{display:flex;gap:8px}
+.watchq{display:block;margin:-6px 0 12px;padding:0;font-size:15px}.watchq[hidden]{display:none}
+.menubtn{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:45;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}
+.menubtn .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#d4373b;margin-left:6px;vertical-align:middle}.menubtn .dot[hidden]{display:none}
+.sheet .menu{display:flex;flex-direction:column;gap:2px;margin:0 0 10px}
+.sheet .mi{display:flex;align-items:center;gap:8px;width:100%;text-align:left;min-height:46px;padding:10px 12px;border:0;border-radius:10px;background:none;color:var(--ink);font:inherit;font-size:16px;cursor:pointer;text-decoration:none}
+.sheet .mi:hover{background:var(--chip)}.sheet .mi:disabled{opacity:.4;cursor:default}
+.badge{margin-left:auto;background:#d4373b;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:2px 8px}
+.wform{margin:0 0 10px}.wform .search{flex:1;min-width:0}
+.wlist{list-style:none;margin:0 0 10px;padding:0;max-height:38vh;overflow:auto}
+.wlist li{display:flex;align-items:center;gap:8px;padding:6px 4px;border-bottom:1px solid var(--line)}
+.wlist .wn{flex:1}.wlist .wc{font-size:13px;color:var(--mute)}
+.wlist button{border:0;background:none;color:var(--mute);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:15px}
+.toprow{gap:8px}
+.ftoggle .fc{margin-left:4px;font-weight:700}.ftoggle.on{border-color:var(--ink)}
+.ftoggle .car{display:inline-block;transition:transform .2s}.ftoggle[aria-expanded=false] .car{transform:rotate(-90deg)}
+#filterBody{display:grid;gap:12px}#filterBody[hidden]{display:none}
+@media(min-width:761px){#filterToggle{display:none}#filterBody[hidden]{display:grid}}
+@media(max-width:760px){header.band .hero>div:first-child{padding-right:84px}}
+@media(max-width:760px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
 .count{color:var(--mute);margin:0 0 20px;font-size:15px}
 .month{margin:32px 0 12px;font-size:22px;font-weight:700;display:flex;gap:10px;align-items:baseline}
 .month small{font:500 14px Inter,sans-serif;color:var(--mute)}
@@ -221,6 +239,28 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <div id="sheetBody"></div>
   <button class="btn small" id="sheetClose" type="button">Schließen</button>
 </div></div>
+<div class="sheet" id="menuSheet" hidden role="dialog" aria-modal="true" aria-labelledby="menuT"><div>
+  <h3 id="menuT">Menü</h3>
+  <div class="menu">
+    <button class="mi" id="miWatch" type="button">🔔 Künstler beobachten <span class="badge" id="miWatchN" hidden></span></button>
+    <button class="mi" id="merkShare" type="button">★ Merkliste teilen</button>
+    <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
+    <button class="mi install" id="installBtn" type="button" hidden>📲 Als App auf den Home-Bildschirm</button>
+    <button class="mi" id="sharePage" type="button">🔗 Seite teilen</button>
+    <button class="mi" id="miCalReset" type="button" hidden>📅 Kalender-Wahl zurücksetzen</button>
+    <a class="mi" href="impressum.html">ℹ️ Impressum &amp; Datenschutz</a>
+  </div>
+  <p class="note" id="sharePageMsg" aria-live="polite"></p>
+  <button class="btn small" id="menuClose" type="button">Schließen</button>
+</div></div>
+<div class="sheet" id="watchSheet" hidden role="dialog" aria-modal="true" aria-labelledby="watchT"><div>
+  <h3 id="watchT">🔔 Künstler beobachten</h3>
+  <p class="note">Trage Künstlerinnen, Künstler oder Fotografen ein. Kommt eine neue Ausstellung von ihnen in den Kalender, erscheint beim Öffnen oben ein Hinweis. Die Liste bleibt nur auf diesem Gerät.</p>
+  <form class="row wform" id="watchForm"><input class="search" id="watchIn" type="text" placeholder="Name, z. B. Candida Höfer" autocomplete="off" autocapitalize="words" enterkeyhint="done"><button class="btn small" type="submit">Hinzufügen</button></form>
+  <ul class="wlist" id="watchList"></ul>
+  <p class="note" id="watchMsg" aria-live="polite"></p>
+  <div class="row"><button class="btn small" id="watchShow" type="button">Ihre Ausstellungen anzeigen</button><button class="btn small" id="watchClose" type="button">Schließen</button></div>
+</div></div>
 <div class="sheet" id="calSheet" hidden role="dialog" aria-modal="true" aria-labelledby="calT"><div>
   <h3 id="calT">In Kalender eintragen</h3>
   <p class="note" id="calName" style="margin:0 0 12px"></p>
@@ -246,7 +286,9 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <p class="note" id="shMsg" aria-live="polite"></p>
 </div></div>
 <main class="band"><div class="wrap">
-  <div class="merkhint" id="merkHint" hidden><span>★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.</span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
+  <div class="merkhint watchnew" id="watchHint" hidden><span id="watchHintT"></span><span class="row"><button class="btn small" id="watchView" type="button">Ansehen</button><button class="btn small" id="watchDismiss" type="button" aria-label="Hinweis schließen">✕</button></span></div>
+  <div class="merkhint" id="merkHint" hidden><span id="merkHintT"></span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
+  <button class="more watchq" id="watchQ" type="button" hidden></button>
   <p class="count" id="count">Ausstellungen werden geladen …</p>
   <div id="out"></div>
 </div></main>
@@ -278,6 +320,18 @@ const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'N
 const hay=x=>x._h||(x._h=' '+norm(x.titel+' '+x.ort+' '+x.stadt+' '+(LNAME[x.land]||''))+' ');
 let merk=new Set();try{merk=new Set(JSON.parse(localStorage.getItem('ak-merk')||'[]'))}catch(e){}
 const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk]))}catch(e){}};
+// ---------- Künstler beobachten (nur auf diesem Gerät) ----------
+let watch=[],seen=new Set();
+try{watch=JSON.parse(localStorage.getItem('ak-watch')||'[]')}catch(e){}
+try{seen=new Set(JSON.parse(localStorage.getItem('ak-watch-seen')||'[]'))}catch(e){}
+const saveWatch=()=>{try{localStorage.setItem('ak-watch',JSON.stringify(watch));localStorage.setItem('ak-watch-seen',JSON.stringify([...seen]))}catch(e){}};
+const wWords=n=>norm(n).split(' ').filter(Boolean);
+const hitName=(x,n)=>{const ws=wWords(n);if(!ws.length)return false;const t=' '+norm(x.titel)+' ';return ws.every(w=>t.includes(' '+w))};
+const isLive=x=>{const e=pd(x.ende);return !(e&&e<today)};
+const watchMatch=x=>watch.some(n=>hitName(x,n));
+const watchHits=()=>data.filter(x=>isLive(x)&&watchMatch(x));
+const newHits=()=>watchHits().filter(x=>!seen.has(kid(x)));
+const isWatched=n=>watch.some(w=>norm(w)===norm(n));
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
 const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
 
@@ -295,7 +349,7 @@ function icsFor(x){
   return L.map(icsFold).join('\r\n')+'\r\n';
 }
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
-const calResetShow=()=>{const w=document.getElementById('calResetWrap');if(w)w.hidden=!lsGet('ak-cal')};
+const calResetShow=()=>{const w=document.getElementById('calResetWrap');if(w)w.hidden=!lsGet('ak-cal');const m=document.getElementById('miCalReset');if(m)m.hidden=!lsGet('ak-cal')};
 function khash(x){let h=0;for(const c of kid(x))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)}
 function addToCal(x){
   const txt=icsFor(x),name=(x.titel.replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim().slice(0,60)||'Ausstellung')+'.ics';
@@ -330,6 +384,7 @@ function match(x,ohneStadt,ohneLand){
   const past=!!(e&&e<today);
   // Merkliste hat Vorrang: alle gemerkten, noch nicht beendeten Ausstellungen zeigen, gesetzte Filter werden übergangen
   if(st.merk)return merk.has(kid(x))&&!past;
+  if(st.watch)return watchMatch(x)&&!past;
   if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
   else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
@@ -420,15 +475,27 @@ function render(){
   const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk;
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
-  document.getElementById('merkHint').hidden=!st.merk;document.body.classList.toggle('merk-on',!!st.merk);
+  if(st.watch&&!watch.length)st.watch=false;
+  const mode=st.merk||st.watch;
+  document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!mode);
+  document.getElementById('merkHintT').innerHTML=st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
+  if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
+  const nh=newHits().length;
+  document.getElementById('watchHint').hidden=!nh||mode;
+  document.getElementById('watchHintT').innerHTML='🔔 <b>'+nh+' neue Ausstellung'+(nh===1?'':'en')+'</b> deiner beobachteten Künstler im Kalender';
+  document.getElementById('menuDot').hidden=!nh;const wn=document.getElementById('miWatchN');wn.hidden=!nh;wn.textContent=nh+' neu';
+  const wq=document.getElementById('watchQ');const qv=(st.q||'').trim();
+  wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv));wq.textContent='🔔 „'+qv+'“ beobachten';
+  const nf=(st.art!=='alle')+((st.typ||'alle')!=='alle')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
+  document.getElementById('fCount').textContent=nf?' ('+nf+')':'';document.getElementById('filterToggle').classList.toggle('on',nf>0);
   document.getElementById('merkShare').disabled=!live.length;
   document.getElementById('merkClear').disabled=!merk.size;
-  const PAST=st.zeit==='vorbei'&&!st.merk;
+  const PAST=st.zeit==='vorbei'&&!st.merk&&!st.watch;
   const list=data.filter(x=>match(x,false)).sort(PAST?((a,b)=>pd(b.ende)-pd(a.ende)):(a,b)=>{
     const ka=(pd(a.start)&&pd(a.start)>today)?pd(a.start):today, kb=(pd(b.start)&&pd(b.start)>today)?pd(b.start):today;
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
-  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
+  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
     const s=pd(x.start),e=pd(x.ende);const key=st.zeit==='datum'?'Geöffnet am '+fmt(pd(st.datum)):PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
@@ -439,10 +506,10 @@ function render(){
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
-  if(b.id==='merkOnly'){st.merk=!st.merk;save();render();return}
-  if(b.id==='merkExit'){st.merk=false;save();render();return}
-  if(st.merk&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined))st.merk=false;
-  if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
+  if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;save();render();return}
+  if(b.id==='merkExit'){st.merk=false;st.watch=false;save();render();return}
+  if((st.merk||st.watch)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false}
+  if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;st.watch=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
   if(b.dataset.share!==undefined){const x=data.find(y=>kid(y)===b.dataset.share);if(x)oneShare(x);return}
@@ -467,7 +534,7 @@ document.addEventListener('click',ev=>{
   save();render();
 });
 const dIn=document.getElementById('datum');
-dIn.addEventListener('change',()=>{st.merk=false;st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
+dIn.addEventListener('change',()=>{st.merk=false;st.watch=false;st.datum=dIn.value;st.zeit=dIn.value?'datum':'alle';save();render()});
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
@@ -610,9 +677,9 @@ function showSugg(){
     html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
   sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
 const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
-const setQ=v=>{if(v)st.merk=false;q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
+const setQ=v=>{if(v){st.merk=false;st.watch=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
 const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
-q.addEventListener('input',()=>{st.merk=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
 q.addEventListener('focus',showSugg);
 q.addEventListener('keydown',e=>{
   const lis=[...sugg.querySelectorAll('li[data-i]')];
@@ -625,6 +692,37 @@ sugg.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){h
 q.addEventListener('blur',()=>{setTimeout(hideSugg,150);addHist(q.value)});
 qClear.addEventListener('click',()=>{setQ('');q.focus()});
 
+// ---------- Menü, Filter ein-/ausklappen, Künstler beobachten ----------
+const menuS=document.getElementById('menuSheet'),watchS=document.getElementById('watchSheet');
+document.getElementById('menuBtn').addEventListener('click',()=>{menuS.hidden=false});
+document.getElementById('menuClose').addEventListener('click',()=>{menuS.hidden=true});
+menuS.addEventListener('click',e=>{if(e.target===menuS||e.target.closest('.mi')&&e.target.closest('.mi').id!=='sharePage')menuS.hidden=true});
+document.getElementById('miCalReset').addEventListener('click',()=>{lsSet('ak-cal',null);calResetShow()});
+const fT=document.getElementById('filterToggle'),fB=document.getElementById('filterBody');
+const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o))};
+setFOpen(lsGet('ak-fopen')==='1'||!matchMedia('(max-width:760px)').matches);
+fT.addEventListener('click',()=>{const o=fB.hidden;setFOpen(o);lsSet('ak-fopen',o?'1':'0')});
+const wMsg=document.getElementById('watchMsg');
+function renderWatch(){
+  const ul=document.getElementById('watchList');
+  ul.innerHTML=watch.length?watch.map((n,i)=>{const c=data.filter(x=>isLive(x)&&hitName(x,n)).length;
+    return `<li><span class="wn">${esc(n)}</span><span class="wc">${c} Ausstellung${c===1?'':'en'}</span><button type="button" data-wdel="${i}" aria-label="${esc(n)} entfernen">✕</button></li>`}).join(''):'<li class="wc">Noch keine Namen eingetragen.</li>';
+  document.getElementById('watchShow').disabled=!watchHits().length;
+}
+function addWatch(n){n=n.replace(/\s+/g,' ').trim();if(n.length<3){wMsg.textContent='Bitte mindestens 3 Buchstaben eingeben.';return false}
+  if(isWatched(n)){wMsg.textContent='„'+n+'“ wird schon beobachtet.';return false}
+  watch.push(n);const hs=data.filter(x=>isLive(x)&&hitName(x,n));hs.forEach(x=>seen.add(kid(x)));saveWatch();
+  wMsg.textContent='„'+n+'“ wird beobachtet. '+(hs.length?hs.length+' Ausstellung'+(hs.length===1?'':'en')+' schon jetzt im Kalender.':'Zurzeit keine Ausstellung im Kalender, du bekommst einen Hinweis, sobald eine dazukommt.');
+  renderWatch();render();return true}
+document.getElementById('miWatch').addEventListener('click',()=>{wMsg.textContent='';renderWatch();watchS.hidden=false});
+document.getElementById('watchClose').addEventListener('click',()=>{watchS.hidden=true});
+watchS.addEventListener('click',e=>{if(e.target===watchS){watchS.hidden=true;return}
+  const d=e.target.closest('[data-wdel]');if(d){const n=watch.splice(+d.dataset.wdel,1)[0];saveWatch();wMsg.textContent='„'+n+'“ wird nicht mehr beobachtet.';renderWatch();render()}});
+document.getElementById('watchForm').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('watchIn');if(addWatch(i.value))i.value=''});
+document.getElementById('watchShow').addEventListener('click',()=>{watchS.hidden=true;st.watch=true;st.merk=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
+document.getElementById('watchView').addEventListener('click',()=>{st.watch=true;st.merk=false;save();render()});
+document.getElementById('watchDismiss').addEventListener('click',()=>{newHits().forEach(x=>seen.add(kid(x)));saveWatch();render()});
+document.getElementById('watchQ').addEventListener('click',()=>{const v=(st.q||'').trim();if(addWatch(v)){const m=document.getElementById('merkMsg');m.textContent='🔔 „'+v+'“ wird beobachtet';setTimeout(()=>m.textContent='',3500)}});
 fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();
   let back=null;try{back=JSON.parse(sessionStorage.getItem(RKEY)||'null');sessionStorage.removeItem(RKEY)}catch(e){}
   if(back&&back.st){Object.assign(st,back.st,{cities:new Set(back.st.cities||[])});const qi=document.getElementById('q');if(qi){qi.value=st.q||'';const qc=document.getElementById('qClear');if(qc)qc.hidden=!qi.value}}
