@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" fill="#141414"/><rect x="72" y="72" width="368" height="368" fill="#141414"/><clipPath id="f"><rect x="72" y="72" width="368" height="368"/></clipPath><g clip-path="url(#f)">
+<polygon points="128,128 276,118 258,256 150,338 104,250" fill="#1f45d1"/>
+<circle cx="352" cy="368" r="84" fill="#b5741a"/></g><g fill="none" stroke="#fbfbf9" stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+<polyline points="196,420 188,352 154,302 150,232 174,180 222,152 276,154 310,190 350,292 322,296 326,310 312,314 322,326 314,354 276,364 272,420"/>
+<polyline points="168,200 184,170 200,196 216,164 232,192 248,162 264,190 280,162 294,192 308,176"/>
+<polyline points="172,226 210,216 248,226"/>
+<path d="M176 252 Q210 230 246 252 Q210 274 176 252 Z"/>
+<polyline points="300,240 318,232"/>
+<polyline points="218,306 236,312 254,306"/>
+</g><rect x="204" y="244" width="13" height="16" fill="#fbfbf9"/><rect x="72" y="72" width="368" height="368" fill="none" stroke="#fbfbf9" stroke-width="14"/></svg>
