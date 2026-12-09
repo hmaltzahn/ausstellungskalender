@@ -654,7 +654,7 @@ window.addEventListener('appinstalled',()=>{iHero.hidden=true;sheet.hidden=true}
 const showSheet=h=>{sBody.innerHTML=h;sheet.hidden=false};
 const IOS_STEPS='<ol><li>Das <b>Teilen-Symbol</b> öffnen (Quadrat mit Pfeil nach oben). Bei der neuen Safari-Leiste zuerst auf das <b>Menü-Symbol ≡ oder •••</b> in der Adressleiste tippen, dann auf <b>„Teilen“</b>.</li><li>Nach unten wischen und <b>„Zum Home-Bildschirm“</b> wählen, ggf. unter <b>„Mehr“</b>.</li><li>Oben rechts auf <b>„Hinzufügen“</b> tippen.</li></ol>',AND_STEPS='<ol><li>Oben rechts auf die <b>drei Punkte ⋮</b> tippen.</li><li><b>„App installieren“</b> oder <b>„Zum Startbildschirm hinzufügen“</b> wählen.</li><li>Mit <b>„Hinzufügen“</b> bestätigen.</li></ol>';
 async function showInstall(){
-  if(deferred&&!standalone){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
+  if(deferred&&!standalone&&(isIOS||isAndroid)){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null;return}
   if(standalone||!(isIOS||isAndroid)){
     showSheet('<p class="note">'+(standalone?'Die App ist auf diesem Gerät schon installiert. ':'')+'So kommt der Kalender als App auf ein Handy: zuerst die Seite <b>hmaltzahn.github.io/ausstellungskalender</b> im Browser öffnen, dann:</p><p><b>iPhone (in Safari)</b></p>'+IOS_STEPS+'<p><b>Android (in Chrome)</b></p>'+AND_STEPS);return}
   if(isIOS){
