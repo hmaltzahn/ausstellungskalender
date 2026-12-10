@@ -1,70 +1,241 @@
 BERICHT DES ÄNDERUNGSWÄCHTERS, Stand 2026-12-10
-Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
+Geprüft: 411 Ausstellungsübersichten, 524 Links, 9 Kalender-Feeds.
 
-1. GEÄNDERTE AUSSTELLUNGSSEITEN (letzte 16 Tage): 29
+1. GEÄNDERTE AUSSTELLUNGSSEITEN (letzte 16 Tage): 87
+   - Amerikahaus München|München | https://amerikahaus.de/ | geändert am 2026-12-10
+       neu: Winterpause Donnerstag, 23. Dezember 2026 bis Sonntag, 03. Januar 2027 Wir gehen in die Winterpause!
+       neu: Das Amerikahaus und unsere Ausstellung sind in diesem Zeitraum geschlossen.
    - Galerie Berinson|Berlin | https://berinson.de/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+   - The Courtauld Gallery|London | https://courtauld.ac.uk/ | geändert am 2026-12-10
+   - Photo Elysée|Lausanne | https://elysee.ch/ | geändert am 2026-12-10
+       neu: Liberating Photography Voir tous → Explorer La collection → Éditions → Prix Elysée → Le musée → Articles Voir tous les articles → Johanna Hullár : repenser la réalité à travers l'art Interview -
+   - Gagosian Athen|Athen | https://gagosian.com/exhibitions/ | geändert am 2026-12-10
+   - Göteborgs konstmuseum|Göteborg | https://goteborgskonstmuseum.se/ | geändert am 2026-12-10
+       neu: Ideal, blick, frihet Läs mer tis 15 dec Bebisvisningar Tarik Kiswanson – The Passage.
+       neu: Stenastiftelsens kulturstipendium 2026 Läs mer tor 17 dec Öppna visningar Tarik Kiswanson – The Passage.
+       neu: Ideal, blick, frihet Läs mer sön 20 dec Öppna visningar Kropp.
+       neu: Ideal, blick, frihet Läs mer tor 14 jan Öppna visningar Kropp.
+   - Museum der Schönen Künste (Szépművészeti Múzeum)|Budapest | https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/ | geändert am 2026-12-10
+   - Jeu de Paume|Paris | https://jeudepaume.org/en/ | geändert am 2026-12-10
+   - Kunsthaus Zürich|Zürich | https://kunsthaus.ch/en/besuch-planen/ | geändert am 2026-12-10
+       neu: Ausgewählte Werke der Sammlung - Kurator:innenführung Der ideale Einstieg in die Ausstellung Free Places: 5 Guided Tour Thu
+       neu: Guided Tour Sammlungsführung Warhol, Gertsch, Rauschenberg Free Places: 10 Guided Tour Sun
+       neu: Malfluss = Lebensfluss Der ideale Einstieg in die Ausstellung Free Places: 5 Guided Tour Sun
+       neu: Malfluss = Lebensfluss Der ideale Einstieg in die Ausstellung Free Places: 18 Guided Tour Sun
+   - Kunstmuseum Basel | Gegenwart|Basel | https://kunstmuseumbasel.ch/ | geändert am 2026-12-10
+       neu: 11–18 Uhr → Besuch → Tickets Veranstaltungshighlights Sa, 12. Dezember
+   - Schaezlerpalais|Augsburg | https://kunstsammlungen-museen.augsburg.de/en/ | geändert am 2026-12-10
+       neu: .2027 Kunsthalle Augsburg im Glaspalast Opening hours Tue – Sun, 10 am – 5 pm closed on Mondays Current Information Due to in-house events, our museums will close at
+       neu: pm on 15 December and at 12 noon on 16 December.
+       neu: Schaezlerpalais open The building’s historic roof currently requires stabilization and restoration work.
+   - Leica Galerie Wien|Wien | https://leica-camera.com/de-DE/ | geändert am 2026-12-10
+   - Leica Gallery Milano|Mailand | https://leica-camera.com/de/ | geändert am 2026-12-10
+   - Leica Gallery Porto|Porto | https://leica-camera.com/en-US/ | geändert am 2026-12-10
+   - Lettisches Nationales Kunstmuseum|Riga | https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/ | geändert am 2026-12-10
+       neu: .2027. Latvian National Museum of Art The Happy Viktors Eglītis and Hilda Vīka.
+   - Marta Herford|Herford | https://marta-herford.de/en/ausstellungen/ | geändert am 2026-12-10
+       neu: Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more closed today, open again tomorrow from 11 AM Accompanying program No accompanying programme will take place today.
+   - Museum der bildenden Künste|Leipzig | https://mdbk.de/exhibitions/ | geändert am 2026-12-10
+       neu: Archive 2021 Collection revisited: The 'Leipziger Schule' 16/03 — 22/08/2021 With the Leipzig School as an important focus of the collection, the MdbK acquired works by Leipzig painters early on.
+       neu: But also works by the forerunners and subsequent artist generations form an important component of the collection.
+       neu: Archive 2021 Andreas Gursky 25/03 — 22/08/2021 SPECIAL OPENING HOURS on the last exhibition weekend: The MdbK invites visitors to immerse themselves in the photographic work of Andreas Gursky with extended opening hours.
+       neu: .2021, 10–20 h No time slot reservations are necessary.
+   - Mucem|Marseille | https://mucem.org/en/ | geändert am 2026-12-10
+   - Musée Bonnard|Le Cannet | https://museebonnard.fr/ | geändert am 2026-12-10
+       neu: Y aller ! L'actualité en direct Musée Bonnard 2 jours il y a Save the date animée par une médiatrice du Musée Bonnard #savethedate #conference #nabis #bonnard ...
+   - Musée de la Photographie Charles Nègre|Nizza | https://museephotographie.nice.fr/ | geändert am 2026-12-10
    - Villa Dessauer|Bamberg | https://museum.bamberg.de/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: DE | EN | FR Kontakt Sitemap Impressum Datenschutz Barrierefreiheit Disclaimer Presse Ihr Besuch Aktuelle Termine Führungen Inklusion Publikationen Partner Museums App ​​​​​​​Bilder hören, Musik sehen |...
+       neu: Sonntag, 13. Dezember 2026,
+       neu: Weiterlesen Villa Dessauer Uni im Museum | Vortrag "Der musikalische Körper:...
+       neu: Mittwoch, 16. Dezember 2026, 17 Uhr ...
    - Museum of Modern Art|Warschau | https://muzea.waw.pl/en/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Warsaw Museums Your independent guide to every museum in Warsaw.
+       neu: Opening hours, tickets, transport - no fluff, no filler.
+       neu: 164 museums Browse all museums → Featured museums History The Royal Castle in Warsaw plac Zamkowy 4, 00-277 Warszawa The Royal Castle in Warsaw - one of the most important landmarks of the Polish capital.
+       neu: Practical info, opening hours, tickets, getting … Mon: closed, Tue-Sun:
    - Nederlands Fotomuseum|Rotterdam | https://nederlandsfotomuseum.nl/en/ | geändert am 2026-12-10
+   - OGR Torino|Turin | https://ogrtorino.it/ | geändert am 2026-12-10
+   - Palazzo Ducale|Genua | https://palazzoducale.genova.it/ | geändert am 2026-12-10
+       neu: Fondazione Palazzo Ducale Genova MOSTRA Renoir, Monet, Toulouse-Lautrec, Cézanne 200 anni di arte dalla Collezione Scharf dal 15 ottobre 2026 Scopri di più MOSTRA Sarajevo 1992 – 1996 L’assedio più lungo.
+   - Thaddaeus Ropac (Paris Marais)|Paris | https://ropac.net/exhibitions/ | geändert am 2026-12-10
+   - S.M.A.K.|Gent | https://smak.be/en/exhibitions/ | geändert am 2026-12-10
+       neu: Moves Artist-in-Residence Room 1 The New Museum News
+   - Staatsbibliothek zu Berlin|Berlin | https://staatsbibliothek-berlin.de/ | geändert am 2026-12-10
+       neu: – Gemeinsam schreiben, Schreibkompetenz entwickeln 11. Dezember 2026,
+       neu: | Online über Webex Über die Veranstaltung Das Portal des Fachinformationsdienstes intRecht , 14. Dezember 2026,
+       neu: – Internationale und interdisziplinäre Rechtsforschung 14. Dezember 2026,
+       neu: | Online über Webex Über die Veranstaltung Tool Tuesday – Digital Humanities zum Ausprobieren , 15. Dezember 2026,
    - B. & M. Theocharakis Foundation|Athen | https://thf.gr/en/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Exhibitions Temporary Exhibitions Weak Works | The Architecture of Christos Papoulias and His Friends
+       neu: Exhibitions Temporary Exhibitions Kylie Manning | In an Overcast Sky
+       neu: Scroll down Whats happening today Other Events Christos Papoulias | In Defence of the Crypt
+       neu: Πολλαπλές ημερομηνίες Exhibitions Temporary Exhibitions Weak Works | The Architecture of Christos Papoulias and His Friends
+   - Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/ | geändert am 2026-12-10
+       neu: Ihr Besuch Staatliche Antikensammlungen jetzt geschlossen Glyptothek jetzt geschlossen Öffnungszeiten Ein Ticket, zwei Museen Eintritt € 6,- / € 4.- / unter 18 Jahre frei Sonntags € 1,- (p.
+       neu: 17 Glyptothek März 14 Staatliche Antikensammlungen Mai 25 Staatliche Antikensammlungen Aug.
    - Palazzo Pepoli|Bologna | https://www.arte.it/calendario-arte/2027/02/ | geändert am 2026-12-10
        neu: L’Archivio di Nanda Lanfranco Dal 13 Novembre 2026 al 17 Gennaio 2027 Bergamo | Palazzo della Ragione Alex Da Corte.
        neu: Sun and Shadow Dal 13 Novembre 2026 al 28 Febbraio 2027 Roma | MAXXI Museo nazionale delle arti del XXI secolo Gordon Matta-Clark.
        neu: Not the Work… The Worker Dal 13 Novembre 2026 al 10 Gennaio 2027 Roma | MAXXI Museo nazionale delle arti del XXI secolo Shirin Neshat.
        neu: Dal 13 Novembre 2026 al 31 Gennaio 2027 Rovigo | Palazzo Roverella Man Ray.
    - Mart|Rovereto | https://www.arte.it/calendario-arte/roma/ | geändert am 2026-12-10
+   - Bayerisches Nationalmuseum|München | https://www.bayerisches-nationalmuseum.de/ | geändert am 2026-12-10
+       neu: Sie… Details 10 Dez Erwachsene Do.
+       neu: Informationen zu… Details 12 Dez Erwachsene Sa.
+   - Unteres Belvedere|Wien | https://www.belvedere.at/ | geändert am 2026-12-10
+       neu: Ticket Zurück zum Programmkalender Für Familien: Schenk ein Lächeln Workshop • Belvedere 21 13. Dezember 2026
+       neu: Nur noch 1 Ticket Ticket Zurück zum Programmkalender FEMINIST PERSPECTIVES 2026: Performance – Filmprogramm 3 – Workshop Film • Belvedere 21 13. Dezember 2026
+       neu: Ticket Zurück zum Programmkalender Im Loop: 21 Minuten Tour Führung • Belvedere 21 13. Dezember 2026
+       neu: Zurück zum Programmkalender Zum Programmkalender Museum für alle Gruppen Sie planen einen individuellen Museumsbesuch mit einer Gruppe – wählen Sie aus dem Angebot und senden Sie uns Ihre Terminanfrage.
    - Galerie Bene Taschen|Köln | https://www.benetaschen.com/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: we have to place cookies on your computer to help make this website better.
+       neu: more details can be found in our privacy policy: click to download ACCEPT Button CURRENT EXHIBITION MIRON ZOWNIR – ITALY Lindenstr.
+       neu: 19, 50674, Cologne Opening: 28 February 2026, 2-6 pm through 06 February 2027 MIRON ZOWNIr CURRENT EXHIBITION MIRON ZOWNIR – ITALY Lindenstr.
+       neu: 19, 50674, Cologne Opening: 28 February 2026, 2-6 pm through 06 February 2027 MIRON ZOWNIR Button PAST EXHIBITION JAMEL SHABAZZ – FROZEN MOMENTS IN TIME Lindenstr.
+   - BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/ | geändert am 2026-12-10
+       neu: | Cottbus/Chóśebuz Kunst für die Stadt Mehr
+       neu: | Cottbus/Chóśebuz Stefan Plenkers Aus Cottbuser Wohnzimmern Mehr
+       neu: | Cottbus/Chóśebuz | CB Dieselkraftwerk Falten!
+       neu: | Cottbus/Chóśebuz | CB Dieselkraftwerk Dirk Hiekel Kintsugi Mehr
+   - Bozar|Brüssel | https://www.bozar.be/ | geändert am 2026-12-10
    - Castello di Rivoli|Turin | https://www.castellodirivoli.org/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Acquista i biglietti Mostre Collezione Organizza la tua visita Il Castello e il Museo Calendario eventi Educazione Ricerca Bookshop Organizza il tuo evento Teniamoci in contatto Iscriviti alla nostra
+   - V&A East Museum|London | https://www.countryandtownhouse.com/culture/ | geändert am 2026-12-10
    - EMST – Nationalmuseum für zeitgenössische Kunst|Athen | https://www.emst.gr/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: VOICES 2025 11 Ioυνίου 2026 – 14 Φεβρουαρίου 2027 Aίθουσα προβολών, -1 ΩΔΗ ΣΤΑ ΠΡΑΓΜΑΤΑ.
+       neu: ΑΝΑΔΡΟΜΙΚΗ 2 Απριλίου 2026 – 14 Φεβρουαρίου 2027 3ος όροφος HADASSAH EMMERICH.
    - Städtische Kunstgalerie Chania|Chania | https://www.emst.gr/en/exhibitions-en/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: CURRENT EXHIBITIONS See all SOUTH BY SOUTHEAST Re-Orienting the Collection From 11 June 2026 Floor 2 MARGARITA ATHANASIOU.
+       neu: VOICES 2025 11 June 2026 - 14 February 2027 Screening Theatre, -1 AN ODE TO THINGS.
+       neu: RETROSPECTIVE 2 April 2026 - 14 February 2027 Floor 3 BEING – CONNECTING – EXISTING: WORKS FROM THE EMΣT COLLECTION 21 November 2026 - 16 May 2027 Municipal Art Gallery of Chania HADASSAH EMMERICH.
+       neu: EPICUREAN EDEN WHAT IF WOMEN RULED THE WORLD?
+   - Dokumentationszentrum Flucht, Vertreibung, Versöhnung|Berlin | https://www.flucht-vertreibung-versoehnung.de/ | geändert am 2026-12-10
+       neu: Schließtage: 24. und 31. Dezember Die Bibliothek schließt vom 24. Dezember bis 4. Januar.
+       neu: Adresse Stresemannstraße 90, 10963 Berlin Kontakt Unsere Kontaktinformationen finden Sie auf unserer Kontakt-Seite Kontakt
    - Prague City Gallery (Stadtbibliothek)|Prag | https://www.ghmp.cz/ | geändert am 2026-12-10
+   - Grand Palais|Paris | https://www.grandpalais.fr/ | geändert am 2026-12-10
    - Royal Academy of Arts|London | https://www.guggenheim-venice.it/en/whats-on/exhibitions/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: On December 24, the museum will close at 4 pm.
+       neu: Upcoming exhibitions Archive Exhibition Ongoing Fucina degli Angeli: Peggy Guggenheim and 20th-Century Artistic Glass 14 November 2026 29 March 2027
    - Peggy Guggenheim Collection|Venedig | https://www.guggenheim-venice.it/it/mostre-eventi/mostre/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Il 24 dicembre il museo chiuderà alle ore 16. Prossime mostre Archivio Mostra In corso Fucina degli Angeli.
+       neu: Peggy Guggenheim e il vetro artistico del Novecento 14 Novembre 2026 29 Marzo 2027
+   - Historisches Museum Bielefeld|Bielefeld | https://www.historisches-museum-bielefeld.de/ | geändert am 2026-12-10
+       neu: Home michael falkenstein 2026-12-10T13: + Wir wünschen Ihnen erholsame und friedliche Feiertage sowie einen guten Start ins neue Jahr.
+       neu: . geschlossen Veranstaltungen Nachts im Museum – Taschenlampenführung 11 Dezember um
    - Istanbul Modern|Istanbul | https://www.istanbulmodern.org/ | geändert am 2026-12-10
    - IVAM|Valencia | https://www.ivam.es/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Familiar Tallers Visites IVAM Centre Julio González 18 des.
+       neu: 2027 MARJAL, de Reyes Pe.
+       neu: Instal·lació artística de joc Familiar Tallers IVAM Centre Julio González 19 nov.
+       neu: Un món tèrbolament viu Exposició IVAM Centre Julio González 28 oct.
    - Jüdisches Museum Westfalen|Dorsten | https://www.jmw-dorsten.de/ | geändert am 2026-12-10
-       neu: Rabbiner David Polnauer Bern (früher Duisburg) Ein Haus zum Sehen, Staunen und Lernen.
-       neu: Nordrhein-Westfalen-Stiftung Danke und Glückwunsch an die Freiwilligen im Jüdischen Museum Westfalen für ihre Arbeit und ihren Einsatz.
-       neu: Was Sie leisten ist bemerkenswert!
-       neu: Franz-Josef Kuhn, Verleger Essen Ich habe keine Biographien von Muslimen erwartet und war sehr überrascht und beeindruckt zugleich.
+       neu: Rabbiner David Polnauer Bern (früher Duisburg) Die Dauerausstellung ist ein didaktisches Highlight!
+       neu: (im Gästebuch) Bemerkenswert, wie Sie die Abgründe der deutsch-jüdischen Geschichte einbetten in einen größeren Kontext.
+       neu: Amir Kochavi, Bürgermeister von Dorstens Partnerstadt Hod Hasharon/Israel ...ein notwendiger Stachel in einer wachsenden Selbstsicherheit und Selbstzufriedenheit für unsere Stadt und unsere Gesellschaft!
+       neu: Tobias Stockhoff (Bürgermeister der Stadt Dorsten) Ein Haus zum Sehen, Staunen und Lernen.
    - Kunsthalle München|München | https://www.kunsthalle-muc.de/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Öffnungszeiten Täglich 10–20 Uhr (auch an Sonn- und Feiertagen) Aktuell wegen Ausstellungsumbau geschlossen bis
+       neu: .2026. AUSNAHMEN An jedem dritten Mittwoch des Monats ist die Ausstellung zur Afterwork bis 22 Uhr geöffnet:
+       neu: Von Gaudí bis Picasso führt in die faszinierende Welt des katalanischen Modernisme und zeigt die außergewöhnliche Vielfalt einer Kunstbewegung zwischen Tradition und Moderne.
+       neu: Mehr erfahren Aktuell Do.
+   - Kunsthaus Nürnberg|Nürnberg | https://www.kunstkulturquartier.de/kunsthaus/ | geändert am 2026-12-10
+       neu: Kunsthaus Kunsthaus Weitere Veranstaltungen Das Kunsthaus trauert um Hannes Heer und Katharina Kohl Beide Künstler:innen verbindet eine intensive Zusammenarbeit durch vergangene Ausstellungsprojekte mit dem Haus.
+       neu: weiterlesen Priscilla Hirschhausens Blick auf die Ausstellung Mit in focus erweitern persönliche Perspektiven den Blick auf die Fotografien.
+   - Kunstmuseum Bonn|Bonn | https://www.kunstmuseum-bonn.de/ | geändert am 2026-12-10
+       neu: . Wagen und Widerstand 29. NOV 2026 - 14. MÄR 2027 VERANSTALTUNGEN Alle anzeigen Fr.
+       neu: AKT-ZEICHNEN IM KUNSTMUSEUM Workshop Sa.
+       neu: FREIRÄUME Ehrenamtliche Arbeitskreisführung Jetzt unseren
+   - Kunstmuseum Luzern|Luzern | https://www.kunstmuseumluzern.ch/ | geändert am 2026-12-10
+       neu: . 2028 L_CKEN DER SAM_L_NG Zur Ausstellung
+       neu: . 2027 Alles Liebe, Lika Nüssli In Kooperation mit Fumetto Comic Festival Luzern Zur Ausstellung Agenda Sonntag,
+   - Kunstpalast|Düsseldorf | https://www.kunstpalast.de/en/ | geändert am 2026-12-10
+       neu: Themed tour for the International Day for the Elimination of Violence against Women sold out Sat 9 Jan 2027 Public Tour in German
+       neu: Themed tour for the International Day for the Elimination of Violence against Women sold out Sun 24 Jan 2027 Open Studio
    - Kunstsammlungen am Theaterplatz|Chemnitz | https://www.kunstsammlungen-chemnitz.de/en/ | geändert am 2026-12-10
-       neu: Tickets Learn More : Jutta Müllers World - Curator's Tour Führung Fri,
+       neu: Tickets Learn More : Kunst auf dem Tisch Museum Gunzenhauser Public guided tour Mahlzeit!
+       neu: Zu Tisch I ENG Events Führung Fri,
+       neu: Tickets Learn More : Allegories of Life Familienführung Sun,
+       neu: Getting creative with clay Kunstsammlungen am Theaterplatz Kunstsammlungen am Theaterplatz Familienführung Prometheus.
+   - Les Grandes Locos u. a.|Lyon | https://www.labiennaledelyon.com/en/ | geändert am 2026-12-10
+       neu: Programme for the final weekend!
+       neu: Discover the events taking place during the final weekend of the 18th Lyon Biennale of Contemporary Art!
+       neu: Explore Explore the venues of the 2026 edition!
+   - Landesmuseum Mainz|Mainz | https://www.landesmuseum-mainz.de/veranstaltungen/ | geändert am 2026-12-10
+       neu: | Landesmuseum Mainz Kreativtag Kunstdruckerei Kurzführungen, Malen und Basteln für Kinder und Erwachsene Mehr erfahren 1 2 3 4 5 6 7 …
+   - Musée du Louvre|Paris | https://www.louvre.fr/ | geändert am 2026-12-10
+       neu: Dimanche 13 décembre à 11h Conférence Louvre Photo Plus de trois cents photographies, du Louvre, de ses œuvres, mais aussi des visiteurs célèbres et anonymes, des acteurs du musée, des lieux cachés et des coulisses.
+       neu: Samedi 19 décembre à 11h et 15h En famille Changez la cour de l’histoire Participez à la campagne de dons « Tous mécènes ! » et contribuez à la restauration de la cour du Sphinx Tous Mécènes ! Zurbarán.
+       neu: La garde nationale composée de jeunes pupilles, d’invalides et de bourgeois sans expérience, réussit à résister jusqu’à l’armistice.
+       neu: 👀 - 📍 Rendez-vous en aile Denon, salle 708 ! Publications
+   - MAAT|Lissabon | https://www.maat.pt/ | geändert am 2026-12-10
+       neu: Ver mais A acontecer Ver agenda Brevemente Image Category Oficinas Crianças Start Date 16/12/2026 End Date 22/12/2026 Time Duration Start time
    - Mai 36 Galerie|Zürich | https://www.mai36.com/ | geändert am 2026-12-10
+   - Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza | https://www.mamac-nice.org/ | geändert am 2026-12-10
+   - MAXXI|Rom | https://www.maxxi.art/en/ | geändert am 2026-12-10
    - Musée des Beaux-Arts Le Locle|Le Locle | https://www.mbal.ch/ | geändert am 2026-12-10
        neu: r One Solid Time, WET : La piscine dans l’imaginaire
    - annexM – Megaron Athener Konzerthaus|Athen | https://www.megaron.gr/en/event/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: By clicking "Accept", you consent to the use of cookies.
+   - Museum Schloss Moyland|Bedburg-Hau | https://www.moyland.de/ | geändert am 2026-12-10
+       neu: Offene Themenführung mit dem Kurator am Di., 5.1.2027 um 13 Uhr Das Gesicht als Oberfläche.
    - Mudam|Luxemburg | https://www.mudam.com/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Kaihō Kaihō Japanese Women Artists after 1945
+       neu: .2027 Ana Vaz A câmera é o corpo (The Camera is the Body)
+       neu: .2027 Christine Sun Kim FOR EVER
+       neu: .2027 Roundtables A welcoming space for conversations about contemporary art, created by Mudam Luxembourg and Casino – Forum d'art contemporain.
+   - M HKA|Antwerpen | https://www.muhka.be/ | geändert am 2026-12-10
+   - MUNCH|Oslo | https://www.munch.no/en/ | geändert am 2026-12-10
+       neu: .26– .27 Closed Opening at
+   - Musée des Beaux-Arts Jules Chéret|Nizza | https://www.musee-beaux-arts-nice.org/ | geändert am 2026-12-10
+       neu: read more The Fine Arts Museum is closed . Open tomorrow from
+   - Museum Barberini|Potsdam | https://www.museum-barberini.de/en/ | geändert am 2026-12-10
+       neu: and further dates Public Guided Tour of the Exhibition Sat, Dec 12, 1 p.m.
+       neu: and further dates Public guided tour in the Hasso Plattner Collection Sat, Dec 12, 3 p.m.
+       neu: and further dates Guided tour in different languages Sun, Dec 13, 10 a.m.
+   - Museum Brandhorst|München | https://www.museum-brandhorst.de/ | geändert am 2026-12-10
+       neu: Das Museum Brandhorst In My Head Mehr erfahren Aktuelle Veranstaltungen Kalender Workshop Kinder & Familien Workshop Kids Factory | Reality shift.
+       neu: Workshop Kinder & Familien Workshop Offene Factory | Sound-Zeichnung So, 20. Dezember 2026 um
    - Museum Ratingen|Ratingen | https://www.museum-ratingen.de/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Museum Ratingen HERZLICH WILLKOMMEN IM MUSEUM RATINGEN!
+       neu: Das Museum der Stadt beherbergt unter seinem Dach die städtische Sammlung moderner Kunst und die kulturhistorische Ausstellung zur Geschichte und Entwicklung Ratingens.
+       neu: Wechselnde Sonderausstellungen ergänzen die ständigen Präsentationen.
+   - Museum Reinhard Ernst|Wiesbaden | https://www.museum-re.de/ | geändert am 2026-12-10
    - Archäologisches Nationalmuseum|Athen | https://www.namuseum.gr/en/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: 26 MAY 2026 TUESDAY 31 JAN 2027 SUNDAY Pylos of Nestor A Mycenaean Kingdom Revealed Loading....
+       neu: 30 OCT 2026 FRIDAY 24 JAN 2027 SUNDAY William Kentridge Imitate the sleep of stones Loading....
+       neu: 12 OCT 2026 MONDAY 31 JAN 2027 SUNDAY Divided past.
+       neu: Greek-German relations in dark times Loading....
+   - The National Gallery|London | https://www.nationalgallery.org.uk/ | geändert am 2026-12-10
    - Francisco Carolinum|Linz | https://www.ooelkg.at/ | geändert am 2026-12-10
        neu: Info & Einreichung Familien­sonntag Krippen­bauen So,
        neu: Eintritt frei mit der OÖ Familienkarte mehr erfahren Führung Bauern­krieg 1626 Do & Sa Öffentliche Führungen finden jeden Donnerstag um
        neu: Die Ausstellung beleuchtet den Bauern­krieg zwischen Geschichte und Fiktion als zentralen Bezugs­punkt der communale oö 2026. mehr erfahren Schloss­museum Führung in Gebärden­sprache Sa,
        neu: mehr erfahren Kunst, Natur und Familien im Post­fach News­letter Die OÖ Landes-Kultur GmbH bietet drei
+   - Musée Rodin|Paris | https://www.paris.fr/evenements/ | geändert am 2026-12-10
+       neu: Cette création artistique rassem...
    - Persons Projects|Berlin | https://www.personsprojects.com/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Arno Rafael Minkkinen at Espoo Museum of Modern Art Alien in Me Group exhibition
+       neu: .2026- .2027 EMMA Ahertajantie 5 FI-02070 Espoo Finland Zofia Kulik at Graces Mews What Rose from the Cut Group exhibition
+       neu: .2026- .2027 9-10 Graces Mews Camberwell, London Read more Nothing Quite Happens Exhibition: 8 November 2026 - 27 February 2027 Venue: Persons Projects, Lindenstr.
+       neu: Through staged situations, constructed identities and unusual encounters, the artists use humour as a form of critique.
    - Photometria Photography Center und weitere Orte|Ioannina | https://www.photometria.gr/en/ | geändert am 2026-12-10
-       neu: Bitte warten Sie, während Ihre Anfrage geprüft wird …
+       neu: Information about us Who we are 01 History Our actions 02 Volunteering Our people 03 Donors Contest support 04 Spnsors They support us 05 Useful information About everything 06
+   - Pinakothek der Moderne (Staatliche Graphische Sammlung)|München | https://www.pinakothek-der-moderne.de/en/ | geändert am 2026-12-10
+       neu: 03/07/2026 - 31/12/2029 Can You Imagine?
+   - Bourse de Commerce – Pinault Collection|Paris | https://www.pinaultcollection.com/en/node/ | geändert am 2026-12-10
+   - Serpentine North Gallery|London | https://www.serpentinegalleries.org/whats-on/ | geändert am 2026-12-10
+   - Staatsgalerie|Stuttgart | https://www.staatsgalerie.de/ | geändert am 2026-12-10
+       neu: Gundlach You'll Never Watch Alone Laufzeit 25.9.2027 – 23.1.2028 Bild Holy Wood Altäre in Württemberg 1430 bis 1500
+       neu: .2027 – 1.5.2028 Veranstaltungen Start-Datum Sa.
+       neu: . ENTFÄLLT: Crashkurs Kostümgeschichte: VI.
+       neu: Von der Natur-Faser zur Kunst-Seide Art Führung Tickets 7 € / 3,50 € Zeit
    - Tate Modern|London | https://www.tate.org.uk/whats-on/tate-modern/ | geändert am 2026-12-10
+   - Galerie Templon (rue du Grenier Saint-Lazare)|Paris | https://www.templon.com/ | geändert am 2026-12-10
+   - Whitechapel Gallery|London | https://www.whitechapelgallery.org/ | geändert am 2026-12-10
 
-2. TOTE LINKS (mindestens 2 Fehlschläge in Folge): 28
+2. TOTE LINKS (mindestens 2 Fehlschläge in Folge): 27
    - https://artdaily.com/news/187905 (Status 404) bei: The Power of Fashion in the Roman Empire
    - https://kunstmuseum.ch/ (Status verbindung) bei: Simone Kappeler. nature vivante
    - https://museenkoeln.de/museum-fuer-angewandte-kunst/ (Status 404) bei: Hans Georg Esch. Der architektonische Blick – epochal – global
@@ -85,9 +256,8 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/index.html (Status verbindung) bei: Harry Hachmeister
    - https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-photography (Status 404) bei: Remix. Photographie – Fiktion und Wahrheit (Becher, Höfer, Ruff u. a.)
    - https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current (Status 404) bei: Der Dackel. Eine Ikone geht Gassi
-   - https://www.lenbachhaus.de/ (Status zeitueberschreitung) bei: Maria Jarema; Die Künstlerinnen des Blauen Reiter
    - https://www.museen-kornwestheim.de/ (Status ssl) bei: Reiner Michelfelder. Experimentelle Fotografie der 1960er und 1970er Jahre
-   - https://www.museum-schwerin.de/ (Status verbindung) bei: Daniel Chodowiecki zum 300. Geburtstag
+   - https://www.museum-schwerin.de/ (Status ssl) bei: Daniel Chodowiecki zum 300. Geburtstag
    - https://www.richard-haizmann-museum.de/ (Status verbindung) bei: Image und Geste. Fotografien aus der Münchner Fotoschule im Dialog mit Richard Haizmann
    - https://www.sammlung-goetz.de/exhibitions/jeff-wall/ (Status 404) bei: Jeff Wall
    - https://www.whitechapelgallery.org/?p=61131 (Status 404) bei: Inji Efflatoun: The Poetics of Justice
@@ -95,7 +265,7 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohse (Status 404) bei: Richard Paul Lohse. Retrospektive
 
    Weiterleitungen (Link funktioniert, zeigt aber woandershin): 48
-   - https://albertina.at/en/albertina-modern/exhibitions/ -> https://albertina.at/albertina-modern/ausstellungen/
+   - https://albertina.at/en/albertina-modern/exhibitions/ -> https://www.albertina.at/albertina-modern/ausstellungen/
    - https://documenta.de/en/documenta-16 -> https://documentasixteen.com/
    - https://fadmagazine.com/?p=321225 -> https://fadmagazine.com/2025/03/24/tate-reveals-2026-exhibition-highlights/
    - https://goteborgskonstmuseum.se/?p=26810 -> https://goteborgskonstmuseum.se/en/exhibitions/body-ideal-gaze-freedom/
@@ -113,7 +283,6 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.esmadrid.com/agenda/mariana-austria-museo-prado -> https://www.madridcitytourism.com/agenda/mariana-austria-museo-prado
    - https://www.esmadrid.com/node/108245 -> https://www.madridcitytourism.com/
    - https://www.esmadrid.com/node/109505 -> https://www.madridcitytourism.com/
-   - https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140 -> https://www.hamburg.de/kultur/ausstellung/aiga-rasch-und-ihre-detektive-1138140
    - https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-Künstlerische-Perspektiven-des-20.-Jahrhunderts -> https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-K%C3%BCnstlerische-Perspektiven-des-20.-Jahrhunderts
    - https://www.jds.fr/paris/expos/musee-rodin-1616006_A -> https://www.jds.fr/paris/musee/musee-rodin-15503_L
    - https://www.kunsthal.nl/en/plan-your-visit/exhibitions -> https://kunsthal.nl/en/exhibitions/
@@ -121,6 +290,7 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.lgnoe.at/ -> https://www.kunstmeile.at/de/institutionen/landesgalerie
    - https://www.marmottan.fr/en/expositions/histoires-de-paysages/ -> https://www.marmottan.fr/en/expositions/histories-of-landscape/
    - https://www.mauritshuis.nl/en/discover/exhibitions/ -> https://www.mauritshuis.nl/en/what-s-on/exhibitions
+   - https://www.mnar.arts.ro/ -> https://mnar.ro/
    - https://www.modernamuseet.se/stockholm/en/?p=172335 -> https://www.modernamuseet.se/en/stockholm/?p=172335
    - https://www.munch.no/en/exhibitions -> https://www.munch.no/en/whats-on/?tab=exhibitions
    - https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2 -> https://www.museen-boettcherstrasse.de/ausstellungen/becoming-paula/
@@ -130,6 +300,7 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.museum-frieder-burda.de/en/archiv -> https://www.museum-frieder-burda.de/en/exhibitions/
    - https://www.museum-giersch.de/ -> https://www.mggu.de/
    - https://www.museum-ludwig.de/en/home/exhibitions/2025 -> https://www.museum-ludwig.de/en/home/exhibitions/2027
+   - https://www.museum-ratingen.de/ -> https://www.stadt-ratingen.de/kultur-und-tourismus/museum-ratingen
    - https://www.nationalgallery.gr/en/?p=251342 -> https://www.nationalgallery.gr/en/announcements/june-at-the-national-gallery-alexandros-soutsos-museum/
    - https://www.ooelkg.at/ -> https://www.ooekultur.at/
    - https://www.palazzoesposizioni.it/ -> https://www.palazzoesposizioniroma.it/
@@ -141,14 +312,740 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - https://www.pinaultcollection.com/palazzograssi/en/home -> https://www.pinaultcollection.com/palazzograssi/en
    - https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac -> https://prague.eu/cs/objevujte/narodni-galerie-praha-veletrzni-palac/
    - https://www.sortiraparis.com/lieux/51751-musee-jacquemart-andre -> https://www.sortiraparis.com/lieux/53327-musee-jacquemart-andre
-   - https://www.tate.org.uk/whats-on/tate-modern -> https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-modern
    - https://www.whitechapelgallery.org/?p=60691 -> https://www.whitechapelgallery.org/about/press/cecilia-vicuna/
 
-3. VORSCHLÄGE AUS STRUKTURIERTEN DATEN UND KALENDER-FEEDS (noch nicht im Kalender): 14
+   Links prüfen (funktionieren, führen aber vermutlich nicht zur Ausstellungsseite des Museums): 325
+   - Dynamic Grids | Albertina Modern|Wien | https://albertina.at/en/albertina-modern/exhibitions/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (dynamic, grids)
+   - Picasso – Bacon. What It Feels Like to Be Human | Albertina|Wien | https://www.albertina.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Shara Hughes | Albertina|Wien | https://www.albertina.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Das große Drama. Auguste Rodin und der Streit um die Moderne | Albertinum|Dresden | https://albertinum.skd.museum/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Oliver Ullrich. Twisted Landscape | Alfred Ehrhardt Stiftung|Berlin | https://aestiftung.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ramona Schacht. Vom Bauhaus auf die Krim | Alfred Ehrhardt Stiftung|Berlin | https://aestiftung.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Liaisons françaises. Französische Malerei in Bayern | Alte Pinakothek|München | https://www.pinakothek.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Michael Rakowitz: What You Leave Behind Is Not What Is Engraved | Altes Akropolismuseum (NEON)|Athen | https://neon.org.gr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Johnny Miller. Unequal Scenes & Salt Works | Amerikahaus München|München | https://amerikahaus.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Laure Prouvost: We Felt a Star Dying | Amos Rex|Helsinki | https://amosrex.fi/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - The Other Side of the Mountain | Amos Rex|Helsinki | https://amosrex.fi/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - William Kentridge: Imitate the Sleep of Stones. Orpheus und Eurydike | Archäologisches Nationalmuseum|Athen | https://www.namuseum.gr/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Falten! Sorbische Identitäten in der Repräsentation von Körper, Kleidung und Landschaft | BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Liminal Spaces. Hinterglasbilder von Fride Wirtl-Walser | Bayerisches Nationalmuseum|München | https://www.bayerisches-nationalmuseum.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Feminist Futures Forever | Belvedere|Wien | https://www.belvedere.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Alekos Levidis: Malerei 1961–2026. Lebenslanges Spiel | Benaki Museum (Pireos 138)|Athen | https://www.benaki.org/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (alekos, levidis, malerei, lebenslanges)
+   - Jean Brusselmans. Maler von Natur | Bozar|Brüssel | https://www.bozar.be/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - William Kentridge | Bozar|Brüssel | https://www.bozar.be/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Avant-Guardistas. Lateinamerikanische Künstlerinnen von Frida Kahlo bis heute | Bundeskunsthalle|Bonn | https://www.bundeskunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Wolfgang Tillmans: Real Time | Bundeskunsthalle|Bonn | https://www.bundeskunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Carrie Mae Weems: The Heart of the Matter | C/O Berlin|Berlin | https://co-berlin.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Helen Levitt: City at Play | C/O Berlin|Berlin | https://co-berlin.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Stelios Kallinikou: Cliffs Among Dreams | C/O Berlin|Berlin | https://co-berlin.org/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Susanne Kriemann: Im Fieber der Sonne flattern Schmetterlinge im Bauch | C/O Berlin|Berlin | https://co-berlin.org/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Améfrica. Conexiones diaspóricas en la Jorge M. Pérez Collection | CAAC Centro Andaluz de Arte Contemporáneo|Sevilla | https://www.caac.es/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - The Exhibition of a Dream | CAM – Centro de Arte Moderna Gulbenkian|Lissabon | https://gulbenkian.pt/
+       Grund: fremde Adresse (gulbenkian.pt), Website des Hauses ist dn.pt
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Una força del passat | CaixaForum Barcelona|Barcelona | https://agenda500.barcelona.cat/en/detall/exhibition-desenfocat-un-altra-visio-de-l-art_99400763608.html
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (forca, passat)
+   - Seiichi Furuya. Mémoires | Camera Austria|Graz | https://camera-austria.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - David Yarrow | Camera Work|Berlin | https://www.camerawork.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Peter Piller | Capitain Petzel|Berlin | https://www.capitainpetzel.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - 60 Jahre Star Trek. Caricatura Salon #7 | Caricatura Museum Frankfurt|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Katharina Greve. Qualitätsideen seit 1972 | Caricatura Museum Frankfurt|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Marisa Merz. La danza delle ore | Castello di Rivoli|Turin | https://www.castellodirivoli.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Henri Cartier-Bresson | Caumont – Centre d'Art|Aix-en-Provence | https://www.caumont-centredart.com/en/henri-cartier-bresson
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Louise Desnos. Acedia | Centre de la photographie Genève (zu Gast im MEA Hospital)|Genf | https://www.centrephotogeneve.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Edmund Clark. Cosmopolemos | Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)|Genf | https://www.centrephotogeneve.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Kay Walkowiak. All is but temporary & Kim Lang. Jardin Bellevue | Clervaux – Cité de l'image|Clervaux | https://www.clervauximage.lu/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Annemirl Bauer. Bruch ist in der Welt | DAS MINSK Kunsthaus|Potsdam | https://dasminsk.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Es Devlin | Design Museum|London | https://www.timeout.com/london/news/autumn-2026-museum-exhibitions-preview-091826
+       Grund: fremde Adresse (timeout.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Deutsche Börse Photography Foundation Prize 2026 (Atwood, Gęsicka, Mahmoodian, Matić) | Deutsche Börse Photography Foundation (The Cube)|Eschborn | https://www.deutscheboersephotographyfoundation.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Jamel Shabazz. New York Vibes | Deutsche Börse Photography Foundation (The Cube)|Eschborn | https://www.deutscheboersephotographyfoundation.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - BEST HIGH-RISES. Internationaler Hochhauspreis 2026/27 (Architektur) | Deutsches Architekturmuseum (DAM)|Frankfurt am Main | https://www.dam-online.de/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - DAM Preis 2027. Die 24 besten Bauten in/aus Deutschland (Architektur) | Deutsches Architekturmuseum (DAM)|Frankfurt am Main | https://dam-online.de/en/?p-page=10
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Unheimliches in Werken der Heidelberger Sammlung Prinzhorn | Deutsches Romantik-Museum|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - August Sander zum 150. Geburtstag | Die Photographische Sammlung / SK Stiftung Kultur|Köln | https://www.photographie-sk-kultur.de/
+       Grund: fremde Adresse (photographie-stiftungkultur.de), Website des Hauses ist photographie-sk-kultur.de
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Les Rencontres d'Arles 2027 (58. Ausgabe, Fotofestival) | Diverse Orte|Arles | https://www.rencontres-arles.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Liverpool Biennial 2027: The Age of Magical Thinking | Diverse Orte|Liverpool | https://www.biennial.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ostgebiete. Eine deutsch-polnische Spurensuche | Dokumentationszentrum Flucht, Vertreibung, Versöhnung|Berlin | https://www.flucht-vertreibung-versoehnung.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte | Dommuseum Frankfurt|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Erinnerungen aufschlagen. Fotoalben aus dem Archiv und zeitgenössische Werke | Draiflessen Collection|Mettingen | https://www.draiflessen.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - The Cosmopolitans | EMST – Nationalmuseum für zeitgenössische Kunst|Athen | https://www.emst.gr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Leica Oskar Barnack Award 2026 | Ernst Leitz Museum|Wetzlar | https://www.ernst-leitz-museum.de/
+       Grund: fremde Adresse (leicawelt.com), Website des Hauses ist ernst-leitz-museum.de
+   - Walter Niedermayr | Flatz Museum – Zentrum für Photographie|Dornbirn | https://www.flatzmuseum.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Frida Kahlo | Fondation Beyeler|Riehen/Basel | https://www.bs.ch/veranstaltungen/sonderausstellung-frida-kahlo
+       Grund: fremde Adresse (bs.ch), Website des Hauses ist fondationbeyeler.ch
+   - Louise Bourgeois | Fondation Beyeler|Riehen/Basel | https://www.fondationbeyeler.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ruth Asawa | Fondation Beyeler|Riehen/Basel | https://www.fondationbeyeler.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ibrahim Mahama. Le Temps des récoltes | Fondation Cartier pour l'art contemporain|Paris | https://www.fondationcartier.com/programme/exposition/le-temps-des-recoltes-ibrahim-mahama
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Martine Franck: Images, presse et luttes féministes | Fondation Henri Cartier-Bresson|Paris | https://www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-2335/martine-franck-images-presse-et-luttes-feministes-108359.html
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Susan Meiselas: Nicaragua, Histoire, Mémoire | Fondation Henri Cartier-Bresson|Paris | https://www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-2335/susan-meiselas-nicaragua-histoire-memoire-108358.html
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - André Malraux – L'art et l'amitié | Fondation Maeght|Saint-Paul-de-Vence | https://www.fondation-maeght.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Emmanuel Régent – Par n'importe quel ciel | Fondation Maeght|Saint-Paul-de-Vence | https://www.fondation-maeght.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - La Nouvelle École de Paris – Une collection suisse | Fondation Pierre Gianadda|Martigny | https://www.gianadda.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Tony Rizzi: Work Hard, Don't Lie, and Try Not to Hurt Anybody | Fotografie Forum Frankfurt|Frankfurt am Main | https://fffrankfurt.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Lauren Greenfield | Fotografiska Berlin|Berlin | https://www.fotografiska.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Paul McCartney: Photographs 1963–64. Eyes of the Storm | Fotografiska Berlin|Berlin | https://www.fotografiska.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Roger Ballen: Drawing meets photography | Fotografiska Berlin|Berlin | https://www.fotografiska.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Thomas Billhardt | Fotografiska Berlin|Berlin | https://www.fotografiska.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ana Maria Caballero, Claudia Larcher & 3 Blockchains, one Collection | Francisco Carolinum|Linz | https://www.ooelkg.at/
+       Grund: fremde Adresse (ooekultur.at), Website des Hauses ist ooelkg.at
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - And This Is Us 2027. Junge Kunst aus Frankfurt | Frankfurter Kunstverein|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Propaganda – Flooding the Zone | Frankfurter Kunstverein|Frankfurt am Main | https://www.fkv.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Hals – Rembrandt | Frans Hals Museum|Haarlem | https://www.franshalsmuseum.nl/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Licht wird Farbe. Reisen nach Tunesien (Macke, Klee u. a.) | Franz Marc Museum|Kochel am See | https://www.franz-marc-museum.de/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Charlotte Perriand. La llibertat de repensar el món | Fundació Joan Miró|Barcelona | https://www.fmirobcn.org/en/exhibitions/futures
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (charlotte, perriand, llibertat, repensar)
+   - Minor White | Fundación Mapfre, Sala Recoletos|Madrid | https://www.fundacionmapfre.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Miron Zownir. Italy | Galerie Bene Taschen|Köln | https://www.benetaschen.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - August Sander. Facetten eines Werkes – Landschaft. Architektur. Portrait. | Galerie Julian Sander|Köln | https://www.galeriejuliansander.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ola Kolehmainen | Galerie Nikolaus Ruzicska|Salzburg | https://www.ruzicska.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Philippe Cognée | Galerie Templon (rue Beaubourg)|Paris | https://www.templon.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Chiharu Shiota | Galerie Templon (rue du Grenier Saint-Lazare)|Paris | https://www.templon.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Les jardins enchantés de Jean Cocteau | Galerie des Musées (Musée Jean Cocteau)|Menton | https://www.museecocteaumenton.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Woman Painter | Galleria Borghese|Rom | https://www.visitoslo.com/no/event/w-o-m-a-n-painter
+       Grund: fremde Adresse (visitoslo.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (woman, painter)
+   - Marina Abramović: Historical Works and Transforming Energy | Galleria Nazionale d'Arte Moderna|Rom | https://lagallerianazionale.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Thomas Meyer. Mauer Land | Gedenkstätte Berliner Mauer (Besucherzentrum)|Berlin | https://www.stiftung-berliner-mauer.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Mario Marino. Die Magie des Augenblicks | Gesellschaft der Freunde junger Kunst|Baden-Baden | https://www.gfjk.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Heidi Specker. Damenzimmer-Herrenschnitt. Eine Hommage an Aenne Biermann | GfZK Galerie für Zeitgenössische Kunst|Leipzig | https://gfzk.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Cézanne et nous | Grand Palais|Paris | https://www.grandpalais.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Keith Haring Lives | Gropius Bau|Berlin | https://www.berlinerfestspiele.de/gropius-bau
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (keith, haring, lives)
+   - Jane Jin Kaisen: Portal (Neueröffnung Konsthall) | Göteborgs Konsthall (Slakthuset)|Göteborg | https://goteborgskonsthall.se/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - James Turrell | Hamburger Bahnhof|Berlin | https://www.smb.museum/museen-einrichtungen/nationalgalerie/ausstellungen/vorschau/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (james, turrell)
+   - 8 Geschichten aus der modernen Welt. 1915–1980 | Hamburger Kunsthalle|Hamburg | https://www.hamburger-kunsthalle.de/en/programme?page=7
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (geschichten, modernen, welt)
+   - Carrie Yamaoka (Maria-Lassnig-Preis) | Hamburger Kunsthalle|Hamburg | https://www.hamburger-kunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - David Novros. Painting | Hamburger Kunsthalle|Hamburg | https://www.hamburger-kunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Skulptural. Die neuen Galerien | Hamburger Kunsthalle|Hamburg | https://www.hamburger-kunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - This is the modern world. Durchbrüche in der Kunst 1900 bis 1960 | Hamburger Kunsthalle|Hamburg | https://www.hamburger-kunsthalle.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Unstable Media in the 21st Century. Highlights des Centre Pompidou | Hamburger Kunsthalle|Hamburg | https://www.centrepompidou.fr/en/lieu/hamburger-kunsthalle
+       Grund: fremde Adresse (centrepompidou.fr), Website des Hauses ist hamburger-kunsthalle.de
+   - Art x Craft. HLHE Dialog | Haus Esters (Kunstmuseen Krefeld)|Krefeld | https://kunstmuseenkrefeld.de/en/Exhibitions/Preview
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (craft, hlhe, dialog)
+   - Ursula Böhmer. Travelogue | Haus am Kleistpark|Berlin | https://www.hausamkleistpark.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - On Landscape (u. a. Noémie Goudal, Beate Gütschow) | Haus am Lützowplatz|Berlin | https://www.hal-berlin.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Diane Severin Nguyen. Powerless | Haus der Kunst|München | https://hausderkunst.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Lilly Lulay. Artificial Archives (Sammlung Fotografie des Münchner Stadtmuseums zu Gast) | Haus der Kunst|München | https://hausderkunst.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Tao Schirrmachers Sammlung. Eisbach Treasures | Haus der Kunst|München | https://www.hausderkunst.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Tomás Saraceno: Ancestral Futures | Haus der Kunst|München | https://hausderkunst.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Wildlife Photographer of the Year | Hessisches Landesmuseum Darmstadt|Darmstadt | https://www.hlmd.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Veit Mette. Das ganze Leben | Historisches Museum Bielefeld|Bielefeld | https://www.historisches-museum-bielefeld.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Andrzej Steinbach – Hier | Huis Marseille|Amsterdam | https://huismarseille.nl/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Maya Inès Touam – Belongings | Huis Marseille|Amsterdam | https://huismarseille.nl/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Melanie Smith. Solo una cosa era extraña, seguir pensando como antes | IVAM|Valencia | https://www.ivam.es/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Un mundo turbiamente vivo | IVAM|Valencia | https://www.ivam.es/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Frankfurt went West. Mickey Bohnacker: Fotografien 1945–1965 | Institut für Stadtgeschichte|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Beneath the Same Blue (Sammlung) | Istanbul Modern|Istanbul | https://www.istanbulmodern.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Beyond the Sweet and Obvious. African Feminisms Refracted | Iwalewahaus|Bayreuth | https://www.iwalewahaus.uni-bayreuth.de/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (beyond, sweet, obvious, african)
+   - Stan Douglas. Parallax | Jeu de Paume|Paris | https://jeudepaume.org/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - OUT OF THE BOX: Gisèle Freund | Jüdisches Museum Frankfurt|Frankfurt am Main | https://www.juedischesmuseum.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ágnes Lukács, Burkhard Schittny. Dignity | Jüdisches Museum Westfalen|Dorsten | https://www.jmw-dorsten.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Franz Marc. Die Suche nach einer besseren Welt | K20 Kunstsammlung NRW|Düsseldorf | https://www.kunstsammlung.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Altmeisterzeichnungen aus der Königlichen Bibliothek (KBR) | KMSKA|Antwerpen | https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme
+       Grund: fremde Adresse (brusselstimes.com), Website des Hauses ist kmska.be
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (altmeisterzeichnungen, koniglichen, bibliothek)
+   - 71. Internationale Kinderbuchausstellung. Die Nacht (Illustration) | Klingspor Museum|Offenbach am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Beat Jost. Schöne neue Welt | Kornhausforum|Bern | https://www.kornhausforum.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Mariana Cook. Out of Place – Out of Time | Kulturstiftung Basel H. Geiger|Basel | https://www.kbhg.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Expedition: Finno-Ugrians and the Power of Images | Kumu|Tallinn | https://kumu.ekm.ee/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Who Is Afraid of Motherhood? | Kumu|Tallinn | https://kumu.ekm.ee/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Simply the Best! Klassische Moderne der Staatsgalerie im Kunstgebäude | Kunstgebäude am Schlossplatz|Stuttgart | https://www.staatsgalerie.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Verner Panton – World of Colours | Kunstgewerbemuseum|Berlin | https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/vorschau/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (verner, panton, world, colours)
+   - Gregor Schneider: Haus u r 2026 | Kunsthalle Düsseldorf|Düsseldorf | https://www.visitduesseldorf.de/en/calendar-of-events/gregor-schneider-house-u-r-2026-7e142c31ce
+       Grund: fremde Adresse (visitduesseldorf.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Bilder, die wir lieben. 40 Jahre Kunsthalle Emden | Kunsthalle Emden|Emden | https://kunsthalle-emden.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - REBELLINNEN | Kunsthalle Emden|Emden | https://kunsthalle-emden.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Barcelona moderna. Von Gaudí bis Picasso | Kunsthalle München|München | https://www.kunsthalle-muc.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Peter Brune & Friends. Hiddensee 1987–1989 | Kunsthalle Rostock|Rostock | https://kunsthallerostock.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Anselm Kiefer. Alles, was der Fall ist | Kunsthalle Würth|Schwäbisch Hall | https://kunst.wuerth.com/
+       Grund: fremde Adresse (kunstkultur.wuerth.com), Website des Hauses ist kunst.wuerth.com
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Berit Schneidereit. Entangled Lines × Sigmar Polke | Kunsthaus NRW Kornelimünster|Aachen | https://www.kunsthaus.nrw/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Maria Lassnig und Edvard Munch. Malfluss = Lebensfluss | Kunsthaus Zürich|Zürich | https://kunsthaus.ch/en/besuch-planen/ausstellungen/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (maria, lassnig, edvard, munch)
+   - Bernini – Maler und Bildhauer | Kunsthistorisches Museum|Wien | https://www.khm.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Anna und Bernhard Blume im Dialog mit zeitgenössischer Videokunst | Kunstmuseum Ahlen|Ahlen | https://www.kunstmuseum-ahlen.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Verner Panton. Form, Farbe, Raum | Kunstmuseum Basel | Gegenwart|Basel | https://kunstmuseumbasel.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Van Gogh, Hodler und ein Cabriolet. Die Sammlerin Gertrud Dübi-Müller | Kunstmuseum Basel|Basel | https://kunstmuseumbasel.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Capri – Skagen – Monte Verità | Kunstmuseum Bern|Bern | https://www.kunstmuseumbern.ch/en/press
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (capri, skagen, monte, verita)
+   - Herlinde Koelbl. Fadenkreuze für das Leben | Kunstmuseum Bonn|Bonn | https://www.kunstmuseum-bonn.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Joachim Brohm. Farbe und Gebiet | Kunstmuseum Kloster Unser Lieben Frauen|Magdeburg | https://www.kunstmuseum-magdeburg.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Sean Scully. Lines of Emotion | Kunstmuseum Kloster Unser Lieben Frauen|Magdeburg | https://kunstmuseum-magdeburg.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Dominik Zietlow. Nur die Berge begegnen sich nie | Kunstmuseum Luzern|Luzern | https://www.kunstmuseumluzern.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Jörg Immendorff. Retrospektive | Kunstpalast|Düsseldorf | https://www.kunstpalast.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Alice Neel | Kunstsammlung NRW|Düsseldorf | https://www.kunstsammlung.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Stiftungspreis Fotokunst | Kunstwerk Sammlung Klein|Eberdingen-Nussdorf | https://www.sammlung-klein.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Tapta meets Judd | Königliche Museen der Schönen Künste (Fine Arts Museum)|Brüssel | https://belspo.be/Belspo/organisation/agenda_en.stm
+       Grund: fremde Adresse (belspo.be): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Inge Dick | Landesgalerie Niederösterreich|Krems | https://www.lgnoe.at/
+       Grund: fremde Adresse (kunstmeile.at), Website des Hauses ist lgnoe.at
+   - Alexandra Bircken: Silver Lining | Langen Foundation (Raketenstation Hombroich)|Neuss | https://www.langenfoundation.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - multiple realities: Fotografische Serien zwischen Symmetrie und Spiegelung | Leica Galerie Konstanz|Konstanz | https://leica-camera.com/de-DE/leica-galleries-program
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (multiple, realities, fotografische, serien)
+   - Jürgen Friedrich Lindemann. Unposed | Leica Galerie Salzburg|Salzburg | https://leica-camera.com/de-DE/leica-galleries-program
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (jurgen, friedrich, lindemann, unposed)
+   - Erwin Fieger: Ein Pionier der Farbfotografie | Leica Galerie Stuttgart|Stuttgart | https://leica-camera.com/de-DE/leica-galleries-program
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (erwin, fieger, pionier, farbfotografie)
+   - Luca Locatelli: FUTURE STUDIES | Leica Gallery Milano|Mailand | https://leica-camera.com/de/leica-galleries-program
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (luca, locatelli, future, studies)
+   - Die Künstlerinnen des Blauen Reiter | Lenbachhaus|München | https://www.lenbachhaus.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Maria Jarema | Lenbachhaus|München | https://www.lenbachhaus.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Über die Welt hinaus. Der Blaue Reiter | Lenbachhaus|München | https://www.munich.travel/artikel/kunst-kultur/ausstellungen-2026-2027
+       Grund: fremde Adresse (munich.travel), Website des Hauses ist lenbachhaus.de
+   - Katrin Plavčak: Painting Reality in Surreal Times | Lentos Kunstmuseum|Linz | https://www.creativeaustria.at/en/2026/08/13/katrin-plavcak-painting-reality-in-surreal-times-lentos-kunstmuseum-linz/
+       Grund: fremde Adresse (creativeaustria.at), Website des Hauses ist tips.at
+   - Neu. Sachlich. Fotografie der 1920er-/1930er-Jahre | Leopold Museum|Wien | https://www.leopoldmuseum.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Athena, the Stage is Yours. The Parthenon Puzzle | Liebieghaus Skulpturensammlung|Frankfurt am Main | https://www.liebieghaus.de/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ruth Orkin. Die Welt im Fokus. Fotografien 1940–60 | Ludwiggalerie Schloss Oberhausen|Oberhausen | https://www.ludwiggalerie.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Lee Bul: From 1998 to Now | M HKA|Antwerpen | https://www.muhka.be/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Thomas Demand. Rooms That Dream of the Past | MAK Contemporary|Wien | https://www.mak.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Architekturbaukästen 1890–1990. Eine Ausstellung des DAM (Architektur) | MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Gordon Matta-Clark | MAXXI|Rom | https://www.maxxi.art/en/progetto
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (gordon, matta, clark)
+   - Sensing the Future | MAXXI|Rom | https://www.arte.it/calendario-arte/roma/mostra-racconti-di-luce-un-viaggio-immersivo-nella-storia-della-galleria-borghese-104119
+       Grund: fremde Adresse (arte.it), Website des Hauses ist maxxi.art
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (sensing, future)
+   - Sophie Calle. Matrimoni, Rotture e Funerali inclusi | MAXXI|Rom | https://www.maxxi.art/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Eleanor Antin: A Retrospective | MOCAK|Krakau | https://en.mocak.pl/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Katja Ruge. To See a Beat. To Hear a Moment | MOMEM – Museum of Modern Electronic Music|Frankfurt am Main | https://momem.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Jenny Montigny (1875–1937) | MSK – Museum voor Schone Kunsten|Gent | https://www.vrt.be/vrtnws/nl/2026/07/02/jenny-montigny-gent-msk-tentoonstelling/
+       Grund: fremde Adresse (vrt.be), Website des Hauses ist mskgent.be
+   - Matisse. Il mondo in una stanza | MUDEC|Mailand | https://www.mudec.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ali Smith on Edvard Munch – The Door of the Story | MUNCH|Oslo | https://www.munch.no/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Katharina Grosse: Black Bed | MUNCH|Oslo | https://www.munch.no/en/exhibitions
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (katharina, grosse, black)
+   - girl in red & Edvard Munch: Norwegian Summer | MUNCH|Oslo | https://www.munch.no/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Robert Mapplethorpe & Troy Brauntuch | Mai 36 Galerie|Zürich | https://www.mai36.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Hito Steyerl | Maison Européenne de la Photographie (MEP)|Paris | https://www.mep-fr.org/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (hito, steyerl)
+   - Miyako Ishiuchi: Textures du temps | Maison Européenne de la Photographie (MEP)|Paris | https://www.mep-fr.org/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (miyako, ishiuchi, textures, temps)
+   - Ursula Jüngst | Tiepolo. Die Rhythmen der Welt | Martin von Wagner Museum (Residenz, Südflügel)|Würzburg | https://www.martinvonwagner-museum.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Nicolas Party | Mauritshuis|Den Haag | https://www.mauritshuis.nl/en/discover/exhibitions/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (nicolas, party)
+   - Die Antwerpener Sechs | MoMu – Modemuseum Antwerpen|Antwerpen | https://www.vrt.be/vrtnws/nl/2026/06/05/zomervakantie-expo-waarnaartoe-tentoonstelling-juli-augustus-202/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (antwerpener, sechs)
+   - Claes Oldenburg: Soft Serve | Moderna Museet|Stockholm | https://www.modernamuseet.se/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (claes, oldenburg, soft, serve)
+   - Remedios Varo | Moderna Museet|Stockholm | https://www.modernamuseet.se/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (remedios, varo)
+   - Fabio Mauri: Works and Actions, 1942–2009 | Mudam|Luxemburg | https://www.mudam.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Japanese Women Artists after 1945 | Mudam|Luxemburg | https://www.mudam.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Marina Abramović & MAI | Mudam|Luxemburg | https://www.mudam.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Dan Flavin | Museo Guggenheim Bilbao|Bilbao | https://www.guggenheim-bilbao.eus/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Das freudsche Universum von Dalí | Museo Nacional Thyssen-Bornemisza|Madrid | https://www.museothyssen.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Hans Baldung Grien | Museo Nacional del Prado|Madrid | https://www.bonart.cat/en/n/46086/the-prado-in-2026-art-history-and-experiences-that-invite-you-to-look-more-slowly
+       Grund: fremde Adresse (bonart.cat), Website des Hauses ist esmadrid.com
+   - Mariana de Austria | Museo Nacional del Prado|Madrid | https://www.esmadrid.com/agenda/mariana-austria-museo-prado
+       Grund: fremde Adresse (madridcitytourism.com), Website des Hauses ist esmadrid.com
+   - Ricardo de Madrazo (1852–1917): Zeichnungen und Aquarelle | Museo Nacional del Prado|Madrid | https://www.esmadrid.com/node/108245
+       Grund: fremde Adresse (madridcitytourism.com), Website des Hauses ist esmadrid.com
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Rilke und die spanische Kunst | Museo Nacional del Prado|Madrid | https://www.bonart.cat/en/n/46086/the-prado-in-2026-art-history-and-experiences-that-invite-you-to-look-more-slowly
+       Grund: fremde Adresse (bonart.cat), Website des Hauses ist esmadrid.com
+   - Munch – Picasso. Einflüsse und Affinitäten | Museo Picasso Málaga|Málaga | https://www.museopicassomalaga.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Eli Cortiñas. La máquina sueña con humo | Museo Reina Sofía|Madrid | https://www.esmadrid.com/node/109505
+       Grund: fremde Adresse (madridcitytourism.com), Website des Hauses ist esmadrid.com
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Keith Haring | Museo di Roma – Palazzo Braschi|Rom | https://www.museodiroma.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Alice Neel: Beautifully Imperfect | Museu de Serralves|Porto | https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Anri Sala: Fallen Vision | Museu de Serralves|Porto | https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Jenny Holzer: Wrong Answers | Museu de Serralves|Porto | https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Lee Ufan: Fragments of Infinity | Museu de Serralves|Porto | https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Adler, Orden, Wahlurne. Redesigning Democratic Representation (Design) | Museum Angewandte Kunst|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Civic City: Design, Poetik und Widerstand in Relation (Design) | Museum Angewandte Kunst|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - How to Design a Revolution. The Chilean Road to Design (Design) | Museum Angewandte Kunst|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - meet asian art: Shibui. Eine Ästhetik jenseits kultureller Grenzen | Museum Angewandte Kunst|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Die Impressionisten. Monet, Morisot, Renoir und ihr Netzwerk | Museum Barberini|Potsdam | https://www.museum-barberini.de/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Long Story Short. Eine Kunstgeschichte aus der Sammlung Brandhorst | Museum Brandhorst|München | https://www.museum-brandhorst.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Wangechi Mutu: To soothe your Golden gilt | Museum Folkwang|Essen | https://www.museum-folkwang.de/de/ausstellungen
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (wangechi, mutu, soothe, your)
+   - Simon Hantaï: Unfolding Color | Museum Frieder Burda|Baden-Baden | https://www.museum-frieder-burda.de/?lang=eng
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Out of Place. Kunst und Geschichten aus den Flüchtlingslagern der Welt | Museum Fünf Kontinente|München | https://www.museum-fuenf-kontinente.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - DEEP FIELD. Measuring the unimaginable | Museum Giersch der Goethe-Universität|Frankfurt am Main | https://www.museum-giersch.de/
+       Grund: fremde Adresse (mggu.de), Website des Hauses ist museum-giersch.de
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Art.Science.Fiction | Museum Kunst der Westküste|Alkersum/Föhr | https://www.mkdw.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Neue Blicke (Nicole Ahland, Joakim Eskildsen, Karoline Hjorth, Trine Søndergaard u. a.) | Museum Kunst der Westküste|Alkersum/Föhr | https://www.mkdw.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Shirana Shahbazi. All at Once. An Interplay with Li Tavor | Museum Kurhaus Kleve|Kleve | https://www.mkk.art/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Fotopapier: Die Haut der Bilder | Museum Ludwig|Köln | https://www.museum-ludwig.de/en/home/exhibitions/2027
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (fotopapier, haut, bilder)
+   - Man Ray: Kiki | Museum Ludwig|Köln | https://www.museum-ludwig.de/en/home/exhibitions/2025
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (kiki)
+   - Elger Esser. Tempus pingendi | Museum Ratingen|Ratingen | https://www.museum-ratingen.de/
+       Grund: fremde Adresse (stadt-ratingen.de), Website des Hauses ist museum-ratingen.de
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (elger, esser, tempus, pingendi)
+   - Friedel Dzubas. Heimat finden in der Abstraktion | Museum Reinhard Ernst|Wiesbaden | https://www.museum-re.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Zwischen Ordnung und Leben. Konstruktive Kunst heute | Museum Ritter|Waldenbuch | https://www.museum-ritter.de/en/inhalt/ausstellungen/preview/between-order-and-life-constructive-art-today2510206-18042027.html
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (ordnung, leben, konstruktive, heute)
+   - Katharina Sieverding im Dialog mit Joseph Beuys | Museum Schloss Moyland|Bedburg-Hau | https://www.moyland.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Flüsse. Das Recht zu fließen | Museum Sinclair-Haus|Bad Homburg | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Tierstimmen | Museum Sinclair-Haus|Bad Homburg | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Die Blauen Reiterinnen | Museum Wiesbaden|Wiesbaden | https://museum-wiesbaden.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Georg Lührig: Ein Meister aus Dresden | Museum Wiesbaden|Wiesbaden | https://museum-wiesbaden.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Bonjour Monsieur Gauguin | Museum der Bildenden Künste|Budapest | https://www.szepmuveszeti.hu/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Neugier im Fluss. Salzburger Kunst zwischen Aufbruch und Erinnerung | Museum der Moderne Salzburg|Salzburg | https://www.museumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-salzburger-kunst-zwischen-aufbruch-und-erinnerung/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (neugier, fluss, salzburger, aufbruch)
+   - Fokus Grafik: Der Sammler Maximilian Speck von Sternburg #1 | Museum der bildenden Künste|Leipzig | https://mdbk.de/en/exhibitions/
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Sylvie Fleury. First Spaceship on Venus | Museum der bildenden Künste|Leipzig | https://ropac.net/news/3090-sylvie-fleury-first-spaceship-on-venus/
+       Grund: fremde Adresse (ropac.net), Website des Hauses ist mdbk.de
+   - Ursula Arnold | Museum der bildenden Künste|Leipzig | https://mdbk.de/en/exhibitions/
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen in Leipzig | Museum der bildenden Künste|Leipzig | https://mdbk.de/en/exhibitions/
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Wolfgang Mattheuer: Innen, außen und ich | Museum der bildenden Künste|Leipzig | https://mdbk.de/exhibitions
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - 15. Aenne-Biermann-Preis für deutsche Gegenwartsfotografie | Museum für Angewandte Kunst Gera|Gera | https://www.museen-gera.de/
+       Grund: fremde Adresse (gera.de), Website des Hauses ist museen-gera.de
+   - Materialitäten der Fotografie | Museum für Fotografie|Berlin | https://www.smb.museum/ausstellungen/aktuell/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (materialitaten)
+   - Foto: Hans Hansen | Museum für Kunst und Gewerbe (MK&G)|Hamburg | https://www.mkg-hamburg.de/en/exhibitions/photo-hans-hansen
+       Grund: fremde Adresse (mkg-hamburg.de), Website des Hauses ist hamburg.de
+   - Sara Sallam – Fürsorge. Fotografie neu ordnen | Museum für Kunst und Gewerbe (MK&G)|Hamburg | https://www.mkg-hamburg.de/ausstellungen/sara-sallam-fuersorge
+       Grund: fremde Adresse (mkg-hamburg.de), Website des Hauses ist hamburg.de
+   - Zum Mondjahr des Pferdes | Museum für Ostasiatische Kunst|Köln | https://museenkoeln.de/portal/current-exhibitions?Inst=9
+       Grund: fremde Adresse (museen.koeln), Website des Hauses ist museenkoeln.de
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (mondjahr, pferdes)
+   - Bonnard – Monet | Musée Bonnard|Le Cannet | https://museebonnard.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Bonnard. Les Collections – Les Couleurs de la mémoire | Musée Bonnard|Le Cannet | https://museebonnard.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Éternel Tintoret | Musée Jacquemart-André|Paris | https://www.musee-jacquemart-andre.com/en/timeless-tintoretto
+       Grund: fremde Adresse (musee-jacquemart-andre.com), Website des Hauses ist sortiraparis.com
+   - Jean Cocteau. Cinéma et poésie visuelle | Musée Jean Cocteau – Le Bastion|Menton | https://www.museecocteaumenton.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Henri Matisse – Alex Katz. Le silence de la peinture | Musée Matisse|Nizza | https://www.musee-matisse-nice.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Lynsey Addario. Women in War | Musée National de la Résistance et des Droits Humains|Esch-sur-Alzette | https://www.mnr.lu/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Claude Picasso. Une vie en marges | Musée Picasso (Château Grimaldi)|Antibes | https://www.antibes-juanlespins.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Anne et Patrick Poirier. Mémoires des ruines | Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza | https://www.mamac-nice.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Kerry James Marshall | Musée d'Art Moderne de Paris|Paris | https://www.mam.paris.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Leonor Fini | Musée d'Art Moderne de Paris|Paris | https://www.mam.paris.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Simone Fattal. Des villes au fond d'un lac | Musée d'Art Moderne de Paris|Paris | https://www.jds.fr/paris/expos/musee-rodin-1616006_A
+       Grund: fremde Adresse (jds.fr), Website des Hauses ist mam.paris.fr
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Histoires de paysages. De Monet à Hockney | Musée de Grenoble|Grenoble | https://marmottan.fr/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Sabine Weiss. Une vie de photographe | Musée de la Photographie Charles Nègre|Nizza | https://museephotographie.nice.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - De la scène à la toile. Artistes et mondaines de la Belle Époque | Musée des Beaux-Arts Jules Chéret|Nizza | https://www.musee-beaux-arts-nice.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Die ersten Fotografien. Bis zum Beweis des Gegenteils | Musée des Beaux-Arts Le Locle|Le Locle | https://www.mbal.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Zurbarán | Musée du Louvre|Paris | https://www.louvre.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Andy Warhol: Line and Image | Musée du Luxembourg|Paris | https://museeduluxembourg.fr/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - La Collection: Revoir Picasso | Musée national Picasso|Paris | https://www.museepicassoparis.fr/
+       Grund: fremde Adresse (museepicassoparis.fr), Website des Hauses ist 75.agendaculturel.fr
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Gabriele Stötzer. VERbunden (Kaiserring der Stadt Goslar 2026) | Mönchehaus Museum|Goslar | https://www.moenchehaus.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Asia Pop | NRW-Forum|Düsseldorf | https://www.visitduesseldorf.de/storys/2026/06/15/aktuelle-ausstellungen-in-duesseldorf/
+       Grund: fremde Adresse (visitduesseldorf.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Frida Kahlo. Mellom verdener | Nasjonalmuseet|Oslo | https://kommunikasjon.ntb.no/pressemelding/19117208/frida-kahlo-inntar-nasjonalmuseet-i-2027?publisherId=17849085
+       Grund: fremde Adresse (kommunikasjon.ntb.no), Website des Hauses ist nasjonalmuseet.no
+   - Lul Krag og Rosendal | Nasjonalmuseet|Oslo | https://kommunikasjon.ntb.no/pressemelding/19117208/frida-kahlo-inntar-nasjonalmuseet-i-2027?publisherId=17849085
+       Grund: fremde Adresse (kommunikasjon.ntb.no), Website des Hauses ist nasjonalmuseet.no
+   - Gegen den Strom – Die Surrealistengruppe 1934–2024 | Nationalgalerie Prag, Messepalast|Prag | https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (gegen, strom, surrealistengruppe)
+   - NGP 230 let – 230 Jahre Nationalgalerie | Nationalgalerie Prag, Messepalast|Prag | https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (nationalgalerie)
+   - Anna Jagiellonica: Königin an der Schwelle einer neuen Zeit | Nationalgalerie Prag, Waldstein-Reitschule|Prag | https://www.ngprague.cz/en/exhibitions-and-events
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (anna, jagiellonica, konigin, schwelle)
+   - The Quantum Effect – Yayoi Kusama | OGR Torino|Turin | https://ogrtorino.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Asta Gröting: Things | Oberes Belvedere|Wien | https://www.belvedere.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Edward Hopper | Palazzo Blu|Pisa | https://palazzoblu.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Kandinsky | Palazzo Bonaparte|Rom | https://www.mostrepalazzobonaparte.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Marina Abramović. Element | Palazzo Citterio (MNAD)|Mailand | https://pinacotecabrera.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Renoir, Monet, Toulouse-Lautrec, Cézanne – Sammlung Scharf | Palazzo Ducale|Genua | https://palazzoducale.genova.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Picabia. Aprire le porte della notte | Palazzo Reale|Mailand | https://www.palazzorealemilano.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Basquiat. In Italian | Palazzo Strozzi|Florenz | https://www.palazzostrozzi.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Broken. La forza del frammento in scultura | Palazzo Strozzi|Florenz | https://www.palazzostrozzi.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Joanna Piotrowska. Burrowed | Palazzo Strozzi|Florenz | https://www.palazzostrozzi.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Richard Avedon: In the American West | Palazzo delle Esposizioni|Rom | https://www.palazzoesposizioni.it/
+       Grund: fremde Adresse (palazzoesposizioniroma.it), Website des Hauses ist palazzoesposizioni.it
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Die Blauen Reiterinnen | Paula Modersohn-Becker Museum|Bremen | https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (blauen, reiterinnen)
+   - Nothing Quite Happens (Zofia Kulik, KwieKulik, Katarzyna Kozyra, Janne Lehtinen, Paweł Książek) | Persons Projects|Berlin | https://www.personsprojects.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Eva Gonzalès. Parcours d'une artiste libre | Petit Palais|Paris | https://petitpalais.paris.fr/expositions/eva-gonzales
+       Grund: sieht aus wie eine Ticket- oder Shopseite
+   - Modèle animal | Photo Elysée|Lausanne | https://elysee.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Prix Photoforum 2026 | Photoforum Pasquart|Biel | https://www.photoforumpasquart.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Between and Beyond. Der erweiterte Bildraum. Werke aus der Sammlung ab 1960 | Pinakothek der Moderne (Sammlung Moderne Kunst)|München | https://www.pinakothek.de/en/exhibition/between-and-beyond
+       Grund: fremde Adresse (pinakothek.de), Website des Hauses ist pinakothek-der-moderne.de
+   - Dana Schutz. Trouble and Appearance | Pinakothek der Moderne (Staatliche Graphische Sammlung)|München | https://www.pinakothek-der-moderne.de/en/exhibitions/
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (dana, schutz, trouble, appearance)
+   - Aki Sasamoto | Pirelli HangarBicocca|Mailand | https://www.e-flux.com/announcements/6784103/exhibition-program-2026-27
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Luciano Fabro. Abitare lo spazio | Pirelli HangarBicocca|Mailand | https://www.e-flux.com/announcements/6785492/luciano-fabroabitare-lo-spazio-inhabiting-space
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Kobby Adi: My Skeleton | Portikus|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Jaroslav Čermák: Mythen der europäischen Realität | Prague City Gallery (Stadtbibliothek)|Prag | https://www.ghmp.cz/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Un imaginaire révélé. Photographie et archéologie au Louvre 1839–2026 (Rencontres d'Arles) | Rencontres d'Arles|Arles | https://www.rencontres-arles.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Peggy Guggenheim in London | Royal Academy of Arts|London | https://www.guggenheim-venice.it/en/whats-on/exhibitions/peggy-guggenheim-in-london-the-making-of-a-collector/
+       Grund: fremde Adresse (guggenheim-venice.it), Website des Hauses ist royalacademy.org.uk
+   - Brigitte Kraemer. Wie man lebt – wo man lebt | Ruhr Museum|Essen | https://www.ruhrmuseum.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ein Neubeginn für Europa. 75 Jahre subjektive fotografie | Saarlandmuseum – Moderne Galerie|Saarbrücken | https://www.modernegalerie.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Anatomy of Presence (Caccuri, Koch, Oliveira) | Schauwerk Sindelfingen|Sindelfingen | https://www.schauwerk-sindelfingen.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Pontormo | Scuderie del Quirinale|Rom | https://www.scuderiequirinale.it/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Mein lieber Schwan. Neue Sammlungspräsentation | Sprengel Museum|Hannover | https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (mein, lieber, schwan, sammlungsprasentation)
+   - Sammeln mit Stil. Caroline Murat, Ludwig I. und die Antike | Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Alfred Seiland. Ägypten: Geschichte und Modernität | Staatliches Museum Ägyptischer Kunst|München | https://smaek.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Im Rhythmus der Großstadt. 100 Jahre Fotografie und Presse in Berlin | Staatsbibliothek zu Berlin|Berlin | https://staatsbibliothek-berlin.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Alles surreal?! Surrealistische Fotografie aus der Sammlung Siegert | Staatsgalerie|Stuttgart | https://www.staatsgalerie.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - BÄNG! Radikale Künstlerinnen aus dem Archiv Sohm | Staatsgalerie|Stuttgart | https://www.staatsgalerie.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Das Fotoarchiv Mittelmann | Stadtgeschichtliches Museum Leipzig|Leipzig | https://www.stadtgeschichtliches-museum-leipzig.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt | Stadthaus Ulm|Ulm | https://www.stadthaus.ulm.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Peter Rathmann. Going up the Country | Stadtmuseum Schleswig|Schleswig | https://www.stadtmuseum-schleswig.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Jürgen Beck im Meisterhaus Gropius | Stiftung Bauhaus Dessau|Dessau | https://www.bauhaus-dessau.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Beyond Paper Plane. Außergewöhnliche Bilderbuchkunst aus Tschechien | Struwwelpeter Museum|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Im Paradiesgarten. Kunst und Naturwahrnehmung um 1400 | Städel Museum|Frankfurt am Main | https://www.staedelmuseum.de/en/welcome-to-paradise
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (paradiesgarten, naturwahrnehmung)
+   - Fritz Scholder | TOWER MMK|Frankfurt am Main | https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
+       Grund: fremde Adresse (museumsufer.de): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Tate Britain Commission 2026: Zineb Sedira | Tate Britain|London | https://fadmagazine.com/?p=321225
+       Grund: fremde Adresse (fadmagazine.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Barbara Davatz. Porträt einer Schweizer Firma & Mise en Scène. Modefotografie von der Belle Époque bis heute | Textilmuseum St. Gallen|St. Gallen | https://www.textilmuseum.ch/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Georgia O'Keeffe: Ghost Ranch | The Courtauld Gallery|London | https://courtauld.ac.uk/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Piero della Francesca | The National Gallery|London | https://www.nationalgallery.org.uk/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Grand Hotel Parr | The Photo Book Museum|Köln | https://www.thephotobookmuseum.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Costantino Nivola. Scolpire il vento | Triennale Milano|Mailand | https://www.arte.it/calendario-arte/roma/mostra-botero-98959
+       Grund: fremde Adresse (arte.it), Website des Hauses ist triennale.org
+   - Patti Smith & Soundwalk Collective: Correspondences | Triennale Milano|Mailand | https://triennale.org/en/program/mostre
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (patti, smith, soundwalk, collective)
+   - Erika Giovanna Klien. Alles ist Bewegung | Unteres Belvedere|Wien | https://www.belvedere.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Punk to Pop | V&A South Kensington|London | https://www.timeout.com/london/news/v-and-a-museums-london-programme-2027-071626
+       Grund: fremde Adresse (timeout.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Sculpture in Clay: British Ceramics 1985 to Now | V&A South Kensington|London | https://www.countryandtownhouse.com/culture/va-2025-exhibitions/
+       Grund: fremde Adresse (countryandtownhouse.com), Website des Hauses ist vam.ac.uk
+   - Museum as Sundial | Van Abbemuseum|Eindhoven | https://www.e-flux.com/announcements/6787788/museum-as-sundial
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Eva Gonzalès – Die erste Retrospektive | Van Gogh Museum|Amsterdam | https://www.vangoghmuseum.nl/en/about/news-and-press/news/20260825-highlights-of-the-upcoming-cultural-season
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (gonzales, erste)
+   - Whistler. Dandy and Disruptor | Van Gogh Museum|Amsterdam | https://www.vangoghmuseum.nl/en/about/news-and-press/news/20260825-highlights-of-the-upcoming-cultural-season
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (whistler, dandy, disruptor)
+   - Yoshitoshi. Master of the Moon | Van Gogh Museum|Amsterdam | https://www.vangoghmuseum.nl/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Charles Fréger. Silhouettes | Van der Grinten Galerie|Düsseldorf | https://vandergrintengalerie.com/en/exhibitions
+       Grund: auf der Seite kommt kein Stichwort aus dem Titel vor (charles, freger, silhouettes)
+   - EMOP Berlin 2027 – Europäischer Monat der Fotografie | Verschiedene Orte|Berlin | https://emop-berlin.eu/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Lichtakkord. Andreas Herzau fotografiert die Bamberger Symphoniker | Villa Dessauer|Bamberg | https://museum.bamberg.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ali Cherri: Soul Witness | WIELS|Brüssel | https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/2026-09-04-CP-Art-contemporain-automne.pdf
+       Grund: fremde Adresse (visit.brussels): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Blutregen. Fotografie und Waffenhandel | Weltmuseum Wien|Wien | https://www.weltmuseumwien.at/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Poul & Aase Gernes: Better Together! | Weserburg Museum für moderne Kunst|Bremen | https://www.e-flux.com/announcements/6784948/exhibition-program-2026
+       Grund: fremde Adresse (e-flux.com): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite
+   - Sony World Photography Awards 2026 & Ute Mahler | Willy-Brandt-Haus|Berlin | https://www.willy-brandt-haus.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Jürgen Strasser, Christine Steyer. Terra incognita | Worpsweder Kunsthalle|Worpswede | https://www.worpswede-museen.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Amel Bashier: Essence of Life | ZOLLAMT MMK|Frankfurt am Main | https://www.mmk.art/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Fokus. Florence Henri (1893–1982) | Zentrum Paul Klee|Bern | https://www.zpk.org/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Roberto Burle Marx. Modernismo tropical | Zentrum Paul Klee|Bern | https://www.zpk.org/en
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Ralf Schultheiß. Begegnet. Vertraut. Fotografiert | Zollverein (Kohlenwäsche)|Essen | https://www.zollverein.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Katharina Kemme. Von Fremden und Freunden | Zollverein|Essen | https://www.zollverein.de/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - documenta 16 | documenta (Fridericianum u. a.)|Kassel | https://documenta.de/en/documenta-16
+       Grund: fremde Adresse (documentasixteen.com), Website des Hauses ist documenta.de
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Vivian Maier. The Self Portrait and its Double | f³ – freiraum für fotografie|Berlin | https://fhochdrei.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Skulptur Projekte Münster 2027 | Öffentlicher Raum / LWL-Museum für Kunst und Kultur|Münster | https://skulptur-projekte.de/en/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+
+3. VORSCHLÄGE AUS STRUKTURIERTEN DATEN UND KALENDER-FEEDS (noch nicht im Kalender): 73
    - Too Hot – Scorching cities, new ideas | 2026-06-20 bis 2027-02-07 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/too-hot-scorching-cities-new-ideas-2/
    - MORE IS NOW! New Czech Architecture + Villa Tugendhat Restoration | 2026-09-19 bis 2027-01-17 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/more-is-now-new-czech-architecture-villa-tugendhat-restoration/
    - DAM PREIS 2027 – The 24 best buildings in/from Germany | 2027-01-30 bis 2027-05-02 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/dam-preis-2027/
    - BEST HIGH-RISES. International High-Rise Award 2026/27 | 2026-11-05 bis 2027-04-04 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/best-high-rises-international-high-rise-award-2026-27/
+   - Ambiguous. Phenomena of Warsaw | 2026-10-29 bis 2027-04-25 | Haus: Museum of Warsaw | https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/wieloznaczna-fenomeny-warszawy/
+   - 4 x Fangor - 4 x the Collection of the Academy of Fine Arts Museum in Warsaw | 2026-12-03 bis 2027-02-14 | Haus: Academy of Fine Arts Museum | https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/4-x-fangor/
+   - SATYRYKON | SZKIC MA MOC 2026 (Satyrykon | The Sketch Has Power 2026) | 2026-12-04 bis 2027-02-14 | Haus: Eryk Lipiński Museum of Caricature | https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/satyrykon-szkic-ma-moc-2026/
+   - Bureaucracy in the Polish People's Republic | 2026-12-03 bis 2027-05-07 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/biurokracja-w-prl/
+   - Eden | 2026-12-02 bis 2027-02-14 | Haus: Fort Institute of Photography | https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/eden/
+   - Restraint and Desire | 2026-12-02 bis 2027-02-14 | Haus: Fort Institute of Photography | https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/powsciagliwosc-i-pozadanie/
+   - Walery Przyborowski: A History That Intrigues. From Historical Research to the Birth of the Polish Crime Novel | 2026-11-27 bis 2027-05-31 | Haus: Museum of Independence | https://muzea.waw.pl/en/museums/independence-museum/exhibitions/walery-przyborowski-historia-ktora-intryguje/
+   - Not So Far from Yokohama | 2026-11-26 bis 2027-01-10 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/not-so-far-from-yokohama/
+   - Known and Unknown: Polish Orthodoxy | 2026-11-24 bis 2027-02-28 | Haus: Museum of Independence | https://muzea.waw.pl/en/museums/independence-museum/exhibitions/znane-a-nieznane-prawoslawie-polskie/
+   - Barbara Jonscher. PAINTER | 2026-11-19 bis 2027-02-21 | Haus: Warsaw Archdiocese Museum | https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/barbara-jonscher-malarka/
+   - 31 scenek z życia (31 Scenes from Life): Tomasz Broda in The New York Times | 2026-12-04 bis 2027-02-14 | Haus: Eryk Lipiński Museum of Caricature | https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/31-scenek-z-zycia/
+   - Susan Hiller. Lost and Found | 2026-10-30 bis 2027-01-31 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/susan-hiller-zgubione-znalezione/
+   - Oratorio for a Constitution of the Earth | 2026-11-13 bis 2027-03-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/oratorium-na-konstytucje-ziemi/
+   - The Commonwealth: From the Union of Lublin to the European Union | 2026-11-10 bis 2027-01-10 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/rzeczpospolita-od-unii-lubelskiej-do-unii-europejskiej/
+   - Między kurkiem a tarczą: A History of Polish Sport Shooting | 2026-10-21 bis 2027-02-05 | Haus: Museum of Sport and Tourism | https://muzea.waw.pl/en/museums/muzeum-sportu/exhibitions/miedzy-kurkiem-a-tarcza-historia-polskiego-strzelectwa-sportowego/
+   - Resources | 2026-11-21 bis 2027-05-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/zasoby/
+   - Whose Land? | 2026-11-21 bis 2027-05-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/czyja-to-ziemia/
+   - Henryk Guterman (1913-1938): A Talent Killed | 2026-10-30 bis 2027-01-17 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/henryk-guterman-zabity-talent/
+   - Testimony of HELP | 2026-10-06 bis 2026-12-21 | Haus: Central History Stop (Centralny Przystanek Historia IPN) | https://muzea.waw.pl/en/museums/centralny-przystanek-historia/exhibitions/swiadectwo-pomocy/
+   - Carefree Exhibition: Ptasie Mleczko at the Wedel Chocolate Museum, Warsaw | 2026-09-04 bis 2026-12-20 | Haus: E. Wedel Chocolate Factory Museum | https://muzea.waw.pl/en/museums/muzeum-wedel/exhibitions/beztroska-wystawa/
+   - POVERELLO. Saint Francis of Assisi | 2026-10-02 bis 2027-01-10 | Haus: Warsaw Archdiocese Museum | https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/poverello-swiety-franciszek-z-asyzu/
+   - Teamwork Is a Necessity of Our Times: Artistic and Research Unit (ZAB) Exhibition, Warsaw Academy of Fine Arts | 2026-10-15 bis 2027-03-21 | Haus: Academy of Fine Arts Museum | https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/zespolowosc-jest-koniecznoscia-naszych-czasow/
+   - Can Red Be Trusted | 2026-10-23 bis 2027-02-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/czy-mozna-zaufac-czerwieni/
+   - HAEM | 2026-10-23 bis 2027-02-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/hem/
+   - Boundaries of Colour. Ikat Textiles of Asia | 2026-11-27 bis 2027-04-30 | Haus: Andrzej Wawrzyniak Asia and Pacific Museum | https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/granice-koloru-tkaniny-ikatowe-azji/
+   - Melusines from the Blocks. Fashion and Music in the 1980s | 2026-10-08 bis 2027-02-21 | Haus: History Meeting House | https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/meluzyny-z-wielkiej-plyty/
+   - The '80s Look at Us | 2026-10-08 bis 2027-02-21 | Haus: History Meeting House | https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/lata-80-patrza-na-nas/
+   - Alina Szapocznikow / Nairy Baghramian | 2026-10-16 bis 2027-01-31 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/alina-szapocznikow-nairy-baghramian/
+   - Almost Everything | 2026-10-09 bis 2027-02-07 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/prawie-wszystko/
+   - Gisleni. A Roman Architect in Poland | 2026-09-11 bis 2026-12-13 | Haus: The Royal Castle in Warsaw | https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/gisleni/
+   - Odwrażliwianie | 2026-10-16 bis 2027-01-10 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/odwrazliwianie/
+   - Chic and Conventions. Costumes from the Film “The Doll” | 2026-09-16 bis 2026-12-13 | Haus: Royal Łazienki Museum | https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/szyk-i-konwenanse-kostiumy-z-filmu-lalka/
+   - Dominika Olszowy. Sand Fountain | 2026-09-10 bis 2027-09-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/dominika-olszowy-fontanna-piasku/
+   - VALIE EXPORT. Die Doppelgängerin | 2026-09-18 bis 2027-03-16 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/valie-export-sobowtorka/
+   - Wickerwork. Craft and Design | 2026-05-29 bis 2027-04-30 | Haus: Warsaw University of Life Sciences Museum | https://muzea.waw.pl/en/museums/muzeum-sggw/exhibitions/plecionkarstwo-rzemioslo-i-design/
+   - I Am a Political Animal. Jerzy Giedroyc and Kultura 1947-2000 | 2026-06-25 bis 2026-12-13 | Haus: Adam Mickiewicz Museum of Literature | https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/jestem-zwierzeciem-politycznym-jerzy-giedroyc-i-kultura-1947-2000/
+   - Images of Identity. The Collection of Berlin's Pre-War Jewish Museum | 2026-04-10 bis 2027-01-31 | Haus: Emanuel Ringelblum Jewish Historical Institute | https://muzea.waw.pl/en/museums/zydowski-instytut-historyczny/exhibitions/obrazy-tozsamosci/
+   - Next Door to Pola Gojawiczyńska | 2026-04-15 bis 2026-12-31 | Haus: Adam Mickiewicz Museum of Literature | https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/po-sasiedzku-z-pola-gojawiczynska/
+   - No Hands. How the Bicycle Changes Warsaw | 2026-05-29 bis 2027-07-02 | Haus: Wola Museum | https://muzea.waw.pl/en/museums/muzeum-woli/exhibitions/bez-trzymanki-jak-rower-zmienia-warszawe/
+   - Transformations. Old and New Photography from the Collections of the Asia and Pacific Museum | 2026-09-24 bis 2027-01-24 | Haus: Andrzej Wawrzyniak Asia and Pacific Museum | https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/przemiany-dawna-i-nowa-fotografia/
+   - Heliograms in the Solomon Room. In Search of Light | 2025-09-12 bis 2027-01-31 | Haus: Royal Łazienki Museum | https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/heliogramy-w-sali-salomona/
+   - Polish Poster. The Collection - Part 3 | 2026-10-13 bis 2027-01-10 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/plakat-polski-kolekcja-odslona-3/
+   - Praga Interiors | 2026-09-17 bis 2027-03-21 | Haus: The Praga Museum of Warsaw | https://muzea.waw.pl/en/museums/muzeum-pragi/exhibitions/praskie-wnetrza/
+   - Rubensiana. Collecting Fascinations in Poland, 17th-21st Centuries | 2026-05-16 bis 2026-12-31 | Haus: Wilanów Palace | https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/rubensiana/
+   - The Secret Chambers of the People's Authorities | 2026-10-02 bis 2027-01-17 | Haus: The Royal Castle in Warsaw | https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/sekretne-komnaty-wladzy-ludowej/
+   - The Sobieskis and the Stuarts - The Splendour and Spectre of the Crown | 2025-10-25 bis 2026-12-20 | Haus: Wilanów Palace | https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/sobiescy-i-stuartowie/
+   - Adam Kozicki. War of Everyone Against Everyone | 2026-09-12 bis 2027-01-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/adam-kozicki-wojna-wszystkich-ze-wszystkimi/
+   - 17th Photography Cabinet: Józef Czechowicz (1818-1888) - Photographer of Vilnius | 2026-09-15 bis 2026-12-13 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xvii-jozef-czechowicz/
+   - Adolph Menzel (1815-1905). The Tireless Observer | 2026-09-11 bis 2026-12-13 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/adolph-menzel-niestrudzony-obserwator/
+   - Bestiary | 2026-11-20 bis 2027-03-14 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/bestiariusz/
+   - Olga Boznańska at the Gallery of 19th-Century Art | 2025-09-10 bis 2027-01-03 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/olga-boznanska-pokaz-w-galerii-xix-wieku/
+   - Sculpture After Stability | 2026-10-16 bis 2027-03-14 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/rzezba-po-stabilnosci/
+   - Edward Dwurnik. Pride and Shame | 2026-07-31 bis 2027-03-14 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/edward-dwurnik-duma-i-wstyd/
+   - Paths of Blacks Enter the White Land | 2026-06-26 bis 2027-01-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/drogi-czarnych-wkraczaja-w-bialy-lad/
+   - A Home Together | 2026-04-18 bis 2028-06-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/domy-wspolne/
+   - 90/90. Around the Museum | 2026-06-19 bis 2027-02-01 | Haus: Museum of Warsaw | https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/9090-dookola-muzeum/
+   - 18th Photography Cabinet: Konrad Brandel. Visionary and Documentarian | 2026-12-16 bis 2027-03-21 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xviii-konrad-brandel/
    - On to New Works! Max Slevogt, Bruno Cassirer, and Max Liebermann | 2026-10-02 bis 2027-01-18 | Haus: Liebermann-Villa am Wannsee | Adresse: Colomierstraße 3, 14109, Berlin | https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/
    - Timeless Tintoretto | 2026-09-11 bis 2027-01-24 | Haus: Musée Jacquemart-André | Adresse: 153 boulevard Haussmann, 75008, Paris | https://www.musee-jacquemart-andre.com/en/timeless-tintoretto
    - Remember Me | 2026-10-07 bis 2027-01-18 | Haus: Bourse de Commerce — Pinault Collection | Adresse: 2 rue de Viarmes, 75001, Paris | https://www.pinaultcollection.com/en/boursedecommerce/remember-me
@@ -157,13 +1054,16 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - Frenzy Höhne Friede Freude Eierkuchen | 2026-10-11 bis 2027-01-02 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/frenzy-hoehne/
    - Kunst für die Stadt | 2026-10-16 bis 2027-01-09 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/kunst-fuer-die-stadt/
    - Stefan Plenkers Aus Cottbuser Wohnzimmern | 2026-11-21 bis 2027-01-23 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/stefan-plenkers-aus-cottbuser-wohnzimmern/
+   - Dirk Hiekel Kintsugi | 2026-12-05 bis 2027-03-28 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/dirk-hiekel-kintsugi/
    - (T)RÄUME. 100 Jahre GEDOK Künstlerinnen in Brandenburg | 2026-12-06 bis 2027-02-06 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/100-jahre-gedok/
    - Matthias Körner Innerer Himmel | 2026-12-12 bis 2027-02-13 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/matthias-koerner/
+   - fare, rifare, mostrare. Le storie del Castello di Rivoli | 2026-12-19 bis 2026-12-30 | Haus: Castello di Rivoli|Turin | https://www.castellodirivoli.org/evento/fare-rifare-mostrare-le-storie-del-castello-di-rivoli/
 
-4. ÜBERSICHTSSEITEN HEUTE NICHT ERREICHBAR (eventuell Adresse in data/haeuser.json korrigieren): 60
+4. ÜBERSICHTSSEITEN HEUTE NICHT ERREICHBAR (eventuell Adresse in data/haeuser.json korrigieren): 65
    - Alte Synagoge Essen|Essen | https://www.essen.de/alte-synagoge/ | Status 404
    - Arp Museum Bahnhof Rolandseck|Remagen | https://arpmuseum.org/media/ | Status 404
    - Artİstanbul Feshane u. a.|Istanbul | https://bienal.iksv.org/en/news/ | Status 404
+   - Basil & Elise Goulandris Foundation|Athen | https://goulandris.gr/en/visit/ | Status 404
    - BlackBox (Alexander Tutsek-Stiftung)|München | https://www.alexander-tutsek-stiftung.de/ | Status verbindung
    - Bucerius Kunst Forum|Hamburg | https://markk-hamburg.de/wp-content/uploads/2026/06/ | Status 404
    - CaixaForum Barcelona|Barcelona | https://agenda500.barcelona.cat/en/detall/ | Status 404
@@ -175,7 +1075,6 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - Galerie Anita Beckers|Frankfurt am Main | https://www.anitabeckers.com/ | Status verbindung
    - Galleria Borghese|Rom | https://www.visitoslo.com/no/event/ | Status 404
    - Gallerie d'Italia|Neapel | https://www.arte.it/art-calendar/2023/ | Status 404
-   - Grand Palais|Paris | https://www.grandpalais.fr/ | Status zeitueberschreitung
    - Groninger Museum|Groningen | https://www.groningermuseum.nl/en/art/exhibitions/ | Status 404
    - KMSKA|Antwerpen | https://kmska.be/en/overview/ | Status 404
    - Kanal – Centre Pompidou|Brüssel | https://www.centrepompidou.fr/en/lieu/ | Status 404
@@ -188,9 +1087,8 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - Kunsthaus Graz|Graz | https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/ | Status 404
    - Kunstmuseum Thurgau|Warth | https://kunstmuseum.ch/ | Status verbindung
    - LUMA Arles, The Tower|Arles | https://luma.org/hubfs/ | Status 404
-   - Lenbachhaus|München | https://www.lenbachhaus.de/ | Status zeitueberschreitung
    - Liebermann-Villa am Wannsee|Berlin | https://www.berlin.de/en/tickets/exhibitions/ | Status 410
-   - M HKA|Antwerpen | https://www.muhka.be/ | Status ssl
+   - Louisiana Museum of Modern Art|Humlebæk/Kopenhagen | https://louisiana.dk/ | Status 202
    - MAKK – Museum für Angewandte Kunst Köln|Köln | https://museenkoeln.de/museum-fuer-angewandte-kunst/ | Status 404
    - MNAC – Museu Nacional d'Art de Catalunya|Barcelona | https://www.bonart.cat/en/n/46011/ | Status 404
    - MOMus – Museum für Fotografie|Thessaloniki | https://backend.momus.gr/en/exhibitions/ | Status 404
@@ -198,26 +1096,32 @@ Geprüft: 411 Ausstellungsübersichten, 524 Links, 7 Kalender-Feeds.
    - MSK – Museum voor Schone Kunsten|Gent | https://www.vrt.be/vrtnws/nl/2026/07/02/ | Status 404
    - MoMu – Modemuseum Antwerpen|Antwerpen | https://www.vrt.be/vrtnws/nl/2026/06/05/ | Status 404
    - Museo Nacional Thyssen-Bornemisza|Madrid | https://www.museothyssen.org/en/node/ | Status 405
+   - Museo e Real Bosco di Capodimonte|Neapel | https://capodimonte.cultura.gov.it/ | Status verbindung
    - Museu Picasso|Barcelona | https://museupicassobcn.cat/en/whats-on/exhibition/ | Status 404
    - Museum Georg Schäfer|Schweinfurt | https://www.museumgeorgschaefer.de/Ausstellungen/ | Status 404
    - Museum Haus Löwenberg|Gengenbach | https://www.haus-loewenberg.de/ | Status verbindung
    - Museum Rietberg|Zürich | https://www.museums.ch/it/visita-al-museo/musei/mostre/ | Status 404
    - Museum Villa Stuck|München | https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/ | Status 404
+   - Museum Voorlinden|Wassenaar | https://whichmuseum.com/exhibition/ | Status 404
    - Museum für Ostasiatische Kunst|Köln | https://museenkoeln.de/portal/ | Status 404
    - Museum im Kleihues-Bau|Kornwestheim | https://www.museen-kornwestheim.de/ | Status ssl
    - Museum im Kulturspeicher (MiK)|Würzburg | https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/ | Status verbindung
    - Museum im Ritterhaus|Offenburg | https://museum.offenburg.de/ | Status verbindung
+   - Museum of Contemporary Art (Goulandris Foundation)|Andros | https://goulandris.gr/en/exhibition/ | Status 404
    - Musée national Pablo Picasso La Guerre et la Paix|Vallauris | https://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/evenement/ | Status 404
+   - Muzeum Sztuki Nowoczesnej|Warschau | https://www.pap.pl/aktualnosci/ | Status 404
    - Nasjonalmuseet|Oslo | https://www.nasjonalmuseet.no/en/news/2026/ | Status 404
    - Nationalgalerie Prag, Messepalast|Prag | https://www.prague.eu/cs/objekt/mista/781/ | Status 404
    - Neues Kunstmuseum Tübingen|Tübingen | https://www.eventim.de/artist/ | Status zeitueberschreitung
    - Richard-Haizmann-Museum|Niebüll | https://www.richard-haizmann-museum.de/ | Status verbindung
    - Rijksmuseum|Amsterdam | https://www.rijksmuseum.nl/en/whats-on/exhibitions/ | Status 404
    - Sammlung Goetz|München | https://www.sammlung-goetz.de/exhibitions/ | Status 404
-   - Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/ | Status 503
-   - Staatliches Museum Schwerin|Schwerin | https://www.museum-schwerin.de/ | Status verbindung
+   - Staatliches Museum Schwerin|Schwerin | https://www.museum-schwerin.de/ | Status ssl
    - Stadtgalerie Kiel|Kiel | https://www.kiel.de/de/kultur_freizeit/kunst/ | Status 404
-   - Stadtmuseum Schleswig|Schleswig | https://www.stadtmuseum-schleswig.de/ | Status verbindung
+   - Stedelijk Museum|Amsterdam | https://www.stedelijk.nl/ | Status 202
    - Städel Museum|Frankfurt am Main | https://newsroom.staedelmuseum.de/en/node/ | Status 404
+   - Tate Britain|London | https://www.tate.org.uk/whats-on/tate-britain/ | Status zeitueberschreitung
+   - Tate Modern|London | https://www.tate.org.uk/whats-on/tate-modern/ | Status zeitueberschreitung
    - The Photographers' Gallery|London | https://thephotographersgallery.org.uk/taxonomy/term/ | Status 404
    - WIELS|Brüssel | https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/ | Status 404
+   - WestLicht|Wien | https://www.westlicht.com/ | Status verbindung
