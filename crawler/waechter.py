@@ -85,6 +85,76 @@ def uebersicht_aus(url: str) -> str:
     return f"{u.scheme}://{u.netloc}{pfad}"
 
 
+FREMDPORTALE = re.compile(
+    r"(^|\.)(fadmagazine|artsy|e-flux|artforum|artnet|artnews|monopol-magazin|kunstforum|weltkunst|"
+    r"artmapp|art-in-berlin|kunstaspekte|museumsportal-berlin|museumsufer|kulturportal|stadtportal|"
+    r"eventim|tiqets|getyourguide|reservix|ticketmaster|ticketcorner|museum-?pass|museumskarte|museumcard|"
+    r"museumsjaarkaart|museumkaart|paris-?museum-?pass|visit[a-z-]*|tourismus|tourism|wikipedia|"
+    r"facebook|instagram|x|twitter|youtube|google|tripadvisor|timeout|belspo|europeana|kunstkalender|"
+    r"artrabbit|galleriesnow|ocula|contemporaryartdaily|photoworks|lensculture)\.[a-z.]+$", re.I)
+
+
+def host(url: str) -> str:
+    return urlparse(url).netloc.lower().split(":")[0].removeprefix("www.")
+
+
+def fremdportal(h: str) -> bool:
+    return bool(FREMDPORTALE.search(h))
+
+
+def gleiche_website(a: str, b: str) -> bool:
+    """a und b gehören zur selben Website (auch Subdomains, z. B. shop.museum.de zu museum.de)."""
+    if not a or not b:
+        return False
+    return a == b or a.endswith("." + b) or b.endswith("." + a)
+
+
+STOPP = set("""der die das und oder mit von vom zum zur den dem des ein eine einer im in am an auf aus bei für fur
+über uber unter nach vor bis zwischen als wie the and of a an in on at to from for with by
+les la le des du et de un une au aux el los las y del con il lo gli e di da dei delle het een van en
+ausstellung exhibition exposition mostra tentoonstelling retrospektive retrospective works werke
+neue new jahre years sammlung collection photography fotografie kunst art""".split())
+
+
+def stichwoerter(titel: str) -> list[str]:
+    """Aussagekräftige Wörter aus dem Ausstellungstitel (vor allem Künstlernamen)."""
+    w = [t for t in norm(titel).split() if len(t) >= 4 and t not in STOPP and not t.isdigit()]
+    return list(dict.fromkeys(w))[:8]
+
+
+TICKET = re.compile(r"warenkorb|in den warenkorb|zur kasse|checkout|add to (cart|basket)|your basket|"
+                    r"zeitfenster(ticket)?|time ?slot|ticket kaufen|buy tickets?|billet(terie)?|"
+                    r"tarif r[eé]duit|kaartverkoop|anzahl tickets", re.I)
+
+
+def link_verdacht(x: dict, url: str, r: dict, haeuser: dict) -> list[str]:
+    """Gründe, warum ein funktionierender Link vermutlich NICHT zur Ausstellungsseite des Museums führt."""
+    gruende = []
+    ziel = r.get("final") or url
+    h = host(ziel)
+    haus = haeuser.get(f"{x['ort']}|{x['stadt']}", {})
+    web = haus.get("website")
+    if fremdportal(h):
+        gruende.append(f"fremde Adresse ({h}): Magazin, Portal, Ticket- oder Pass-Seite statt Museumsseite")
+    elif web and not gleiche_website(h, web):
+        gruende.append(f"fremde Adresse ({h}), Website des Hauses ist {web}")
+    pfad = urlparse(ziel).path.strip("/")
+    if not pfad or re.fullmatch(r"(de|en|fr|it|nl|es|index\.html?|home|start)", pfad, re.I):
+        gruende.append("führt nur auf die Startseite, nicht auf die Ausstellungsseite")
+    html = r.get("html") or ""
+    if html:
+        soup = BeautifulSoup(html, "html.parser")
+        titel_tag = soup.title.get_text(" ") if soup.title else ""
+        text = norm(titel_tag + " " + inhalt(html))
+        sw = stichwoerter(x["titel"])
+        if sw and not any(w in text for w in sw) and "führt nur auf die Startseite" not in " ".join(gruende):
+            gruende.append("auf der Seite kommt kein Stichwort aus dem Titel vor (" + ", ".join(sw[:4]) + ")")
+        treffer = {m.group(0).lower() for m in TICKET.finditer(inhalt(html))}
+        if len(treffer) >= 2 or re.search(r"ticket|shop|checkout|cart|kasse|billet", ziel, re.I) and treffer:
+            gruende.append("sieht aus wie eine Ticket- oder Shopseite")
+    return gruende
+
+
 def haeuser_aktualisieren(items: list[dict]) -> dict:
     """data/haeuser.json pflegen: pro Haus (ort|stadt) die Übersichtsseite der Ausstellungen.
     Bestehende Einträge (auch von Hand oder von der Claude-Recherche korrigierte) bleiben erhalten."""
@@ -96,6 +166,20 @@ def haeuser_aktualisieren(items: list[dict]) -> dict:
         k = f"{x['ort']}|{x['stadt']}"
         if k not in haeuser:
             haeuser[k] = {"uebersicht": uebersicht_aus(q), "automatisch": True}
+    # Website (Domain) des Hauses: häufigste Domain seiner Links, Fremdportale ausgenommen.
+    # Von Hand oder von der Recherche gesetzte Werte (ohne "website_automatisch") bleiben unverändert.
+    hosts: dict[str, list[str]] = defaultdict(list)
+    for x in items:
+        q = str(x.get("quelle") or "")
+        if q.startswith("http") and not fremdportal(host(q)):
+            hosts[f"{x['ort']}|{x['stadt']}"].append(host(q))
+    for k, h in haeuser.items():
+        if h.get("website") and not h.get("website_automatisch"):
+            continue
+        kand = hosts.get(k) or ([host(h["uebersicht"])] if not fremdportal(host(h["uebersicht"])) else [])
+        if kand:
+            h["website"] = max(set(kand), key=kand.count)
+            h["website_automatisch"] = True
     schreibe_json(HAEUSER, haeuser)
     return haeuser
 
@@ -357,6 +441,17 @@ def main() -> int:
         fehl = 0 if ok else alt.get("fehlschlaege", 0) + 1
         zustand["links"][url] = {"status": st, "fehlschlaege": fehl, "zuletzt": heute,
                                  **({"weiterleitung": r["final"]} if r.get("final") and r["final"].rstrip("/") != url.rstrip("/") else {})}
+    # Plausibilität: führt ein funktionierender Link wirklich zur Ausstellungsseite des Museums?
+    verdacht = []
+    for x in laufend:
+        url = str(x.get("quelle") or "")
+        r = res.get(url, {})
+        if not url.startswith("http") or r.get("status") != 200:
+            continue
+        g = link_verdacht(x, url, r, haeuser)
+        if g:
+            verdacht.append({"titel": x["titel"], "haus": f"{x['ort']}|{x['stadt']}", "url": url, "gruende": g})
+    verdacht.sort(key=lambda e: (e["haus"], e["titel"]))
     # nicht mehr verwendete Links vergessen
     zustand["links"] = {u: v for u, v in zustand["links"].items() if u in set(links)}
 
@@ -410,6 +505,7 @@ def main() -> int:
                            for u, v in zustand["seiten"].items() if v.get("status") not in (200, "robots", 401, 403, 429) and v.get("zuletzt_abgerufen") == heute],
                           key=lambda e: str(e["haus"]))
     bericht = {"stand": heute, "geaendert": geaendert, "tote_links": tot, "weiterleitungen": umgeleitet,
+               "links_pruefen": verdacht,
                "vorschlaege": eindeutig, "uebersicht_unerreichbar": unerreichbar,
                "zahlen": {"uebersichten": len(seiten), "links": len(links), "feeds": len(feeds)}}
     schreibe_json(BERICHT_JSON, bericht)
@@ -427,6 +523,11 @@ def main() -> int:
     z += ["", f"   Weiterleitungen (Link funktioniert, zeigt aber woandershin): {len(umgeleitet)}"]
     for e in umgeleitet[:60]:
         z.append(f"   - {e['url']} -> {e['neu']}")
+    z += ["", f"   Links prüfen (funktionieren, führen aber vermutlich nicht zur Ausstellungsseite des Museums): {len(verdacht)}"]
+    for e in verdacht:
+        z.append(f"   - {e['titel']} | {e['haus']} | {e['url']}")
+        for g in e["gruende"]:
+            z.append(f"       Grund: {g}")
     z += ["", f"3. VORSCHLÄGE AUS STRUKTURIERTEN DATEN UND KALENDER-FEEDS (noch nicht im Kalender): {len(eindeutig)}"]
     for v in eindeutig[:150]:
         z.append(f"   - {v['titel']} | {v.get('start') or '?'} bis {v.get('ende') or '?'} | Haus: {v.get('haus') or v.get('ort') or '?'}"
@@ -436,7 +537,7 @@ def main() -> int:
         z.append(f"   - {e['haus']} | {e['url']} | Status {e['status']}")
     BERICHT_TXT.write_text("\n".join(z) + "\n", encoding="utf-8")
     print("\n".join(z[:3]))
-    print(f"Geändert: {len(geaendert)} · tote Links: {len(tot)} · Vorschläge: {len(eindeutig)} · unerreichbar: {len(unerreichbar)}")
+    print(f"Geändert: {len(geaendert)} · tote Links: {len(tot)} · Links prüfen: {len(verdacht)} · Vorschläge: {len(eindeutig)} · unerreichbar: {len(unerreichbar)}")
     return 0
 
 
