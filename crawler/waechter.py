@@ -14,6 +14,7 @@ Listen an, die die Claude-Recherche (siehe anleitung_recherche.txt) abarbeitet.
 from __future__ import annotations
 
 import hashlib
+import html as htmlmod
 import json
 import re
 import sys
@@ -216,7 +217,7 @@ def jsonld_events(html: str, basis: str) -> list[dict]:
                 if isinstance(adr, dict):
                     adr = ", ".join(str(adr.get(k)) for k in ("streetAddress", "postalCode", "addressLocality") if adr.get(k))
                 gefunden.append({
-                    "titel": " ".join(str(o.get("name", "")).split())[:200],
+                    "titel": htmlmod.unescape(" ".join(str(o.get("name", "")).split()))[:200],
                     "start": iso_datum(o.get("startDate")),
                     "ende": iso_datum(o.get("endDate")),
                     "ort": ortname, "adresse": adr if isinstance(adr, str) else None,
@@ -273,6 +274,25 @@ def ics_events(url: str) -> list[dict]:
         except Exception:
             continue
     return out
+
+
+def plausibel(v: dict) -> bool:
+    """Nur Termine, die nach Ausstellung aussehen: mindestens 7 Tage Laufzeit, höchstens 3 Jahre
+    (sonst Dauerausstellung), nicht vorbei, und keine typischen Veranstaltungswörter im Titel."""
+    try:
+        s = date.fromisoformat(v["start"]) if v.get("start") else None
+        e = date.fromisoformat(v["ende"]) if v.get("ende") else None
+    except ValueError:
+        return False
+    if not s or not e or e < HEUTE:
+        return False
+    dauer = (e - s).days
+    if dauer < 7 or dauer > 3 * 365:
+        return False
+    if re.search(r"führung|fuhrung|workshop|markt|konzert|lesung|vortrag|kinder|familien|baustelle|"
+                 r"tour\b|talk|kurs|atelier für|ferien|dauerausstellung|permanent", v["titel"], re.I):
+        return False
+    return True
 
 
 def schon_bekannt(v: dict, items: list[dict]) -> bool:
@@ -361,7 +381,7 @@ def main() -> int:
     eindeutig, gesehen = [], set()
     for v in vorschlaege:
         k = (norm(v["titel"]), v.get("start"))
-        if k in gesehen or schon_bekannt(v, items):
+        if k in gesehen or not plausibel(v) or schon_bekannt(v, items):
             continue
         gesehen.add(k)
         eindeutig.append(v)
@@ -377,10 +397,17 @@ def main() -> int:
     tot = sorted([{"url": u, "status": v["status"], "fehlschlaege": v["fehlschlaege"],
                    "ausstellungen": [x["titel"] for x in laufend if x.get("quelle") == u]}
                   for u, v in zustand["links"].items() if v["fehlschlaege"] >= TOT_NACH], key=lambda e: e["url"])
+    def gleich(a: str, b: str) -> bool:
+        pa, pb = urlparse(a), urlparse(b)
+        ha, hb = pa.netloc.lower().removeprefix("www."), pb.netloc.lower().removeprefix("www.")
+        wa = re.sub(r"^/(de|en|fr|it|nl|es)(?=/|$)", "", pa.path.rstrip("/"))
+        wb = re.sub(r"^/(de|en|fr|it|nl|es)(?=/|$)", "", pb.path.rstrip("/"))
+        return ha == hb and (wa == wb or (not wa and not pa.query))
     umgeleitet = sorted([{"url": u, "neu": v["weiterleitung"]} for u, v in zustand["links"].items()
-                         if v.get("weiterleitung") and v["fehlschlaege"] == 0], key=lambda e: e["url"])
+                         if v.get("weiterleitung") and v["fehlschlaege"] == 0 and not gleich(u, v["weiterleitung"])],
+                        key=lambda e: e["url"])
     unerreichbar = sorted([{"haus": v.get("haus"), "url": u, "status": v.get("status")}
-                           for u, v in zustand["seiten"].items() if v.get("status") not in (200, "robots") and v.get("zuletzt_abgerufen") == heute],
+                           for u, v in zustand["seiten"].items() if v.get("status") not in (200, "robots", 401, 403, 429) and v.get("zuletzt_abgerufen") == heute],
                           key=lambda e: str(e["haus"]))
     bericht = {"stand": heute, "geaendert": geaendert, "tote_links": tot, "weiterleitungen": umgeleitet,
                "vorschlaege": eindeutig, "uebersicht_unerreichbar": unerreichbar,
