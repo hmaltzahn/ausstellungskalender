@@ -803,7 +803,7 @@ function openNeu(){
   const n=neuItems().length,last=lsGet('ak-news-seen')||'';
   document.getElementById('neuKal').textContent=n?n+' Ausstellung'+(n===1?' ist':'en sind')+' in den letzten zwei Wochen dazugekommen.':'In den letzten zwei Wochen ist noch nichts Neues dazugekommen. Der Kalender wird am 1. und 15. jedes Monats aktualisiert.';
   document.getElementById('neuShow').hidden=!n;
-  document.getElementById('newsList').innerHTML=news.slice(0,8).map(x=>`<li><span class="d">${fmtD(x.datum)}</span>${esc(x.text)}${x.datum>last?'<span class="n">neu</span>':''}</li>`).join('')||'<li>Noch keine Neuigkeiten.</li>';
+  document.getElementById('newsList').innerHTML=news.slice(0,15).map(x=>`<li><span class="d">${fmtD(x.datum)}</span>${esc(x.text)}${x.datum>last?'<span class="n">neu</span>':''}</li>`).join('')||'<li>Noch keine Neuigkeiten.</li>';
   if(news.length)lsSet('ak-news-seen',news[0].datum);
   neuS.hidden=false;render();
 }

@@ -1,6 +1,18 @@
 [
  {
   "datum": "2026-12-10",
+  "text": "⚠️ Ausweichorte: Findet eine Ausstellung nicht im Stammhaus statt, etwa wegen Sanierung, zeigt die Kachel den tatsächlichen Ort mit Adresse. Route und Kalendereintrag führen direkt dorthin."
+ },
+ {
+  "datum": "2026-12-10",
+  "text": "🌙 Bessere Lesbarkeit im Dunkelmodus: Hinweisleisten und Knöpfe haben jetzt überall genug Kontrast."
+ },
+ {
+  "datum": "2026-12-10",
+  "text": "📊 Anonyme Besucherzählung ohne Cookies und ohne JavaScript, Details unter Impressum & Datenschutz."
+ },
+ {
+  "datum": "2026-12-10",
   "text": "🧭 Neu auf jeder Kachel: „Route“ öffnet die Karten-App mit dem Museum als Ziel. Auf dem iPhone wählst du beim ersten Mal Apple Karten oder Google Maps (im Menü änderbar)."
  },
  {
