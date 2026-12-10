@@ -1,0 +1,284 @@
+BERICHT DES ÄNDERUNGSWÄCHTERS, Stand 2026-12-10
+Geprüft: 411 Ausstellungsübersichten, 524 Links, 9 Kalender-Feeds.
+
+1. GEÄNDERTE AUSSTELLUNGSSEITEN (letzte 16 Tage): 0
+
+2. TOTE LINKS (mindestens 2 Fehlschläge in Folge): 0
+
+   Weiterleitungen (Link funktioniert, zeigt aber woandershin): 117
+   - https://aestiftung.de/ -> https://www.aestiftung.de/
+   - https://albertina.at/en/albertina-modern/exhibitions/ -> https://www.albertina.at/albertina-modern/ausstellungen/
+   - https://albertina.at/en/albertina-modern/exhibitions/franz-west/ -> https://www.albertina.at/en/albertina-modern/exhibitions/franz-west/
+   - https://albertina.at/en/exhibitions/arnulf-rainer-2026/ -> https://www.albertina.at/en/exhibitions/arnulf-rainer-2026/
+   - https://amerikahaus.de/ -> https://www.amerikahaus.de/
+   - https://belspo.be/Belspo/organisation/agenda_en.stm -> https://www.belspo.be/Belspo/organisation/agenda_en.stm
+   - https://berinson.de/ -> https://berinson.de/exhibitions/brassai-1899-1984-retrospektive/
+   - https://co-berlin.org/ -> https://co-berlin.org/de
+   - https://documenta.de/en/documenta-16 -> https://documentasixteen.com/
+   - https://fadmagazine.com/?p=321225 -> https://fadmagazine.com/2025/03/24/tate-reveals-2026-exhibition-highlights/
+   - https://fffrankfurt.com/ -> https://www.fffrankfurt.com/
+   - https://goteborgskonstmuseum.se/?p=26810 -> https://goteborgskonstmuseum.se/en/exhibitions/body-ideal-gaze-freedom/
+   - https://hausderkunst.de/ -> https://www.hausderkunst.de/
+   - https://jeudepaume.org/en/?p=294 -> https://jeudepaume.org/en/press-room/
+   - https://kunst.wuerth.com/ -> https://kunstkultur.wuerth.com
+   - https://kunsthallerostock.de/ -> https://kunsthallerostock.de/de
+   - https://landesmuseum-bonn.lvr.de/ -> https://www.lvr.de/landesmuseum-bonn/
+   - https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/mikelis-fisers-the-dreadful-legacy-577 -> https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/mikelis-fisers-dark-legacy-577
+   - https://marmottan.fr/en/ -> https://www.marmottan.fr/en/
+   - https://mdbk.de/exhibitions -> https://mdbk.de/en/exhibitions/
+   - https://mskgent.be/en/exhibitions/queer-belgian-art -> https://www.mskgent.be/en/exhibitions/queer-belgian-art
+   - https://museebonnard.fr/ -> https://www.museebonnard.fr/
+   - https://museeduluxembourg.fr/ -> https://museeduluxembourg.fr/fr
+   - https://museemaillol.com/exhibitions -> https://museemaillol.com/en/exhibitions/
+   - https://museen.heilbronn.de/ -> https://museen.heilbronn.de/startseite.html
+   - https://museenkoeln.de/portal/current-exhibitions?Inst=9 -> https://www.museen.koeln/en/visit/exhibits?Inst=9
+   - https://neon.org.gr/ -> https://neon.org.gr/en/
+   - https://petitpalais.paris.fr/expositions/eva-gonzales -> https://petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales
+   - https://pinakothek-der-moderne.de/en/press -> https://www.pinakothek-der-moderne.de/en/press/
+   - https://smak.be/en/exhibitions/40-jaar-chambres-damis -> https://smak.be/en/exhibitions/chambres-damis-turns-40
+   - https://staatsbibliothek-berlin.de/ -> https://staatsbibliothek-berlin.de/de
+   - https://thephotographersgallery.org.uk/node/2853 -> https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers
+   - https://thf.gr/en/ -> https://thf.gr/en/welcom/
+   - https://www.arte.it/calendario-arte/roma/mostra-botero-98959 -> https://www.arte.it/calendario-arte
+   - https://www.bauhaus-dessau.de/ -> https://bauhaus-dessau.de/
+   - https://www.benaki.org/ -> https://www.benaki.org/index.php?lang=el
+   - https://www.bozar.be/ -> https://www.bozar.be/en
+   - https://www.camerawork.de/ -> https://camerawork.de/
+   - https://www.countryandtownhouse.com/culture/va-2025-exhibitions/ -> https://www.countryandtownhouse.com/culture/v-and-a-exhibitions/
+   - https://www.dam-online.de/en/ -> https://dam-online.de/en/
+   - https://www.ernst-leitz-museum.de/ -> https://www.leicawelt.com/erlebnisse/ernst-leitz-museum
+   - https://www.esmadrid.com/agenda/mariana-austria-museo-prado -> https://www.madridcitytourism.com/agenda/mariana-austria-museo-prado
+   - https://www.esmadrid.com/node/108245 -> https://www.madridcitytourism.com/
+   - https://www.esmadrid.com/node/109505 -> https://www.madridcitytourism.com/
+   - https://www.fondationbeyeler.ch/ -> https://www.fondationbeyeler.ch/de
+   - https://www.franshalsmuseum.nl/ -> https://franshalsmuseum.nl/nl
+   - https://www.franz-marc-museum.de/en -> https://franz-marc-museum.de/en/
+   - https://www.galeriejuliansander.de/ -> https://galeriejuliansander.de/
+   - https://www.grandpalais.fr/ -> https://www.grandpalais.fr/fr
+   - https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140 -> https://www.hamburg.de/kultur/ausstellung/aiga-rasch-und-ihre-detektive-1138140
+   - https://www.hamburger-kunsthalle.de/ -> https://www.hamburger-kunsthalle.de/de
+   - https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-Künstlerische-Perspektiven-des-20.-Jahrhunderts -> https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-K%C3%BCnstlerische-Perspektiven-des-20.-Jahrhunderts
+   - https://www.hlmd.de/ -> https://www.hlmd.de/de/
+   - https://www.ivam.es/ -> https://ivam.es/
+   - https://www.iwalewahaus.uni-bayreuth.de/ -> https://www.iwalewahaus.uni-bayreuth.de/de/index.html
+   - https://www.jds.fr/paris/expos/musee-rodin-1616006_A -> https://www.jds.fr/paris/musee/musee-rodin-15503_L
+   - https://www.kornhausforum.ch/ -> https://kornhausforum.ch/de/
+   - https://www.kunsthal.nl/en/plan-your-visit/exhibitions -> https://kunsthal.nl/en/exhibitions/
+   - https://www.kunsthaus.nrw/ -> https://kunsthaus.nrw/
+   - https://www.kunstmuseum-ahlen.de/ -> https://kunstmuseum-ahlen.de/
+
+3. VORSCHLÄGE AUS STRUKTURIERTEN DATEN UND KALENDER-FEEDS (noch nicht im Kalender): 132
+   - X-MAK Winter Markt 2026 | 2026-12-11 bis 2026-12-11 | Haus: MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+   - Kuratorenführung: Wien 1900 – Alltag. Gesamtkunstwerk | 2026-12-11 bis ? | Haus: MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+   - X-MAK Winter Markt 2026 | 2026-12-12 bis 2026-12-12 | Haus: MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+   - Mini MAK Adventures: Offene Architekturbaustelle | 2026-12-12 bis 2026-12-12 | Haus: MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+   - Mini MAK Adventures: Offene Schmuckbaustelle | 2026-12-12 bis 2026-12-12 | Haus: MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/
+   - DIE LANGE BANK im Stadtraum | 2023-10-10 bis 2026-12-31 | Haus: Wechselnde Orte | https://dam-online.de/en/veranstaltung/die-lange-bank-installation-auf-der-hauptwache/
+   - Legobaustelle | 2026-12-14 bis 2027-01-10 | Haus: DAM Auditorium | https://dam-online.de/en/veranstaltung/legobaustelle-winter-2026-27/
+   - DIE STADT + DIE RÖMER: Wo antikes Stadtleben in Frankfurt pulsierte | 2027-01-13 bis 2027-01-13 | Haus: DAM Auditorium | https://dam-online.de/en/veranstaltung/die-stadt-die-roemer-wo-antikes-stadtleben-in-frankfurt-pulsierte/
+   - PAULSKIRCHE. Demokratie, Debatte, Denkmal | 2022-06-28 bis 2030-12-31 | Haus: Frankfurter Paulskirche | Adresse: Frankfurt / M. | https://dam-online.de/en/veranstaltung/paulskirche-demokratie-debatte-denkmal/
+   - Too Hot – Scorching cities, new ideas | 2026-06-20 bis 2027-02-07 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/too-hot-scorching-cities-new-ideas-2/
+   - On Building &#8211; the new permanent exhibition of the DAM | 2026-08-15 bis 2040-12-31 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/on-building-the-new-permanent-exhibition-of-the-dam/
+   - MORE IS NOW! New Czech Architecture + Villa Tugendhat Restoration | 2026-09-19 bis 2027-01-17 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/more-is-now-new-czech-architecture-villa-tugendhat-restoration/
+   - DAM PREIS 2027 &#8211; The 24 best buildings in/from Germany | 2027-01-30 bis 2027-05-02 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/dam-preis-2027/
+   - DAM on Tour in Wien: ARCHTEKTURBAUKÄSTEN 1890-1990. Die große Mitspielausstellung | 2026-10-07 bis 2027-03-14 | Haus: MAK &#8211; Museum für angewandte Kunst in Wien | Adresse: Stubenring 5, 1010, Wien | https://dam-online.de/en/veranstaltung/dam-on-tour-in-wien-archtekturbaukaesten-1890-1990-die-grosse-mitspielausstellung/
+   - Vortrag: Wohnen im Büro &#8211; Leerstand wird zur Zwischennutzung | 2026-12-10 bis 2026-12-10 | Haus: DAM Auditorium | https://dam-online.de/en/veranstaltung/wohnen-im-buero-leerstand-wird-zur-zwischennutzung/
+   - BEST HIGH-RISES. International High-Rise Award 2026/27 | 2026-11-05 bis 2027-04-04 | Haus: Deutsches Architekturmuseum (DAM) | Adresse: Schaumainkai 43, D-60596, Frankfurt / M. | https://dam-online.de/en/veranstaltung/best-high-rises-international-high-rise-award-2026-27/
+   - Mehr als nur Grün. Stadtnatur für mehr Lebensqualität und Biodiversität / formfollowsclimate – Bausteine einer klimaresilienten Stadtentwicklung | 2027-01-20 bis 2027-01-20 | Haus: DAM Auditorium | https://dam-online.de/en/veranstaltung/mehr-als-nur-gruen-stadtnatur-fuer-mehr-lebensqualitaet-und-biodiversitaet-formfollowsclimate-bausteine-einer-klimaresilienten-stadtentwicklung/
+   - Klimakrise und Gesundheit – Auswirkungen des Klimawandels auf die Gesundheit / Landschaftsarchitektur und die gesunde Stadt | 2027-02-03 bis 2027-02-03 | Haus: DAM Auditorium | https://dam-online.de/en/veranstaltung/klimakrise-und-gesundheit-auswirkungen-des-klimawandels-auf-die-gesundheit-landschaftsarchitektur-und-die-gesunde-stadt/
+   - Evergreens | 2026-09-11 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/ikonen/
+   - Ralph Lemon and Kevin Beasley | 2026-11-20 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/ralph-lemon-und-kevin-beasley/
+   - Judith Bernstein | 2027-02-12 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/judith-bernstein/
+   - Enrico David | 2027-02-12 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/enrico-david/
+   - Selma Selman | 2027-03-06 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/selma-selman/
+   - House of Nisaba | 2027-04-09 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/house-of-nisaba/
+   - Rembrandt and his Circle | 2027-10-22 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/rembrandt-und-sein-kreis/
+   - Vilhelm Hammershøi | 2026-07-03 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/vilhelm-hammershoi/
+   - Marisol | 2026-04-17 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/marisol/
+   - Wolfgang Laib and the Collection of Kunsthaus Zürich | 2026-03-07 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wolfgang-laib/
+   - Félicien Rops | 2026-03-06 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/felicien-rops/
+   - Lygia Clark | 2025-11-14 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/lygia-clark/
+   - Making an impression! | 2025-10-31 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/druck-gemacht/
+   - Alice Bailly | 2025-10-31 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/alice-bailly/
+   - The Weight of Being. Wilhelm Lehmbruck – The Final Years | 2025-10-24 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wilhelm-lehmbruck-yves-netzhammer/
+   - Suzanne Duchamp | 2025-06-06 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/suzanne-duchamp/
+   - Roman Signer | 2025-04-04 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/roman-signer/
+   - Yto Barrada | 2024-12-13 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/yto-barrada/
+   - Albert Welti | 2024-11-15 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/albert-welti/
+   - Matthew Wong – Vincent Van Gogh | 2024-09-20 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wong-van-gogh/
+   - Walid Raad | 2024-08-16 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/walid-raad/
+   - Born Digital | 2024-06-07 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/born-digital/
+   - Kiki Kogelnik | 2024-03-22 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/kiki-kogelnik/
+   - Apropos Hodler | 2024-03-08 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/apropos-hodler/
+   - Barbara Visser | 2024-02-09 bis ? | Haus: Kunsthaus Zürich | Adresse: Heimplatz 1/5, 8001, Zürich | https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/barbara-visser/
+   - Ambiguous. Phenomena of Warsaw | 2026-10-29 bis 2027-04-25 | Haus: Museum of Warsaw | https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/wieloznaczna-fenomeny-warszawy/
+   - Evidence of Crime | ? bis ? | Haus: Museum of Cursed Soldiers and Political Prisoners | https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/dowody-zbrodni/
+   - 4 x Fangor - 4 x the Collection of the Academy of Fine Arts Museum in Warsaw | 2026-12-03 bis 2027-02-14 | Haus: Academy of Fine Arts Museum | https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/4-x-fangor/
+   - SATYRYKON | SZKIC MA MOC 2026 (Satyrykon | The Sketch Has Power 2026) | 2026-12-04 bis 2027-02-14 | Haus: Eryk Lipiński Museum of Caricature | https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/satyrykon-szkic-ma-moc-2026/
+   - Bureaucracy in the Polish People's Republic | 2026-12-03 bis 2027-05-07 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/biurokracja-w-prl/
+   - Eden | 2026-12-02 bis 2027-02-14 | Haus: Fort Institute of Photography | https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/eden/
+   - Restraint and Desire | 2026-12-02 bis 2027-02-14 | Haus: Fort Institute of Photography | https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/powsciagliwosc-i-pozadanie/
+   - Walery Przyborowski: A History That Intrigues. From Historical Research to the Birth of the Polish Crime Novel | 2026-11-27 bis 2027-04-25 | Haus: Museum of Independence | https://muzea.waw.pl/en/museums/independence-museum/exhibitions/walery-przyborowski-historia-ktora-intryguje/
+   - Not So Far from Yokohama | 2026-11-26 bis 2027-01-10 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/not-so-far-from-yokohama/
+   - Known and Unknown: Polish Orthodoxy | 2026-11-24 bis 2027-02-28 | Haus: Museum of Independence | https://muzea.waw.pl/en/museums/independence-museum/exhibitions/znane-a-nieznane-prawoslawie-polskie/
+   - Barbara Jonscher. PAINTER | 2026-11-19 bis 2027-02-21 | Haus: Warsaw Archdiocese Museum | https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/barbara-jonscher-malarka/
+   - 31 scenek z życia (31 Scenes from Life): Tomasz Broda in The New York Times | 2026-12-04 bis 2027-02-14 | Haus: Eryk Lipiński Museum of Caricature | https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/31-scenek-z-zycia/
+   - Susan Hiller. Lost and Found | 2026-10-30 bis 2027-01-31 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/susan-hiller-zgubione-znalezione/
+   - Oratorio for a Constitution of the Earth | 2026-11-13 bis 2027-03-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/oratorium-na-konstytucje-ziemi/
+   - The Commonwealth: From the Union of Lublin to the European Union | 2026-11-10 bis 2027-01-10 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/rzeczpospolita-od-unii-lubelskiej-do-unii-europejskiej/
+   - Między kurkiem a tarczą: A History of Polish Sport Shooting | 2026-10-21 bis 2027-02-05 | Haus: Museum of Sport and Tourism | https://muzea.waw.pl/en/museums/muzeum-sportu/exhibitions/miedzy-kurkiem-a-tarcza-historia-polskiego-strzelectwa-sportowego/
+   - Resources | 2026-11-21 bis 2027-05-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/zasoby/
+   - Whose Land? | 2026-11-21 bis 2027-05-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/czyja-to-ziemia/
+   - Henryk Guterman (1913-1938): A Talent Killed | 2026-10-30 bis 2027-01-17 | Haus: Museum of the Tenth Pavilion of the Warsaw Citadel | https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/henryk-guterman-zabity-talent/
+   - Testimony of HELP | 2026-10-06 bis 2026-12-21 | Haus: Central History Stop (Centralny Przystanek Historia IPN) | https://muzea.waw.pl/en/museums/centralny-przystanek-historia/exhibitions/swiadectwo-pomocy/
+   - Warsaw Cyclists' Society at 140: Museum of Sport and Tourism exhibition | 2026-10-14 bis ? | Haus: Museum of Sport and Tourism | https://muzea.waw.pl/en/museums/muzeum-sportu/exhibitions/rowerem-po-drogach-i-bezdrozach-krolestwa-polskiego/
+   - Carefree Exhibition: Ptasie Mleczko at the Wedel Chocolate Museum, Warsaw | 2026-09-04 bis 2026-12-20 | Haus: E. Wedel Chocolate Factory Museum | https://muzea.waw.pl/en/museums/muzeum-wedel/exhibitions/beztroska-wystawa/
+   - Szucha Avenue after W-Hour: outdoor panel exhibition at the Pawiak Prison Museum | ? bis ? | Haus: Museum of Pawiak Prison | https://muzea.waw.pl/en/museums/muzeum-pawiak/exhibitions/aleja-szucha-po-godzinie-w/
+   - POVERELLO. Saint Francis of Assisi | 2026-10-02 bis 2027-01-10 | Haus: Warsaw Archdiocese Museum | https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/poverello-swiety-franciszek-z-asyzu/
+   - Teamwork Is a Necessity of Our Times: Artistic and Research Unit (ZAB) Exhibition, Warsaw Academy of Fine Arts | 2026-10-15 bis 2027-03-21 | Haus: Academy of Fine Arts Museum | https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/zespolowosc-jest-koniecznoscia-naszych-czasow/
+   - Can Red Be Trusted | 2026-10-23 bis 2027-02-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/czy-mozna-zaufac-czerwieni/
+   - HAEM | 2026-10-23 bis 2027-02-28 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/hem/
+   - Boundaries of Colour. Ikat Textiles of Asia | 2026-11-27 bis 2027-04-30 | Haus: Andrzej Wawrzyniak Asia and Pacific Museum | https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/granice-koloru-tkaniny-ikatowe-azji/
+   - Melusines from the Blocks. Fashion and Music in the 1980s | 2026-10-08 bis 2027-02-21 | Haus: History Meeting House | https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/meluzyny-z-wielkiej-plyty/
+   - The '80s Look at Us | 2026-10-08 bis 2027-02-21 | Haus: History Meeting House | https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/lata-80-patrza-na-nas/
+   - Alina Szapocznikow / Nairy Baghramian | 2026-10-16 bis 2027-01-31 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/alina-szapocznikow-nairy-baghramian/
+   - Almost Everything | 2026-10-09 bis 2027-02-07 | Haus: Ujazdowski Castle Centre for Contemporary Art | https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/prawie-wszystko/
+   - Gisleni. A Roman Architect in Poland | 2026-09-11 bis 2026-12-13 | Haus: The Royal Castle in Warsaw | https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/gisleni/
+   - Odwrażliwianie | 2026-10-16 bis 2027-01-10 | Haus: Zachęta - National Gallery of Art | https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/odwrazliwianie/
+   - Chic and Conventions. Costumes from the Film “The Doll” | 2026-09-16 bis 2026-12-13 | Haus: Royal Łazienki Museum | https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/szyk-i-konwenanse-kostiumy-z-filmu-lalka/
+   - Dominika Olszowy. Sand Fountain | 2026-09-10 bis 2027-09-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/dominika-olszowy-fontanna-piasku/
+   - VALIE EXPORT. Die Doppelgängerin | 2026-09-18 bis 2027-03-16 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/valie-export-sobowtorka/
+   - 100th Anniversary of the WUM Faculty of Pharmacy 1926-2026 | 2026-01-29 bis ? | Haus: Medical History Museum of Warsaw Medical University | https://muzea.waw.pl/en/museums/muzeum-historii-medycyny/exhibitions/100-lat-wydzialu-farmaceutycznego-wum/
+   - Four Seasons - Mazovia | 2026-09-04 bis ? | Haus: Museum of the Polish Peasant Movement | https://muzea.waw.pl/en/museums/muzeum-ruchu-ludowego/exhibitions/cztery-pory-roku-mazowsze/
+   - Wickerwork. Craft and Design | 2026-05-29 bis 2027-04-30 | Haus: Warsaw University of Life Sciences Museum | https://muzea.waw.pl/en/museums/muzeum-sggw/exhibitions/plecionkarstwo-rzemioslo-i-design/
+   - The Scout Cross. An Extraordinary History | ? bis ? | Haus: Museum of Scouting | https://muzea.waw.pl/en/museums/muzeum-harcerstwa/exhibitions/krzyz-harcerski-historia-niezwykla/
+   - “For the Soul and Character of the Polish Nation. The Freedom and Independence Association” | ? bis 2026-12-31 | Haus: Museum of Cursed Soldiers and Political Prisoners | https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/zrzeszenie-wolnosc-i-niezawislosc/
+   - “Freedom Is Within Us” | 2025-12-13 bis ? | Haus: Museum of Cursed Soldiers and Political Prisoners | https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/wolnosc-jest-w-nas/
+   - Baraniak. 145 Interrogations on Rakowiecka Street | ? bis ? | Haus: Museum of Cursed Soldiers and Political Prisoners | https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/baraniak-145-przesluchan-na-rakowieckiej/
+   - Fighting Solidarity | 2021-05-22 bis ? | Haus: Museum of Cursed Soldiers and Political Prisoners | https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/solidarnosc-walczaca/
+   - I Am a Political Animal. Jerzy Giedroyc and Kultura 1947-2000 | 2026-06-25 bis 2026-12-13 | Haus: Adam Mickiewicz Museum of Literature | https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/jestem-zwierzeciem-politycznym-jerzy-giedroyc-i-kultura-1947-2000/
+   - Images of Identity. The Collection of Berlin's Pre-War Jewish Museum | 2026-04-10 bis 2027-01-31 | Haus: Emanuel Ringelblum Jewish Historical Institute | https://muzea.waw.pl/en/museums/zydowski-instytut-historyczny/exhibitions/obrazy-tozsamosci/
+   - Kresowe koleje losu. Marking 80 Years Since the Expatriation | 2026-07-16 bis ? | Haus: Station Museum (Warsaw Railway Museum) | https://muzea.waw.pl/en/museums/stacja-muzeum/exhibitions/kresowe-koleje-losu-w-80-rocznice-ekspatriacji/
+   - Next Door to Pola Gojawiczyńska | 2026-04-15 bis 2026-12-31 | Haus: Adam Mickiewicz Museum of Literature | https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/po-sasiedzku-z-pola-gojawiczynska/
+   - No Hands. How the Bicycle Changes Warsaw | 2026-05-29 bis 2027-07-02 | Haus: Wola Museum | https://muzea.waw.pl/en/museums/muzeum-woli/exhibitions/bez-trzymanki-jak-rower-zmienia-warszawe/
+   - START I - Means We Are Off! Polish Cameras | 2026-06-16 bis ? | Haus: National Museum of Technology in Warsaw | https://muzea.waw.pl/en/museums/narodowe-muzeum-techniki/exhibitions/start-i-znaczy-ruszamy-polskie-aparaty-fotograficzne/
+   - The Yotvingian Eldorado | ? bis ? | Haus: State Archaeological Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-archeologiczne/exhibitions/jacwieskie-eldorado/
+   - Tory w zgliszczach Warszawy. Rebuilding the Railway, the Railway Rebuilding | ? bis ? | Haus: Station Museum (Warsaw Railway Museum) | https://muzea.waw.pl/en/museums/stacja-muzeum/exhibitions/tory-w-zgliszczach-warszawy-odbudowa-kolei-kolej-w-odbudowie/
+   - Transformations. Old and New Photography from the Collections of the Asia and Pacific Museum | 2026-09-24 bis 2027-01-24 | Haus: Andrzej Wawrzyniak Asia and Pacific Museum | https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/przemiany-dawna-i-nowa-fotografia/
+   - Treasures of the Middle Ages | 2026-03-02 bis ? | Haus: State Archaeological Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-archeologiczne/exhibitions/skarby-wiekow-srednich/
+   - Who Are You, Maria? | 2025-04-16 bis ? | Haus: Maria Skłodowska-Curie Museum | https://muzea.waw.pl/en/museums/marie-curie-museum/exhibitions/kim-jestes-mario/
+   - Heliograms in the Solomon Room. In Search of Light | 2025-09-12 bis 2027-01-31 | Haus: Royal Łazienki Museum | https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/heliogramy-w-sali-salomona/
+   - Polish Poster. The Collection - Part 3 | 2026-10-13 bis 2027-01-10 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/plakat-polski-kolekcja-odslona-3/
+   - Praga Interiors | 2026-09-17 bis 2027-03-21 | Haus: The Praga Museum of Warsaw | https://muzea.waw.pl/en/museums/muzeum-pragi/exhibitions/praskie-wnetrza/
+   - Rubensiana. Collecting Fascinations in Poland, 17th-21st Centuries | 2026-05-16 bis 2026-12-31 | Haus: Wilanów Palace | https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/rubensiana/
+   - The Secret Chambers of the People's Authorities | 2026-10-02 bis 2027-01-17 | Haus: The Royal Castle in Warsaw | https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/sekretne-komnaty-wladzy-ludowej/
+   - The Sobieskis and the Stuarts - The Splendour and Spectre of the Crown | 2025-10-25 bis 2026-12-20 | Haus: Wilanów Palace | https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/sobiescy-i-stuartowie/
+   - Adam Kozicki. War of Everyone Against Everyone | 2026-09-12 bis 2027-01-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/adam-kozicki-wojna-wszystkich-ze-wszystkimi/
+   - 17th Photography Cabinet: Józef Czechowicz (1818-1888) - Photographer of Vilnius | 2026-09-15 bis 2026-12-13 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xvii-jozef-czechowicz/
+   - Adolph Menzel (1815-1905). The Tireless Observer | 2026-09-11 bis 2026-12-13 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/adolph-menzel-niestrudzony-obserwator/
+   - Bestiary | 2026-11-20 bis 2027-03-14 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/bestiariusz/
+   - Olga Boznańska at the Gallery of 19th-Century Art | 2025-09-10 bis 2027-01-03 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/olga-boznanska-pokaz-w-galerii-xix-wieku/
+   - Sculpture After Stability | 2026-10-16 bis 2027-03-14 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/rzezba-po-stabilnosci/
+   - Edward Dwurnik. Pride and Shame | 2026-07-31 bis 2027-03-14 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/edward-dwurnik-duma-i-wstyd/
+   - Paths of Blacks Enter the White Land | 2026-06-26 bis 2027-01-10 | Haus: Museum of Modern Art in Warsaw | https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/drogi-czarnych-wkraczaja-w-bialy-lad/
+   - A Home Together | 2026-04-18 bis 2028-06-30 | Haus: State Ethnographic Museum | https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/domy-wspolne/
+   - 90/90. Around the Museum | 2026-06-19 bis 2027-02-01 | Haus: Museum of Warsaw | https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/9090-dookola-muzeum/
+   - 18th Photography Cabinet: Konrad Brandel. Visionary and Documentarian | 2026-12-16 bis 2027-03-21 | Haus: National Museum in Warsaw | https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xviii-konrad-brandel/
+   - On to New Works! Max Slevogt, Bruno Cassirer, and Max Liebermann | 2026-10-02 bis 2027-01-18 | Haus: Liebermann-Villa am Wannsee | Adresse: Colomierstraße 3, 14109, Berlin | https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/
+   - Schaufenster #42: Was bleibt, was wird - MO_Kunstpreis für Nezaket Ekici | 2026-12-15 bis 2026-12-15 | Haus: Museum Ostwall im Dortmunder U  | Adresse: Leonie-Reygers-Terrasse 2, 44137, Dortmund | https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html
+   - Timeless Tintoretto | 2026-09-11 bis 2027-01-24 | Haus: Musée Jacquemart-André | Adresse: 153 boulevard Haussmann, 75008, Paris | https://www.musee-jacquemart-andre.com/en/timeless-tintoretto
+   - Remember Me | 2026-10-07 bis 2027-01-18 | Haus: Bourse de Commerce — Pinault Collection | Adresse: 2 rue de Viarmes, 75001, Paris | https://www.pinaultcollection.com/en/boursedecommerce/remember-me
+   - Welcome to Paradise | 2027-02-24 bis 2027-06-27 | Haus: Städel Museum | https://www.staedelmuseum.de/en/welcome-to-paradise
+   - Ausstellung: Life_Ticker. Bildpublizistik im 20. Jahrhundert | 2026-11-28 bis 2027-02-21 | Haus: Kunsthalle Erfurt am Fischmarkt | https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert
+   - Frenzy Höhne Friede Freude Eierkuchen | 2026-10-11 bis 2027-01-02 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/frenzy-hoehne/
+   - Kunst für die Stadt | 2026-10-16 bis 2027-01-09 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/kunst-fuer-die-stadt/
+   - Stefan Plenkers Aus Cottbuser Wohnzimmern | 2026-11-21 bis 2027-01-23 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/stefan-plenkers-aus-cottbuser-wohnzimmern/
+   - (T)RÄUME. 100 Jahre GEDOK Künstlerinnen in Brandenburg | 2026-12-06 bis 2027-02-06 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/100-jahre-gedok/
+   - Matthias Körner Innerer Himmel | 2026-12-12 bis 2027-02-13 | Haus: BLMK Dieselkraftwerk|Cottbus | https://www.blmk.de/programm/matthias-koerner/
+   - fare, rifare, mostrare. Le storie del Castello di Rivoli | 2026-12-19 bis 2026-12-30 | Haus: Castello di Rivoli|Turin | https://www.castellodirivoli.org/evento/fare-rifare-mostrare-le-storie-del-castello-di-rivoli/
+   - Dauerausstellung Glyptothek: Meisterwerke antiker Bildhauerkunst | 2026-01-01 bis 2026-12-30 | Haus: Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/event/dauerausstellung-meisterwerke-antiker-bildhauerkunst/
+   - Dauerausstellung Antikensammlungen: das ganze Spektrum antiker „Kleinkunst“ | 2026-01-01 bis 2026-12-30 | Haus: Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/event/dauerausstellung-antikensammlungen-das-ganze-spektrum-antiker-kleinkunst/
+   - On Building - the new permanent exhibition of the DAM | 2026-08-15 bis 2040-12-31 | Haus: Deutsches Architekturmuseum (DAM), Schaumainkai 43, Frankfurt / M., Hessen, D-60596 | https://dam-online.de/en/veranstaltung/on-building-the-new-permanent-exhibition-of-the-dam/
+   - DAM PREIS 2027 - The 24 best buildings in/from Germany | 2027-01-30 bis 2027-05-02 | Haus: Deutsches Architekturmuseum (DAM), Schaumainkai 43, Frankfurt / M., Hessen, D-60596 | https://dam-online.de/en/veranstaltung/dam-preis-2027/
+
+4. ÜBERSICHTSSEITEN HEUTE NICHT ERREICHBAR (eventuell Adresse in data/haeuser.json korrigieren): 94
+   - Akropolismuseum (Garten, Westflügel)|Athen | https://www.theacropolismuseum.gr/en/node/ | Status 403
+   - Alte Synagoge Essen|Essen | https://www.essen.de/alte-synagoge/ | Status 404
+   - Arp Museum Bahnhof Rolandseck|Remagen | https://arpmuseum.org/media/ | Status 404
+   - Artİstanbul Feshane u. a.|Istanbul | https://bienal.iksv.org/en/news/ | Status 404
+   - Basil & Elise Goulandris Foundation|Athen | https://goulandris.gr/en/visit/ | Status 404
+   - BlackBox (Alexander Tutsek-Stiftung)|München | https://www.alexander-tutsek-stiftung.de/ | Status verbindung
+   - British Museum|London | https://www.britishmuseum.org/about-us/press/press-releases/ | Status 403
+   - Bucerius Kunst Forum|Hamburg | https://markk-hamburg.de/wp-content/uploads/2026/06/ | Status 404
+   - CaixaForum Barcelona|Barcelona | https://agenda500.barcelona.cat/en/detall/ | Status 404
+   - DZ BANK Kunststiftung|Frankfurt am Main | https://www.dzbank-kunststiftung.de/ | Status verbindung
+   - Design Museum|London | https://www.timeout.com/london/news/ | Status 404
+   - Deutsches Architekturmuseum (DAM)|Frankfurt am Main | https://dam-online.de/en/veranstaltungen/category/ | Status 404
+   - Dulwich Picture Gallery|London | https://www.dulwichpicturegallery.org.uk/whats-on/ | Status 403
+   - Foam|Amsterdam | https://www.foam.org/ | Status 429
+   - Fondation Cartier pour l'art contemporain|Paris | https://www.fondationcartier.com/programme/exposition/ | Status 404
+   - Fondation Louis Vuitton|Paris | https://www.fondationlouisvuitton.fr/ | Status 403
+   - Fondazione Prada|Mailand | https://www.fondazioneprada.org/ | Status 403
+   - Foto Arsenal Wien|Wien | https://www.foto-arsenal-wien.at/ | Status verbindung
+   - Fotomuseum Winterthur|Winterthur | https://www.fotomuseum.ch/ | Status 403
+   - Galerie Anita Beckers|Frankfurt am Main | https://www.anitabeckers.com/ | Status verbindung
+   - Galerie Peter Sillem|Frankfurt am Main | https://ocula.com/art-galleries/galerie-peter-sillem/exhibitions/ | Status 403
+   - Galerie Thomas Zander|Köln | https://www.galeriezander.com/ | Status 403
+   - Galleria Borghese|Rom | https://www.visitoslo.com/no/event/ | Status 404
+   - Gallerie d'Italia|Neapel | https://www.arte.it/art-calendar/2023/ | Status 404
+   - Gemäldegalerie Alte Meister (Zwinger)|Dresden | https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/ | Status 403
+   - Groninger Museum|Groningen | https://www.groningermuseum.nl/en/art/exhibitions/ | Status 404
+   - Hauser & Wirth (Limmatstrasse)|Zürich | https://www.hauserwirth.com/locations/ | Status 429
+   - Hauser & Wirth Somerset|Bruton | https://www.hauserwirth.com/hauser-wirth-exhibitions/ | Status 429
+   - Hayward Gallery|London | https://www.southbankcentre.co.uk/ | Status 403
+   - KMSKA|Antwerpen | https://kmska.be/en/overview/ | Status 404
+   - Kanal – Centre Pompidou|Brüssel | https://www.centrepompidou.fr/en/lieu/ | Status 404
+   - Kestner Gesellschaft|Hannover | https://kestnergesellschaft.de/en/exhibition/ | Status 404
+   - Kunsthalle Bremen|Bremen | https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/ | Status 404
+   - Kunsthalle Düsseldorf|Düsseldorf | https://www.visitduesseldorf.de/en/calendar-of-events/ | Status 404
+   - Kunsthalle Erfurt|Erfurt | https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/ | Status 404
+   - Kunsthalle Jesuitenkirche|Aschaffenburg | https://www.museen-aschaffenburg.de/Start/khj/ | Status 404
+   - Kunsthalle Mannheim|Mannheim | https://www.kuma.art/ | Status 401
+   - Kunsthalle Nürnberg|Nürnberg | https://www.nuernberg.de/imperia/md/pressemitteilungen/dokumente/ | Status 403
+   - Kunsthalle Schweinfurt|Schweinfurt | https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/ | Status 404
+   - Kunsthaus Graz|Graz | https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/ | Status 404
+   - Kunstmuseum Den Haag|Den Haag | https://denhaag.com/nl/node/ | Status 403
+   - Kunstmuseum Heidenheim|Heidenheim | https://kunstmuseum-heidenheim.de/wp-content/uploads/2026/08/ | Status 403
+   - Kunstmuseum Karlsruhe|Karlsruhe | https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Pressebereich/ | Status 403
+   - Kunstmuseum Thurgau|Warth | https://kunstmuseum.ch/ | Status verbindung
+   - LUMA Arles, The Tower|Arles | https://luma.org/hubfs/ | Status 404
+   - Lenbachhaus|München | https://www.lenbachhaus.de/ | Status zeitueberschreitung
+   - Liebermann-Villa am Wannsee|Berlin | https://www.berlin.de/en/tickets/exhibitions/ | Status 410
+   - Louisiana Museum of Modern Art|Humlebæk/Kopenhagen | https://louisiana.dk/ | Status 403
+   - MAKK – Museum für Angewandte Kunst Köln|Köln | https://museenkoeln.de/museum-fuer-angewandte-kunst/ | Status 404
+   - MNAC – Museu Nacional d'Art de Catalunya|Barcelona | https://www.bonart.cat/en/n/46011/ | Status 404
+   - MOMus – Museum für Fotografie|Thessaloniki | https://backend.momus.gr/en/exhibitions/ | Status 404
+   - MOMus – Museum für zeitgenössische Kunst|Thessaloniki | https://www.momus.gr/en/museum/ | Status 404
+   - MSK – Museum voor Schone Kunsten|Gent | https://www.vrt.be/vrtnws/nl/2026/07/02/ | Status 404
+   - MoMu – Modemuseum Antwerpen|Antwerpen | https://www.vrt.be/vrtnws/nl/2026/06/05/ | Status 404
+   - Museo Nacional Thyssen-Bornemisza|Madrid | https://www.museothyssen.org/en/node/ | Status 405
+   - Museu Picasso|Barcelona | https://museupicassobcn.cat/en/whats-on/exhibition/ | Status 404
+   - Museum Georg Schäfer|Schweinfurt | https://www.museumgeorgschaefer.de/Ausstellungen/ | Status 404
+   - Museum Haus Löwenberg|Gengenbach | https://www.haus-loewenberg.de/ | Status verbindung
+   - Museum Rietberg|Zürich | https://www.museums.ch/it/visita-al-museo/musei/mostre/ | Status 404
+   - Museum Villa Stuck|München | https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/ | Status 404
+   - Museum Voorlinden|Wassenaar | https://whichmuseum.com/exhibition/ | Status 404
+   - Museum für Angewandte Kunst Gera|Gera | https://www.museen-gera.de/ | Status zeitueberschreitung
+   - Museum für Ostasiatische Kunst|Köln | https://museenkoeln.de/portal/ | Status 404
+   - Museum im Kleihues-Bau|Kornwestheim | https://www.museen-kornwestheim.de/ | Status ssl
+   - Museum im Kulturspeicher (MiK)|Würzburg | https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/ | Status verbindung
+   - Museum im Ritterhaus|Offenburg | https://museum.offenburg.de/ | Status verbindung
+   - Museum of Contemporary Art (Goulandris Foundation)|Andros | https://goulandris.gr/en/exhibition/ | Status 404
+   - Musée d'Orsay|Paris | https://www.musee-orsay.fr/fr/programme/agenda/expositions/ | Status 403
+   - Musée de l'Orangerie|Paris | https://www.musee-orangerie.fr/ | Status 403
+   - Musée national Pablo Picasso La Guerre et la Paix|Vallauris | https://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/evenement/ | Status 404
+   - Muzeul Național de Artă al României (MNAR)|Bukarest | https://www.mnar.arts.ro/ | Status 403
+   - Muzeum Sztuki Nowoczesnej|Warschau | https://www.pap.pl/aktualnosci/ | Status 404
+   - Nasjonalmuseet|Oslo | https://www.nasjonalmuseet.no/en/news/2026/ | Status 404
+   - National Galleries Scotland: Modern One|Edinburgh | https://www.nationalgalleries.org/exhibition/ | Status 403
+   - National Gallery of Ireland|Dublin | https://www.nationalgallery.ie/ | Status 403
+   - National Portrait Gallery|London | https://www.npg.org.uk/events-search/ | Status 403
+   - Nationalgalerie Prag, Messepalast|Prag | https://www.prague.eu/cs/objekt/mista/781/ | Status 404
+   - Neues Kunstmuseum Tübingen|Tübingen | https://www.eventim.de/artist/ | Status zeitueberschreitung
+   - Onassis Mandra|Athen | https://www.onassis.org/news/ | Status 403
+   - Onassis Stegi|Athen | https://www.onassis.org/whats-on/ | Status 403
