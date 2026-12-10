@@ -91,7 +91,11 @@ FREMDPORTALE = re.compile(
     r"eventim|tiqets|getyourguide|reservix|ticketmaster|ticketcorner|museum-?pass|museumskarte|museumcard|"
     r"museumsjaarkaart|museumkaart|paris-?museum-?pass|visit[a-z-]*|tourismus|tourism|wikipedia|"
     r"facebook|instagram|x|twitter|youtube|google|tripadvisor|timeout|belspo|europeana|kunstkalender|"
-    r"artrabbit|galleriesnow|ocula|contemporaryartdaily|photoworks|lensculture)\.[a-z.]+$", re.I)
+    r"artrabbit|galleriesnow|ocula|contemporaryartdaily|photoworks|lensculture|artlovers|arte|indexberlin|"
+    r"artatberlin|secretldn|parisjetaime|sortiraparis|muenchen|in-muenchen|museen-in-bayern|whichmuseum|codart|"
+    r"denhaag|jds|agendaculturel|offi|esmadrid|bonart|prague|hungaryunlocked|pap|surtdecasa|artdaily|"
+    r"mynewsdesk|cision|creativeaustria|tips|lepetitjournal|iberdrola|artfund|thisisathens|lifo|"
+    r"explorenicecotedazur|cotedazurfrance|countryandtownhouse|brusselstimes|vrt|museums)\.[a-z.]+$", re.I)
 
 
 def host(url: str) -> str:
