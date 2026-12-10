@@ -1,13 +1,469 @@
 {
- "geaendert": [],
- "stand": "2026-12-10",
- "tote_links": [],
- "uebersicht_unerreichbar": [
+ "geaendert": [
   {
-   "haus": "Akropolismuseum (Garten, Westflügel)|Athen",
-   "status": 403,
-   "url": "https://www.theacropolismuseum.gr/en/node/"
+   "geaendert_am": "2026-12-10",
+   "haus": "Galerie Berinson|Berlin",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://berinson.de/"
   },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Villa Dessauer|Bamberg",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://museum.bamberg.de/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Museum of Modern Art|Warschau",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://muzea.waw.pl/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Nederlands Fotomuseum|Rotterdam",
+   "neu_im_text": [],
+   "url": "https://nederlandsfotomuseum.nl/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "B. & M. Theocharakis Foundation|Athen",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://thf.gr/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Palazzo Pepoli|Bologna",
+   "neu_im_text": [
+    "L’Archivio di Nanda Lanfranco Dal 13 Novembre 2026 al 17 Gennaio 2027 Bergamo | Palazzo della Ragione Alex Da Corte.",
+    "Sun and Shadow Dal 13 Novembre 2026 al 28 Febbraio 2027 Roma | MAXXI Museo nazionale delle arti del XXI secolo Gordon Matta-Clark.",
+    "Not the Work… The Worker Dal 13 Novembre 2026 al 10 Gennaio 2027 Roma | MAXXI Museo nazionale delle arti del XXI secolo Shirin Neshat.",
+    "Dal 13 Novembre 2026 al 31 Gennaio 2027 Rovigo | Palazzo Roverella Man Ray.",
+    "Il maestro del Surrealismo Dal 12 Novembre 2026 al 2 Maggio 2027 Vicenza | Basilica Palladiana Italia Germania.",
+    "Pittura e scultura tra Ottocento e Novecento."
+   ],
+   "url": "https://www.arte.it/calendario-arte/2027/02/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Mart|Rovereto",
+   "neu_im_text": [],
+   "url": "https://www.arte.it/calendario-arte/roma/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Galerie Bene Taschen|Köln",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.benetaschen.com/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Castello di Rivoli|Turin",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.castellodirivoli.org/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "EMST – Nationalmuseum für zeitgenössische Kunst|Athen",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.emst.gr/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Städtische Kunstgalerie Chania|Chania",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.emst.gr/en/exhibitions-en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Prague City Gallery (Stadtbibliothek)|Prag",
+   "neu_im_text": [],
+   "url": "https://www.ghmp.cz/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Royal Academy of Arts|London",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Peggy Guggenheim Collection|Venedig",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.guggenheim-venice.it/it/mostre-eventi/mostre/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Istanbul Modern|Istanbul",
+   "neu_im_text": [],
+   "url": "https://www.istanbulmodern.org/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "IVAM|Valencia",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.ivam.es/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Jüdisches Museum Westfalen|Dorsten",
+   "neu_im_text": [
+    "Rabbiner David Polnauer Bern (früher Duisburg) Ein Haus zum Sehen, Staunen und Lernen.",
+    "Nordrhein-Westfalen-Stiftung Danke und Glückwunsch an die Freiwilligen im Jüdischen Museum Westfalen für ihre Arbeit und ihren Einsatz.",
+    "Was Sie leisten ist bemerkenswert!",
+    "Franz-Josef Kuhn, Verleger Essen Ich habe keine Biographien von Muslimen erwartet und war sehr überrascht und beeindruckt zugleich.",
+    "Tugce Sakarya, Designerin Essen Ein Haus von beeindruckender Klarheit.",
+    "Norbert Lammert Berlin/Bochum Es ist besonders wichtig, immer wieder auch jungen Leuten zu vermitteln, dass jüdisches Leben existiert und ganz real eine Gegenwart in Deutschland hat."
+   ],
+   "url": "https://www.jmw-dorsten.de/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Kunsthalle München|München",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.kunsthalle-muc.de/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Kunstsammlungen am Theaterplatz|Chemnitz",
+   "neu_im_text": [
+    "Tickets Learn More : Jutta Müllers World - Curator's Tour Führung Fri,"
+   ],
+   "url": "https://www.kunstsammlungen-chemnitz.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Mai 36 Galerie|Zürich",
+   "neu_im_text": [],
+   "url": "https://www.mai36.com/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Musée des Beaux-Arts Le Locle|Le Locle",
+   "neu_im_text": [
+    "r One Solid Time, WET : La piscine dans l’imaginaire"
+   ],
+   "url": "https://www.mbal.ch/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "annexM – Megaron Athener Konzerthaus|Athen",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.megaron.gr/en/event/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Mudam|Luxemburg",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.mudam.com/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Museum Ratingen|Ratingen",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.museum-ratingen.de/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Archäologisches Nationalmuseum|Athen",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.namuseum.gr/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Francisco Carolinum|Linz",
+   "neu_im_text": [
+    "Info & Einreichung Familien­sonntag Krippen­bauen So,",
+    "Eintritt frei mit der OÖ Familienkarte mehr erfahren Führung Bauern­krieg 1626 Do & Sa Öffentliche Führungen finden jeden Donnerstag um",
+    "Die Ausstellung beleuchtet den Bauern­krieg zwischen Geschichte und Fiktion als zentralen Bezugs­punkt der communale oö 2026. mehr erfahren Schloss­museum Führung in Gebärden­sprache Sa,",
+    "mehr erfahren Kunst, Natur und Familien im Post­fach News­letter Die OÖ Landes-Kultur GmbH bietet drei"
+   ],
+   "url": "https://www.ooelkg.at/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Persons Projects|Berlin",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.personsprojects.com/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Photometria Photography Center und weitere Orte|Ioannina",
+   "neu_im_text": [
+    "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+   ],
+   "url": "https://www.photometria.gr/en/"
+  },
+  {
+   "geaendert_am": "2026-12-10",
+   "haus": "Tate Modern|London",
+   "neu_im_text": [],
+   "url": "https://www.tate.org.uk/whats-on/tate-modern/"
+  }
+ ],
+ "stand": "2026-12-10",
+ "tote_links": [
+  {
+   "ausstellungen": [
+    "The Power of Fashion in the Roman Empire"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://artdaily.com/news/187905"
+  },
+  {
+   "ausstellungen": [
+    "Simone Kappeler. nature vivante"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://kunstmuseum.ch/"
+  },
+  {
+   "ausstellungen": [
+    "Hans Georg Esch. Der architektonische Blick – epochal – global"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://museenkoeln.de/museum-fuer-angewandte-kunst/"
+  },
+  {
+   "ausstellungen": [
+    "Peter Seidel. Ganz rein!"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://museum.offenburg.de/"
+  },
+  {
+   "ausstellungen": [
+    "Elmgreen & Dragset: Stillleben mit Gemüse",
+    "Maria Magdalena. Sünde. Beten. Lieben."
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://newsroom.staedelmuseum.de/en/node/56"
+  },
+  {
+   "ausstellungen": [
+    "SurFace. Über Haut"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://newsroom.staedelmuseum.de/system/files_force/field/file/2026/st_press_exhibition_preview_2026_outlook_2027.pdf"
+  },
+  {
+   "ausstellungen": [
+    "Photography in Flux. 20 Years C/O Berlin Talent Award"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.alexander-tutsek-stiftung.de/"
+  },
+  {
+   "ausstellungen": [
+    "Christiane Feser. Wendungen"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.anitabeckers.com/"
+  },
+  {
+   "ausstellungen": [
+    "Aus heiterem Himmel. Förderstipendien 2025/2026"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.dzbank-kunststiftung.de/"
+  },
+  {
+   "ausstellungen": [
+    "Moritz Wondrak. Erinnerungsmacher – das Übriggebliebene 1933–45"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.essen.de/alte-synagoge"
+  },
+  {
+   "ausstellungen": [
+    "Ronnie Wood. The Artist"
+   ],
+   "fehlschlaege": 2,
+   "status": "zeitueberschreitung",
+   "url": "https://www.eventim.de/artist/ronnie-wood-the-artist/"
+  },
+  {
+   "ausstellungen": [
+    "Zanele Muholi & Eric Asamoah"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.foto-arsenal-wien.at/"
+  },
+  {
+   "ausstellungen": [
+    "New Light 1: Ani Schulze – The Convent of Pleasure"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.groningermuseum.nl/en/art/exhibitions/new-light-1-ani-schulze-the-convent-of-pleasure"
+  },
+  {
+   "ausstellungen": [
+    "The Architect & The Housewife"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.groningermuseum.nl/en/art/exhibitions/the-architect-the-housewife-cleaning-the-house-building-the-future"
+  },
+  {
+   "ausstellungen": [
+    "Tom Hegen. Terra Extract. Spuren der Menschen"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.haus-loewenberg.de/"
+  },
+  {
+   "ausstellungen": [
+    "Kunst mit Fotografie in der DDR. Ungebremste Selbstbewegungen"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.kiel.de/de/kultur_freizeit/kunst/stadtgalerie.php"
+  },
+  {
+   "ausstellungen": [
+    "Carl Grossberg. Sachlich – Magisch – Visionär"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/548026.Carl-Grossberg.-Sachlich--Magisch--Visionaer.html"
+  },
+  {
+   "ausstellungen": [
+    "Harry Hachmeister"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.kulturspeicher.de/ausstellungen/wechselausstellungen/index.html"
+  },
+  {
+   "ausstellungen": [
+    "Remix. Photographie – Fiktion und Wahrheit (Becher, Höfer, Ruff u. a.)"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-photography"
+  },
+  {
+   "ausstellungen": [
+    "Der Dackel. Eine Ikone geht Gassi"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current"
+  },
+  {
+   "ausstellungen": [
+    "Maria Jarema",
+    "Die Künstlerinnen des Blauen Reiter"
+   ],
+   "fehlschlaege": 2,
+   "status": "zeitueberschreitung",
+   "url": "https://www.lenbachhaus.de/"
+  },
+  {
+   "ausstellungen": [
+    "Reiner Michelfelder. Experimentelle Fotografie der 1960er und 1970er Jahre"
+   ],
+   "fehlschlaege": 2,
+   "status": "ssl",
+   "url": "https://www.museen-kornwestheim.de/"
+  },
+  {
+   "ausstellungen": [
+    "Daniel Chodowiecki zum 300. Geburtstag"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.museum-schwerin.de/"
+  },
+  {
+   "ausstellungen": [
+    "Image und Geste. Fotografien aus der Münchner Fotoschule im Dialog mit Richard Haizmann"
+   ],
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.richard-haizmann-museum.de/"
+  },
+  {
+   "ausstellungen": [
+    "Jeff Wall"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.sammlung-goetz.de/exhibitions/jeff-wall/"
+  },
+  {
+   "ausstellungen": [
+    "Inji Efflatoun: The Poetics of Justice"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.whitechapelgallery.org/?p=61131"
+  },
+  {
+   "ausstellungen": [
+    "The Manifold of Memory: Detail Within Detail (Bagri Commission)"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/bagri-commission-2026/"
+  },
+  {
+   "ausstellungen": [
+    "Richard Paul Lohse. Retrospektive"
+   ],
+   "fehlschlaege": 2,
+   "status": 404,
+   "url": "https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohse"
+  }
+ ],
+ "uebersicht_unerreichbar": [
   {
    "haus": "Alte Synagoge Essen|Essen",
    "status": 404,
@@ -24,19 +480,9 @@
    "url": "https://bienal.iksv.org/en/news/"
   },
   {
-   "haus": "Basil & Elise Goulandris Foundation|Athen",
-   "status": 404,
-   "url": "https://goulandris.gr/en/visit/"
-  },
-  {
    "haus": "BlackBox (Alexander Tutsek-Stiftung)|München",
    "status": "verbindung",
    "url": "https://www.alexander-tutsek-stiftung.de/"
-  },
-  {
-   "haus": "British Museum|London",
-   "status": 403,
-   "url": "https://www.britishmuseum.org/about-us/press/press-releases/"
   },
   {
    "haus": "Bucerius Kunst Forum|Hamburg",
@@ -64,29 +510,9 @@
    "url": "https://dam-online.de/en/veranstaltungen/category/"
   },
   {
-   "haus": "Dulwich Picture Gallery|London",
-   "status": 403,
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/"
-  },
-  {
-   "haus": "Foam|Amsterdam",
-   "status": 429,
-   "url": "https://www.foam.org/"
-  },
-  {
    "haus": "Fondation Cartier pour l'art contemporain|Paris",
    "status": 404,
    "url": "https://www.fondationcartier.com/programme/exposition/"
-  },
-  {
-   "haus": "Fondation Louis Vuitton|Paris",
-   "status": 403,
-   "url": "https://www.fondationlouisvuitton.fr/"
-  },
-  {
-   "haus": "Fondazione Prada|Mailand",
-   "status": 403,
-   "url": "https://www.fondazioneprada.org/"
   },
   {
    "haus": "Foto Arsenal Wien|Wien",
@@ -94,24 +520,9 @@
    "url": "https://www.foto-arsenal-wien.at/"
   },
   {
-   "haus": "Fotomuseum Winterthur|Winterthur",
-   "status": 403,
-   "url": "https://www.fotomuseum.ch/"
-  },
-  {
    "haus": "Galerie Anita Beckers|Frankfurt am Main",
    "status": "verbindung",
    "url": "https://www.anitabeckers.com/"
-  },
-  {
-   "haus": "Galerie Peter Sillem|Frankfurt am Main",
-   "status": 403,
-   "url": "https://ocula.com/art-galleries/galerie-peter-sillem/exhibitions/"
-  },
-  {
-   "haus": "Galerie Thomas Zander|Köln",
-   "status": 403,
-   "url": "https://www.galeriezander.com/"
   },
   {
    "haus": "Galleria Borghese|Rom",
@@ -124,29 +535,14 @@
    "url": "https://www.arte.it/art-calendar/2023/"
   },
   {
-   "haus": "Gemäldegalerie Alte Meister (Zwinger)|Dresden",
-   "status": 403,
-   "url": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/"
+   "haus": "Grand Palais|Paris",
+   "status": "zeitueberschreitung",
+   "url": "https://www.grandpalais.fr/"
   },
   {
    "haus": "Groninger Museum|Groningen",
    "status": 404,
    "url": "https://www.groningermuseum.nl/en/art/exhibitions/"
-  },
-  {
-   "haus": "Hauser & Wirth (Limmatstrasse)|Zürich",
-   "status": 429,
-   "url": "https://www.hauserwirth.com/locations/"
-  },
-  {
-   "haus": "Hauser & Wirth Somerset|Bruton",
-   "status": 429,
-   "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/"
-  },
-  {
-   "haus": "Hayward Gallery|London",
-   "status": 403,
-   "url": "https://www.southbankcentre.co.uk/"
   },
   {
    "haus": "KMSKA|Antwerpen",
@@ -184,16 +580,6 @@
    "url": "https://www.museen-aschaffenburg.de/Start/khj/"
   },
   {
-   "haus": "Kunsthalle Mannheim|Mannheim",
-   "status": 401,
-   "url": "https://www.kuma.art/"
-  },
-  {
-   "haus": "Kunsthalle Nürnberg|Nürnberg",
-   "status": 403,
-   "url": "https://www.nuernberg.de/imperia/md/pressemitteilungen/dokumente/"
-  },
-  {
    "haus": "Kunsthalle Schweinfurt|Schweinfurt",
    "status": 404,
    "url": "https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/"
@@ -202,21 +588,6 @@
    "haus": "Kunsthaus Graz|Graz",
    "status": 404,
    "url": "https://www.museum-joanneum.at/en/kunsthaus-graz/our-programme/exhibitions/event/"
-  },
-  {
-   "haus": "Kunstmuseum Den Haag|Den Haag",
-   "status": 403,
-   "url": "https://denhaag.com/nl/node/"
-  },
-  {
-   "haus": "Kunstmuseum Heidenheim|Heidenheim",
-   "status": 403,
-   "url": "https://kunstmuseum-heidenheim.de/wp-content/uploads/2026/08/"
-  },
-  {
-   "haus": "Kunstmuseum Karlsruhe|Karlsruhe",
-   "status": 403,
-   "url": "https://www.karlsruhe.de/fileadmin/user_upload/01_Stadt_Rathaus/018_Aktuelles_Newsroom/Pressebereich/"
   },
   {
    "haus": "Kunstmuseum Thurgau|Warth",
@@ -239,9 +610,9 @@
    "url": "https://www.berlin.de/en/tickets/exhibitions/"
   },
   {
-   "haus": "Louisiana Museum of Modern Art|Humlebæk/Kopenhagen",
-   "status": 403,
-   "url": "https://louisiana.dk/"
+   "haus": "M HKA|Antwerpen",
+   "status": "ssl",
+   "url": "https://www.muhka.be/"
   },
   {
    "haus": "MAKK – Museum für Angewandte Kunst Köln|Köln",
@@ -304,16 +675,6 @@
    "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/"
   },
   {
-   "haus": "Museum Voorlinden|Wassenaar",
-   "status": 404,
-   "url": "https://whichmuseum.com/exhibition/"
-  },
-  {
-   "haus": "Museum für Angewandte Kunst Gera|Gera",
-   "status": "zeitueberschreitung",
-   "url": "https://www.museen-gera.de/"
-  },
-  {
    "haus": "Museum für Ostasiatische Kunst|Köln",
    "status": 404,
    "url": "https://museenkoeln.de/portal/"
@@ -334,54 +695,14 @@
    "url": "https://museum.offenburg.de/"
   },
   {
-   "haus": "Museum of Contemporary Art (Goulandris Foundation)|Andros",
-   "status": 404,
-   "url": "https://goulandris.gr/en/exhibition/"
-  },
-  {
-   "haus": "Musée d'Orsay|Paris",
-   "status": 403,
-   "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/"
-  },
-  {
-   "haus": "Musée de l'Orangerie|Paris",
-   "status": 403,
-   "url": "https://www.musee-orangerie.fr/"
-  },
-  {
    "haus": "Musée national Pablo Picasso La Guerre et la Paix|Vallauris",
    "status": 404,
    "url": "https://musees-nationaux-alpesmaritimes.fr/picasso/en/agenda/evenement/"
   },
   {
-   "haus": "Muzeul Național de Artă al României (MNAR)|Bukarest",
-   "status": 403,
-   "url": "https://www.mnar.arts.ro/"
-  },
-  {
-   "haus": "Muzeum Sztuki Nowoczesnej|Warschau",
-   "status": 404,
-   "url": "https://www.pap.pl/aktualnosci/"
-  },
-  {
    "haus": "Nasjonalmuseet|Oslo",
    "status": 404,
    "url": "https://www.nasjonalmuseet.no/en/news/2026/"
-  },
-  {
-   "haus": "National Galleries Scotland: Modern One|Edinburgh",
-   "status": 403,
-   "url": "https://www.nationalgalleries.org/exhibition/"
-  },
-  {
-   "haus": "National Gallery of Ireland|Dublin",
-   "status": 403,
-   "url": "https://www.nationalgallery.ie/"
-  },
-  {
-   "haus": "National Portrait Gallery|London",
-   "status": 403,
-   "url": "https://www.npg.org.uk/events-search/"
   },
   {
    "haus": "Nationalgalerie Prag, Messepalast|Prag",
@@ -392,21 +713,6 @@
    "haus": "Neues Kunstmuseum Tübingen|Tübingen",
    "status": "zeitueberschreitung",
    "url": "https://www.eventim.de/artist/"
-  },
-  {
-   "haus": "Onassis Mandra|Athen",
-   "status": 403,
-   "url": "https://www.onassis.org/news/"
-  },
-  {
-   "haus": "Onassis Stegi|Athen",
-   "status": 403,
-   "url": "https://www.onassis.org/whats-on/"
-  },
-  {
-   "haus": "Palais de Tokyo|Paris",
-   "status": 403,
-   "url": "https://parisjetaime.com/evenement/"
   },
   {
    "haus": "Richard-Haizmann-Museum|Niebüll",
@@ -424,14 +730,9 @@
    "url": "https://www.sammlung-goetz.de/exhibitions/"
   },
   {
-   "haus": "Scottish National Gallery (National)|Edinburgh",
-   "status": 403,
-   "url": "https://www.nationalgalleries.org/art-and-artists/features/"
-  },
-  {
-   "haus": "Situation Kunst (für Max Imdahl)|Bochum",
-   "status": 403,
-   "url": "https://situation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirklichkeiten/"
+   "haus": "Staatliche Antikensammlungen|München",
+   "status": 503,
+   "url": "https://www.antike-am-koenigsplatz.mwn.de/"
   },
   {
    "haus": "Staatliches Museum Schwerin|Schwerin",
@@ -444,14 +745,9 @@
    "url": "https://www.kiel.de/de/kultur_freizeit/kunst/"
   },
   {
-   "haus": "Stavros Niarchos Foundation Cultural Center|Athen",
-   "status": 403,
-   "url": "https://www.snfcc.org/en/"
-  },
-  {
-   "haus": "Stedelijk Museum|Amsterdam",
-   "status": 202,
-   "url": "https://www.stedelijk.nl/"
+   "haus": "Stadtmuseum Schleswig|Schleswig",
+   "status": "verbindung",
+   "url": "https://www.stadtmuseum-schleswig.de/"
   },
   {
    "haus": "Städel Museum|Frankfurt am Main",
@@ -467,113 +763,9 @@
    "haus": "WIELS|Brüssel",
    "status": 404,
    "url": "https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/"
-  },
-  {
-   "haus": "WestLicht|Wien",
-   "status": "verbindung",
-   "url": "https://www.westlicht.com/"
   }
  ],
  "vorschlaege": [
-  {
-   "adresse": "",
-   "ende": "2026-12-11",
-   "gefunden_auf": "https://www.mak.at/",
-   "haus": "MAK – Museum für angewandte Kunst|Wien",
-   "ort": "MAK – Museum für angewandte Kunst",
-   "start": "2026-12-11",
-   "titel": "X-MAK Winter Markt 2026",
-   "typ": "Event",
-   "url": "https://www.mak.at/"
-  },
-  {
-   "adresse": "",
-   "ende": null,
-   "gefunden_auf": "https://www.mak.at/",
-   "haus": "MAK – Museum für angewandte Kunst|Wien",
-   "ort": "MAK – Museum für angewandte Kunst",
-   "start": "2026-12-11",
-   "titel": "Kuratorenführung: Wien 1900 – Alltag. Gesamtkunstwerk",
-   "typ": "Event",
-   "url": "https://www.mak.at/"
-  },
-  {
-   "adresse": "",
-   "ende": "2026-12-12",
-   "gefunden_auf": "https://www.mak.at/",
-   "haus": "MAK – Museum für angewandte Kunst|Wien",
-   "ort": "MAK – Museum für angewandte Kunst",
-   "start": "2026-12-12",
-   "titel": "X-MAK Winter Markt 2026",
-   "typ": "Event",
-   "url": "https://www.mak.at/"
-  },
-  {
-   "adresse": "",
-   "ende": "2026-12-12",
-   "gefunden_auf": "https://www.mak.at/",
-   "haus": "MAK – Museum für angewandte Kunst|Wien",
-   "ort": "MAK – Museum für angewandte Kunst",
-   "start": "2026-12-12",
-   "titel": "Mini MAK Adventures: Offene Architekturbaustelle",
-   "typ": "Event",
-   "url": "https://www.mak.at/"
-  },
-  {
-   "adresse": "",
-   "ende": "2026-12-12",
-   "gefunden_auf": "https://www.mak.at/",
-   "haus": "MAK – Museum für angewandte Kunst|Wien",
-   "ort": "MAK – Museum für angewandte Kunst",
-   "start": "2026-12-12",
-   "titel": "Mini MAK Adventures: Offene Schmuckbaustelle",
-   "typ": "Event",
-   "url": "https://www.mak.at/"
-  },
-  {
-   "adresse": "",
-   "ende": "2026-12-31",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "Wechselnde Orte",
-   "start": "2023-10-10",
-   "titel": "DIE LANGE BANK im Stadtraum",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/die-lange-bank-installation-auf-der-hauptwache/"
-  },
-  {
-   "adresse": "",
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "DAM Auditorium",
-   "start": "2026-12-14",
-   "titel": "Legobaustelle",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/legobaustelle-winter-2026-27/"
-  },
-  {
-   "adresse": "",
-   "ende": "2027-01-13",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "DAM Auditorium",
-   "start": "2027-01-13",
-   "titel": "DIE STADT + DIE RÖMER: Wo antikes Stadtleben in Frankfurt pulsierte",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/die-stadt-die-roemer-wo-antikes-stadtleben-in-frankfurt-pulsierte/"
-  },
-  {
-   "adresse": "Frankfurt / M.",
-   "ende": "2030-12-31",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "Frankfurter Paulskirche",
-   "start": "2022-06-28",
-   "titel": "PAULSKIRCHE. Demokratie, Debatte, Denkmal",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/paulskirche-demokratie-debatte-denkmal/"
-  },
   {
    "adresse": "Schaumainkai 43, D-60596, Frankfurt / M.",
    "ende": "2027-02-07",
@@ -584,17 +776,6 @@
    "titel": "Too Hot – Scorching cities, new ideas",
    "typ": "Event",
    "url": "https://dam-online.de/en/veranstaltung/too-hot-scorching-cities-new-ideas-2/"
-  },
-  {
-   "adresse": "Schaumainkai 43, D-60596, Frankfurt / M.",
-   "ende": "2040-12-31",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "Deutsches Architekturmuseum (DAM)",
-   "start": "2026-08-15",
-   "titel": "On Building &#8211; the new permanent exhibition of the DAM",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/on-building-the-new-permanent-exhibition-of-the-dam/"
   },
   {
    "adresse": "Schaumainkai 43, D-60596, Frankfurt / M.",
@@ -614,31 +795,9 @@
    "haus": null,
    "ort": "Deutsches Architekturmuseum (DAM)",
    "start": "2027-01-30",
-   "titel": "DAM PREIS 2027 &#8211; The 24 best buildings in/from Germany",
+   "titel": "DAM PREIS 2027 – The 24 best buildings in/from Germany",
    "typ": "Event",
    "url": "https://dam-online.de/en/veranstaltung/dam-preis-2027/"
-  },
-  {
-   "adresse": "Stubenring 5, 1010, Wien",
-   "ende": "2027-03-14",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "MAK &#8211; Museum für angewandte Kunst in Wien",
-   "start": "2026-10-07",
-   "titel": "DAM on Tour in Wien: ARCHTEKTURBAUKÄSTEN 1890-1990. Die große Mitspielausstellung",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/dam-on-tour-in-wien-archtekturbaukaesten-1890-1990-die-grosse-mitspielausstellung/"
-  },
-  {
-   "adresse": "",
-   "ende": "2026-12-10",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "DAM Auditorium",
-   "start": "2026-12-10",
-   "titel": "Vortrag: Wohnen im Büro &#8211; Leerstand wird zur Zwischennutzung",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/wohnen-im-buero-leerstand-wird-zur-zwischennutzung/"
   },
   {
    "adresse": "Schaumainkai 43, D-60596, Frankfurt / M.",
@@ -652,1106 +811,6 @@
    "url": "https://dam-online.de/en/veranstaltung/best-high-rises-international-high-rise-award-2026-27/"
   },
   {
-   "adresse": "",
-   "ende": "2027-01-20",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "DAM Auditorium",
-   "start": "2027-01-20",
-   "titel": "Mehr als nur Grün. Stadtnatur für mehr Lebensqualität und Biodiversität / formfollowsclimate – Bausteine einer klimaresilienten Stadtentwicklung",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/mehr-als-nur-gruen-stadtnatur-fuer-mehr-lebensqualitaet-und-biodiversitaet-formfollowsclimate-bausteine-einer-klimaresilienten-stadtentwicklung/"
-  },
-  {
-   "adresse": "",
-   "ende": "2027-02-03",
-   "gefunden_auf": "https://dam-online.de/en/?p-page=10",
-   "haus": null,
-   "ort": "DAM Auditorium",
-   "start": "2027-02-03",
-   "titel": "Klimakrise und Gesundheit – Auswirkungen des Klimawandels auf die Gesundheit / Landschaftsarchitektur und die gesunde Stadt",
-   "typ": "Event",
-   "url": "https://dam-online.de/en/veranstaltung/klimakrise-und-gesundheit-auswirkungen-des-klimawandels-auf-die-gesundheit-landschaftsarchitektur-und-die-gesunde-stadt/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-09-11",
-   "titel": "Evergreens",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/ikonen/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-11-20",
-   "titel": "Ralph Lemon and Kevin Beasley",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/ralph-lemon-und-kevin-beasley/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2027-02-12",
-   "titel": "Judith Bernstein",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/judith-bernstein/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2027-02-12",
-   "titel": "Enrico David",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/enrico-david/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2027-03-06",
-   "titel": "Selma Selman",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/selma-selman/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2027-04-09",
-   "titel": "House of Nisaba",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/house-of-nisaba/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2027-10-22",
-   "titel": "Rembrandt and his Circle",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/rembrandt-und-sein-kreis/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-07-03",
-   "titel": "Vilhelm Hammershøi",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/vilhelm-hammershoi/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-04-17",
-   "titel": "Marisol",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/marisol/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-03-07",
-   "titel": "Wolfgang Laib and the Collection of Kunsthaus Zürich",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wolfgang-laib/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2026-03-06",
-   "titel": "Félicien Rops",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/felicien-rops/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-11-14",
-   "titel": "Lygia Clark",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/lygia-clark/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-10-31",
-   "titel": "Making an impression!",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/druck-gemacht/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-10-31",
-   "titel": "Alice Bailly",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/alice-bailly/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-10-24",
-   "titel": "The Weight of Being. Wilhelm Lehmbruck – The Final Years",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wilhelm-lehmbruck-yves-netzhammer/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-06-06",
-   "titel": "Suzanne Duchamp",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/suzanne-duchamp/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2025-04-04",
-   "titel": "Roman Signer",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/roman-signer/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-12-13",
-   "titel": "Yto Barrada",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/yto-barrada/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-11-15",
-   "titel": "Albert Welti",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/albert-welti/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-09-20",
-   "titel": "Matthew Wong – Vincent Van Gogh",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wong-van-gogh/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-08-16",
-   "titel": "Walid Raad",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/walid-raad/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-06-07",
-   "titel": "Born Digital",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/born-digital/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-03-22",
-   "titel": "Kiki Kogelnik",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/kiki-kogelnik/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-03-08",
-   "titel": "Apropos Hodler",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/apropos-hodler/"
-  },
-  {
-   "adresse": "Heimplatz 1/5, 8001, Zürich",
-   "ende": null,
-   "gefunden_auf": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "haus": null,
-   "ort": "Kunsthaus Zürich",
-   "start": "2024-02-09",
-   "titel": "Barbara Visser",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/barbara-visser/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-04-25",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Warsaw",
-   "start": "2026-10-29",
-   "titel": "Ambiguous. Phenomena of Warsaw",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/wieloznaczna-fenomeny-warszawy/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Cursed Soldiers and Political Prisoners",
-   "start": null,
-   "titel": "Evidence of Crime",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/dowody-zbrodni/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Academy of Fine Arts Museum",
-   "start": "2026-12-03",
-   "titel": "4 x Fangor - 4 x the Collection of the Academy of Fine Arts Museum in Warsaw",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/4-x-fangor/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Eryk Lipiński Museum of Caricature",
-   "start": "2026-12-04",
-   "titel": "SATYRYKON | SZKIC MA MOC 2026 (Satyrykon | The Sketch Has Power 2026)",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/satyrykon-szkic-ma-moc-2026/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-05-07",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of the Tenth Pavilion of the Warsaw Citadel",
-   "start": "2026-12-03",
-   "titel": "Bureaucracy in the Polish People's Republic",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/biurokracja-w-prl/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Fort Institute of Photography",
-   "start": "2026-12-02",
-   "titel": "Eden",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/eden/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Fort Institute of Photography",
-   "start": "2026-12-02",
-   "titel": "Restraint and Desire",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/instytut-fotografii-fort/exhibitions/powsciagliwosc-i-pozadanie/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-04-25",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Independence",
-   "start": "2026-11-27",
-   "titel": "Walery Przyborowski: A History That Intrigues. From Historical Research to the Birth of the Polish Crime Novel",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/independence-museum/exhibitions/walery-przyborowski-historia-ktora-intryguje/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Ujazdowski Castle Centre for Contemporary Art",
-   "start": "2026-11-26",
-   "titel": "Not So Far from Yokohama",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/not-so-far-from-yokohama/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-28",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Independence",
-   "start": "2026-11-24",
-   "titel": "Known and Unknown: Polish Orthodoxy",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/independence-museum/exhibitions/znane-a-nieznane-prawoslawie-polskie/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Warsaw Archdiocese Museum",
-   "start": "2026-11-19",
-   "titel": "Barbara Jonscher. PAINTER",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/barbara-jonscher-malarka/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Eryk Lipiński Museum of Caricature",
-   "start": "2026-12-04",
-   "titel": "31 scenek z życia (31 Scenes from Life): Tomasz Broda in The New York Times",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-karykatury/exhibitions/31-scenek-z-zycia/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Zachęta - National Gallery of Art",
-   "start": "2026-10-30",
-   "titel": "Susan Hiller. Lost and Found",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/susan-hiller-zgubione-znalezione/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-28",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Ujazdowski Castle Centre for Contemporary Art",
-   "start": "2026-11-13",
-   "titel": "Oratorio for a Constitution of the Earth",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/oratorium-na-konstytucje-ziemi/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of the Tenth Pavilion of the Warsaw Citadel",
-   "start": "2026-11-10",
-   "titel": "The Commonwealth: From the Union of Lublin to the European Union",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/rzeczpospolita-od-unii-lubelskiej-do-unii-europejskiej/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-05",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Sport and Tourism",
-   "start": "2026-10-21",
-   "titel": "Między kurkiem a tarczą: A History of Polish Sport Shooting",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-sportu/exhibitions/miedzy-kurkiem-a-tarcza-historia-polskiego-strzelectwa-sportowego/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-05-30",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "State Ethnographic Museum",
-   "start": "2026-11-21",
-   "titel": "Resources",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/zasoby/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-05-30",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "State Ethnographic Museum",
-   "start": "2026-11-21",
-   "titel": "Whose Land?",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/czyja-to-ziemia/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-17",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of the Tenth Pavilion of the Warsaw Citadel",
-   "start": "2026-10-30",
-   "titel": "Henryk Guterman (1913-1938): A Talent Killed",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-x-pawilonu/exhibitions/henryk-guterman-zabity-talent/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Central History Stop (Centralny Przystanek Historia IPN)",
-   "start": "2026-10-06",
-   "titel": "Testimony of HELP",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/centralny-przystanek-historia/exhibitions/swiadectwo-pomocy/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Sport and Tourism",
-   "start": "2026-10-14",
-   "titel": "Warsaw Cyclists' Society at 140: Museum of Sport and Tourism exhibition",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-sportu/exhibitions/rowerem-po-drogach-i-bezdrozach-krolestwa-polskiego/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-20",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "E. Wedel Chocolate Factory Museum",
-   "start": "2026-09-04",
-   "titel": "Carefree Exhibition: Ptasie Mleczko at the Wedel Chocolate Museum, Warsaw",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-wedel/exhibitions/beztroska-wystawa/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Pawiak Prison",
-   "start": null,
-   "titel": "Szucha Avenue after W-Hour: outdoor panel exhibition at the Pawiak Prison Museum",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-pawiak/exhibitions/aleja-szucha-po-godzinie-w/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Warsaw Archdiocese Museum",
-   "start": "2026-10-02",
-   "titel": "POVERELLO. Saint Francis of Assisi",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-archidiecezji/exhibitions/poverello-swiety-franciszek-z-asyzu/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Academy of Fine Arts Museum",
-   "start": "2026-10-15",
-   "titel": "Teamwork Is a Necessity of Our Times: Artistic and Research Unit (ZAB) Exhibition, Warsaw Academy of Fine Arts",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-asp/exhibitions/zespolowosc-jest-koniecznoscia-naszych-czasow/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-28",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Ujazdowski Castle Centre for Contemporary Art",
-   "start": "2026-10-23",
-   "titel": "Can Red Be Trusted",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/czy-mozna-zaufac-czerwieni/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-28",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Ujazdowski Castle Centre for Contemporary Art",
-   "start": "2026-10-23",
-   "titel": "HAEM",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/hem/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-04-30",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Andrzej Wawrzyniak Asia and Pacific Museum",
-   "start": "2026-11-27",
-   "titel": "Boundaries of Colour. Ikat Textiles of Asia",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/granice-koloru-tkaniny-ikatowe-azji/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "History Meeting House",
-   "start": "2026-10-08",
-   "titel": "Melusines from the Blocks. Fashion and Music in the 1980s",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/meluzyny-z-wielkiej-plyty/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "History Meeting House",
-   "start": "2026-10-08",
-   "titel": "The '80s Look at Us",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/dom-spotkan-z-historia/exhibitions/lata-80-patrza-na-nas/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Zachęta - National Gallery of Art",
-   "start": "2026-10-16",
-   "titel": "Alina Szapocznikow / Nairy Baghramian",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/alina-szapocznikow-nairy-baghramian/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-07",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Ujazdowski Castle Centre for Contemporary Art",
-   "start": "2026-10-09",
-   "titel": "Almost Everything",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/csw-zamek-ujazdowski/exhibitions/prawie-wszystko/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-13",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "The Royal Castle in Warsaw",
-   "start": "2026-09-11",
-   "titel": "Gisleni. A Roman Architect in Poland",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/gisleni/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Zachęta - National Gallery of Art",
-   "start": "2026-10-16",
-   "titel": "Odwrażliwianie",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zacheta-national-gallery/exhibitions/odwrazliwianie/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-13",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Royal Łazienki Museum",
-   "start": "2026-09-16",
-   "titel": "Chic and Conventions. Costumes from the Film “The Doll”",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/szyk-i-konwenanse-kostiumy-z-filmu-lalka/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-09-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-09-10",
-   "titel": "Dominika Olszowy. Sand Fountain",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/dominika-olszowy-fontanna-piasku/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-16",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-09-18",
-   "titel": "VALIE EXPORT. Die Doppelgängerin",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/valie-export-sobowtorka/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Medical History Museum of Warsaw Medical University",
-   "start": "2026-01-29",
-   "titel": "100th Anniversary of the WUM Faculty of Pharmacy 1926-2026",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-historii-medycyny/exhibitions/100-lat-wydzialu-farmaceutycznego-wum/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of the Polish Peasant Movement",
-   "start": "2026-09-04",
-   "titel": "Four Seasons - Mazovia",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-ruchu-ludowego/exhibitions/cztery-pory-roku-mazowsze/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-04-30",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Warsaw University of Life Sciences Museum",
-   "start": "2026-05-29",
-   "titel": "Wickerwork. Craft and Design",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-sggw/exhibitions/plecionkarstwo-rzemioslo-i-design/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Scouting",
-   "start": null,
-   "titel": "The Scout Cross. An Extraordinary History",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-harcerstwa/exhibitions/krzyz-harcerski-historia-niezwykla/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Cursed Soldiers and Political Prisoners",
-   "start": null,
-   "titel": "“For the Soul and Character of the Polish Nation. The Freedom and Independence Association”",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/zrzeszenie-wolnosc-i-niezawislosc/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Cursed Soldiers and Political Prisoners",
-   "start": "2025-12-13",
-   "titel": "“Freedom Is Within Us”",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/wolnosc-jest-w-nas/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Cursed Soldiers and Political Prisoners",
-   "start": null,
-   "titel": "Baraniak. 145 Interrogations on Rakowiecka Street",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/baraniak-145-przesluchan-na-rakowieckiej/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Cursed Soldiers and Political Prisoners",
-   "start": "2021-05-22",
-   "titel": "Fighting Solidarity",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-zolnierzy-wykletych/exhibitions/solidarnosc-walczaca/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-13",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Adam Mickiewicz Museum of Literature",
-   "start": "2026-06-25",
-   "titel": "I Am a Political Animal. Jerzy Giedroyc and Kultura 1947-2000",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/jestem-zwierzeciem-politycznym-jerzy-giedroyc-i-kultura-1947-2000/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Emanuel Ringelblum Jewish Historical Institute",
-   "start": "2026-04-10",
-   "titel": "Images of Identity. The Collection of Berlin's Pre-War Jewish Museum",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zydowski-instytut-historyczny/exhibitions/obrazy-tozsamosci/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Station Museum (Warsaw Railway Museum)",
-   "start": "2026-07-16",
-   "titel": "Kresowe koleje losu. Marking 80 Years Since the Expatriation",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/stacja-muzeum/exhibitions/kresowe-koleje-losu-w-80-rocznice-ekspatriacji/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Adam Mickiewicz Museum of Literature",
-   "start": "2026-04-15",
-   "titel": "Next Door to Pola Gojawiczyńska",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-literatury/exhibitions/po-sasiedzku-z-pola-gojawiczynska/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-07-02",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Wola Museum",
-   "start": "2026-05-29",
-   "titel": "No Hands. How the Bicycle Changes Warsaw",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-woli/exhibitions/bez-trzymanki-jak-rower-zmienia-warszawe/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum of Technology in Warsaw",
-   "start": "2026-06-16",
-   "titel": "START I - Means We Are Off! Polish Cameras",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/narodowe-muzeum-techniki/exhibitions/start-i-znaczy-ruszamy-polskie-aparaty-fotograficzne/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "State Archaeological Museum in Warsaw",
-   "start": null,
-   "titel": "The Yotvingian Eldorado",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-archeologiczne/exhibitions/jacwieskie-eldorado/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Station Museum (Warsaw Railway Museum)",
-   "start": null,
-   "titel": "Tory w zgliszczach Warszawy. Rebuilding the Railway, the Railway Rebuilding",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/stacja-muzeum/exhibitions/tory-w-zgliszczach-warszawy-odbudowa-kolei-kolej-w-odbudowie/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-24",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Andrzej Wawrzyniak Asia and Pacific Museum",
-   "start": "2026-09-24",
-   "titel": "Transformations. Old and New Photography from the Collections of the Asia and Pacific Museum",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-azji-i-pacyfiku/exhibitions/przemiany-dawna-i-nowa-fotografia/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "State Archaeological Museum in Warsaw",
-   "start": "2026-03-02",
-   "titel": "Treasures of the Middle Ages",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-archeologiczne/exhibitions/skarby-wiekow-srednich/"
-  },
-  {
-   "adresse": null,
-   "ende": null,
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Maria Skłodowska-Curie Museum",
-   "start": "2025-04-16",
-   "titel": "Who Are You, Maria?",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/marie-curie-museum/exhibitions/kim-jestes-mario/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Royal Łazienki Museum",
-   "start": "2025-09-12",
-   "titel": "Heliograms in the Solomon Room. In Search of Light",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/lazienki-krolewskie/exhibitions/heliogramy-w-sali-salomona/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2026-10-13",
-   "titel": "Polish Poster. The Collection - Part 3",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/plakat-polski-kolekcja-odslona-3/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "The Praga Museum of Warsaw",
-   "start": "2026-09-17",
-   "titel": "Praga Interiors",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-pragi/exhibitions/praskie-wnetrza/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-31",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Wilanów Palace",
-   "start": "2026-05-16",
-   "titel": "Rubensiana. Collecting Fascinations in Poland, 17th-21st Centuries",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/rubensiana/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-17",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "The Royal Castle in Warsaw",
-   "start": "2026-10-02",
-   "titel": "The Secret Chambers of the People's Authorities",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/zamek-krolewski/exhibitions/sekretne-komnaty-wladzy-ludowej/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-20",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Wilanów Palace",
-   "start": "2025-10-25",
-   "titel": "The Sobieskis and the Stuarts - The Splendour and Spectre of the Crown",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/palac-wilanow/exhibitions/sobiescy-i-stuartowie/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-09-12",
-   "titel": "Adam Kozicki. War of Everyone Against Everyone",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/adam-kozicki-wojna-wszystkich-ze-wszystkimi/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-13",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2026-09-15",
-   "titel": "17th Photography Cabinet: Józef Czechowicz (1818-1888) - Photographer of Vilnius",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xvii-jozef-czechowicz/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-13",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2026-09-11",
-   "titel": "Adolph Menzel (1815-1905). The Tireless Observer",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/adolph-menzel-niestrudzony-obserwator/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2026-11-20",
-   "titel": "Bestiary",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/bestiariusz/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-03",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2025-09-10",
-   "titel": "Olga Boznańska at the Gallery of 19th-Century Art",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/olga-boznanska-pokaz-w-galerii-xix-wieku/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-10-16",
-   "titel": "Sculpture After Stability",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/rzezba-po-stabilnosci/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-14",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-07-31",
-   "titel": "Edward Dwurnik. Pride and Shame",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/edward-dwurnik-duma-i-wstyd/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-01-10",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Modern Art in Warsaw",
-   "start": "2026-06-26",
-   "titel": "Paths of Blacks Enter the White Land",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/modern-art-museum/exhibitions/drogi-czarnych-wkraczaja-w-bialy-lad/"
-  },
-  {
-   "adresse": null,
-   "ende": "2028-06-30",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "State Ethnographic Museum",
-   "start": "2026-04-18",
-   "titel": "A Home Together",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/ethnographic-museum/exhibitions/domy-wspolne/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-02-01",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "Museum of Warsaw",
-   "start": "2026-06-19",
-   "titel": "90/90. Around the Museum",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/museum-of-warsaw/exhibitions/9090-dookola-muzeum/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-03-21",
-   "gefunden_auf": "https://muzea.waw.pl/en/exhibitions/",
-   "haus": null,
-   "ort": "National Museum in Warsaw",
-   "start": "2026-12-16",
-   "titel": "18th Photography Cabinet: Konrad Brandel. Visionary and Documentarian",
-   "typ": "ExhibitionEvent",
-   "url": "https://muzea.waw.pl/en/museums/muzeum-narodowe/exhibitions/gabinet-fotografii-xviii-konrad-brandel/"
-  },
-  {
    "adresse": "Colomierstraße 3, 14109, Berlin",
    "ende": "2027-01-18",
    "gefunden_auf": "https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/",
@@ -1761,17 +820,6 @@
    "titel": "On to New Works! Max Slevogt, Bruno Cassirer, and Max Liebermann",
    "typ": "ExhibitionEvent",
    "url": "https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/"
-  },
-  {
-   "adresse": "Leonie-Reygers-Terrasse 2, 44137, Dortmund",
-   "ende": "2026-12-15",
-   "gefunden_auf": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html",
-   "haus": null,
-   "ort": "Museum Ostwall im Dortmunder U ",
-   "start": "2026-12-15",
-   "titel": "Schaufenster #42: Was bleibt, was wird - MO_Kunstpreis für Nezaket Ekici",
-   "typ": "Event",
-   "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html"
   },
   {
    "adresse": "153 boulevard Haussmann, 75008, Paris",
@@ -1871,95 +919,12 @@
    "titel": "Matthias Körner Innerer Himmel",
    "typ": "ics",
    "url": "https://www.blmk.de/programm/matthias-koerner/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-30",
-   "gefunden_auf": "https://www.castellodirivoli.org/eventi/?ical=1",
-   "haus": "Castello di Rivoli|Turin",
-   "ort": null,
-   "start": "2026-12-19",
-   "titel": "fare, rifare, mostrare. Le storie del Castello di Rivoli",
-   "typ": "ics",
-   "url": "https://www.castellodirivoli.org/evento/fare-rifare-mostrare-le-storie-del-castello-di-rivoli/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-30",
-   "gefunden_auf": "https://www.antike-am-koenigsplatz.mwn.de/veranstaltungen/?ical=1",
-   "haus": "Staatliche Antikensammlungen|München",
-   "ort": "Glyptothek, Königsplatz 3, München, 80333",
-   "start": "2026-01-01",
-   "titel": "Dauerausstellung Glyptothek: Meisterwerke antiker Bildhauerkunst",
-   "typ": "ics",
-   "url": "https://www.antike-am-koenigsplatz.mwn.de/event/dauerausstellung-meisterwerke-antiker-bildhauerkunst/"
-  },
-  {
-   "adresse": null,
-   "ende": "2026-12-30",
-   "gefunden_auf": "https://www.antike-am-koenigsplatz.mwn.de/veranstaltungen/?ical=1",
-   "haus": "Staatliche Antikensammlungen|München",
-   "ort": "Staatliche Antikensammlungen, Königsplatz 1, München, 80333, Germany",
-   "start": "2026-01-01",
-   "titel": "Dauerausstellung Antikensammlungen: das ganze Spektrum antiker „Kleinkunst“",
-   "typ": "ics",
-   "url": "https://www.antike-am-koenigsplatz.mwn.de/event/dauerausstellung-antikensammlungen-das-ganze-spektrum-antiker-kleinkunst/"
-  },
-  {
-   "adresse": null,
-   "ende": "2040-12-31",
-   "gefunden_auf": "https://dam-online.de/en/veranstaltungen/?ical=1",
-   "haus": null,
-   "ort": "Deutsches Architekturmuseum (DAM), Schaumainkai 43, Frankfurt / M., Hessen, D-60596",
-   "start": "2026-08-15",
-   "titel": "On Building - the new permanent exhibition of the DAM",
-   "typ": "ics",
-   "url": "https://dam-online.de/en/veranstaltung/on-building-the-new-permanent-exhibition-of-the-dam/"
-  },
-  {
-   "adresse": null,
-   "ende": "2027-05-02",
-   "gefunden_auf": "https://dam-online.de/en/veranstaltungen/?ical=1",
-   "haus": null,
-   "ort": "Deutsches Architekturmuseum (DAM), Schaumainkai 43, Frankfurt / M., Hessen, D-60596",
-   "start": "2027-01-30",
-   "titel": "DAM PREIS 2027 - The 24 best buildings in/from Germany",
-   "typ": "ics",
-   "url": "https://dam-online.de/en/veranstaltung/dam-preis-2027/"
   }
  ],
  "weiterleitungen": [
   {
-   "neu": "https://www.aestiftung.de/",
-   "url": "https://aestiftung.de/"
-  },
-  {
-   "neu": "https://www.albertina.at/albertina-modern/ausstellungen/",
+   "neu": "https://albertina.at/albertina-modern/ausstellungen/",
    "url": "https://albertina.at/en/albertina-modern/exhibitions/"
-  },
-  {
-   "neu": "https://www.albertina.at/en/albertina-modern/exhibitions/franz-west/",
-   "url": "https://albertina.at/en/albertina-modern/exhibitions/franz-west/"
-  },
-  {
-   "neu": "https://www.albertina.at/en/exhibitions/arnulf-rainer-2026/",
-   "url": "https://albertina.at/en/exhibitions/arnulf-rainer-2026/"
-  },
-  {
-   "neu": "https://www.amerikahaus.de/",
-   "url": "https://amerikahaus.de/"
-  },
-  {
-   "neu": "https://www.belspo.be/Belspo/organisation/agenda_en.stm",
-   "url": "https://belspo.be/Belspo/organisation/agenda_en.stm"
-  },
-  {
-   "neu": "https://berinson.de/exhibitions/brassai-1899-1984-retrospektive/",
-   "url": "https://berinson.de/"
-  },
-  {
-   "neu": "https://co-berlin.org/de",
-   "url": "https://co-berlin.org/"
   },
   {
    "neu": "https://documentasixteen.com/",
@@ -1970,16 +935,8 @@
    "url": "https://fadmagazine.com/?p=321225"
   },
   {
-   "neu": "https://www.fffrankfurt.com/",
-   "url": "https://fffrankfurt.com/"
-  },
-  {
    "neu": "https://goteborgskonstmuseum.se/en/exhibitions/body-ideal-gaze-freedom/",
    "url": "https://goteborgskonstmuseum.se/?p=26810"
-  },
-  {
-   "neu": "https://www.hausderkunst.de/",
-   "url": "https://hausderkunst.de/"
   },
   {
    "neu": "https://jeudepaume.org/en/press-room/",
@@ -1990,10 +947,6 @@
    "url": "https://kunst.wuerth.com/"
   },
   {
-   "neu": "https://kunsthallerostock.de/de",
-   "url": "https://kunsthallerostock.de/"
-  },
-  {
    "neu": "https://www.lvr.de/landesmuseum-bonn/",
    "url": "https://landesmuseum-bonn.lvr.de/"
   },
@@ -2002,92 +955,28 @@
    "url": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/exhibitions/mikelis-fisers-the-dreadful-legacy-577"
   },
   {
-   "neu": "https://www.marmottan.fr/en/",
-   "url": "https://marmottan.fr/en/"
-  },
-  {
-   "neu": "https://mdbk.de/en/exhibitions/",
-   "url": "https://mdbk.de/exhibitions"
-  },
-  {
-   "neu": "https://www.mskgent.be/en/exhibitions/queer-belgian-art",
-   "url": "https://mskgent.be/en/exhibitions/queer-belgian-art"
-  },
-  {
-   "neu": "https://www.museebonnard.fr/",
-   "url": "https://museebonnard.fr/"
-  },
-  {
-   "neu": "https://museeduluxembourg.fr/fr",
-   "url": "https://museeduluxembourg.fr/"
-  },
-  {
-   "neu": "https://museemaillol.com/en/exhibitions/",
-   "url": "https://museemaillol.com/exhibitions"
-  },
-  {
-   "neu": "https://museen.heilbronn.de/startseite.html",
-   "url": "https://museen.heilbronn.de/"
-  },
-  {
    "neu": "https://www.museen.koeln/en/visit/exhibits?Inst=9",
    "url": "https://museenkoeln.de/portal/current-exhibitions?Inst=9"
-  },
-  {
-   "neu": "https://neon.org.gr/en/",
-   "url": "https://neon.org.gr/"
   },
   {
    "neu": "https://petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales",
    "url": "https://petitpalais.paris.fr/expositions/eva-gonzales"
   },
   {
-   "neu": "https://www.pinakothek-der-moderne.de/en/press/",
-   "url": "https://pinakothek-der-moderne.de/en/press"
-  },
-  {
    "neu": "https://smak.be/en/exhibitions/chambres-damis-turns-40",
    "url": "https://smak.be/en/exhibitions/40-jaar-chambres-damis"
-  },
-  {
-   "neu": "https://staatsbibliothek-berlin.de/de",
-   "url": "https://staatsbibliothek-berlin.de/"
   },
   {
    "neu": "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers",
    "url": "https://thephotographersgallery.org.uk/node/2853"
   },
   {
-   "neu": "https://thf.gr/en/welcom/",
-   "url": "https://thf.gr/en/"
-  },
-  {
    "neu": "https://www.arte.it/calendario-arte",
    "url": "https://www.arte.it/calendario-arte/roma/mostra-botero-98959"
   },
   {
-   "neu": "https://bauhaus-dessau.de/",
-   "url": "https://www.bauhaus-dessau.de/"
-  },
-  {
-   "neu": "https://www.benaki.org/index.php?lang=el",
-   "url": "https://www.benaki.org/"
-  },
-  {
-   "neu": "https://www.bozar.be/en",
-   "url": "https://www.bozar.be/"
-  },
-  {
-   "neu": "https://camerawork.de/",
-   "url": "https://www.camerawork.de/"
-  },
-  {
    "neu": "https://www.countryandtownhouse.com/culture/v-and-a-exhibitions/",
    "url": "https://www.countryandtownhouse.com/culture/va-2025-exhibitions/"
-  },
-  {
-   "neu": "https://dam-online.de/en/",
-   "url": "https://www.dam-online.de/en/"
   },
   {
    "neu": "https://www.leicawelt.com/erlebnisse/ernst-leitz-museum",
@@ -2106,116 +995,28 @@
    "url": "https://www.esmadrid.com/node/109505"
   },
   {
-   "neu": "https://www.fondationbeyeler.ch/de",
-   "url": "https://www.fondationbeyeler.ch/"
-  },
-  {
-   "neu": "https://franshalsmuseum.nl/nl",
-   "url": "https://www.franshalsmuseum.nl/"
-  },
-  {
-   "neu": "https://franz-marc-museum.de/en/",
-   "url": "https://www.franz-marc-museum.de/en"
-  },
-  {
-   "neu": "https://galeriejuliansander.de/",
-   "url": "https://www.galeriejuliansander.de/"
-  },
-  {
-   "neu": "https://www.grandpalais.fr/fr",
-   "url": "https://www.grandpalais.fr/"
-  },
-  {
    "neu": "https://www.hamburg.de/kultur/ausstellung/aiga-rasch-und-ihre-detektive-1138140",
    "url": "https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140"
-  },
-  {
-   "neu": "https://www.hamburger-kunsthalle.de/de",
-   "url": "https://www.hamburger-kunsthalle.de/"
   },
   {
    "neu": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-K%C3%BCnstlerische-Perspektiven-des-20.-Jahrhunderts",
    "url": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-Künstlerische-Perspektiven-des-20.-Jahrhunderts"
   },
   {
-   "neu": "https://www.hlmd.de/de/",
-   "url": "https://www.hlmd.de/"
-  },
-  {
-   "neu": "https://ivam.es/",
-   "url": "https://www.ivam.es/"
-  },
-  {
-   "neu": "https://www.iwalewahaus.uni-bayreuth.de/de/index.html",
-   "url": "https://www.iwalewahaus.uni-bayreuth.de/"
-  },
-  {
    "neu": "https://www.jds.fr/paris/musee/musee-rodin-15503_L",
    "url": "https://www.jds.fr/paris/expos/musee-rodin-1616006_A"
-  },
-  {
-   "neu": "https://kornhausforum.ch/de/",
-   "url": "https://www.kornhausforum.ch/"
   },
   {
    "neu": "https://kunsthal.nl/en/exhibitions/",
    "url": "https://www.kunsthal.nl/en/plan-your-visit/exhibitions"
   },
   {
-   "neu": "https://kunsthaus.nrw/",
-   "url": "https://www.kunsthaus.nrw/"
-  },
-  {
-   "neu": "https://kunstmuseum-ahlen.de/",
-   "url": "https://www.kunstmuseum-ahlen.de/"
-  },
-  {
-   "neu": "https://www.kunstmuseum-bonn.de/de/",
-   "url": "https://www.kunstmuseum-bonn.de/"
-  },
-  {
-   "neu": "https://kunstmuseum-magdeburg.de/",
-   "url": "https://www.kunstmuseum-magdeburg.de/"
-  },
-  {
-   "neu": "https://www.kunstpalais.de/de/121/Start.html",
-   "url": "https://www.kunstpalais.de/"
-  },
-  {
-   "neu": "https://www.kunstpalast.de/de/",
-   "url": "https://www.kunstpalast.de/"
-  },
-  {
    "neu": "https://www.kunstpalast.de/en/programme/exhibitions/",
    "url": "https://www.kunstpalast.de/en/exhibitions/"
   },
   {
-   "neu": "https://www.kunstsammlung.de/de",
-   "url": "https://www.kunstsammlung.de/"
-  },
-  {
-   "neu": "https://langenfoundation.de/",
-   "url": "https://www.langenfoundation.de/"
-  },
-  {
-   "neu": "https://www.lesabattoirs.org/en/homepage/",
-   "url": "https://www.lesabattoirs.org/"
-  },
-  {
    "neu": "https://www.kunstmeile.at/de/institutionen/landesgalerie",
    "url": "https://www.lgnoe.at/"
-  },
-  {
-   "neu": "https://luma.org/en/arles",
-   "url": "https://www.luma.org/en/"
-  },
-  {
-   "neu": "https://www.maat.pt/pt",
-   "url": "https://www.maat.pt/"
-  },
-  {
-   "neu": "https://mai36.com/",
-   "url": "https://www.mai36.com/"
   },
   {
    "neu": "https://www.marmottan.fr/en/expositions/histories-of-landscape/",
@@ -2226,60 +1027,20 @@
    "url": "https://www.mauritshuis.nl/en/discover/exhibitions/"
   },
   {
-   "neu": "https://www.mep-fr.org/en/homepage/",
-   "url": "https://www.mep-fr.org/"
-  },
-  {
-   "neu": "https://www.mmk.art/de",
-   "url": "https://www.mmk.art/"
-  },
-  {
-   "neu": "https://mnar.ro/",
-   "url": "https://www.mnar.arts.ro/"
-  },
-  {
-   "neu": "https://mnr.lu/",
-   "url": "https://www.mnr.lu/"
-  },
-  {
-   "neu": "https://www.modernamuseet.se/en/stockholm/",
-   "url": "https://www.modernamuseet.se/"
-  },
-  {
    "neu": "https://www.modernamuseet.se/en/stockholm/?p=172335",
    "url": "https://www.modernamuseet.se/stockholm/en/?p=172335"
-  },
-  {
-   "neu": "https://www.modernegalerie.org/de/",
-   "url": "https://www.modernegalerie.org/"
-  },
-  {
-   "neu": "https://moyland.de/",
-   "url": "https://www.moyland.de/"
   },
   {
    "neu": "https://www.munch.no/en/whats-on/?tab=exhibitions",
    "url": "https://www.munch.no/en/exhibitions"
   },
   {
-   "neu": "https://www.musee-beaux-arts-nice.org/en/",
-   "url": "https://www.musee-beaux-arts-nice.org/"
-  },
-  {
-   "neu": "https://www.musee-matisse-nice.org/en/",
-   "url": "https://www.musee-matisse-nice.org/"
-  },
-  {
    "neu": "https://www.museen-boettcherstrasse.de/ausstellungen/becoming-paula/",
    "url": "https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2"
   },
   {
-   "neu": "https://www.museepicassoparis.fr/fr/",
-   "url": "https://www.museepicassoparis.fr/"
-  },
-  {
-   "neu": "https://www.museopicassomalaga.org/en",
-   "url": "https://www.museopicassomalaga.org/"
+   "neu": "https://www.gera.de/tourismus-freizeit-kultur/museen",
+   "url": "https://www.museen-gera.de/"
   },
   {
    "neu": "https://www.museothyssen.org/en/exhibitions",
@@ -2302,14 +1063,6 @@
    "url": "https://www.museum-ludwig.de/en/home/exhibitions/2025"
   },
   {
-   "neu": "https://www.stadt-ratingen.de/kultur-und-tourismus/museum-ratingen",
-   "url": "https://www.museum-ratingen.de/"
-  },
-  {
-   "neu": "https://www.museum-re.de/de/",
-   "url": "https://www.museum-re.de/"
-  },
-  {
    "neu": "https://www.nationalgallery.gr/en/announcements/june-at-the-national-gallery-alexandros-soutsos-museum/",
    "url": "https://www.nationalgallery.gr/en/?p=251342"
   },
@@ -2322,16 +1075,8 @@
    "url": "https://www.palazzoesposizioni.it/"
   },
   {
-   "neu": "https://photoforumpasquart.ch/",
-   "url": "https://www.photoforumpasquart.ch/"
-  },
-  {
    "neu": "https://photographie-stiftungkultur.de/",
    "url": "https://www.photographie-sk-kultur.de/"
-  },
-  {
-   "neu": "https://www.pinakothek.de/de",
-   "url": "https://www.pinakothek.de/"
   },
   {
    "neu": "https://www.pinakothek.de/en/exhibition/from-turner-to-van-gogh",
@@ -2358,40 +1103,12 @@
    "url": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac"
   },
   {
-   "neu": "https://www.rencontres-arles.com/fr",
-   "url": "https://www.rencontres-arles.com/"
-  },
-  {
-   "neu": "https://ruhrmuseum.de/",
-   "url": "https://www.ruhrmuseum.de/"
-  },
-  {
-   "neu": "https://sammlung-klein.de/",
-   "url": "https://www.sammlung-klein.de/"
-  },
-  {
-   "neu": "https://scuderiequirinale.it/",
-   "url": "https://www.scuderiequirinale.it/"
-  },
-  {
    "neu": "https://www.sortiraparis.com/lieux/53327-musee-jacquemart-andre",
    "url": "https://www.sortiraparis.com/lieux/51751-musee-jacquemart-andre"
   },
   {
-   "neu": "https://www.staatsgalerie.de/de",
-   "url": "https://www.staatsgalerie.de/"
-  },
-  {
    "neu": "https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-modern",
    "url": "https://www.tate.org.uk/whats-on/tate-modern"
-  },
-  {
-   "neu": "https://www.thephotobookmuseum.com/de/",
-   "url": "https://www.thephotobookmuseum.com/"
-  },
-  {
-   "neu": "https://www.vangoghmuseum.nl/nl",
-   "url": "https://www.vangoghmuseum.nl/"
   },
   {
    "neu": "https://www.whitechapelgallery.org/about/press/cecilia-vicuna/",
@@ -2399,7 +1116,7 @@
   }
  ],
  "zahlen": {
-  "feeds": 9,
+  "feeds": 7,
   "links": 524,
   "uebersichten": 411
  }
