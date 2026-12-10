@@ -74,8 +74,14 @@ def orte_ergaenzen(items):
         orte = json.loads(pfad.read_text(encoding="utf-8"))
     except Exception:
         orte = {}
+    blpfad = ROOT / "data" / "bundeslaender.json"
+    try:
+        bl = json.loads(blpfad.read_text(encoding="utf-8"))
+    except Exception:
+        bl = {}
     fehlend = sorted({(x["stadt"], x["land"]) for x in items} - {tuple(k.split("|", 1)) for k in orte})
-    if not fehlend:
+    bl_fehlt = sorted({x["stadt"] for x in items if x["land"] == "DE"} - set(bl))
+    if not fehlend and not bl_fehlt:
         return
     try:
         import geonamescache
@@ -91,6 +97,24 @@ def orte_ergaenzen(items):
     for c in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
         for n in [c["name"]] + c.get("alternatenames", []):
             idx.setdefault((n.lower(), c["countrycode"]), []).append(c)
+    BLNAME = {"01": "Baden-Württemberg", "02": "Bayern", "03": "Bremen", "04": "Hamburg", "05": "Hessen",
+              "06": "Niedersachsen", "07": "Nordrhein-Westfalen", "08": "Rheinland-Pfalz", "09": "Saarland",
+              "10": "Schleswig-Holstein", "11": "Brandenburg", "12": "Mecklenburg-Vorpommern", "13": "Sachsen",
+              "14": "Sachsen-Anhalt", "15": "Thüringen", "16": "Berlin"}
+    bl_rest = []
+    for stadt in bl_fehlt:
+        kand = []
+        for teil in [stadt] + re.split(r"[/,]| am | an der |-", stadt):
+            kand = idx.get((teil.strip().lower(), "DE"))
+            if kand:
+                break
+        if kand and BLNAME.get(max(kand, key=lambda c: c["population"]).get("admin1code")):
+            bl[stadt] = BLNAME[max(kand, key=lambda c: c["population"])["admin1code"]]
+        else:
+            bl_rest.append(stadt)
+    blpfad.write_text(json.dumps(dict(sorted(bl.items())), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    if bl_rest:
+        print("Hinweis: Bitte Bundesland in data/bundeslaender.json ergänzen für", bl_rest)
     rest = []
     for stadt, land in fehlend:
         kand = []
