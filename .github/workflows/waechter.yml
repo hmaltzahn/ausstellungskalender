@@ -1,0 +1,57 @@
+name: Änderungswächter
+
+# Täglich nachts: Ausstellungsseiten auf Änderungen prüfen, Links testen,
+# Kalender-Feeds und strukturierte Daten sammeln. Ergebnis: crawler/bericht.txt
+on:
+  schedule:
+    - cron: "23 1 * * *"   # 01:23 UTC, also vor der Claude-Recherche um 04:17 Berliner Zeit
+  workflow_dispatch: {}     # zusätzlich von Hand startbar (Actions > Änderungswächter > Run workflow)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: waechter
+  cancel-in-progress: false
+
+jobs:
+  waechter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten
+        run: pip install --quiet requests beautifulsoup4 icalendar
+
+      # Der Vergleichsstand (welche Seite wie aussah) liegt im Actions-Cache,
+      # damit das Repository nicht mit täglichen Textkopien wächst.
+      - name: Vergleichsstand laden
+        uses: actions/cache/restore@v4
+        with:
+          path: crawler/zustand.json
+          key: waechter-zustand-${{ github.run_id }}
+          restore-keys: waechter-zustand-
+
+      - name: Wächter laufen lassen
+        run: python crawler/waechter.py
+
+      - name: Vergleichsstand sichern
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: crawler/zustand.json
+          key: waechter-zustand-${{ github.run_id }}
+
+      - name: Bericht committen
+        run: |
+          git config user.name "Änderungswächter"
+          git config user.email "hmaltzahn@users.noreply.github.com"
+          git add crawler/bericht.txt crawler/bericht.json data/haeuser.json
+          if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
+          git commit -m "Änderungswächter: Bericht $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 10; done
