@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-iywtu2-20261209@hmaltzahn.github.io
-DTSTAMP:20261209T225038Z
-DTSTART;VALUE=DATE:20261209
+UID:ak-iywtu2-20261210@hmaltzahn.github.io
+DTSTAMP:20261210T103501Z
+DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270104
 SUMMARY:Peter Doig: Morning\, Paramin
 LOCATION:National Galleries Scotland: Modern One\, Edinburgh

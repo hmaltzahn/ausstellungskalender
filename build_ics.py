@@ -139,12 +139,13 @@ def main():
         key = re.sub(r"\W+", "-", f"{it['titel']}-{it['ort']}".lower())
         uid = hashlib.sha1(key.encode()).hexdigest()[:16]
         land = LAENDER.get(it["land"], it["land"])
-        loc = f"{it['ort']}, {it['stadt']}, {land}"
+        loc = f"{it['ausweichort']}, {land}" if it.get("ausweichort") else f"{it['ort']}, {it['stadt']}, {land}"
         lauf = (f"{start.strftime('%d.%m.%Y') if start else 'läuft bereits'}"
                 f" bis {ende.strftime('%d.%m.%Y') if ende else 'auf Weiteres'}")
         icon = "📷" if it["art"] == "Fotografie" else "🎨"
         desc = (f"{it['titel']}\n{it['ort']}{' (Galerie)' if it.get('galerie') else ''}, {it['stadt']}\n"
-                f"Laufzeit: {lauf}\nSparte: {it['art']}\n"
+                + (f"⚠️ Ausweichort: {it['ausweichort']}" + (f" ({it['hinweis']})" if it.get('hinweis') else "") + "\n" if it.get("ausweichort") else "")
+                + f"Laufzeit: {lauf}\nSparte: {it['art']}\n"
                 f"Quelle: {it.get('quelle', '')}\n"
                 "Termine können sich ändern, bitte vor dem Besuch beim Museum prüfen.")
         # Ein durchgehender ganztägiger Termin über die gesamte Laufzeit.
@@ -188,12 +189,12 @@ def einzeldateien(items, today, stamp):
         bis = ende or von
         h = kid_hash(it)
         art = "Fotografie" if it["art"] == "Fotografie" else "Kunst"
-        desc = f"{art} · {it['ort']}, {it['stadt']}" + (f"\n{it['quelle']}" if it.get("quelle") else "")
+        desc = f"{art} · {it['ort']}, {it['stadt']}" + (f"\nAusweichort: {it['ausweichort']}" + (f" ({it['hinweis']})" if it.get('hinweis') else "") if it.get('ausweichort') else "") + (f"\n{it['quelle']}" if it.get("quelle") else "")
         lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//hmaltzahn//Ausstellungskalender//DE",
                  "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "BEGIN:VEVENT",
                  f"UID:ak-{h}-{fmt(von)}@hmaltzahn.github.io", f"DTSTAMP:{stamp}",
                  f"DTSTART;VALUE=DATE:{fmt(von)}", f"DTEND;VALUE=DATE:{fmt(bis + timedelta(days=1))}",
-                 f"SUMMARY:{esc(it['titel'])}", f"LOCATION:{esc(it['ort'] + ', ' + it['stadt'])}",
+                 f"SUMMARY:{esc(it['titel'])}", f"LOCATION:{esc(it.get('ausweichort') or it['ort'] + ', ' + it['stadt'])}",
                  f"DESCRIPTION:{esc(desc)}"]
         if it.get("quelle"):
             lines.append(f"URL:{it['quelle']}")

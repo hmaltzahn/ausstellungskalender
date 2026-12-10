@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-m4rcm9-20261209@hmaltzahn.github.io
-DTSTAMP:20261209T225038Z
-DTSTART;VALUE=DATE:20261209
+UID:ak-m4rcm9-20261210@hmaltzahn.github.io
+DTSTAMP:20261210T103501Z
+DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270308
 SUMMARY:Jürgen Strasser\, Christine Steyer. Terra incognita
 LOCATION:Worpsweder Kunsthalle\, Worpswede

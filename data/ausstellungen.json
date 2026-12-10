@@ -1188,15 +1188,17 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Jeff Wall. Leuchtkastenbilder der 1990er Jahre",
+"titel": "Jeff Wall",
 "ort": "Sammlung Goetz",
 "stadt": "München",
 "land": "DE",
 "start": "2026-11-17",
 "ende": "2027-04-30",
 "art": "Fotografie",
-"quelle": "https://www.sammlung-goetz.de/",
-"erfasst": "2026-12-01"
+"quelle": "https://www.sammlung-goetz.de/exhibitions/jeff-wall/",
+"erfasst": "2026-12-01",
+"ausweichort": "Sammlung Goetz /Schaufenster, Pacellistraße 5, 80333 München",
+"hinweis": "Stammhaus in Oberföhring wegen Sanierung geschlossen"
 },
 {
 "titel": "Japanese Women Artists after 1945",

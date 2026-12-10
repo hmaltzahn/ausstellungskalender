@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1p2q9rw-20261209@hmaltzahn.github.io
-DTSTAMP:20261209T225038Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+UID:ak-1p2q9rw-20261210@hmaltzahn.github.io
+DTSTAMP:20261210T103501Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:Peter Seidel. Ganz rein!
 LOCATION:Museum im Ritterhaus\, Offenburg
 DESCRIPTION:Fotografie · Museum im Ritterhaus\, Offenburg\nhttps://museum.

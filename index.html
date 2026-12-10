@@ -212,6 +212,7 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .card.Fotografie{border-left-color:var(--foto)}
 .card h3{font-size:19px;line-height:1.25;text-wrap:balance}
 .meta{font-size:15px;color:var(--mute)}
+.ausweich{margin-top:6px;font-size:14px;line-height:1.4;background:light-dark(#fff3e0,#2e2210);color:light-dark(#5a3600,#f5d9a8);border-radius:8px;padding:6px 10px}.ausweich .hw{opacity:.85}
 .meta b{color:var(--ink);font-weight:600}
 .emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 .otyp{display:inline-block;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;width:1.4em;margin-right:4px;font-size:15px;line-height:1;text-align:center}
@@ -350,8 +351,9 @@ const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',cities:ne
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 // Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
-const appleRoute=x=>'https://maps.apple.com/?daddr='+encodeURIComponent(x.ort+', '+x.stadt);
-const googleRoute=x=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(x.ort+', '+x.stadt);
+const routeZiel=x=>x.ausweichort||(x.ort+', '+x.stadt);
+const appleRoute=x=>'https://maps.apple.com/?daddr='+encodeURIComponent(routeZiel(x));
+const googleRoute=x=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(routeZiel(x));
 // iPhone: Karten-App einmal wählen (ak-map: a = Apple Karten, g = Google Maps); andere Geräte immer Google Maps
 const routeUrl=x=>isIOS&&lsGet('ak-map')!=='g'?appleRoute(x):googleRoute(x);
 const RKEY='ak-zurueck';
@@ -361,7 +363,7 @@ document.addEventListener('click',ev=>{const a=ev.target.closest('a.more');if(!a
 const kid=x=>x.titel+'|'+x.ort;
 const norm=s=>String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[^a-z0-9]+/g,' ').trim();
 const LNAME={DE:'Deutschland',FR:'Frankreich',UK:'Grossbritannien England',NL:'Niederlande Holland',AT:'Osterreich',ES:'Spanien',IT:'Italien',CH:'Schweiz',DK:'Danemark',BE:'Belgien',PT:'Portugal',SE:'Schweden',NO:'Norwegen',FI:'Finnland',CZ:'Tschechien',PL:'Polen',HU:'Ungarn',GR:'Griechenland',TR:'Turkei',IE:'Irland',MC:'Monaco',LU:'Luxemburg'};
-const hay=x=>x._h||(x._h=' '+norm(x.titel+' '+x.ort+' '+x.stadt+' '+(LNAME[x.land]||''))+' ');
+const hay=x=>x._h||(x._h=' '+norm(x.titel+' '+x.ort+' '+x.stadt+' '+(x.ausweichort||'')+' '+(LNAME[x.land]||''))+' ');
 let merk=new Set();try{merk=new Set(JSON.parse(localStorage.getItem('ak-merk')||'[]'))}catch(e){}
 const saveMerk=()=>{try{localStorage.setItem('ak-merk',JSON.stringify([...merk]))}catch(e){}};
 // ---------- Künstler beobachten (nur auf diesem Gerät) ----------
@@ -480,7 +482,7 @@ function card(x){
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${isNeu(x)?'<span class="neutag">Neu</span> ':''}${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
-    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${near&&distKm(x)!=null?'<span class="dist">📍 '+fmtKm(distKm(x))+'</span>':''}</div>
+    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${near&&distKm(x)!=null?'<span class="dist">📍 '+fmtKm(distKm(x))+'</span>':''}</div>${x.ausweichort?`<div class="ausweich"><b>⚠️ Ausweichort:</b> ${esc(x.ausweichort)}${x.hinweis?`<span class="hw"> · ${esc(x.hinweis)}</span>`:''}</div>`:''}
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
@@ -822,7 +824,7 @@ const mapResetShow=()=>{document.getElementById('miMapReset').hidden=!(isIOS&&ls
 document.getElementById('miMapReset').addEventListener('click',()=>{lsSet('ak-map',null);mapResetShow();render()});
 document.addEventListener('click',e=>{const a=e.target.closest('a.route');if(!a||!isIOS||lsGet('ak-map'))return;
   const x=data.find(y=>kid(y)===a.dataset.route);if(!x)return;e.preventDefault();
-  document.getElementById('mapName').textContent=x.ort+', '+x.stadt;
+  document.getElementById('mapName').textContent=routeZiel(x);
   document.getElementById('mapA').href=appleRoute(x);document.getElementById('mapG').href=googleRoute(x);
   document.getElementById('mapSheet').hidden=false},true);
 document.getElementById('mapSheet').addEventListener('click',e=>{const a=e.target.closest('#mapA,#mapG');

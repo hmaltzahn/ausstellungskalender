@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ykvfk-20261117@hmaltzahn.github.io
+DTSTAMP:20261210T103501Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20270501
+SUMMARY:Jeff Wall
+LOCATION:Sammlung Goetz /Schaufenster\, Pacellistraße 5\, 80333 München
+DESCRIPTION:Fotografie · Sammlung Goetz\, München\nAusweichort: Sammlung 
+ Goetz /Schaufenster\, Pacellistraße 5\, 80333 München (Stammhaus in Ober
+ föhring wegen Sanierung geschlossen)\nhttps://www.sammlung-goetz.de/exhib
+ itions/jeff-wall/
+URL:https://www.sammlung-goetz.de/exhibitions/jeff-wall/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
