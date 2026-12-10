@@ -132,13 +132,22 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
   </div>
   <div class="grp toprow">
+    <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody"><span aria-hidden="true">☰</span> Filter<span class="fc" id="fCount"></span></button>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Merkliste <span class="n" id="merkN">0</span></button>
     <button class="chip near-chip" id="nearBtn" aria-pressed="false" type="button" title="Ausstellungen in deiner Nähe">📍 Nähe</button>
-    <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="true" aria-controls="filterBody">Filter<span class="fc" id="fCount"></span> <span class="car" aria-hidden="true">▾</span></button>
+    <span class="qz" role="group" aria-label="Zeitraum schnell wählen">
+      <button class="chip" data-zeit="alle" aria-pressed="true" type="button">Laufend &amp; kommend</button>
+      <button class="chip" data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
+      <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Kommend</button>
+      <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet bald</button>
+    </span>
     <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
-    <span class="copied" id="merkMsg" aria-live="polite"></span>
   </div>
-  <div id="filterBody">
+  <div class="apills" id="aPills" aria-label="Aktive Filter"></div>
+  <span class="copied" id="merkMsg" aria-live="polite"></span>
+  <div class="sheetbg" id="sheetBg" hidden></div>
+  <div id="filterBody" role="dialog" aria-label="Filter">
+  <div class="shead"><span class="grip" aria-hidden="true"></span><b>Filter</b><button class="linkbtn" id="sheetReset" type="button">Zurücksetzen</button></div>
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip k" data-art="Kunst" aria-pressed="false" type="button">🎨 Kunst</button>
@@ -148,7 +157,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-zeit="alle" aria-pressed="true" type="button">Laufend &amp; kommend</button>
     <button class="chip" data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
     <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet in 30 Tagen</button>
-    <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Eröffnet demnächst</button>
+    <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Kommend</button>
     <button class="chip" data-zeit="vorbei" aria-pressed="false" type="button">Vorbei</button>
     <label class="chip datechip" id="datumChip" aria-pressed="false" title="Ausstellungen, die an einem bestimmten Tag geöffnet sind">📅 Geöffnet am <input type="date" id="datum" aria-label="Datum wählen"></label>
   </div>
@@ -164,6 +173,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   </div>
   <div class="grp lgrp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
   <div class="grp cgrp"><span class="lbl">Stadt</span><div class="cities" id="cities"></div></div>
+  <div class="sfoot"><button class="btn sdone" id="sheetDone" type="button">Ergebnisse anzeigen</button></div>
   </div>
 </div></section>
 
@@ -201,7 +211,23 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .ftoggle .fc{margin-left:4px;font-weight:700}.ftoggle.on{border-color:var(--ink)}
 .ftoggle .car{display:inline-block;transition:transform .2s}.ftoggle[aria-expanded=false] .car{transform:rotate(-90deg)}
 #filterBody{display:grid;gap:12px}#filterBody[hidden]{display:none}
-@media(min-width:761px){#filterToggle{display:none}#filterBody[hidden]{display:grid}}
+.apills{display:flex;flex-wrap:wrap;gap:6px}.apills:empty{display:none}
+.apill{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px 4px 12px;border-radius:999px;border:1px solid light-dark(#9dbbe8,#34528a);background:light-dark(#e8f1ff,#14213a);color:light-dark(#14284a,#d6e4ff);font-size:14px;cursor:pointer}
+.apill .x{font-size:15px;opacity:.8}.apills .linkbtn{font-size:14px}
+.linkbtn{background:none;border:0;color:light-dark(#2f6fd6,#8fb0ff);font:inherit;cursor:pointer;padding:6px 4px}
+.shead,.sfoot,.sheetbg{display:none}
+@media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
+@media(max-width:760px){
+.toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
+.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}.qz{display:flex;gap:8px}.toprow .resetbtn{display:none!important}
+.sheetbg:not([hidden]){display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:59}
+#filterBody{position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:86vh;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border-radius:18px 18px 0 0;padding:0 16px;box-shadow:0 -8px 30px rgba(0,0,0,.3)}
+.shead{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--card);padding:16px 0 8px;z-index:1;font-size:17px}
+.grip{position:absolute;left:50%;top:6px;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:var(--line)}
+.sfoot{display:block;position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(12px + env(safe-area-inset-bottom))}
+.sdone{width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--ink);color:var(--card);border:0;border-radius:12px;font-size:16px;font-weight:600}
+body.sheet-open{overflow:hidden}
+}
 @media(max-width:760px){header.band .hero>div:first-child{padding-right:84px}}
 @media(max-width:760px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
 .count{color:var(--mute);margin:0 0 20px;font-size:15px}
@@ -565,7 +591,19 @@ function render(){
   const wq=document.getElementById('watchQ');const qv=(st.q||'').trim();
   wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv));wq.textContent='🔔 „'+qv+'“ beobachten';
   const nf=(st.art!=='alle')+((st.typ||'alle')!=='alle')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
-  document.getElementById('fCount').textContent=nf?' ('+nf+')':'';document.getElementById('filterToggle').classList.toggle('on',nf>0);
+  document.getElementById('fCount').textContent=nf?' ('+nf+')':'';
+  {const P=[],add=(k,t)=>P.push(`<button class="apill" data-pclear="${k}" type="button" aria-label="${esc(t)} entfernen">${esc(t)} <span class="x" aria-hidden="true">✕</span></button>`);
+   if(!mode){
+    if(st.art!=='alle')add('art',st.art==='Kunst'?'🎨 Kunst':'📷 Fotografie');
+    if((st.typ||'alle')!=='alle')add('typ',st.typ==='galerie'?'Galerien':'Museen & Institutionen');
+    if(st.zeit==='vorbei')add('zeit','Vorbei');
+    if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
+    if(st.zeit==='bald')add('zeit','Endet in 30 Tagen');
+    if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
+     [...st.cities].forEach(c=>add('city:'+c,c))}
+   }
+   if(P.length>=2)P.push('<button class="linkbtn" data-pclear="all" type="button">Alle löschen</button>');
+   document.getElementById('aPills').innerHTML=P.join('');}
   document.getElementById('merkShare').disabled=!live.length;
   document.getElementById('merkClear').disabled=!merk.size;
   const PAST=st.zeit==='vorbei'&&!st.merk&&!st.watch&&!st.neu;
@@ -576,6 +614,7 @@ function render(){
     if(near&&!mode){const da=distKm(a),db=distKm(b);if(Math.round(da)!==Math.round(db))return da-db}
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
+  document.getElementById('sheetDone').textContent=list.length?`${list.length} Ausstellung${list.length===1?'':'en'} anzeigen`:'Keine Treffer, Filter lockern';
   if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.':st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
@@ -611,6 +650,10 @@ document.addEventListener('click',ev=>{
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
   else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.dataset.pclear){const k=b.dataset.pclear;
+    if(k==='all'){document.getElementById('reset').click();return}
+    if(k==='art')st.art='alle';else if(k==='typ')st.typ='alle';else if(k==='zeit'){st.zeit='alle';st.datum='';dIn.value=''}
+    else if(k==='lk')st.lk='';else if(k==='land'){st.land='alle';st.lk=''}else if(k.startsWith('city:'))st.cities.delete(k.slice(5))}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
@@ -831,9 +874,14 @@ document.getElementById('mapSheet').addEventListener('click',e=>{const a=e.targe
   if(a){lsSet('ak-map',a.id==='mapG'?'g':'a');mapResetShow();setTimeout(render,500)}
   if(a||e.target.id==='mapSheet'||e.target.id==='mapClose')document.getElementById('mapSheet').hidden=true});
 const fT=document.getElementById('filterToggle'),fB=document.getElementById('filterBody');
-const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o))};
-setFOpen(lsGet('ak-fopen')==='1'||!matchMedia('(max-width:760px)').matches);
-fT.addEventListener('click',()=>{const o=fB.hidden;setFOpen(o);lsSet('ak-fopen',o?'1':'0')});
+const MOB=matchMedia('(max-width:760px)'),sBg=document.getElementById('sheetBg');
+const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o));const sh=o&&MOB.matches;sBg.hidden=!sh;document.body.classList.toggle('sheet-open',sh)};
+setFOpen(!MOB.matches);MOB.addEventListener('change',()=>setFOpen(!MOB.matches));
+fT.addEventListener('click',()=>setFOpen(true));
+sBg.addEventListener('click',()=>setFOpen(false));
+document.getElementById('sheetDone').addEventListener('click',()=>{setFOpen(false);document.getElementById('count').scrollIntoView({block:'start',behavior:'smooth'})});
+document.getElementById('sheetReset').addEventListener('click',()=>document.getElementById('reset').click());
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MOB.matches&&!fB.hidden)setFOpen(false)});
 const wMsg=document.getElementById('watchMsg');
 function renderWatch(){
   const ul=document.getElementById('watchList');
