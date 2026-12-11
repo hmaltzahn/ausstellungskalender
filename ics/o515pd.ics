@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-o515pd-20261210@hmaltzahn.github.io
-DTSTAMP:20261210T234935Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+UID:ak-o515pd-20261211@hmaltzahn.github.io
+DTSTAMP:20261211T001338Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:Graciela Iturbide. Leica Hall of Fame
 LOCATION:Leica Galerie Wetzlar\, Wetzlar
 DESCRIPTION:Fotografie · Leica Galerie Wetzlar\, Wetzlar\nhttps://leica-ca

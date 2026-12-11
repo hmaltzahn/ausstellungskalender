@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1ip89vd-20261210@hmaltzahn.github.io
-DTSTAMP:20261210T234935Z
-DTSTART;VALUE=DATE:20261210
+UID:ak-1ip89vd-20261211@hmaltzahn.github.io
+DTSTAMP:20261211T001338Z
+DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270301
 SUMMARY:Anna und Bernhard Blume im Dialog mit zeitgenössischer Videokunst
 LOCATION:Kunstmuseum Ahlen\, Ahlen

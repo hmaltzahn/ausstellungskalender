@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-z518vs-20261210@hmaltzahn.github.io
-DTSTAMP:20261210T234935Z
-DTSTART;VALUE=DATE:20261210
+UID:ak-z518vs-20261211@hmaltzahn.github.io
+DTSTAMP:20261211T001338Z
+DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270215
 SUMMARY:15. Aenne-Biermann-Preis für deutsche Gegenwartsfotografie
 LOCATION:Museum für Angewandte Kunst Gera\, Gera
