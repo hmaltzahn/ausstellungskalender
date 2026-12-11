@@ -131,17 +131,17 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="sclear" id="qClear" type="button" aria-label="Suche löschen" hidden>✕</button>
     <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
   </div>
+  <div class="qz" role="group" aria-label="Zeitraum">
+    <button data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
+    <button data-zeit="neu" aria-pressed="false" type="button">Kommend</button>
+    <button data-zeit="alle" aria-pressed="true" type="button">Beides</button>
+    <button data-zeit="bald" aria-pressed="false" type="button">Endet bald</button>
+  </div>
   <div class="grp toprow">
     <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody"><span aria-hidden="true">☰</span> Filter<span class="fc" id="fCount"></span></button>
     <button class="chip presetbtn" id="presetBtn" aria-pressed="false" type="button">☆ Meine Filter</button>
-    <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Merkliste <span class="n" id="merkN">0</span></button>
+    <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button" aria-label="Merkliste">★<span class="mlab"> Merkliste</span> <span class="n" id="merkN">0</span></button>
     <button class="chip near-chip" id="nearBtn" aria-pressed="false" type="button" title="Ausstellungen in deiner Nähe">📍 Nähe</button>
-    <span class="qz" role="group" aria-label="Zeitraum schnell wählen">
-      <button class="chip" data-zeit="alle" aria-pressed="true" type="button">Laufend &amp; kommend</button>
-      <button class="chip" data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
-      <button class="chip" data-zeit="neu" aria-pressed="false" type="button">Kommend</button>
-      <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet bald</button>
-    </span>
     <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
   </div>
   <div class="apills" id="aPills" aria-label="Aktive Filter"></div>
@@ -225,7 +225,11 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 @media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
 @media(max-width:760px){
 .toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
-.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}.qz{display:flex;gap:8px}.toprow .resetbtn{display:none!important}
+.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}.mlab{display:none}
+.qz{display:flex;gap:3px;padding:3px;border-radius:14px;background:var(--chip)}
+.qz button{flex:1 1 auto;white-space:nowrap;min-height:40px;padding:6px 6px;border:0;border-radius:11px;background:none;color:var(--ink);font:inherit;font-size:14px;line-height:1.15;cursor:pointer}
+.qz button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:600}
+@media(max-width:360px){.qz button{white-space:normal;padding:6px 3px}}.toprow .resetbtn{display:none!important}
 .sheetbg:not([hidden]){display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:59}
 #filterBody{position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:86vh;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border-radius:18px 18px 0 0;padding:0 16px;box-shadow:0 -8px 30px rgba(0,0,0,.3)}
 .shead{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--card);padding:16px 0 8px;z-index:1;font-size:17px}
@@ -656,9 +660,6 @@ function render(){
     if((st.typ||'alle')!=='alle')add('typ',st.typ==='galerie'?'Galerien':'Museen & Institutionen');
     if(st.zeit==='vorbei')add('zeit','Vorbei');
     if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
-    if(st.zeit==='bald')add('zeit','Endet in 30 Tagen');
-    if(st.zeit==='jetzt')add('zeit','Läuft gerade');
-    if(st.zeit==='neu')add('zeit','Kommend');
     if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl.length){st.bl.forEach(b=>{const cs=[...st.cities].filter(c=>BL[c]===b);if(cs.length)cs.forEach(c=>add('city:'+c,(BLKURZ[b]||b)+': '+c));else add('bl:'+b,b)})}else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
      [...st.cities].filter(c=>!(st.land==='DE'&&st.bl.includes(BL[c]))).forEach(c=>add('city:'+c,c))}
    }
@@ -925,7 +926,7 @@ function beschreib(f){const t=[];
 const aktivPreset=()=>{if(st.merk||st.watch||st.neu||near)return -1;const cur=snap();return presets.findIndex(p=>gleich(p.f,cur))};
 function renderPresets(){
   const i=aktivPreset(),b=document.getElementById('presetBtn');
-  b.textContent=i>=0?'☆ '+presets[i].name:'☆ Meine Filter';b.setAttribute('aria-pressed',i>=0);
+  b.textContent=i>=0?'☆ '+presets[i].name:(MOB.matches?'☆ Meine':'☆ Meine Filter');b.setAttribute('aria-pressed',i>=0);
   b.title=i>=0?beschreib(presets[i].f):'Gespeicherte Filter abrufen oder aktuelle Filter speichern';
 }
 function applyPreset(i){const p=presets[i];if(!p)return;const f=p.f;
