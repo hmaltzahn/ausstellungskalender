@@ -138,7 +138,6 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   </div>
   <div class="grp toprow">
     <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody"><span aria-hidden="true">☰</span> Filter<span class="fc" id="fCount"></span></button>
-    <button class="chip presetbtn" id="presetBtn" aria-pressed="false" type="button">☆ Meine Filter</button>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button" aria-label="Merkliste">★<span class="mlab"> Merkliste</span> <span class="n" id="merkN">0</span></button>
     <button class="chip near-chip" id="nearBtn" aria-pressed="false" type="button" title="Ausstellungen in deiner Nähe">📍 Nähe</button>
     <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
@@ -148,6 +147,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="sheetbg" id="sheetBg" hidden></div>
   <div id="filterBody" role="dialog" aria-label="Filter">
   <div class="shead"><span class="grip" aria-hidden="true"></span><b>Filter</b><button class="linkbtn" id="sheetReset" type="button">Zurücksetzen</button></div>
+  <div class="grp psgrp" id="psGrp"><span class="lbl">Meine Filter</span><div class="cities" id="psChips"></div></div>
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
     <button class="chip k" data-art="Kunst" aria-pressed="false" type="button">🎨 Kunst</button>
@@ -174,7 +174,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="grp lgrp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
   <div class="grp lgrp" id="blGrp" style="display:none"><span class="lbl">Bundesland</span><div class="cities" id="bls"></div></div>
   <div class="grp cgrp"><span class="lbl" id="cityLbl">Stadt</span><div class="cities" id="cities"></div></div>
-  <div class="sfoot"><button class="btn savep2" id="saveP2" type="button">☆ Diese Filter speichern</button><button class="btn sdone" id="sheetDone" type="button">Ergebnisse anzeigen</button></div>
+  <div class="sfoot"><button class="btn sdone" id="sheetDone" type="button">Ergebnisse anzeigen</button></div>
   </div>
 </div></section>
 
@@ -217,14 +217,15 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .apill .x{font-size:15px;opacity:.8}.apills .linkbtn{font-size:14px}
 .linkbtn{background:none;border:0;color:light-dark(#2f6fd6,#8fb0ff);font:inherit;cursor:pointer;padding:6px 4px}
 .blcity{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;padding-top:6px;margin-top:2px;border-top:1px solid var(--line)}.bln{width:100%;font-size:13px;color:var(--mute);font-weight:600}
-.presetbtn{max-width:62vw;overflow:hidden;text-overflow:ellipsis}.presetbtn[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.psgrp{padding-bottom:12px;border-bottom:1px solid var(--line)}.psadd{border-style:dashed!important}.pslink{background:none;border:0;color:light-dark(#2f6fd6,#8fb0ff);font:inherit;font-size:14px;cursor:pointer;padding:6px 4px}
 .savep2{width:100%;min-height:42px;margin-bottom:8px;background:none;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px}
 .psrow{display:flex;align-items:center;gap:6px}.psrow.on .psn{font-weight:600}.psrow.on .psn::after{content:' · aktiv';color:var(--mute);font-weight:400;font-size:14px}.psrow .psn{flex:1;text-align:left;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;padding:8px 0;cursor:pointer}.psrow .pss{display:block;color:var(--mute);font-size:13px}
 .shead,.sfoot,.sheetbg{display:none}
 @media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
 @media(max-width:760px){
 .toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
-.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}.mlab{display:none}
+.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}
+@media(max-width:360px){.mlab{display:none}}
 .qz{display:flex;gap:3px;padding:3px;border-radius:14px;background:var(--chip)}
 .qz button{flex:1 1 auto;white-space:nowrap;min-height:40px;padding:6px 6px;border:0;border-radius:11px;background:none;color:var(--ink);font:inherit;font-size:14px;line-height:1.15;cursor:pointer}
 .qz button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:600}
@@ -941,10 +942,15 @@ function beschreib(f){const t=[];
   return t.filter(Boolean).join(' · ')||'Alle Ausstellungen'}
 const aktivPreset=()=>{if(st.merk||st.watch||st.neu||near)return -1;const cur=snap();return presets.findIndex(p=>gleich(p.f,cur))};
 function renderPresets(){
-  const i=aktivPreset(),b=document.getElementById('presetBtn');
-  b.textContent=i>=0?'☆ '+presets[i].name:(MOB.matches?'☆ Meine':'☆ Meine Filter');b.setAttribute('aria-pressed',i>=0);
-  b.title=i>=0?beschreib(presets[i].f):'Gespeicherte Filter abrufen oder aktuelle Filter speichern';
+  const i=aktivPreset();
+  document.getElementById('psChips').innerHTML=presets.map((p,k)=>`<button class="chip city" data-psapply="${k}" aria-pressed="${k===i}" type="button" title="${esc(beschreib(p.f))}">☆ ${esc(p.name)}</button>`).join('')
+    +`<button class="chip psadd" id="psAdd" type="button">＋ Aktuelle Filter speichern</button>`
+    +(presets.length?`<button class="pslink" id="psManage" type="button">Bearbeiten</button>`:'');
 }
+document.getElementById('psGrp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();
+  if(b.dataset.psapply!==undefined){applyPreset(+b.dataset.psapply);if(MOB.matches)setFOpen(false)}
+  else if(b.id==='psAdd'){if(MOB.matches)setFOpen(false);openSave()}
+  else if(b.id==='psManage'){if(MOB.matches)setFOpen(false);renderPsList();psL.hidden=false}});
 function applyPreset(i){const p=presets[i];if(!p)return;const f=p.f;
   st.art=f.art;st.typ=f.typ;st.zeit=f.zeit;st.datum=f.datum;st.land=f.land;st.lk=f.lk;st.bl=[...f.bl];st.cities=new Set(f.cities);
   st.merk=false;st.watch=false;st.neu=false;near=null;st.q='';document.getElementById('q').value='';document.getElementById('qClear').hidden=true;
@@ -954,7 +960,6 @@ function openSave(){const f=snap();const m=document.getElementById('psMsg');m.te
   if(!filterAktiv(f)){nearMsg('Stell zuerst Filter ein, dann kannst du sie speichern.');return}
   document.getElementById('psSum').textContent='Gespeichert wird: '+beschreib(f);
   const n=document.getElementById('psName');n.value='';psS.hidden=false;setTimeout(()=>n.focus(),50)}
-document.getElementById('saveP2').addEventListener('click',()=>{setFOpen(false);openSave()});
 document.getElementById('psCancel').addEventListener('click',()=>{psS.hidden=true});
 psS.addEventListener('click',e=>{if(e.target===psS)psS.hidden=true});
 document.getElementById('psForm').addEventListener('submit',e=>{e.preventDefault();
@@ -963,11 +968,10 @@ document.getElementById('psForm').addEventListener('submit',e=>{e.preventDefault
   if(presets.length>=12){m.textContent='Es sind höchstens 12 gespeicherte Filter möglich. Lösche einen unter „Meine Filter“.';return}
   const ex=presets.findIndex(p=>p.name.toLowerCase()===name.toLowerCase());
   if(ex>=0)presets[ex].f=f;else presets.push({name,f});
-  savePresets();psS.hidden=true;renderPresets();nearMsg('„'+name+'“ gespeichert. Du findest es oben als eigenen Knopf.')});
+  savePresets();psS.hidden=true;renderPresets();nearMsg('„'+name+'“ gespeichert. Du findest es im Filterfenster unter „Meine Filter“.')});
 function renderPsList(){
   const ak=aktivPreset();
   document.getElementById('psItems').innerHTML=presets.map((p,i)=>`<li class="psrow${i===ak?' on':''}"><button class="psn" data-psgo="${i}" type="button">☆ ${esc(p.name)}<span class="pss">${esc(beschreib(p.f))}</span></button><button class="btn small" data-psren="${i}" type="button" aria-label="${esc(p.name)} umbenennen">✎</button><button class="btn small" data-psdel="${i}" type="button" aria-label="${esc(p.name)} löschen">🗑</button></li>`).join('')||'<li>Noch keine gespeicherten Filter. Stell Filter ein und tippe auf „Aktuelle Filter speichern“.</li>';}
-document.getElementById('presetBtn').addEventListener('click',()=>{renderPsList();psL.hidden=false});
 document.getElementById('psSaveCur').addEventListener('click',()=>{psL.hidden=true;openSave()});
 document.getElementById('psListClose').addEventListener('click',()=>{psL.hidden=true});
 psL.addEventListener('click',e=>{if(e.target===psL){psL.hidden=true;return}
