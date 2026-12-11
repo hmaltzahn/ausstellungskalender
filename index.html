@@ -247,6 +247,8 @@ body.sheet-open{overflow:hidden}
 .card.Fotografie{border-left-color:var(--foto)}
 .card h3{font-size:19px;line-height:1.25;text-wrap:balance}
 .meta{font-size:15px;color:var(--mute)}
+.gtag{display:inline-block;margin-top:6px;font-size:13px;line-height:1.3;background:light-dark(#fff3e0,#2e2210);color:light-dark(#5a3600,#f5d9a8);border-radius:6px;padding:3px 8px}
+.galbtn{display:inline-flex;align-items:center;min-height:38px;margin:0 0 10px;padding:6px 14px;border-radius:999px;border:1px dashed light-dark(#9dbbe8,#34528a);background:light-dark(#e8f1ff,#14213a);color:light-dark(#14284a,#d6e4ff);font:inherit;font-size:15px;cursor:pointer}.galbtn[hidden]{display:none}
 .ausweich{margin-top:6px;font-size:14px;line-height:1.4;background:light-dark(#fff3e0,#2e2210);color:light-dark(#5a3600,#f5d9a8);border-radius:8px;padding:6px 10px}.ausweich .hw{opacity:.85}
 .meta b{color:var(--ink);font-weight:600}
 .emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
@@ -378,6 +380,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <div class="merkhint" id="merkHint" hidden><span id="merkHintT"></span><button class="btn small" id="merkExit" type="button">Zurück zu allen Ausstellungen</button></div>
   <button class="more watchq" id="watchQ" type="button" hidden></button>
   <p class="count" id="count">Ausstellungen werden geladen …</p>
+  <button class="galbtn" id="galBtn" type="button" hidden></button>
   <div id="out"></div>
 </div></main>
 
@@ -395,7 +398,7 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',bl:[],cities:new Set(),q:'',merk:false};
+const st={art:'alle',typ:'museum',zeit:'alle',datum:'',land:'alle',lk:'',bl:[],cities:new Set(),q:'',merk:false};
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 // Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
@@ -436,14 +439,14 @@ const isNeu=x=>!!x.erfasst&&x.erfasst>GRUNDBESTAND&&x.erfasst>=neuGrenze();
 const neuItems=()=>data.filter(x=>isLive(x)&&isNeu(x));
 const neuUnseen=()=>neuItems().filter(x=>!neuSeen.has(kid(x)));
 const newsUnseen=()=>{const l=lsGet('ak-news-seen')||'';return news.filter(n=>n.datum>l)};
-try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[]),bl:Array.isArray(s.bl)?s.bl:(s.bl?[s.bl]:[])})}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){if(!s.typV){if(!s.typ||s.typ==='alle')s.typ='museum';s.typV=2}Object.assign(st,s,{cities:new Set(s.cities||[]),bl:Array.isArray(s.bl)?s.bl:(s.bl?[s.bl]:[])})}}catch(e){}
 // ---------- In meiner Nähe (Standort bleibt nur im Speicher dieser Seite) ----------
 let orte={},near=null;
 fetch('data/orte.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{orte=j}).catch(()=>{});
 const distKm=x=>{if(!near)return null;const c=orte[x.stadt+'|'+x.land];if(!c)return null;const R=6371,r=Math.PI/180,dl=(c[0]-near.lat)*r,dn=(c[1]-near.lon)*r;
   const a=Math.sin(dl/2)**2+Math.cos(near.lat*r)*Math.cos(c[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(a))};
 const fmtKm=d=>d<5?'unter 5 km':Math.round(d)+' km';
-const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities]}))}catch(e){}};
+const save=()=>{try{localStorage.setItem('ak-filter',JSON.stringify({...st,cities:[...st.cities],typV:2}))}catch(e){}};
 
 const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
 const icsEsc=t=>String(t||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');
@@ -535,7 +538,7 @@ function card(x){
   const over=!!(e&&e<today);
   return `<article class="card ${esc(x.art)}${on?' fav':''}${over?' over':''}">
     <div class="head"><h3>${isNeu(x)?'<span class="neutag">Neu</span> ':''}${x.art==='Fotografie'?'📷':'🎨'} ${esc(x.titel)}</h3><div class="cardbtns"><button class="fwd" type="button" data-share="${esc(kid(x))}" aria-label="Ausstellung weiterleiten" title="Weiterleiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7"/><path d="M21 12H10a7 7 0 0 0-7 7"/></svg></button><button class="star" type="button" data-star="${esc(kid(x))}" aria-pressed="${on}" aria-label="${on?'Von Merkliste entfernen':'Auf Merkliste setzen'}" title="${on?'Von Merkliste entfernen':'Merken'}">${on?'★':'☆'}</button></div></div>
-    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${near&&distKm(x)!=null?'<span class="dist">📍 '+fmtKm(distKm(x))+'</span>':''}</div>${x.ausweichort?`<div class="ausweich"><b>⚠️ Ausweichort:</b> ${esc(x.ausweichort)}${x.hinweis?`<span class="hw"> · ${esc(x.hinweis)}</span>`:''}</div>`:''}
+    <div class="meta"><span class="otyp" role="img" aria-label="${x.galerie?'Galerie':'Museum oder Institution'}" title="${x.galerie?'Galerie':'Museum oder Institution'}">${x.galerie?'🖼️':'🏛️'}</span><b>${esc(x.ort)}</b>, ${esc(x.stadt)}${near&&distKm(x)!=null?'<span class="dist">📍 '+fmtKm(distKm(x))+'</span>':''}</div>${x.galerie?'<div class="gtag">Galerie · Verkaufsausstellung, meist Eintritt frei</div>':''}${x.ausweichort?`<div class="ausweich"><b>⚠️ Ausweichort:</b> ${esc(x.ausweichort)}${x.hinweis?`<span class="hw"> · ${esc(x.hinweis)}</span>`:''}</div>`:''}
     <div class="dates">${s?fmt(s)+" bis "+fmt(e):"bis "+fmt(e)}</div>
     <div class="bar" aria-hidden="true" title="Verbleibende Zeit (voller Balken = 90 Tage oder mehr)"><i style="width:${pct.toFixed(0)}%"></i></div>
     <div class="status${hot?' hot':''}">${esc(stat)}</div>
@@ -615,7 +618,7 @@ function renderCities(){
 
 function render(){
   document.querySelectorAll('[data-art]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.art===st.art));
-  document.querySelectorAll('[data-typ]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.typ===(st.typ||'alle')));
+  document.querySelectorAll('[data-typ]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.typ===(st.typ||'museum')));
   document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
   // Umschalter oben: „Läuft gerade“ und „Kommend“ sind einzeln an- und abschaltbar, beide an = laufend und kommend
   document.querySelectorAll('[data-zt]').forEach(b=>{const z=b.dataset.zt;b.setAttribute('aria-pressed',z==='bald'?st.zeit==='bald':(st.zeit==='alle'||st.zeit===z))});
@@ -629,7 +632,7 @@ function render(){
   if(typeof renderPresets==='function')renderPresets();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
-  const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk||!!near;
+  const aktiv=st.art!=='alle'||(st.typ||'museum')!=='museum'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk||!!near;
   const rb=document.getElementById('reset');rb.classList.toggle('on',aktiv);rb.title=aktiv?'Filter sind gesetzt. Tippen zum Zurücksetzen.':'Keine Filter gesetzt';
   const mo=document.getElementById('merkOnly');mo.setAttribute('aria-pressed',st.merk);
   if(st.watch&&!watch.length)st.watch=false;
@@ -653,12 +656,12 @@ function render(){
   const wn=document.getElementById('miWatchN');wn.hidden=!nh;wn.textContent=nh+' neu';
   const wq=document.getElementById('watchQ');const qv=(st.q||'').trim();
   wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv));wq.textContent='🔔 „'+qv+'“ beobachten';
-  const nf=(st.art!=='alle')+((st.typ||'alle')!=='alle')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
+  const nf=(st.art!=='alle')+((st.typ||'museum')==='galerie')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
   document.getElementById('fCount').textContent=nf?' ('+nf+')':'';
   {const P=[],add=(k,t)=>P.push(`<button class="apill" data-pclear="${k}" type="button" aria-label="${esc(t)} entfernen">${esc(t)} <span class="x" aria-hidden="true">✕</span></button>`);
    if(!mode){
     if(st.art!=='alle')add('art',st.art==='Kunst'?'🎨 Kunst':'📷 Fotografie');
-    if((st.typ||'alle')!=='alle')add('typ',st.typ==='galerie'?'Galerien':'Museen & Institutionen');
+    if(st.typ==='galerie')add('typ','Nur Galerien');
     if(st.zeit==='vorbei')add('zeit','Vorbei');
     if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
     if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl.length){st.bl.forEach(b=>{const cs=[...st.cities].filter(c=>BL[c]===b);if(cs.length)cs.forEach(c=>add('city:'+c,(BLKURZ[b]||b)+': '+c));else add('bl:'+b,b)})}else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
@@ -678,6 +681,11 @@ function render(){
     if(near&&!mode){const da=distKm(a),db=distKm(b);if(Math.round(da)!==Math.round(db))return da-db}
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
+  {const gb=document.getElementById('galBtn');const md=st.merk||st.watch||st.neu;
+   if(md||st.typ==='galerie'){gb.hidden=true}
+   else if(st.typ==='museum'){st.typ='alle';const n=data.filter(x=>x.galerie&&match(x)).length;st.typ='museum';
+     gb.hidden=!n;gb.textContent='+ '+n+(n===1?' Ausstellung':' Ausstellungen')+' in Galerien anzeigen';gb.dataset.to='alle'}
+   else{const n=list.filter(x=>x.galerie).length;gb.hidden=!n;gb.textContent='− Galerien ausblenden ('+n+')';gb.dataset.to='museum'}}
   document.getElementById('sheetDone').textContent=list.length?`${list.length} Ausstellung${list.length===1?'':'en'} anzeigen`:'Keine Treffer, Filter lockern';
   if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.':st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
@@ -724,10 +732,10 @@ document.addEventListener('click',ev=>{
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.id==='moreBL'){alleBL=!alleBL;renderBL();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='museum';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.dataset.pclear){const k=b.dataset.pclear;
     if(k==='all'){document.getElementById('reset').click();return}
-    if(k==='art')st.art='alle';else if(k==='typ')st.typ='alle';else if(k==='zeit'){st.zeit='alle';st.datum='';dIn.value=''}
+    if(k==='art')st.art='alle';else if(k==='typ')st.typ='museum';else if(k==='zeit'){st.zeit='alle';st.datum='';dIn.value=''}
     else if(k==='lk')st.lk='';else if(k.startsWith('bl:')){const b=k.slice(3);st.bl=st.bl.filter(x=>x!==b)}else if(k==='land'){st.land='alle';st.lk='';st.bl=[]}
     else if(k.startsWith('city:')){const c=k.slice(5);st.cities.delete(c);const b=BL[c];if(st.land==='DE'&&st.bl.includes(b)&&![...st.cities].some(x=>BL[x]===b))st.bl=st.bl.filter(x=>x!==b)}}
   else if(b.id==='copyAbo'){
@@ -915,16 +923,17 @@ function startNear(){
     nearMsg(err.code===1?(isIOS?'Standort nicht freigegeben. Ändern unter Einstellungen › Datenschutz › Ortungsdienste › Safari-Websites.':'Standort nicht freigegeben. Bitte in den Browser-Einstellungen erlauben.'):'Standort konnte gerade nicht bestimmt werden. Bitte noch einmal versuchen.');
   },{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
 }
+document.getElementById('galBtn').addEventListener('click',e=>{st.typ=e.currentTarget.dataset.to;save();render()});
 // ---------- Meine Filter (gespeicherte Kombinationen, nur auf diesem Gerät) ----------
 const PKEYS=['art','typ','zeit','datum','land','lk','bl','cities'];
 let presets=[];try{presets=JSON.parse(localStorage.getItem('ak-presets')||'[]')}catch(e){}
 const savePresets=()=>{try{localStorage.setItem('ak-presets',JSON.stringify(presets))}catch(e){}};
-const snap=()=>({art:st.art,typ:st.typ||'alle',zeit:st.zeit,datum:st.datum||'',land:st.land,lk:st.lk||'',bl:[...st.bl].sort(),cities:[...st.cities].sort()});
+const snap=()=>({art:st.art,typ:st.typ||'museum',zeit:st.zeit,datum:st.datum||'',land:st.land,lk:st.lk||'',bl:[...st.bl].sort(),cities:[...st.cities].sort()});
 const gleich=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const filterAktiv=f=>f.art!=='alle'||f.typ!=='alle'||f.zeit!=='alle'||f.land!=='alle'||f.cities.length>0;
+const filterAktiv=f=>f.art!=='alle'||f.typ!=='museum'||f.zeit!=='alle'||f.land!=='alle'||f.cities.length>0;
 function beschreib(f){const t=[];
   if(f.art!=='alle')t.push(f.art);
-  if(f.typ!=='alle')t.push(f.typ==='galerie'?'Galerien':'Museen');
+  if(f.typ==='galerie')t.push('Nur Galerien');else if(f.typ==='alle')t.push('mit Galerien');
   t.push({alle:'',jetzt:'Läuft gerade',neu:'Kommend',bald:'Endet bald',vorbei:'Vorbei',datum:f.datum?'Geöffnet am '+fmt(pd(f.datum)):''}[f.zeit]||'');
   if(f.lk)t.push(LANDNAME[f.lk]||f.lk);else if(f.bl.length)t.push(f.bl.map(b=>{const cs=f.cities.filter(c=>BL[c]===b);return cs.length?(BLKURZ[b]||b)+': '+cs.join(', '):b}).join(' + '));
   else if(f.land!=='alle')t.push(f.land==='DE'?'Deutschland':'Übriges Europa');
