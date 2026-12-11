@@ -151,6 +151,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="sheetbg" id="sheetBg" hidden></div>
   <div id="filterBody" role="dialog" aria-label="Filter">
   <div class="shead"><span class="grip" aria-hidden="true"></span><b>Filter</b><button class="linkbtn" id="sheetReset" type="button">Zurücksetzen</button></div>
+  <div class="qnote" id="modeNote" hidden><span id="modeNoteT"></span></div>
   <div class="qnote" id="qNote" hidden><span id="qNoteT"></span><button class="linkbtn" id="qNoteX" type="button">Suche löschen</button></div>
   <div class="grp psgrp" id="psGrp"><span class="lbl">Meine Filter</span><div class="cities" id="psChips"></div></div>
   <div class="grp"><span class="lbl">Sparte</span>
@@ -187,7 +188,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 main.band{padding-top:24px}
 .merkhint{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:light-dark(#fff6d6,#2d2714);border:1px solid light-dark(#e9cf7a,#6b5a22);border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:light-dark(#3b3214,#f3e6b8)}
 .merkhint[hidden]{display:none}
-body.merk-on #filterBody,body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
+body.merk-on #filterBody>.grp,body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
 .merkhint.neunew{background:light-dark(#eef7ee,#15281a);border-color:light-dark(#9fcf9f,#2f5e38);color:light-dark(#173b17,#cfeccf)}
 .neutag{display:inline-block;background:#2e7d32;color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:2px 6px;vertical-align:middle}
 .sheet .lbl2{font-weight:700;margin:14px 0 6px}
@@ -658,6 +659,7 @@ function render(){
   if(near){document.getElementById('nearHintT').innerHTML='📍 <b>Im Umkreis von '+near.r+' km</b> um deinen Standort, die nächsten zuerst (Luftlinie). Land und Stadt sind so lange pausiert.';
     document.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.r===near.r))}
   document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!mode);
+  {const mn=document.getElementById('modeNote');mn.hidden=!mode;if(mode)document.getElementById('modeNoteT').textContent=(st.merk?'★ Die Merkliste':st.watch?'🔔 Die Ansicht „Beobachtete Künstler“':'✨ Die Ansicht „Neu“')+' ist aktiv, die Filter sind so lange pausiert. Tippst du einen Filter an, siehst du wieder alle Ausstellungen mit diesem Filter.'}
   document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
   if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
   const nh=newHits().length;
