@@ -1468,7 +1468,7 @@
  "MOMus – Museum für Fotografie|Thessaloniki": {
   "automatisch": true,
   "uebersicht": "https://backend.momus.gr/en/exhibitions/",
-  "website": "backend.momus.gr",
+  "website": "momus.gr",
   "website_automatisch": true
  },
  "MOMus – Museum für zeitgenössische Kunst|Thessaloniki": {
@@ -1860,7 +1860,7 @@
  "Musée Jacquemart-André|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.musee-jacquemart-andre.com/en/",
-  "website": "sortiraparis.com",
+  "website": "musee-jacquemart-andre.com",
   "website_automatisch": true
  },
  "Musée Jean Cocteau – Le Bastion|Menton": {
@@ -1992,7 +1992,7 @@
  "Musée national Picasso|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.museepicassoparis.fr/",
-  "website": "75.agendaculturel.fr",
+  "website": "museepicassoparis.fr",
   "website_automatisch": true
  },
  "Muzeul Național de Artă al României (MNAR)|Bukarest": {
