@@ -1,6 +1,10 @@
 [
  {
   "datum": "2026-12-12",
+  "text": "🔍 Aktive Suche besser sichtbar: Das Suchfeld ist blau umrandet, der Suchbegriff erscheint als Kärtchen mit ✕, im Filterfenster steht ein Hinweis, und die Trefferzahl nennt den Suchbegriff."
+ },
+ {
+  "datum": "2026-12-12",
   "text": "✨ Neuer Knopf „Neu“: Er zeigt alle Ausstellungen, die bei den letzten Aktualisierungen dazugekommen sind. Die Zahl im Knopf verrät, wie viele es sind."
  },
  {

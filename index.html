@@ -112,6 +112,9 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
 @media(max-width:600px){.lbl{width:100%}}
 .sbox{position:relative;flex:1;min-width:200px;display:flex}
 .sbox .search{padding-right:44px;width:100%}
+.sbox.aktiv .search{border:2px solid light-dark(#2f6fd6,#8fb0ff);background:light-dark(#eef4ff,#14213a)}
+.sbox.aktiv .sclear{font-weight:700}
+.qnote{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 4px;padding:8px 12px;border-radius:12px;background:light-dark(#e8f1ff,#14213a);color:light-dark(#14284a,#d6e4ff);font-size:14px}.qnote[hidden]{display:none}
 .search::-webkit-search-cancel-button{display:none}
 .sclear{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:var(--chip);color:var(--ink);font-size:15px;cursor:pointer;line-height:1}
 .sclear[hidden],.sugg[hidden]{display:none}
@@ -148,6 +151,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="sheetbg" id="sheetBg" hidden></div>
   <div id="filterBody" role="dialog" aria-label="Filter">
   <div class="shead"><span class="grip" aria-hidden="true"></span><b>Filter</b><button class="linkbtn" id="sheetReset" type="button">Zurücksetzen</button></div>
+  <div class="qnote" id="qNote" hidden><span id="qNoteT"></span><button class="linkbtn" id="qNoteX" type="button">Suche löschen</button></div>
   <div class="grp psgrp" id="psGrp"><span class="lbl">Meine Filter</span><div class="cities" id="psChips"></div></div>
   <div class="grp"><span class="lbl">Sparte</span>
     <button class="chip" data-art="alle" aria-pressed="true" type="button">Alle</button>
@@ -671,6 +675,7 @@ function render(){
   const nf=(st.art!=='alle')+((st.typ||'museum')==='galerie')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
   document.getElementById('fCount').textContent=nf?String(nf):'';
   {const P=[],add=(k,t)=>P.push(`<button class="apill" data-pclear="${k}" type="button" aria-label="${esc(t)} entfernen">${esc(t)} <span class="x" aria-hidden="true">✕</span></button>`);
+   if(st.q)add('q','🔍 „'+st.q+'“');
    if(!mode){
     if(st.art!=='alle')add('art',st.art==='Kunst'?'🎨 Kunst':'📷 Fotografie');
     if(st.typ==='galerie')add('typ','Nur Galerien');
@@ -692,7 +697,9 @@ function render(){
     if(near&&!mode&&ma!==mb)return ma-mb;
     if(near&&!mode){const da=distKm(a),db=distKm(b);if(Math.round(da)!==Math.round(db))return da-db}
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
-  document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`;
+  document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`+(st.q?` für „${st.q}“`:'');
+  document.querySelector('.sbox').classList.toggle('aktiv',!!st.q);
+  {const qn=document.getElementById('qNote');qn.hidden=!st.q;if(st.q)document.getElementById('qNoteT').textContent='🔍 Suche aktiv: „'+st.q+'“ grenzt die Ergebnisse zusätzlich ein.'}
   {const gb=document.getElementById('galBtn');const md=st.merk||st.watch||st.neu;
    if(md||st.typ==='galerie'){gb.hidden=true}
    else if(st.typ==='museum'){st.typ='alle';const n=data.filter(x=>x.galerie&&match(x)).length;st.typ='museum';
@@ -748,6 +755,7 @@ document.addEventListener('click',ev=>{
   else if(b.id==='reset'){st.art='alle';st.typ='museum';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.dataset.pclear){const k=b.dataset.pclear;
     if(k==='all'){document.getElementById('reset').click();return}
+    if(k==='q'){setQ('');return}
     if(k==='art')st.art='alle';else if(k==='typ')st.typ='museum';else if(k==='zeit'){st.zeit='alle';st.datum='';dIn.value=''}
     else if(k==='lk')st.lk='';else if(k.startsWith('bl:')){const b=k.slice(3);st.bl=st.bl.filter(x=>x!==b)}else if(k==='land'){st.land='alle';st.lk='';st.bl=[]}
     else if(k.startsWith('city:')){const c=k.slice(5);st.cities.delete(c);const b=BL[c];if(st.land==='DE'&&st.bl.includes(b)&&![...st.cities].some(x=>BL[x]===b))st.bl=st.bl.filter(x=>x!==b)}}
@@ -1032,6 +1040,7 @@ setFOpen(!MOB.matches);MOB.addEventListener('change',()=>setFOpen(!MOB.matches))
 fT.addEventListener('click',()=>setFOpen(true));
 sBg.addEventListener('click',()=>setFOpen(false));
 document.getElementById('sheetDone').addEventListener('click',()=>{setFOpen(false);document.getElementById('count').scrollIntoView({block:'start',behavior:'smooth'})});
+document.getElementById('qNoteX').addEventListener('click',()=>setQ(''));
 document.getElementById('sheetReset').addEventListener('click',()=>document.getElementById('reset').click());
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MOB.matches&&!fB.hidden)setFOpen(false)});
 const wMsg=document.getElementById('watchMsg');
