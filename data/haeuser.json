@@ -490,10 +490,8 @@
   "website_automatisch": true
  },
  "Fotografiska Berlin|Berlin": {
-  "automatisch": true,
-  "uebersicht": "https://www.fotografiska.com/",
-  "website": "fotografiska.com",
-  "website_automatisch": true
+  "uebersicht": "https://berlin.fotografiska.com/de/exhibitions",
+  "website": "berlin.fotografiska.com"
  },
  "Fotomuseum Winterthur|Winterthur": {
   "automatisch": true,

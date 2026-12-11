@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1b5sk82-20261106@hmaltzahn.github.io
-DTSTAMP:20261211T001338Z
-DTSTART;VALUE=DATE:20261106
+UID:ak-1b5sk82-20261107@hmaltzahn.github.io
+DTSTAMP:20261211T002452Z
+DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270315
 SUMMARY:Roger Ballen: Drawing meets photography
 LOCATION:Fotografiska Berlin\, Berlin
-DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://www.fotogra
- fiska.com/
-URL:https://www.fotografiska.com/
+DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://berlin.foto
+ grafiska.com/de/exhibitions/roger-ballen
+URL:https://berlin.fotografiska.com/de/exhibitions/roger-ballen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
