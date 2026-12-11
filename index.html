@@ -216,6 +216,7 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .apill{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px 4px 12px;border-radius:999px;border:1px solid light-dark(#9dbbe8,#34528a);background:light-dark(#e8f1ff,#14213a);color:light-dark(#14284a,#d6e4ff);font-size:14px;cursor:pointer}
 .apill .x{font-size:15px;opacity:.8}.apills .linkbtn{font-size:14px}
 .linkbtn{background:none;border:0;color:light-dark(#2f6fd6,#8fb0ff);font:inherit;cursor:pointer;padding:6px 4px}
+.blcity{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;padding-top:6px;margin-top:2px;border-top:1px solid var(--line)}.bln{width:100%;font-size:13px;color:var(--mute);font-weight:600}
 .shead,.sfoot,.sheetbg{display:none}
 @media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
 @media(max-width:760px){
@@ -575,6 +576,19 @@ function renderCities(){
     names=top;
   }
   const chip=n=>`<button class="chip city" data-city="${esc(n)}" aria-pressed="${st.cities.has(n)}" type="button">${esc(n)}<span class="n">${cnt[n]}</span></button>`;
+  // Mehrere Bundesländer gewählt: Städte nach Bundesland gruppiert, je Land nach Anzahl sortiert
+  if(st.land==='DE'&&st.bl.length>=2&&!near){
+    const PRO=8;let gekuerzt=false;
+    const gruppen=st.bl.map(b=>{
+      const alle=Object.keys(cnt).filter(n=>BL[n]===b).sort((x,y)=>cnt[y]-cnt[x]||x.localeCompare(y,'de'));
+      let z=(alleStaedte||alle.length<=PRO+2)?alle:alle.slice(0,PRO);
+      if(z.length<alle.length)gekuerzt=true;
+      st.cities.forEach(c=>{if(BL[c]===b&&!z.includes(c))z=z.concat(c)});
+      return `<div class="blcity"><span class="bln">${esc(b)}</span>${z.map(chip).join('')}</div>`;}).join('');
+    const mehr2=(gekuerzt||alleStaedte)?`<button class="chip more-cities" id="moreCities" type="button" aria-expanded="${alleStaedte}">${alleStaedte?'▴ Weniger anzeigen':'▾ Alle Städte zeigen'}</button>`:'';
+    document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+gruppen+mehr2;
+    return;
+  }
   const mehr=viele?`<button class="chip more-cities" id="moreCities" type="button" aria-expanded="${alleStaedte}">${alleStaedte?'▴ Weniger anzeigen':`▾ Alle ${alpha.length} Städte`}</button>`:'';
   document.getElementById('cities').innerHTML=`<button class="chip city" data-city="" aria-pressed="${st.cities.size?'false':'true'}" type="button">Alle Städte</button>`+names.map(chip).join('')+mehr;
 }
