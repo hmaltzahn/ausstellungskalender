@@ -1,5 +1,9 @@
 [
  {
+  "datum": "2026-12-12",
+  "text": "✨ Neuer Knopf „Neu“: Er zeigt alle Ausstellungen, die bei den letzten Aktualisierungen dazugekommen sind. Die Zahl im Knopf verrät, wie viele es sind."
+ },
+ {
   "datum": "2026-12-11",
   "text": "🖼️ Galerien sind jetzt zunächst ausgeblendet, damit klar ist, was ein Museum ist. Über der Liste blendet „+ … in Galerien anzeigen“ sie mit einem Tipp dazu, Galerie-Kacheln tragen dann ein deutliches Etikett."
  },
