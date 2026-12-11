@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1a73oyb-20260828@hmaltzahn.github.io
+DTSTAMP:20261211T002512Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20270203
+SUMMARY:Thomas Billhardt: Die Augen weit offen
+LOCATION:Fotografiska Berlin\, Berlin
+DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://berlin.foto
+ grafiska.com/en/exhibitions/thomas-billhardt
+URL:https://berlin.fotografiska.com/en/exhibitions/thomas-billhardt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

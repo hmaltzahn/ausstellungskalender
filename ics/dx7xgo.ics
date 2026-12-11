@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-q0bevs-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T002452Z
+UID:ak-dx7xgo-20261211@hmaltzahn.github.io
+DTSTAMP:20261211T002512Z
 DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20270203
-SUMMARY:Thomas Billhardt
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lauren Greenfield: Social Studies
 LOCATION:Fotografiska Berlin\, Berlin
 DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://www.fotogra
- fiska.com/
-URL:https://www.fotografiska.com/
+ fiska.com/whats-on
+URL:https://www.fotografiska.com/whats-on
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
