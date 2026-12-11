@@ -132,10 +132,9 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
   </div>
   <div class="qz" role="group" aria-label="Zeitraum">
-    <button data-zeit="jetzt" aria-pressed="false" type="button">Läuft gerade</button>
-    <button data-zeit="neu" aria-pressed="false" type="button">Kommend</button>
-    <button data-zeit="alle" aria-pressed="true" type="button">Beides</button>
-    <button data-zeit="bald" aria-pressed="false" type="button">Endet bald</button>
+    <button data-zt="jetzt" aria-pressed="true" type="button">Läuft gerade</button>
+    <button data-zt="neu" aria-pressed="true" type="button">Kommend</button>
+    <button data-zt="bald" aria-pressed="false" type="button">Endet bald</button>
   </div>
   <div class="grp toprow">
     <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody"><span aria-hidden="true">☰</span> Filter<span class="fc" id="fCount"></span></button>
@@ -618,6 +617,8 @@ function render(){
   document.querySelectorAll('[data-art]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.art===st.art));
   document.querySelectorAll('[data-typ]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.typ===(st.typ||'alle')));
   document.querySelectorAll('[data-zeit]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.zeit===st.zeit));
+  // Umschalter oben: „Läuft gerade“ und „Kommend“ sind einzeln an- und abschaltbar, beide an = laufend und kommend
+  document.querySelectorAll('[data-zt]').forEach(b=>{const z=b.dataset.zt;b.setAttribute('aria-pressed',z==='bald'?st.zeit==='bald':(st.zeit==='alle'||st.zeit===z))});
   if(st.zeit==='datum'&&!st.datum)st.zeit='alle';
   document.getElementById('datumChip').setAttribute('aria-pressed',st.zeit==='datum');
   const di=document.getElementById('datum');if(di.value!==st.datum)di.value=st.datum||'';
@@ -691,6 +692,12 @@ document.addEventListener('click',ev=>{
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
   if(b.id==='nearBtn'){if(near&&!(st.merk||st.watch||st.neu)){near=null;render();return}startNear();return}
   if(b.id==='nearExit'){near=null;render();return}
+  if(b.dataset.zt){const z=b.dataset.zt;const lauf=st.zeit==='alle'||st.zeit==='jetzt',komm=st.zeit==='alle'||st.zeit==='neu';
+    if(z==='bald')st.zeit=st.zeit==='bald'?'alle':'bald';
+    else{let l=lauf,k=komm;if(st.zeit==='bald'||st.zeit==='vorbei'||st.zeit==='datum'){l=z==='jetzt';k=z==='neu'}else if(z==='jetzt')l=!l;else k=!k;
+      if(!l&&!k){if(z==='jetzt')k=true;else l=true}
+      st.zeit=l&&k?'alle':l?'jetzt':'neu'}
+    st.datum='';st.merk=false;st.watch=false;st.neu=false;save();render();return}
   if(b.dataset.r){if(near){near.r=+b.dataset.r;render()}return}
   if(near&&(b.dataset.land||b.dataset.lk!==undefined||b.dataset.bl!==undefined||b.dataset.city!==undefined))near=null;
   if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;st.neu=false;save();render();return}
