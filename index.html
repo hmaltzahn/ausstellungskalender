@@ -657,6 +657,8 @@ function render(){
     if(st.zeit==='vorbei')add('zeit','Vorbei');
     if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
     if(st.zeit==='bald')add('zeit','Endet in 30 Tagen');
+    if(st.zeit==='jetzt')add('zeit','Läuft gerade');
+    if(st.zeit==='neu')add('zeit','Kommend');
     if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl.length){st.bl.forEach(b=>{const cs=[...st.cities].filter(c=>BL[c]===b);if(cs.length)cs.forEach(c=>add('city:'+c,(BLKURZ[b]||b)+': '+c));else add('bl:'+b,b)})}else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
      [...st.cities].filter(c=>!(st.land==='DE'&&st.bl.includes(BL[c]))).forEach(c=>add('city:'+c,c))}
    }
