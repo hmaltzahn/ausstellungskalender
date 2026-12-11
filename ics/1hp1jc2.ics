@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1hp1jc2-20261204@hmaltzahn.github.io
-DTSTAMP:20261211T204023Z
+DTSTAMP:20261211T214414Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270419
 SUMMARY:Echt Foto! Fotografie zwischen Papier und Pixel
 LOCATION:Museum für Fotografie\, Berlin
 DESCRIPTION:Fotografie · Museum für Fotografie\, Berlin\nhttps://www.smb.
- museum/ausstellungen/aktuell/
-URL:https://www.smb.museum/ausstellungen/aktuell/
+ museum/ausstellungen/detail/echt-foto/
+URL:https://www.smb.museum/ausstellungen/detail/echt-foto/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
