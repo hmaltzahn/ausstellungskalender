@@ -133,6 +133,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   </div>
   <div class="grp toprow">
     <button class="chip ftoggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="filterBody"><span aria-hidden="true">☰</span> Filter<span class="fc" id="fCount"></span></button>
+    <span class="presets" id="presets" role="group" aria-label="Meine Filter"></span>
     <button class="chip star-chip" id="merkOnly" aria-pressed="false" type="button">★ Merkliste <span class="n" id="merkN">0</span></button>
     <button class="chip near-chip" id="nearBtn" aria-pressed="false" type="button" title="Ausstellungen in deiner Nähe">📍 Nähe</button>
     <span class="qz" role="group" aria-label="Zeitraum schnell wählen">
@@ -142,6 +143,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
       <button class="chip" data-zeit="bald" aria-pressed="false" type="button">Endet bald</button>
     </span>
     <button class="resetbtn" id="reset" type="button" aria-label="Filter zurücksetzen">↺ Zurücksetzen</button>
+    <button class="chip savep desk" id="saveP" type="button">☆ Filter speichern</button>
   </div>
   <div class="apills" id="aPills" aria-label="Aktive Filter"></div>
   <span class="copied" id="merkMsg" aria-live="polite"></span>
@@ -174,7 +176,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   <div class="grp lgrp" id="lkGrp" style="display:none"><span class="lbl">Land</span><div class="cities" id="lks"></div></div>
   <div class="grp lgrp" id="blGrp" style="display:none"><span class="lbl">Bundesland</span><div class="cities" id="bls"></div></div>
   <div class="grp cgrp"><span class="lbl" id="cityLbl">Stadt</span><div class="cities" id="cities"></div></div>
-  <div class="sfoot"><button class="btn sdone" id="sheetDone" type="button">Ergebnisse anzeigen</button></div>
+  <div class="sfoot"><button class="btn savep2" id="saveP2" type="button">☆ Diese Filter speichern</button><button class="btn sdone" id="sheetDone" type="button">Ergebnisse anzeigen</button></div>
   </div>
 </div></section>
 
@@ -217,6 +219,10 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .apill .x{font-size:15px;opacity:.8}.apills .linkbtn{font-size:14px}
 .linkbtn{background:none;border:0;color:light-dark(#2f6fd6,#8fb0ff);font:inherit;cursor:pointer;padding:6px 4px}
 .blcity{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;padding-top:6px;margin-top:2px;border-top:1px solid var(--line)}.bln{width:100%;font-size:13px;color:var(--mute);font-weight:600}
+.presets{display:contents}.preset[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.savep2{width:100%;min-height:42px;margin-bottom:8px;background:none;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px}
+.psrow{display:flex;align-items:center;gap:6px}.psrow .psn{flex:1;text-align:left;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;padding:8px 0;cursor:pointer}.psrow .pss{display:block;color:var(--mute);font-size:13px}
+@media(max-width:760px){.savep.desk{display:none!important}}
 .shead,.sfoot,.sheetbg{display:none}
 @media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
 @media(max-width:760px){
@@ -288,6 +294,7 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <h3 id="menuT">Menü</h3>
   <div class="menu">
     <button class="mi" id="miNeu" type="button">✨ Neu im Kalender &amp; in der App <span class="badge" id="miNeuN" hidden></span></button>
+    <button class="mi" id="miPresets" type="button" hidden>☆ Meine Filter <span class="badge" id="miPresetsN"></span></button>
     <button class="mi" id="miWatch" type="button">🔔 Künstler beobachten <span class="badge" id="miWatchN" hidden></span></button>
     <button class="mi" id="merkShare" type="button">★ Merkliste verschicken</button>
     <button class="mi" id="merkClear" type="button">🗑️ Merkliste leeren</button>
@@ -308,6 +315,19 @@ footer.band{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   <p class="lbl2">Neu in der App</p>
   <ul class="newslist" id="newsList"></ul>
   <button class="btn small" id="neuClose" type="button">Schließen</button>
+</div></div>
+<div class="sheet" id="psSave" hidden role="dialog" aria-modal="true" aria-labelledby="psSaveT"><div>
+  <h3 id="psSaveT">☆ Filter speichern</h3>
+  <p class="note" id="psSum"></p>
+  <form class="row wform" id="psForm"><input class="search" id="psName" type="text" maxlength="40" placeholder="Name, z. B. Foto Berlin" autocomplete="off" aria-label="Name für diese Filter"><button class="btn small" type="submit">Speichern</button></form>
+  <p class="note" id="psMsg" aria-live="polite"></p>
+  <div class="row"><button class="btn small" id="psCancel" type="button">Abbrechen</button></div>
+</div></div>
+<div class="sheet" id="psList" hidden role="dialog" aria-modal="true" aria-labelledby="psListT"><div>
+  <h3 id="psListT">☆ Meine Filter</h3>
+  <p class="note">Ein Tipp auf einen Namen stellt die Filter ein. Gespeichert wird nur auf diesem Gerät.</p>
+  <ul class="wlist" id="psItems"></ul>
+  <div class="row"><button class="btn small" id="psListClose" type="button">Schließen</button></div>
 </div></div>
 <div class="sheet" id="watchSheet" hidden role="dialog" aria-modal="true" aria-labelledby="watchT"><div>
   <h3 id="watchT">🔔 Künstler beobachten</h3>
@@ -604,6 +624,7 @@ function render(){
   renderLands();
   renderBL();
   renderCities();
+  if(typeof renderPresets==='function')renderPresets();
   const live=data.filter(x=>{const e=pd(x.ende);return merk.has(kid(x))&&!(e&&e<today)});
   document.getElementById('merkN').textContent=live.length;
   const aktiv=st.art!=='alle'||(st.typ||'alle')!=='alle'||st.zeit!=='alle'||st.land!=='alle'||st.cities.size>0||!!st.q||st.merk||!!near;
@@ -668,6 +689,7 @@ document.addEventListener('click',ev=>{
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
   if(b.id==='nearBtn'){if(near&&!(st.merk||st.watch||st.neu)){near=null;render();return}startNear();return}
   if(b.id==='nearExit'){near=null;render();return}
+  if(b.dataset.preset!==undefined){applyPreset(+b.dataset.preset);return}
   if(b.dataset.r){if(near){near.r=+b.dataset.r;render()}return}
   if(near&&(b.dataset.land||b.dataset.lk!==undefined||b.dataset.bl!==undefined||b.dataset.city!==undefined))near=null;
   if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;st.neu=false;save();render();return}
@@ -885,6 +907,55 @@ function startNear(){
     nearMsg(err.code===1?(isIOS?'Standort nicht freigegeben. Ändern unter Einstellungen › Datenschutz › Ortungsdienste › Safari-Websites.':'Standort nicht freigegeben. Bitte in den Browser-Einstellungen erlauben.'):'Standort konnte gerade nicht bestimmt werden. Bitte noch einmal versuchen.');
   },{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
 }
+// ---------- Meine Filter (gespeicherte Kombinationen, nur auf diesem Gerät) ----------
+const PKEYS=['art','typ','zeit','datum','land','lk','bl','cities'];
+let presets=[];try{presets=JSON.parse(localStorage.getItem('ak-presets')||'[]')}catch(e){}
+const savePresets=()=>{try{localStorage.setItem('ak-presets',JSON.stringify(presets))}catch(e){}};
+const snap=()=>({art:st.art,typ:st.typ||'alle',zeit:st.zeit,datum:st.datum||'',land:st.land,lk:st.lk||'',bl:[...st.bl].sort(),cities:[...st.cities].sort()});
+const gleich=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const filterAktiv=f=>f.art!=='alle'||f.typ!=='alle'||f.zeit!=='alle'||f.land!=='alle'||f.cities.length>0;
+function beschreib(f){const t=[];
+  if(f.art!=='alle')t.push(f.art);
+  if(f.typ!=='alle')t.push(f.typ==='galerie'?'Galerien':'Museen');
+  t.push({alle:'',jetzt:'Läuft gerade',neu:'Kommend',bald:'Endet bald',vorbei:'Vorbei',datum:f.datum?'Geöffnet am '+fmt(pd(f.datum)):''}[f.zeit]||'');
+  if(f.lk)t.push(LANDNAME[f.lk]||f.lk);else if(f.bl.length)t.push(f.bl.map(b=>{const cs=f.cities.filter(c=>BL[c]===b);return cs.length?(BLKURZ[b]||b)+': '+cs.join(', '):b}).join(' + '));
+  else if(f.land!=='alle')t.push(f.land==='DE'?'Deutschland':'Übriges Europa');
+  const rest=f.bl.length?[]:f.cities;if(rest.length)t.push(rest.join(', '));
+  return t.filter(Boolean).join(' · ')||'Alle Ausstellungen'}
+function renderPresets(){
+  const cur=snap(),mode=st.merk||st.watch||st.neu||near;
+  document.getElementById('presets').innerHTML=presets.map((p,i)=>`<button class="chip preset" data-preset="${i}" aria-pressed="${!mode&&gleich(p.f,cur)}" type="button" title="${esc(beschreib(p.f))}">☆ ${esc(p.name)}</button>`).join('');
+  const mi=document.getElementById('miPresets');mi.hidden=!presets.length;document.getElementById('miPresetsN').textContent=presets.length;
+}
+function applyPreset(i){const p=presets[i];if(!p)return;const f=p.f;
+  st.art=f.art;st.typ=f.typ;st.zeit=f.zeit;st.datum=f.datum;st.land=f.land;st.lk=f.lk;st.bl=[...f.bl];st.cities=new Set(f.cities);
+  st.merk=false;st.watch=false;st.neu=false;near=null;st.q='';document.getElementById('q').value='';document.getElementById('qClear').hidden=true;
+  save();render();}
+const psS=document.getElementById('psSave'),psL=document.getElementById('psList');
+function openSave(){const f=snap();const m=document.getElementById('psMsg');m.textContent='';
+  if(!filterAktiv(f)){nearMsg('Stell zuerst Filter ein, dann kannst du sie speichern.');return}
+  document.getElementById('psSum').textContent='Gespeichert wird: '+beschreib(f);
+  const n=document.getElementById('psName');n.value='';psS.hidden=false;setTimeout(()=>n.focus(),50)}
+document.getElementById('saveP').addEventListener('click',openSave);
+document.getElementById('saveP2').addEventListener('click',()=>{setFOpen(false);openSave()});
+document.getElementById('psCancel').addEventListener('click',()=>{psS.hidden=true});
+psS.addEventListener('click',e=>{if(e.target===psS)psS.hidden=true});
+document.getElementById('psForm').addEventListener('submit',e=>{e.preventDefault();
+  const name=document.getElementById('psName').value.trim(),m=document.getElementById('psMsg'),f=snap();
+  if(!name){m.textContent='Bitte einen Namen eingeben.';return}
+  if(presets.length>=12){m.textContent='Es sind höchstens 12 gespeicherte Filter möglich. Lösche einen unter „Meine Filter“.';return}
+  const ex=presets.findIndex(p=>p.name.toLowerCase()===name.toLowerCase());
+  if(ex>=0)presets[ex].f=f;else presets.push({name,f});
+  savePresets();psS.hidden=true;renderPresets();nearMsg('„'+name+'“ gespeichert. Du findest es oben als eigenen Knopf.')});
+function renderPsList(){
+  document.getElementById('psItems').innerHTML=presets.map((p,i)=>`<li class="psrow"><button class="psn" data-psgo="${i}" type="button">☆ ${esc(p.name)}<span class="pss">${esc(beschreib(p.f))}</span></button><button class="btn small" data-psren="${i}" type="button" aria-label="${esc(p.name)} umbenennen">✎</button><button class="btn small" data-psdel="${i}" type="button" aria-label="${esc(p.name)} löschen">🗑</button></li>`).join('')||'<li>Noch keine gespeicherten Filter.</li>';}
+document.getElementById('miPresets').addEventListener('click',()=>{renderPsList();psL.hidden=false});
+document.getElementById('psListClose').addEventListener('click',()=>{psL.hidden=true});
+psL.addEventListener('click',e=>{if(e.target===psL){psL.hidden=true;return}
+  const g=e.target.closest('[data-psgo]'),r=e.target.closest('[data-psren]'),d=e.target.closest('[data-psdel]');
+  if(g){psL.hidden=true;applyPreset(+g.dataset.psgo)}
+  else if(r){const i=+r.dataset.psren;const n=prompt('Neuer Name:',presets[i].name);if(n&&n.trim()){presets[i].name=n.trim().slice(0,40);savePresets();renderPsList();renderPresets()}}
+  else if(d){const i=+d.dataset.psdel;if(confirm('„'+presets[i].name+'“ löschen?')){presets.splice(i,1);savePresets();renderPsList();renderPresets();if(!presets.length)psL.hidden=true}}});
 // ---------- Neu-Fenster ----------
 const neuS=document.getElementById('neuSheet');
 const fmtD=d=>{const [y,m,t]=d.split('-');return +t+'.'+(+m)+'.'+y};
