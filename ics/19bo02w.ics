@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-seksub-20261030@hmaltzahn.github.io
-DTSTAMP:20261211T214414Z
+UID:ak-19bo02w-20261030@hmaltzahn.github.io
+DTSTAMP:20261211T224318Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270301
-SUMMARY:Bonjour Monsieur Gauguin! Post-Impressionisten und Symbolisten
+SUMMARY:Bonjour Monsieur Gauguin! Die Kreise der Postimpressionisten und Sy
+ mbolisten
 LOCATION:Museum der Schönen Künste (Szépművészeti Múzeum)\, Budapest
 DESCRIPTION:Kunst · Museum der Schönen Künste (Szépművészeti Múzeum)
- \, Budapest\nhttps://hungaryunlocked.com/gauguin-exhibition-budapest-2026/
-URL:https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/
+ \, Budapest\nhttps://www.szepmuveszeti.hu/kiallitasok/gauguin/
+URL:https://www.szepmuveszeti.hu/kiallitasok/gauguin/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

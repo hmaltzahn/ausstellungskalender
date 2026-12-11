@@ -1727,12 +1727,6 @@
   "website": "museum-wiesbaden.de",
   "website_automatisch": true
  },
- "Museum der Bildenden Künste|Budapest": {
-  "automatisch": true,
-  "uebersicht": "https://www.szepmuveszeti.hu/",
-  "website": "szepmuveszeti.hu",
-  "website_automatisch": true
- },
  "Museum der Moderne Salzburg|Salzburg": {
   "automatisch": true,
   "uebersicht": "https://www.museumdermoderne.at/en/",
@@ -1740,10 +1734,8 @@
   "website_automatisch": true
  },
  "Museum der Schönen Künste (Szépművészeti Múzeum)|Budapest": {
-  "automatisch": true,
-  "uebersicht": "https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/",
-  "website": "hungaryunlocked.com",
-  "website_automatisch": true
+  "uebersicht": "https://www.szepmuveszeti.hu/kiajanlok/idoszaki-kiallitasok/",
+  "website": "szepmuveszeti.hu"
  },
  "Museum der bildenden Künste|Leipzig": {
   "uebersicht": "https://mdbk.de/ausstellungen/",
@@ -1816,12 +1808,6 @@
   "automatisch": true,
   "uebersicht": "https://goulandris.gr/en/exhibition/",
   "website": "goulandris.gr",
-  "website_automatisch": true
- },
- "Museum of Modern Art|Warschau": {
-  "automatisch": true,
-  "uebersicht": "https://muzea.waw.pl/en/",
-  "website": "muzea.waw.pl",
   "website_automatisch": true
  },
  "Musée Bonnard|Le Cannet": {
@@ -1975,10 +1961,8 @@
   "website_automatisch": true
  },
  "Muzeum Sztuki Nowoczesnej|Warschau": {
-  "automatisch": true,
-  "uebersicht": "https://www.pap.pl/aktualnosci/",
-  "website": "pap.pl",
-  "website_automatisch": true
+  "uebersicht": "https://artmuseum.pl/program",
+  "website": "artmuseum.pl"
  },
  "Mönchehaus Museum|Goslar": {
   "automatisch": true,

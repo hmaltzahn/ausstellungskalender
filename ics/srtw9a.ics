@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-srtw9a-20260626@hmaltzahn.github.io
-DTSTAMP:20261211T214414Z
+DTSTAMP:20261211T224318Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20270111
 SUMMARY:Du bist im Herzen der Veränderung. Surrealismus und Antifaschismus
 LOCATION:Muzeum Sztuki Nowoczesnej\, Warschau
-DESCRIPTION:Kunst · Muzeum Sztuki Nowoczesnej\, Warschau\nhttps://www.pap.
- pl/aktualnosci/muzeum-sztuki-nowoczesnej-nowa-wystawa-o-surrealizmie-i-ant
- yfaszyzmie-wideo
-URL:https://www.pap.pl/aktualnosci/muzeum-sztuki-nowoczesnej-nowa-wystawa-o
- -surrealizmie-i-antyfaszyzmie-wideo
+DESCRIPTION:Kunst · Muzeum Sztuki Nowoczesnej\, Warschau\nhttps://artmuseu
+ m.pl/wystawy/jestes-w-sercu-zmian-surrealizm-i-antyfaszyzm
+URL:https://artmuseum.pl/wystawy/jestes-w-sercu-zmian-surrealizm-i-antyfasz
+ yzm
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

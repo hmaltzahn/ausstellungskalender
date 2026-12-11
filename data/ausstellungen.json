@@ -2884,28 +2884,6 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Bonjour Monsieur Gauguin",
-"ort": "Museum der Bildenden Künste",
-"stadt": "Budapest",
-"land": "HU",
-"start": "2026-10-30",
-"ende": "2027-02-28",
-"art": "Kunst",
-"quelle": "https://www.szepmuveszeti.hu/",
-"erfasst": "2026-12-01"
-},
-{
-"titel": "In the Very Bowels of Changes: Surrealismus und Antifaschismus",
-"ort": "Museum of Modern Art",
-"stadt": "Warschau",
-"land": "PL",
-"start": "2026-06-26",
-"ende": "2027-01-10",
-"art": "Kunst",
-"quelle": "https://muzea.waw.pl/en/exhibitions/",
-"erfasst": "2026-12-01"
-},
-{
 "titel": "Eleanor Antin: A Retrospective",
 "ort": "MOCAK",
 "stadt": "Krakau",
@@ -7511,14 +7489,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Bonjour Monsieur Gauguin! Post-Impressionisten und Symbolisten",
+"titel": "Bonjour Monsieur Gauguin! Die Kreise der Postimpressionisten und Symbolisten",
 "ort": "Museum der Schönen Künste (Szépművészeti Múzeum)",
 "stadt": "Budapest",
 "land": "HU",
 "start": "2026-10-30",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://hungaryunlocked.com/gauguin-exhibition-budapest-2026/",
+"quelle": "https://www.szepmuveszeti.hu/kiallitasok/gauguin/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7529,7 +7507,7 @@
 "start": "2026-06-26",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.pap.pl/aktualnosci/muzeum-sztuki-nowoczesnej-nowa-wystawa-o-surrealizmie-i-antyfaszyzmie-wideo",
+"quelle": "https://artmuseum.pl/wystawy/jestes-w-sercu-zmian-surrealizm-i-antyfaszyzm",
 "erfasst": "2026-12-01"
 },
 {
