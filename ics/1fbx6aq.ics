@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1fbx6aq-20261112@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20270412
 SUMMARY:Vanessa Bell & Duncan Grant: Inside Bloomsbury
 LOCATION:Tate Britain\, London
-DESCRIPTION:Kunst · Tate Britain\, London\nhttps://www.tate.org.uk/press/p
- ress-releases/vanessa-bell--duncan-grant-inside-bloomsbury
-URL:https://www.tate.org.uk/press/press-releases/vanessa-bell--duncan-grant
- -inside-bloomsbury
+DESCRIPTION:Kunst · Tate Britain\, London\nhttps://www.tate.org.uk/whats-o
+ n/tate-britain/vanessa-bell-and-duncan-grant
+URL:https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-g
+ rant
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

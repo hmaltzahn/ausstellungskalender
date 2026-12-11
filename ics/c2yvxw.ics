@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-c2yvxw-20261202@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270301
 SUMMARY:SurFace. Über Haut
 LOCATION:Städel Museum\, Frankfurt am Main
-DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://newsroom.s
- taedelmuseum.de/system/files_force/field/file/2026/st_press_exhibition_pre
- view_2026_outlook_2027.pdf
-URL:https://newsroom.staedelmuseum.de/system/files_force/field/file/2026/st
- _press_exhibition_preview_2026_outlook_2027.pdf
+DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://www.staede
+ lmuseum.de/de/surface
+URL:https://www.staedelmuseum.de/de/surface
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

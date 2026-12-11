@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qvw9sm-20270625@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Time After Time
+LOCATION:Hamburger Kunsthalle\, Hamburg
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/de/ausstellungen/time-after-time
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/time-after-time
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

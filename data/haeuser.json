@@ -54,8 +54,7 @@
   "website_automatisch": true
  },
  "Alte Synagoge Essen|Essen": {
-  "automatisch": true,
-  "uebersicht": "https://www.essen.de/alte-synagoge/",
+  "uebersicht": "https://www.essen.de/leben/kultur_/alte_synagoge/ausstellungen_startseite.de.html",
   "website": "essen.de",
   "website_automatisch": true
  },
@@ -68,8 +67,7 @@
  "Altonaer Museum|Hamburg": {
   "automatisch": true,
   "uebersicht": "https://www.hamburg.de/kultur/ausstellung/",
-  "website": "hamburg.de",
-  "website_automatisch": true
+  "website": "shmh.de"
  },
  "Amerikahaus München|München": {
   "automatisch": true,
@@ -170,8 +168,7 @@
  "BlackBox (Alexander Tutsek-Stiftung)|München": {
   "automatisch": true,
   "uebersicht": "https://www.alexander-tutsek-stiftung.de/",
-  "website": "alexander-tutsek-stiftung.de",
-  "website_automatisch": true
+  "website": "atstiftung.de"
  },
  "Bode-Museum|Berlin": {
   "automatisch": true,
@@ -258,8 +255,8 @@
   "website_automatisch": true
  },
  "Caricatura Museum Frankfurt|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://caricatura-museum.de/",
+  "website": "caricatura-museum.de"
  },
  "Castello di Rivoli|Turin": {
   "automatisch": true,
@@ -322,10 +319,8 @@
   "website_automatisch": true
  },
  "DZ BANK Kunststiftung|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.dzbank-kunststiftung.de/",
-  "website": "dzbank-kunststiftung.de",
-  "website_automatisch": true
+  "uebersicht": "https://kunststiftungdzbank.de/ausstellen/",
+  "website": "kunststiftungdzbank.de"
  },
  "Deichtorhallen, Halle für aktuelle Kunst|Hamburg": {
   "automatisch": true,
@@ -356,14 +351,12 @@
   "website_automatisch": true
  },
  "Deutsches Romantik-Museum|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://freies-deutsches-hochstift.de/besuch/ausstellungen/",
+  "website": "freies-deutsches-hochstift.de"
  },
  "Die Photographische Sammlung / SK Stiftung Kultur|Köln": {
-  "automatisch": true,
-  "uebersicht": "https://www.photographie-sk-kultur.de/",
-  "website": "photographie-sk-kultur.de",
-  "website_automatisch": true
+  "uebersicht": "https://photographie-stiftungkultur.de/ausstellungen",
+  "website": "photographie-stiftungkultur.de"
  },
  "Diverse Orte|Arles": {
   "automatisch": true,
@@ -384,8 +377,8 @@
   "website_automatisch": true
  },
  "Dommuseum Frankfurt|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://dommuseum-frankfurt.de/",
+  "website": "dommuseum-frankfurt.de"
  },
  "Draiflessen Collection|Mettingen": {
   "automatisch": true,
@@ -412,10 +405,8 @@
   "website_automatisch": true
  },
  "Ernst Leitz Museum|Wetzlar": {
-  "automatisch": true,
-  "uebersicht": "https://www.ernst-leitz-museum.de/",
-  "website": "ernst-leitz-museum.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.leicawelt.com/en/exhibitions",
+  "website": "leicawelt.com"
  },
  "Esther Schipper|Berlin": {
   "automatisch": true,
@@ -478,10 +469,8 @@
   "website_automatisch": true
  },
  "Foto Arsenal Wien|Wien": {
-  "automatisch": true,
-  "uebersicht": "https://www.foto-arsenal-wien.at/",
-  "website": "foto-arsenal-wien.at",
-  "website_automatisch": true
+  "uebersicht": "https://www.fotoarsenalwien.at/en/",
+  "website": "fotoarsenalwien.at"
  },
  "Fotografie Forum Frankfurt|Frankfurt am Main": {
   "automatisch": true,
@@ -562,8 +551,7 @@
  "Galerie Anita Beckers|Frankfurt am Main": {
   "automatisch": true,
   "uebersicht": "https://www.anitabeckers.com/",
-  "website": "anitabeckers.com",
-  "website_automatisch": true
+  "website": "galerie-beckers.com"
  },
  "Galerie Bene Taschen|Köln": {
   "automatisch": true,
@@ -688,8 +676,7 @@
   "website_automatisch": true
  },
  "Groninger Museum|Groningen": {
-  "automatisch": true,
-  "uebersicht": "https://www.groningermuseum.nl/en/art/exhibitions/",
+  "uebersicht": "https://www.groningermuseum.nl/en-GB/programme",
   "website": "groningermuseum.nl",
   "website_automatisch": true
  },
@@ -730,8 +717,7 @@
   "website_automatisch": true
  },
  "Hamburger Kunsthalle|Hamburg": {
-  "automatisch": true,
-  "uebersicht": "https://www.hamburger-kunsthalle.de/",
+  "uebersicht": "https://www.hamburger-kunsthalle.de/de/unsere-ausstellungen",
   "website": "hamburger-kunsthalle.de",
   "website_automatisch": true
  },
@@ -808,8 +794,8 @@
   "website_automatisch": true
  },
  "Institut für Stadtgeschichte|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.stadtgeschichte-ffm.de/de/home/laufende-ausstellungen",
+  "website": "stadtgeschichte-ffm.de"
  },
  "Istanbul Modern|Istanbul": {
   "automatisch": true,
@@ -890,8 +876,8 @@
   "website_automatisch": true
  },
  "Klingspor Museum|Offenbach am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.offenbach.de/microsite/klingspor_museum/ausstellungen/index.php",
+  "website": "offenbach.de"
  },
  "Kornhausforum|Bern": {
   "automatisch": true,
@@ -954,14 +940,13 @@
   "website_automatisch": true
  },
  "Kunsthalle Bremen|Bremen": {
-  "automatisch": true,
-  "uebersicht": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/",
+  "uebersicht": "https://www.kunsthalle-bremen.de/de/ausstellungen",
   "website": "kunsthalle-bremen.de",
   "website_automatisch": true
  },
  "Kunsthalle Düsseldorf|Düsseldorf": {
-  "automatisch": true,
-  "uebersicht": "https://www.visitduesseldorf.de/en/calendar-of-events/"
+  "uebersicht": "https://www.kunsthalle-duesseldorf.de/en/exhibitions/",
+  "website": "kunsthalle-duesseldorf.de"
  },
  "Kunsthalle Emden|Emden": {
   "automatisch": true,
@@ -1014,8 +999,7 @@
  "Kunsthalle Schweinfurt|Schweinfurt": {
   "automatisch": true,
   "uebersicht": "https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/",
-  "website": "museen-in-bayern.de",
-  "website_automatisch": true
+  "website": "kunsthalle-schweinfurt.de"
  },
  "Kunsthalle Tübingen|Tübingen": {
   "automatisch": true,
@@ -1132,10 +1116,8 @@
   "website_automatisch": true
  },
  "Kunstmuseum Thurgau|Warth": {
-  "automatisch": true,
-  "uebersicht": "https://kunstmuseum.ch/",
-  "website": "kunstmuseum.ch",
-  "website_automatisch": true
+  "uebersicht": "https://kunstmuseum.tg.ch/de/sammlung/ausstellungen.html/7735",
+  "website": "kunstmuseum.tg.ch"
  },
  "Kunstmuseum Wolfsburg|Wolfsburg": {
   "automatisch": true,
@@ -1424,10 +1406,8 @@
   "website_automatisch": true
  },
  "MAKK – Museum für Angewandte Kunst Köln|Köln": {
-  "automatisch": true,
-  "uebersicht": "https://museenkoeln.de/museum-fuer-angewandte-kunst/",
-  "website": "museenkoeln.de",
-  "website_automatisch": true
+  "uebersicht": "https://makk.de/besuchen/ausstellungen/sonderausstellungen",
+  "website": "makk.de"
  },
  "MAXXI|Rom": {
   "automatisch": true,
@@ -1610,8 +1590,8 @@
   "website_automatisch": true
  },
  "Museum Angewandte Kunst|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/",
+  "website": "museumangewandtekunst.de"
  },
  "Museum Barberini|Potsdam": {
   "automatisch": true,
@@ -1658,8 +1638,7 @@
  "Museum Giersch der Goethe-Universität|Frankfurt am Main": {
   "automatisch": true,
   "uebersicht": "https://www.museum-giersch.de/",
-  "website": "museum-giersch.de",
-  "website_automatisch": true
+  "website": "mggu.de"
  },
  "Museum Haus Löwenberg|Gengenbach": {
   "automatisch": true,
@@ -1728,14 +1707,13 @@
   "website_automatisch": true
  },
  "Museum Sinclair-Haus|Bad Homburg": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://kunst-und-natur.de/museum-sinclair-haus/ausstellungen",
+  "website": "kunst-und-natur.de"
  },
  "Museum Villa Stuck|München": {
   "automatisch": true,
   "uebersicht": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/",
-  "website": "muenchen.de",
-  "website_automatisch": true
+  "website": "villastuck.de"
  },
  "Museum Voorlinden|Wassenaar": {
   "automatisch": true,
@@ -1768,8 +1746,7 @@
   "website_automatisch": true
  },
  "Museum der bildenden Künste|Leipzig": {
-  "automatisch": true,
-  "uebersicht": "https://mdbk.de/exhibitions/",
+  "uebersicht": "https://mdbk.de/ausstellungen/",
   "website": "mdbk.de",
   "website_automatisch": true
  },
@@ -1822,10 +1799,8 @@
   "website_automatisch": true
  },
  "Museum im Kleihues-Bau|Kornwestheim": {
-  "automatisch": true,
-  "uebersicht": "https://www.museen-kornwestheim.de/",
-  "website": "museen-kornwestheim.de",
-  "website_automatisch": true
+  "uebersicht": "https://museum-kleihues-bau.kornwestheim.de/start/ausstellungen.html",
+  "website": "museum-kleihues-bau.kornwestheim.de"
  },
  "Museum im Kulturspeicher (MiK)|Würzburg": {
   "automatisch": true,
@@ -1834,10 +1809,8 @@
   "website_automatisch": true
  },
  "Museum im Ritterhaus|Offenburg": {
-  "automatisch": true,
-  "uebersicht": "https://museum.offenburg.de/",
-  "website": "museum.offenburg.de",
-  "website_automatisch": true
+  "uebersicht": "https://museum-offenburg.de/ausstellungen/sonderausstellungen/",
+  "website": "museum-offenburg.de"
  },
  "Museum of Contemporary Art (Goulandris Foundation)|Andros": {
   "automatisch": true,
@@ -2103,7 +2076,8 @@
  },
  "Neues Kunstmuseum Tübingen|Tübingen": {
   "automatisch": true,
-  "uebersicht": "https://www.eventim.de/artist/"
+  "uebersicht": "https://www.eventim.de/artist/",
+  "website": "n-k-t.de"
  },
  "Neues Museum Nürnberg|Nürnberg": {
   "automatisch": true,
@@ -2120,8 +2094,7 @@
  "Ny Carlsberg Glyptotek|Kopenhagen": {
   "automatisch": true,
   "uebersicht": "https://artdaily.com/news/",
-  "website": "artdaily.com",
-  "website_automatisch": true
+  "website": "glyptoteket.com"
  },
  "OGR Torino|Turin": {
   "automatisch": true,
@@ -2360,8 +2333,7 @@
   "website_automatisch": true
  },
  "Sammlung Goetz|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.sammlung-goetz.de/exhibitions/",
+  "uebersicht": "https://www.sammlung-goetz.de/en/exhibitions/",
   "website": "sammlung-goetz.de",
   "website_automatisch": true
  },
@@ -2468,8 +2440,7 @@
   "website_automatisch": true
  },
  "Stadtgalerie Kiel|Kiel": {
-  "automatisch": true,
-  "uebersicht": "https://www.kiel.de/de/kultur_freizeit/kunst/",
+  "uebersicht": "https://www.kiel.de/de/kultur_freizeit/stadtgalerie/ausstellungsprogramm.php",
   "website": "kiel.de",
   "website_automatisch": true
  },
@@ -2520,10 +2491,8 @@
   "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
  },
  "Städel Museum|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://newsroom.staedelmuseum.de/en/node/",
-  "website": "newsroom.staedelmuseum.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.staedelmuseum.de/de/ausstellungen-programm",
+  "website": "staedelmuseum.de"
  },
  "Städtische Kunstgalerie Chania|Chania": {
   "automatisch": true,
@@ -2690,8 +2659,7 @@
   "uebersicht": "https://www.e-flux.com/announcements/6784948/"
  },
  "WestLicht|Wien": {
-  "automatisch": true,
-  "uebersicht": "https://www.westlicht.com/",
+  "uebersicht": "https://www.westlicht.com/westlicht/de/programm",
   "website": "westlicht.com",
   "website_automatisch": true
  },

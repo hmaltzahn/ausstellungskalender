@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1f7f8rp-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-1f7f8rp-20261013@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270412
 SUMMARY:Hyundai Commission: Tarek Atoui – Hold
 LOCATION:Tate Modern\, London
 DESCRIPTION:Kunst · Tate Modern\, London\nhttps://www.tate.org.uk/whats-on
- /tate-modern
-URL:https://www.tate.org.uk/whats-on/tate-modern
+ /tate-modern/tarek-atoui
+URL:https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

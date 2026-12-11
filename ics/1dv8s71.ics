@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1dv8s71-20261016@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20271004
+SUMMARY:Ganz rein! Jüdische Ritualbäder. Fotografien von Peter Seidel
+LOCATION:Mikwe Offenburg\, Glaserstraße 8\, 77652 Offenburg
+DESCRIPTION:Fotografie · Museum im Ritterhaus\, Offenburg\nAusweichort: Mi
+ kwe Offenburg\, Glaserstraße 8\, 77652 Offenburg (Pop-up-Ausstellung des 
+ Museums im Ritterhaus in der Offenburger Mikwe)\nhttps://museum-offenburg.
+ de/ausstellungen/sonderausstellungen/
+URL:https://museum-offenburg.de/ausstellungen/sonderausstellungen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

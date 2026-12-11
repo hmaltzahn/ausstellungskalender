@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1q6op80-20260903@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20270906
 SUMMARY:Sylvie Fleury. First Spaceship on Venus
 LOCATION:Museum der bildenden Künste\, Leipzig
-DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://ropac.
- net/news/3090-sylvie-fleury-first-spaceship-on-venus/
-URL:https://ropac.net/news/3090-sylvie-fleury-first-spaceship-on-venus/
+DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
+ e/en/exhibitions/sylvie-fleury/
+URL:https://mdbk.de/en/exhibitions/sylvie-fleury/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

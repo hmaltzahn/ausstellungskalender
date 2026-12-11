@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-fcvp6n-20260828@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20270222
 SUMMARY:Adler\, Orden\, Wahlurne. Redesigning Democratic Representation (De
  sign)
 LOCATION:Museum Angewandte Kunst\, Frankfurt am Main
 DESCRIPTION:Kunst · Museum Angewandte Kunst\, Frankfurt am Main\nhttps://w
- ww.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellun
- gen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
- e-ausstellungen/
+ ww.museumangewandtekunst.de/de/besuch/ausstellungen/adler-orden-wahlurne-r
+ edesigning-democratic-representation/
+URL:https://www.museumangewandtekunst.de/de/besuch/ausstellungen/adler-orde
+ n-wahlurne-redesigning-democratic-representation/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

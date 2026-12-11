@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1hm9i01-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-1hm9i01-20261015@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270131
 SUMMARY:Aus heiterem Himmel. Förderstipendien 2025/2026
 LOCATION:DZ BANK Kunststiftung\, Frankfurt am Main
 DESCRIPTION:Fotografie · DZ BANK Kunststiftung\, Frankfurt am Main\nhttps:
- //www.dzbank-kunststiftung.de/
-URL:https://www.dzbank-kunststiftung.de/
+ //kunststiftungdzbank.de/aus-heiterem-himmel-foerderstipendien-2025-2026/
+URL:https://kunststiftungdzbank.de/aus-heiterem-himmel-foerderstipendien-20
+ 25-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

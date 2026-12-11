@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-s02ap0-20260902@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20270315
 SUMMARY:Rockybeach@Altona. Aiga Rasch und ihre Detektive (Illustration)
 LOCATION:Altonaer Museum\, Hamburg
-DESCRIPTION:Kunst · Altonaer Museum\, Hamburg\nhttps://www.hamburg.de/kult
- ur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140
-URL:https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs
- -grafik--1138140
+DESCRIPTION:Kunst · Altonaer Museum\, Hamburg\nhttps://www.shmh.de/ausstel
+ lungen/rockybeachaltona-aiga-raschs-graphic-design/
+URL:https://www.shmh.de/ausstellungen/rockybeachaltona-aiga-raschs-graphic-
+ design/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

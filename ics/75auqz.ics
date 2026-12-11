@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-75auqz-20261031@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270329
 SUMMARY:Der Dackel. Eine Ikone geht Gassi
 LOCATION:Kunsthalle Bremen\, Bremen
 DESCRIPTION:Kunst · Kunsthalle Bremen\, Bremen\nhttps://www.kunsthalle-bre
- men.de/en/view/exhibitions/list/current
-URL:https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current
+ men.de/de/ausstellungen/der-dackel
+URL:https://www.kunsthalle-bremen.de/de/ausstellungen/der-dackel
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

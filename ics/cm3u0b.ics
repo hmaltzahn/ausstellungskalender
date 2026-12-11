@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-cm3u0b-20260913@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20270215
+SUMMARY:Tierstimmen. Kontakt durch Klang
+LOCATION:Museum Sinclair-Haus\, Bad Homburg
+DESCRIPTION:Kunst · Museum Sinclair-Haus\, Bad Homburg\nhttps://kunst-und-
+ natur.de/museum-sinclair-haus/ausstellungen/tierstimmen
+URL:https://kunst-und-natur.de/museum-sinclair-haus/ausstellungen/tierstimm
+ en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

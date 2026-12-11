@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1yu1ji2-20261212@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+UID:ak-165cl7f-20261212@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270222
-SUMMARY:Kunst mit Fotografie in der DDR. Ungebremste Selbstbewegungen
+SUMMARY:Ungebremste Selbstbewegungen – Kunst mit Fotografie in der DDR
 LOCATION:Stadtgalerie Kiel\, Kiel
 DESCRIPTION:Fotografie · Stadtgalerie Kiel\, Kiel\nhttps://www.kiel.de/de/
- kultur_freizeit/kunst/stadtgalerie.php
-URL:https://www.kiel.de/de/kultur_freizeit/kunst/stadtgalerie.php
+ kultur_freizeit/stadtgalerie/ausstellungsprogramm.php
+URL:https://www.kiel.de/de/kultur_freizeit/stadtgalerie/ausstellungsprogram
+ m.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

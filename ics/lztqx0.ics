@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-lztqx0-20261120@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270517
+SUMMARY:Bagri Commission: Gulnur Mukazhanova\, The Manifold of Memory
+LOCATION:The Whitworth\, Manchester
+DESCRIPTION:Kunst · The Whitworth\, Manchester\nhttps://www.whitworth.manc
+ hester.ac.uk/whats-on/exhibitions/gulnur-mukazhanova-the-manifold-of-memor
+ y/
+URL:https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/gulnur-muka
+ zhanova-the-manifold-of-memory/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

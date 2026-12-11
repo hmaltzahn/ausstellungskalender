@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-s050-20260520@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20270118
 SUMMARY:Elmgreen & Dragset: Stillleben mit Gemüse
 LOCATION:Städel Museum\, Frankfurt am Main
-DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://newsroom.s
- taedelmuseum.de/en/node/56
-URL:https://newsroom.staedelmuseum.de/en/node/56
+DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://www.staede
+ lmuseum.de/de/elmgreen-dragset
+URL:https://www.staedelmuseum.de/de/elmgreen-dragset
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

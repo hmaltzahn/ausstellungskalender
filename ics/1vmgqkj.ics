@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1vmgqkj-20261001@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270328
 SUMMARY:The Power of Fashion in the Roman Empire
 LOCATION:Ny Carlsberg Glyptotek\, Kopenhagen
-DESCRIPTION:Kunst · Ny Carlsberg Glyptotek\, Kopenhagen\nhttps://artdaily.
- com/news/187905
-URL:https://artdaily.com/news/187905
+DESCRIPTION:Kunst · Ny Carlsberg Glyptotek\, Kopenhagen\nhttps://glyptotek
+ et.com/exhibitions/upcoming-exhibitions/power-fashion
+URL:https://glyptoteket.com/exhibitions/upcoming-exhibitions/power-fashion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1isyw3i-20260906@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20270118
 SUMMARY:Michael Triegel. Jenseits des Sichtbaren
 LOCATION:Kunsthalle Schweinfurt\, Schweinfurt
-DESCRIPTION:Kunst · Kunsthalle Schweinfurt\, Schweinfurt\nhttps://museen-i
- n-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/16
- 310
-URL:https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schwei
- nfurt/exhibition/16310
+DESCRIPTION:Kunst · Kunsthalle Schweinfurt\, Schweinfurt\nhttps://www.kuns
+ thalle-schweinfurt.de/ausstellungen/sonderausstellungen/14102.Michael-Trie
+ gel.-Jenseits-des-Sichtbaren.html
+URL:https://www.kunsthalle-schweinfurt.de/ausstellungen/sonderausstellungen
+ /14102.Michael-Triegel.-Jenseits-des-Sichtbaren.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

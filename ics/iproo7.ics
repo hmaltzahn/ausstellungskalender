@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-iproo7-20261128@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270308
 SUMMARY:How to Design a Revolution. The Chilean Road to Design (Design)
 LOCATION:Museum Angewandte Kunst\, Frankfurt am Main
 DESCRIPTION:Kunst · Museum Angewandte Kunst\, Frankfurt am Main\nhttps://w
- ww.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellun
- gen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
- e-ausstellungen/
+ ww.museumangewandtekunst.de/de/besuch/ausstellungen/how-to-design-a-revolu
+ tion-the-chilean-road-to-design/
+URL:https://www.museumangewandtekunst.de/de/besuch/ausstellungen/how-to-des
+ ign-a-revolution-the-chilean-road-to-design/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-17izd4o-20261114@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270405
 SUMMARY:Richard Paul Lohse. Retrospektive
 LOCATION:Wilhelm-Hack-Museum\, Ludwigshafen
 DESCRIPTION:Kunst · Wilhelm-Hack-Museum\, Ludwigshafen\nhttps://www.wilhel
- mhack.museum/en/exhibitions/preview/richard-paul-lohse
-URL:https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohs
- e
+ mhack.museum/de/ausstellungen/aktuelle-ausstellungen/richard-paul-lohse-re
+ trospektive
+URL:https://www.wilhelmhack.museum/de/ausstellungen/aktuelle-ausstellungen/
+ richard-paul-lohse-retrospektive
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

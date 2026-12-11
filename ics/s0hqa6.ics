@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-s0hqa6-20261112@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20270301
+SUMMARY:Napoli tra i Borbone e la Belle Époque. Arte e impresa\, nascita d
+ i una capitale moderna
+LOCATION:Museo e Real Bosco di Capodimonte\, Neapel
+DESCRIPTION:Kunst · Museo e Real Bosco di Capodimonte\, Neapel\nhttps://ca
+ podimonte.cultura.gov.it/apre-la-mostra-napoli-tra-i-borbone-e-la-belle-ep
+ oque-arte-e-impresa-nascita-di-una-capitale-moderna/
+URL:https://capodimonte.cultura.gov.it/apre-la-mostra-napoli-tra-i-borbone-
+ e-la-belle-epoque-arte-e-impresa-nascita-di-una-capitale-moderna/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

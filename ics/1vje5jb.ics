@@ -4,16 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1vje5jb-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-1vje5jb-20261029@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20270329
 SUMMARY:Moritz Wondrak. Erinnerungsmacher – das Übriggebliebene 1933–4
  5
 LOCATION:Alte Synagoge Essen\, Essen
 DESCRIPTION:Fotografie · Alte Synagoge Essen\, Essen\nhttps://www.essen.de
- /alte-synagoge
-URL:https://www.essen.de/alte-synagoge
+ /leben/kultur_/alte_synagoge/ausstellungen_startseite.de.html
+URL:https://www.essen.de/leben/kultur_/alte_synagoge/ausstellungen_startsei
+ te.de.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

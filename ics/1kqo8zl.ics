@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1kqo8zl-20261119@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270405
 SUMMARY:Verschlusssache. Mittelalterliche Schränke und ihre heiligen Konte
  xte
 LOCATION:Dommuseum Frankfurt\, Frankfurt am Main
-DESCRIPTION:Kunst · Dommuseum Frankfurt\, Frankfurt am Main\nhttps://www.m
- useumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
- e-ausstellungen/
+DESCRIPTION:Kunst · Dommuseum Frankfurt\, Frankfurt am Main\nhttps://dommu
+ seum-frankfurt.de/2026/verschlusssache-mittelalterliche-schraenke-und-ihre
+ -heiligen-kontexte
+URL:https://dommuseum-frankfurt.de/2026/verschlusssache-mittelalterliche-sc
+ hraenke-und-ihre-heiligen-kontexte
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

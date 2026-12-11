@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-ph6b0z-20261212@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270329
 SUMMARY:71. Internationale Kinderbuchausstellung. Die Nacht (Illustration)
 LOCATION:Klingspor Museum\, Offenbach am Main
-DESCRIPTION:Kunst · Klingspor Museum\, Offenbach am Main\nhttps://www.muse
- umsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorscha
- u-ausstellungen/
+DESCRIPTION:Kunst · Klingspor Museum\, Offenbach am Main\nhttps://www.offe
+ nbach.de/microsite/klingspor_museum/ausstellungen/content-ii.24-kinderbuch
+ ausstellung-dezember-2026-nacht.php
+URL:https://www.offenbach.de/microsite/klingspor_museum/ausstellungen/conte
+ nt-ii.24-kinderbuchausstellung-dezember-2026-nacht.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

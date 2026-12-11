@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-uz0bnv-20260725@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20270405
+SUMMARY:Reiner Michelfelder – ars dynografia. Experimentelle Fotografie d
+ er 1960er und 1970er Jahre
+LOCATION:Museum im Kleihues-Bau\, Kornwestheim
+DESCRIPTION:Fotografie · Museum im Kleihues-Bau\, Kornwestheim\nhttps://mu
+ seum-kleihues-bau.kornwestheim.de/start/ausstellungen/reiner+michelfelder+
+ _+ars+dynografia_+experimentelle+fotografie+der+1960er+und+1970er+jahre.ht
+ ml
+URL:https://museum-kleihues-bau.kornwestheim.de/start/ausstellungen/reiner+
+ michelfelder+_+ars+dynografia_+experimentelle+fotografie+der+1960er+und+19
+ 70er+jahre.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

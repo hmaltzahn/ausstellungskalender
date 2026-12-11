@@ -359,18 +359,18 @@
 "start": "2026-05-20",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://newsroom.staedelmuseum.de/en/node/56",
+"quelle": "https://www.staedelmuseum.de/de/elmgreen-dragset",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Maria Magdalena. Sünde. Beten. Lieben.",
+"titel": "Maria Magdalena. Sin. Pray. Love.",
 "ort": "Städel Museum",
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-09-17",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://newsroom.staedelmuseum.de/en/node/56",
+"quelle": "https://www.staedelmuseum.de/de/maria-magdalena",
 "erfasst": "2026-12-01"
 },
 {
@@ -1195,10 +1195,10 @@
 "start": "2026-11-17",
 "ende": "2027-04-30",
 "art": "Fotografie",
-"quelle": "https://www.sammlung-goetz.de/exhibitions/jeff-wall/",
+"quelle": "https://www.sammlung-goetz.de/en/exhibitions/jeff-wall/",
 "erfasst": "2026-12-01",
 "ausweichort": "Sammlung Goetz /Schaufenster, Pacellistraße 5, 80333 München",
-"hinweis": "Stammhaus in Oberföhring wegen Sanierung geschlossen"
+"hinweis": "Ausstellungsgebäude in Oberföhring dauerhaft geschlossen"
 },
 {
 "titel": "Japanese Women Artists after 1945",
@@ -1483,7 +1483,7 @@
 "start": "2026-12-02",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://newsroom.staedelmuseum.de/system/files_force/field/file/2026/st_press_exhibition_preview_2026_outlook_2027.pdf",
+"quelle": "https://www.staedelmuseum.de/de/surface",
 "erfasst": "2026-12-01"
 },
 {
@@ -1498,14 +1498,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "DEEP FIELD. Measuring the unimaginable",
+"titel": "Deep Field. Die Vermessung des Unvorstellbaren",
 "ort": "Museum Giersch der Goethe-Universität",
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-11-06",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.museum-giersch.de/",
+"quelle": "https://www.mggu.de/ausstellungen/deep-field/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1868,7 +1868,7 @@
 "start": "2026-10-16",
 "ende": "2027-02-25",
 "art": "Fotografie",
-"quelle": "https://www.alexander-tutsek-stiftung.de/",
+"quelle": "https://atstiftung.de/ausstellungen/photography-in-flux/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1967,7 +1967,7 @@
 "start": "2026-11-20",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://www.centrepompidou.fr/en/lieu/hamburger-kunsthalle",
+"quelle": "https://www.hamburger-kunsthalle.de/de/ausstellungen/unstable-media-21st-century",
 "erfasst": "2026-12-01"
 },
 {
@@ -3093,14 +3093,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "The Manifold of Memory: Detail Within Detail (Bagri Commission)",
+"titel": "Bagri Commission: Gulnur Mukazhanova, The Manifold of Memory",
 "ort": "The Whitworth",
 "stadt": "Manchester",
 "land": "UK",
 "start": "2026-11-20",
-"ende": "2027-05-02",
+"ende": "2027-05-16",
 "art": "Kunst",
-"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/bagri-commission-2026/",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/gulnur-mukazhanova-the-manifold-of-memory/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3170,14 +3170,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Napoli tra i Borbone e la Belle Époque",
+"titel": "Napoli tra i Borbone e la Belle Époque. Arte e impresa, nascita di una capitale moderna",
 "ort": "Museo e Real Bosco di Capodimonte",
 "stadt": "Neapel",
 "land": "IT",
 "start": "2026-11-12",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://capodimonte.cultura.gov.it/",
+"quelle": "https://capodimonte.cultura.gov.it/apre-la-mostra-napoli-tra-i-borbone-e-la-belle-epoque-arte-e-impresa-nascita-di-una-capitale-moderna/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3815,7 +3815,7 @@
 "start": "2026-02-25",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.kunsthalle-bremen.de/en/view/exhibitions/exb-page/remix-photography",
+"quelle": "https://www.kunsthalle-bremen.de/de/ausstellungen/remix-photo",
 "erfasst": "2026-12-01"
 },
 {
@@ -3826,7 +3826,7 @@
 "start": "2026-10-31",
 "ende": "2027-03-28",
 "art": "Kunst",
-"quelle": "https://www.kunsthalle-bremen.de/en/view/exhibitions/list/current",
+"quelle": "https://www.kunsthalle-bremen.de/de/ausstellungen/der-dackel",
 "erfasst": "2026-12-01"
 },
 {
@@ -3936,7 +3936,7 @@
 "start": "2026-03-10",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://www.munich.travel/artikel/kunst-kultur/ausstellungen-2026-2027",
+"quelle": "https://www.lenbachhaus.de/en/program/exhibitions/details/ueber-die-welt-hinaus-der-blaue-reiter",
 "erfasst": "2026-12-01"
 },
 {
@@ -4057,7 +4057,7 @@
 "start": "2026-11-28",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/how-to-design-a-revolution-the-chilean-road-to-design/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4068,7 +4068,7 @@
 "start": "2026-11-08",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/civic-city-design-poetik-und-widerstand-in-relation/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4079,7 +4079,7 @@
 "start": "2026-08-28",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/adler-orden-wahlurne-redesigning-democratic-representation/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4090,7 +4090,7 @@
 "start": "2026-11-12",
 "ende": "2027-08-15",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/meet-asian-art-shibui-eine-kultur-jenseits-der-grenzen/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4101,7 +4101,7 @@
 "start": "2026-10-30",
 "ende": "2027-03-29",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://caricatura-museum.de/ausstellungen/caricatura-salon/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4112,7 +4112,7 @@
 "start": "2026-06-27",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://caricatura-museum.de/ausstellungen/sonderausstellung/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4134,7 +4134,7 @@
 "start": "2026-11-06",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://freies-deutsches-hochstift.de/unheimliches-in-werken-der-heidelberger-sammlung-prinzhorn/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4156,7 +4156,7 @@
 "start": "2025-06-17",
 "ende": "2027-08-31",
 "art": "Fotografie",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.stadtgeschichte-ffm.de/de/veranstaltungen/ausstellungen/706/frankfurt-went-west-mickey-bohnacker-fotografien-1945-1965",
 "erfasst": "2026-12-01"
 },
 {
@@ -4167,18 +4167,18 @@
 "start": "2026-11-19",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://dommuseum-frankfurt.de/2026/verschlusssache-mittelalterliche-schraenke-und-ihre-heiligen-kontexte",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Tierstimmen",
+"titel": "Tierstimmen. Kontakt durch Klang",
 "ort": "Museum Sinclair-Haus",
 "stadt": "Bad Homburg",
 "land": "DE",
 "start": "2026-09-13",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://kunst-und-natur.de/museum-sinclair-haus/ausstellungen/tierstimmen",
 "erfasst": "2026-12-01"
 },
 {
@@ -4222,7 +4222,7 @@
 "start": "2026-12-12",
 "ende": "2027-03-28",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/",
+"quelle": "https://www.offenbach.de/microsite/klingspor_museum/ausstellungen/content-ii.24-kinderbuchausstellung-dezember-2026-nacht.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -4352,20 +4352,20 @@
 "stadt": "Hamburg",
 "land": "DE",
 "start": "2027-06-04",
-"ende": null,
+"ende": "2027-10-03",
 "art": "Kunst",
-"quelle": "https://www.hamburg.de/kultur/ausstellung",
+"quelle": "https://www.hamburger-kunsthalle.de/de/ausstellungen/almut-heise",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Time after Time",
+"titel": "Time After Time",
 "ort": "Hamburger Kunsthalle",
 "stadt": "Hamburg",
 "land": "DE",
 "start": "2027-06-25",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://www.hamburg.de/kultur/ausstellung",
+"quelle": "https://www.hamburger-kunsthalle.de/de/ausstellungen/time-after-time",
 "erfasst": "2026-12-01"
 },
 {
@@ -4398,7 +4398,7 @@
 "start": "2026-09-02",
 "ende": "2027-03-14",
 "art": "Kunst",
-"quelle": "https://www.hamburg.de/kultur/ausstellung/rockybeach-altona-aiga-raschs-grafik--1138140",
+"quelle": "https://www.shmh.de/ausstellungen/rockybeachaltona-aiga-raschs-graphic-design/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4409,7 +4409,7 @@
 "start": "2026-10-22",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.eventim.de/artist/ronnie-wood-the-artist/",
+"quelle": "https://www.n-k-t.de/ronnie-wood-the-artist/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4497,7 +4497,7 @@
 "start": "2026-11-14",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.wilhelmhack.museum/en/exhibitions/preview/richard-paul-lohse",
+"quelle": "https://www.wilhelmhack.museum/de/ausstellungen/aktuelle-ausstellungen/richard-paul-lohse-retrospektive",
 "erfasst": "2026-12-01"
 },
 {
@@ -4616,7 +4616,7 @@
 "stadt": "München",
 "land": "DE",
 "start": "2026-10-29",
-"ende": null,
+"ende": "2027-03-29",
 "art": "Kunst",
 "quelle": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo",
 "erfasst": "2026-12-01"
@@ -5128,14 +5128,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Kunst mit Fotografie in der DDR. Ungebremste Selbstbewegungen",
+"titel": "Ungebremste Selbstbewegungen – Kunst mit Fotografie in der DDR",
 "ort": "Stadtgalerie Kiel",
 "stadt": "Kiel",
 "land": "DE",
 "start": "2026-12-12",
 "ende": "2027-02-21",
 "art": "Fotografie",
-"quelle": "https://www.kiel.de/de/kultur_freizeit/kunst/stadtgalerie.php",
+"quelle": "https://www.kiel.de/de/kultur_freizeit/stadtgalerie/ausstellungsprogramm.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -5209,10 +5209,10 @@
 "ort": "Ernst Leitz Museum",
 "stadt": "Wetzlar",
 "land": "DE",
-"start": null,
+"start": "2026-10-09",
 "ende": "2027-02-18",
 "art": "Fotografie",
-"quelle": "https://www.ernst-leitz-museum.de/",
+"quelle": "https://www.leicawelt.com/en/exhibition/leica-oskar-barnack-award-2026",
 "erfasst": "2026-12-01"
 },
 {
@@ -5298,10 +5298,10 @@
 "ort": "Alte Synagoge Essen",
 "stadt": "Essen",
 "land": "DE",
-"start": null,
+"start": "2026-10-29",
 "ende": "2027-03-28",
 "art": "Fotografie",
-"quelle": "https://www.essen.de/alte-synagoge",
+"quelle": "https://www.essen.de/leben/kultur_/alte_synagoge/ausstellungen_startseite.de.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -5376,10 +5376,10 @@
 "ort": "Die Photographische Sammlung / SK Stiftung Kultur",
 "stadt": "Köln",
 "land": "DE",
-"start": null,
+"start": "2026-09-11",
 "ende": "2027-01-24",
 "art": "Fotografie",
-"quelle": "https://www.photographie-sk-kultur.de/",
+"quelle": "https://photographie-stiftungkultur.de/ausstellungen/detail/94-august-sander-zum-150-geburtstag",
 "erfasst": "2026-12-01"
 },
 {
@@ -5387,10 +5387,10 @@
 "ort": "MAKK – Museum für Angewandte Kunst Köln",
 "stadt": "Köln",
 "land": "DE",
-"start": null,
+"start": "2026-06-11",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://museenkoeln.de/museum-fuer-angewandte-kunst/",
+"quelle": "https://makk.de/besuchen/ausstellungen/sonderausstellungen/der-architektonische-blick-epochal-global",
 "erfasst": "2026-12-01"
 },
 {
@@ -5464,10 +5464,10 @@
 "ort": "DZ BANK Kunststiftung",
 "stadt": "Frankfurt am Main",
 "land": "DE",
-"start": null,
+"start": "2026-10-15",
 "ende": "2027-01-30",
 "art": "Fotografie",
-"quelle": "https://www.dzbank-kunststiftung.de/",
+"quelle": "https://kunststiftungdzbank.de/aus-heiterem-himmel-foerderstipendien-2025-2026/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5537,14 +5537,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Reiner Michelfelder. Experimentelle Fotografie der 1960er und 1970er Jahre",
+"titel": "Reiner Michelfelder – ars dynografia. Experimentelle Fotografie der 1960er und 1970er Jahre",
 "ort": "Museum im Kleihues-Bau",
 "stadt": "Kornwestheim",
 "land": "DE",
-"start": null,
+"start": "2026-07-25",
 "ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://www.museen-kornwestheim.de/",
+"quelle": "https://museum-kleihues-bau.kornwestheim.de/start/ausstellungen/reiner+michelfelder+_+ars+dynografia_+experimentelle+fotografie+der+1960er+und+1970er+jahre.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -5603,15 +5603,17 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Peter Seidel. Ganz rein!",
+"titel": "Ganz rein! Jüdische Ritualbäder. Fotografien von Peter Seidel",
 "ort": "Museum im Ritterhaus",
 "stadt": "Offenburg",
 "land": "DE",
-"start": null,
-"ende": null,
+"start": "2026-10-16",
+"ende": "2027-10-03",
 "art": "Fotografie",
-"quelle": "https://museum.offenburg.de/",
-"erfasst": "2026-12-01"
+"quelle": "https://museum-offenburg.de/ausstellungen/sonderausstellungen/",
+"erfasst": "2026-12-01",
+"ausweichort": "Mikwe Offenburg, Glaserstraße 8, 77652 Offenburg",
+"hinweis": "Pop-up-Ausstellung des Museums im Ritterhaus in der Offenburger Mikwe"
 },
 {
 "titel": "Tom Hegen. Terra Extract. Spuren der Menschen",
@@ -5739,10 +5741,10 @@
 "ort": "Kunstmuseum Thurgau",
 "stadt": "Warth",
 "land": "CH",
-"start": null,
+"start": "2026-09-13",
 "ende": "2027-02-21",
 "art": "Fotografie",
-"quelle": "https://kunstmuseum.ch/",
+"quelle": "https://kunstmuseum.tg.ch/de/sammlung/ausstellungen/ausstellung.html/7912/exhibition/155",
 "erfasst": "2026-12-01"
 },
 {
@@ -5849,10 +5851,10 @@
 "ort": "Foto Arsenal Wien",
 "stadt": "Wien",
 "land": "AT",
-"start": null,
+"start": "2026-09-19",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.foto-arsenal-wien.at/",
+"quelle": "https://www.fotoarsenalwien.at/de/ausstellung/zanele-muholi",
 "erfasst": "2026-12-01"
 },
 {
@@ -5896,7 +5898,7 @@
 "start": "2026-12-04",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.westlicht.com/",
+"quelle": "https://www.ostlicht.org/westlicht/en/program/exhibitions/falschewahrheiten",
 "erfasst": "2026-12-01"
 },
 {
@@ -6332,14 +6334,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "The Architect & The Housewife",
+"titel": "The Architect & The Housewife: Cleaning the House, Building the Future",
 "ort": "Groninger Museum",
 "stadt": "Groningen",
 "land": "NL",
 "start": "2026-09-19",
 "ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.groningermuseum.nl/en/art/exhibitions/the-architect-the-housewife-cleaning-the-house-building-the-future",
+"quelle": "https://www.groningermuseum.nl/en-GB/the-architect-and-the-housewife",
 "erfasst": "2026-12-01"
 },
 {
@@ -6348,9 +6350,9 @@
 "stadt": "Groningen",
 "land": "NL",
 "start": "2026-09-19",
-"ende": "2027-03-14",
+"ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.groningermuseum.nl/en/art/exhibitions/new-light-1-ani-schulze-the-convent-of-pleasure",
+"quelle": "https://www.groningermuseum.nl/en-GB/ani-schulze-the-convent-of-pleasure",
 "erfasst": "2026-12-01"
 },
 {
@@ -6666,10 +6668,10 @@
 "ort": "Tate Modern",
 "stadt": "London",
 "land": "UK",
-"start": null,
+"start": "2026-10-13",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.tate.org.uk/whats-on/tate-modern",
+"quelle": "https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui",
 "erfasst": "2026-12-01"
 },
 {
@@ -6702,7 +6704,7 @@
 "start": "2026-11-12",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.tate.org.uk/press/press-releases/vanessa-bell--duncan-grant-inside-bloomsbury",
+"quelle": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
 "erfasst": "2026-12-01"
 },
 {
@@ -6713,7 +6715,7 @@
 "start": "2027-03-26",
 "ende": "2027-08-22",
 "art": "Kunst",
-"quelle": "https://www.tate.org.uk/whats-on?daterange=next30",
+"quelle": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce",
 "erfasst": "2026-12-01"
 },
 {
@@ -7283,9 +7285,9 @@
 "stadt": "Kopenhagen",
 "land": "DK",
 "start": "2026-10-01",
-"ende": "2027-03-31",
+"ende": "2027-03-27",
 "art": "Kunst",
-"quelle": "https://artdaily.com/news/187905",
+"quelle": "https://glyptoteket.com/exhibitions/upcoming-exhibitions/power-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -7305,9 +7307,9 @@
 "stadt": "Düsseldorf",
 "land": "DE",
 "start": "2026-10-17",
-"ende": "2027-01-17",
+"ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.visitduesseldorf.de/en/calendar-of-events/gregor-schneider-house-u-r-2026-7e142c31ce",
+"quelle": "https://www.kunsthalle-duesseldorf.de/ausstellungen/gregor_schneider/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7384,7 +7386,7 @@
 "start": "2026-09-03",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://ropac.net/news/3090-sylvie-fleury-first-spaceship-on-venus/",
+"quelle": "https://mdbk.de/en/exhibitions/sylvie-fleury/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7747,7 +7749,7 @@
 "start": "2026-09-06",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/16310",
+"quelle": "https://www.kunsthalle-schweinfurt.de/ausstellungen/sonderausstellungen/14102.Michael-Triegel.-Jenseits-des-Sichtbaren.html",
 "erfasst": "2026-12-01"
 },
 {

@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1clfvyg-20261106@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+UID:ak-mel567-20261106@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270531
-SUMMARY:DEEP FIELD. Measuring the unimaginable
+SUMMARY:Deep Field. Die Vermessung des Unvorstellbaren
 LOCATION:Museum Giersch der Goethe-Universität\, Frankfurt am Main
 DESCRIPTION:Kunst · Museum Giersch der Goethe-Universität\, Frankfurt am 
- Main\nhttps://www.museum-giersch.de/
-URL:https://www.museum-giersch.de/
+ Main\nhttps://www.mggu.de/ausstellungen/deep-field/
+URL:https://www.mggu.de/ausstellungen/deep-field/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

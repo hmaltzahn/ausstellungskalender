@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1xaet4-20261106@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
+DTSTAMP:20261211T050134Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270222
 SUMMARY:Unheimliches in Werken der Heidelberger Sammlung Prinzhorn
 LOCATION:Deutsches Romantik-Museum\, Frankfurt am Main
 DESCRIPTION:Kunst · Deutsches Romantik-Museum\, Frankfurt am Main\nhttps:/
- /www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstell
- ungen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
- e-ausstellungen/
+ /freies-deutsches-hochstift.de/unheimliches-in-werken-der-heidelberger-sam
+ mlung-prinzhorn/
+URL:https://freies-deutsches-hochstift.de/unheimliches-in-werken-der-heidel
+ berger-sammlung-prinzhorn/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

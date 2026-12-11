@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-cq4soq-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T002512Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-cq4soq-20260913@hmaltzahn.github.io
+DTSTAMP:20261211T050134Z
+DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20270222
 SUMMARY:Simone Kappeler. nature vivante
 LOCATION:Kunstmuseum Thurgau\, Warth
 DESCRIPTION:Fotografie · Kunstmuseum Thurgau\, Warth\nhttps://kunstmuseum.
- ch/
-URL:https://kunstmuseum.ch/
+ tg.ch/de/sammlung/ausstellungen/ausstellung.html/7912/exhibition/155
+URL:https://kunstmuseum.tg.ch/de/sammlung/ausstellungen/ausstellung.html/79
+ 12/exhibition/155
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
