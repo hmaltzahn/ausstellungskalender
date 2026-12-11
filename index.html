@@ -374,7 +374,7 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',bl:'',cities:new Set(),q:'',merk:false};
+const st={art:'alle',typ:'alle',zeit:'alle',datum:'',land:'alle',lk:'',bl:[],cities:new Set(),q:'',merk:false};
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 // Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
@@ -415,7 +415,7 @@ const isNeu=x=>!!x.erfasst&&x.erfasst>GRUNDBESTAND&&x.erfasst>=neuGrenze();
 const neuItems=()=>data.filter(x=>isLive(x)&&isNeu(x));
 const neuUnseen=()=>neuItems().filter(x=>!neuSeen.has(kid(x)));
 const newsUnseen=()=>{const l=lsGet('ak-news-seen')||'';return news.filter(n=>n.datum>l)};
-try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[])})}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){Object.assign(st,s,{cities:new Set(s.cities||[]),bl:Array.isArray(s.bl)?s.bl:(s.bl?[s.bl]:[])})}}catch(e){}
 // ---------- In meiner Nähe (Standort bleibt nur im Speicher dieser Seite) ----------
 let orte={},near=null;
 fetch('data/orte.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{orte=j}).catch(()=>{});
@@ -485,8 +485,12 @@ function match(x,ohneStadt,ohneLand){
   if(st.land==='DE'&&x.land!=='DE')return false;
   if(st.land==='EU'&&x.land==='DE')return false;
   if(!ohneLand&&st.land==='EU'&&st.lk&&x.land!==st.lk)return false;
-  if(!ohneLand&&st.land==='DE'&&st.bl&&BL[x.stadt]!==st.bl)return false;
-  if(!ohneStadt&&st.cities.size&&!st.cities.has(x.stadt))return false;
+  if(!ohneLand&&st.land==='DE'&&st.bl.length&&!st.bl.includes(BL[x.stadt]))return false;
+  if(!ohneStadt&&st.cities.size){
+    // Mit Bundesländern: eine gewählte Stadt grenzt nur ihr eigenes Bundesland ein, Länder ohne gewählte Stadt zählen ganz
+    if(st.land==='DE'&&st.bl.length){const b=BL[x.stadt];if([...st.cities].some(c=>BL[c]===b)&&!st.cities.has(x.stadt))return false}
+    else if(!st.cities.has(x.stadt))return false;
+  }
   }
   const running=(!s||s<=today)&&(!e||e>=today);
   if(st.zeit==='jetzt'&&!running)return false;
@@ -541,18 +545,18 @@ const BLKURZ={'Nordrhein-Westfalen':'NRW','Baden-Württemberg':'Baden-Württ.','
 fetch('data/bundeslaender.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{BL=j;if(data.length)render()}).catch(()=>{});
 function renderBL(){
   const grp=document.getElementById('blGrp');
-  if(st.land!=='DE'||near){grp.style.display='none';if(st.land!=='DE')st.bl='';return}
+  if(st.land!=='DE'||near){grp.style.display='none';if(st.land!=='DE')st.bl=[];return}
   grp.style.display='';
   const cnt={};data.filter(x=>match(x,true,true)).forEach(x=>{const b=BL[x.stadt];if(b)cnt[b]=(cnt[b]||0)+1});
-  if(st.bl&&!(st.bl in cnt))cnt[st.bl]=0;
+  st.bl.forEach(b=>{if(!(b in cnt))cnt[b]=0});
   const sorted=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b,'de'));
   const viele=sorted.length>TOP_BL+2;
   let namen=(!viele||alleBL)?sorted:sorted.slice(0,TOP_BL);
-  if(st.bl&&!namen.includes(st.bl))namen=namen.concat(st.bl);
-  const chip=b=>`<button class="chip city" data-bl="${esc(b)}" aria-pressed="${st.bl===b}" type="button" title="${esc(b)}">${esc(BLKURZ[b]||b)}<span class="n">${cnt[b]}</span></button>`;
+  st.bl.forEach(b=>{if(!namen.includes(b))namen=namen.concat(b)});
+  const chip=b=>`<button class="chip city" data-bl="${esc(b)}" aria-pressed="${st.bl.includes(b)}" type="button" title="${esc(b)}">${esc(BLKURZ[b]||b)}<span class="n">${cnt[b]}</span></button>`;
   const mehr=viele?`<button class="chip more-cities" id="moreBL" type="button" aria-expanded="${alleBL}">${alleBL?'▴ Weniger anzeigen':`+ ${sorted.length-TOP_BL} weitere`}</button>`:'';
-  document.getElementById('bls').innerHTML=`<button class="chip city" data-bl="" aria-pressed="${!st.bl}" type="button">Alle</button>`+namen.map(chip).join('')+mehr;
-  document.getElementById('cityLbl').textContent=st.bl?'Stadt in '+st.bl:'Stadt';
+  document.getElementById('bls').innerHTML=`<button class="chip city" data-bl="" aria-pressed="${!st.bl.length}" type="button">Alle</button>`+namen.map(chip).join('')+mehr;
+  document.getElementById('cityLbl').textContent=!st.bl.length?'Stadt':st.bl.length<=2?'Stadt in '+st.bl.join(' und '):'Stadt in '+st.bl.length+' Bundesländern';
 }
 let alleStaedte=false;
 const TOP_STAEDTE=12;
@@ -621,8 +625,8 @@ function render(){
     if(st.zeit==='vorbei')add('zeit','Vorbei');
     if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
     if(st.zeit==='bald')add('zeit','Endet in 30 Tagen');
-    if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl)add('bl',st.bl);else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
-     [...st.cities].forEach(c=>add('city:'+c,c))}
+    if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl.length){st.bl.forEach(b=>{const cs=[...st.cities].filter(c=>BL[c]===b);if(cs.length)cs.forEach(c=>add('city:'+c,(BLKURZ[b]||b)+': '+c));else add('bl:'+b,b)})}else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
+     [...st.cities].filter(c=>!(st.land==='DE'&&st.bl.includes(BL[c]))).forEach(c=>add('city:'+c,c))}
    }
    if(P.length>=2)P.push('<button class="linkbtn" data-pclear="all" type="button">Alle löschen</button>');
    document.getElementById('aPills').innerHTML=P.join('');}
@@ -666,18 +670,22 @@ document.addEventListener('click',ev=>{
   if(b.dataset.art){st.art=b.dataset.art}
   else if(b.dataset.typ){st.typ=b.dataset.typ}
   else if(b.dataset.zeit){st.zeit=b.dataset.zeit;st.datum=''}
-  else if(b.dataset.land){st.land=b.dataset.land;st.lk='';st.bl='';st.cities.clear()}
+  else if(b.dataset.land){st.land=b.dataset.land;st.lk='';st.bl=[];st.cities.clear()}
   else if(b.id==='moreLands'){alleLaender=!alleLaender;renderLands();return}
   else if(b.dataset.lk!==undefined){const c=b.dataset.lk;st.lk=(!c||st.lk===c)?'':c;st.cities.clear()}
-  else if(b.dataset.bl!==undefined){const c=b.dataset.bl;st.bl=(!c||st.bl===c)?'':c;st.cities.clear()}
+  else if(b.dataset.bl!==undefined){const c=b.dataset.bl;
+    if(!c){st.bl=[];st.cities.clear()}
+    else if(st.bl.includes(c)){st.bl=st.bl.filter(x=>x!==c);[...st.cities].forEach(x=>{if(BL[x]===c)st.cities.delete(x)})}
+    else{if(!st.bl.length)st.cities.clear();st.bl=st.bl.concat(c)}}
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.id==='moreBL'){alleBL=!alleBL;renderBL();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl='';st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='alle';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.dataset.pclear){const k=b.dataset.pclear;
     if(k==='all'){document.getElementById('reset').click();return}
     if(k==='art')st.art='alle';else if(k==='typ')st.typ='alle';else if(k==='zeit'){st.zeit='alle';st.datum='';dIn.value=''}
-    else if(k==='lk')st.lk='';else if(k==='bl'){st.bl='';st.cities.clear()}else if(k==='land'){st.land='alle';st.lk=''}else if(k.startsWith('city:'))st.cities.delete(k.slice(5))}
+    else if(k==='lk')st.lk='';else if(k.startsWith('bl:')){const b=k.slice(3);st.bl=st.bl.filter(x=>x!==b)}else if(k==='land'){st.land='alle';st.lk='';st.bl=[]}
+    else if(k.startsWith('city:')){const c=k.slice(5);st.cities.delete(c);const b=BL[c];if(st.land==='DE'&&st.bl.includes(b)&&![...st.cities].some(x=>BL[x]===b))st.bl=st.bl.filter(x=>x!==b)}}
   else if(b.id==='copyAbo'){
     const done=t=>{document.getElementById('copied').textContent=t};
     try{navigator.clipboard.writeText(ABO).then(()=>done('Kopiert. In Google Kalender unter „Per URL“ einfügen.'),()=>done(ABO))}catch(e){done(ABO)}
