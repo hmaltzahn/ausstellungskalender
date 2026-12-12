@@ -773,7 +773,7 @@ dIn.addEventListener('change',()=>{st.merk=false;st.watch=false;st.neu=false;st.
 // ---------- Merkliste als PDF ----------
 const lat=t=>String(t??'').replace(/[‘’]/g,"'").replace(/[“”„]/g,'"').replace(/[^\x00-\xff–—€…•]/g,c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\x00-\xff]/g,'')||'?');
 function loadJsPdf(){return new Promise((ok,no)=>{if(window.jspdf)return ok();const sc=document.createElement('script');
-  sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
+  sc.src='vendor/jspdf.umd.min.js';sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)})}
 const msg=t=>{document.getElementById('merkMsg').textContent=t;const s=document.getElementById('shMsg');if(s&&!document.getElementById('shareSheet').hidden)s.textContent=t};
 // ---------- Merkliste als Text teilen ----------
 let shareText='',shareTitle='Meine Merkliste: Ausstellungen';
@@ -834,7 +834,7 @@ async function merkPdf(){
     .sort((a,b)=>(pd(a.start)||today)-(pd(b.start)||today)||(pd(a.ende)||9e15)-(pd(b.ende)||9e15));
   if(!items.length){msg('Die Merkliste ist leer.');return}
   msg('PDF wird erstellt …');
-  try{await loadJsPdf()}catch(e){msg('PDF-Bibliothek nicht erreichbar, Druckansicht wird geöffnet.');document.getElementById('shareSheet').hidden=true;st.merk=true;render();setTimeout(()=>window.print(),300);return}
+  try{await loadJsPdf()}catch(e){msg('PDF-Erzeugung nicht möglich, Druckansicht wird geöffnet.');document.getElementById('shareSheet').hidden=true;st.merk=true;render();setTimeout(()=>window.print(),300);return}
   const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});
   const W=210,M=18,CW=W-2*M;let y=M;
   const KUNST=[31,69,209],FOTO=[181,116,26],INK=[20,20,20],MUTE=[107,107,102];
