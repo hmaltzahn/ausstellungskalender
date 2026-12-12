@@ -804,8 +804,8 @@ function openShare(heading,subject,withPdf){
 function merkShare(){
   shareText=merkText();
   if(!shareText){msg('Die Merkliste enthält keine laufenden oder kommenden Ausstellungen.');return}
-  shareTitle='Meine Merkliste: Ausstellungen';
-  openShare('Merkliste verschicken','Ausstellungen: meine Merkliste',true);
+  shareTitle=`Merkliste Ausstellungen, Stand ${today.toLocaleDateString('de-DE')}`;
+  openShare('Merkliste verschicken',shareTitle,true);
 }
 function oneShare(x){
   const s=pd(x.start),e=pd(x.ende);
@@ -815,8 +815,8 @@ function oneShare(x){
   if(x.quelle)lines.push('Mehr Informationen: '+x.quelle);
   lines.push('','Gefunden im Ausstellungskalender: https://hmaltzahn.github.io/ausstellungskalender/');
   shareText=lines.join('\n');
-  shareTitle='Ausstellung: '+x.titel;
-  openShare('Ausstellung weiterleiten','Ausstellungstipp: '+x.titel,false);
+  shareTitle='Ausstellungstipp: '+x.titel;
+  openShare('Ausstellung weiterleiten',shareTitle,false);
 }
 document.getElementById('calSheet').addEventListener('click',e=>{const a=e.target.closest('#calG,#calF');
   if(a&&document.getElementById('calRemember').checked){lsSet('ak-cal',a.id==='calG'?'g':'f');calResetShow()}
@@ -866,7 +866,7 @@ async function merkPdf(){
   // Auf dem Handy nur die PDF-Datei ans Teilen-Menü geben (ohne Link), damit Mail und Messenger keinen nicht öffnenbaren blob:-Link mitschicken
   if((isIOS||isAndroid)&&navigator.canShare&&window.File){
     try{const file=new File([doc.output('blob')],fname,{type:'application/pdf'});
-      if(navigator.canShare({files:[file]})){await navigator.share({files:[file]});msg('PDF wurde geteilt.');return}
+      if(navigator.canShare({files:[file]})){await navigator.share({files:[file],title:`Merkliste Ausstellungen, Stand ${today.toLocaleDateString('de-DE')}`});msg('PDF wurde geteilt.');return}
     }catch(e){if(e&&e.name==='AbortError'){msg('');return}}
   }
   doc.save(fname);msg('PDF wurde heruntergeladen.');
@@ -877,8 +877,8 @@ const isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navig
 const isAndroid=/Android/.test(ua);
 const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 document.getElementById('sharePage').addEventListener('click',()=>{
-  const url=location.origin+location.pathname,t='Ausstellungskalender: Kunst & Fotografie in Deutschland und Europa',m=document.getElementById('sharePageMsg');
-  if(navigator.share&&(isIOS||isAndroid)){navigator.share({title:t,text:t,url}).catch(()=>{});return}
+  const url=location.origin+location.pathname,t='Tipp: Ausstellungskalender für Kunst und Fotografie',m=document.getElementById('sharePageMsg');
+  if(navigator.share&&(isIOS||isAndroid)){navigator.share({title:t,text:'Große Kunst- und Fotografieausstellungen in Deutschland und Europa, alle zwei Wochen neu recherchiert:',url}).catch(()=>{});return}
   const ok=()=>{m.textContent='Link kopiert.';setTimeout(()=>m.textContent='',4000)};
   try{navigator.clipboard.writeText(url).then(ok,()=>prompt('Diesen Link kopieren:',url))}catch(e){prompt('Diesen Link kopieren:',url)}
 });
