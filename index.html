@@ -799,7 +799,7 @@ function openShare(heading,subject,withPdf){
   document.getElementById('shNative').hidden=!navigator.share;
   document.getElementById('merkPdf').hidden=!withPdf;
   document.getElementById('shMsg').textContent='';
-  document.getElementById('shareSheet').hidden=false;
+  document.getElementById('shareSheet').hidden=false;if(withPdf)loadJsPdf().catch(()=>{});
 }
 function merkShare(){
   shareText=merkText();
@@ -862,7 +862,14 @@ async function merkPdf(){
   }
   const n=doc.getNumberOfPages();for(let i=1;i<=n;i++){doc.setPage(i);doc.setFontSize(8.5);doc.setTextColor(...MUTE);
     doc.text(lat(`hmaltzahn.github.io/ausstellungskalender  ·  Seite ${i} von ${n}  ·  Angaben ohne Gewähr`),M,297-9)}
-  doc.save(`Merkliste Ausstellungen ${today.toISOString().slice(0,10)}.pdf`);msg('PDF wurde heruntergeladen.');
+  const fname=`Merkliste Ausstellungen ${today.toISOString().slice(0,10)}.pdf`;
+  // Auf dem Handy nur die PDF-Datei ans Teilen-Menü geben (ohne Link), damit Mail und Messenger keinen nicht öffnenbaren blob:-Link mitschicken
+  if((isIOS||isAndroid)&&navigator.canShare&&window.File){
+    try{const file=new File([doc.output('blob')],fname,{type:'application/pdf'});
+      if(navigator.canShare({files:[file]})){await navigator.share({files:[file]});msg('PDF wurde geteilt.');return}
+    }catch(e){if(e&&e.name==='AbortError'){msg('');return}}
+  }
+  doc.save(fname);msg('PDF wurde heruntergeladen.');
 }
 // ---------- Installieren auf dem Home-Bildschirm ----------
 const ua=navigator.userAgent||'';
