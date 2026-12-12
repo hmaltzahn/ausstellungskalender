@@ -1,4 +1,4 @@
 [
-{"datum":"2026-12-07","sparte":"Kunst","titel":"Der Wanderer über dem Nebelmeer","kuenstler":"Caspar David Friedrich","url":"https://upload.wikimedia.org/wikipedia/commons/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"},
-{"datum":"2026-12-07","sparte":"Fotografie","titel":"Die große Welle, Sète","kuenstler":"Gustave Le Gray","url":"https://collectionapi.metmuseum.org/api/collection/v1/iiif/261941/619287/main-image"}
+{"datum": "2026-12-07", "sparte": "Kunst", "titel": "Der Wanderer über dem Nebelmeer", "kuenstler": "Caspar David Friedrich", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg", "datei": "bilder/friedrich-wanderer-nebelmeer.jpg"},
+{"datum": "2026-12-07", "sparte": "Fotografie", "titel": "Die große Welle, Sète", "kuenstler": "Gustave Le Gray", "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/261941/619287/main-image", "datei": "bilder/le-gray-grosse-welle-sete.jpg"}
 ]

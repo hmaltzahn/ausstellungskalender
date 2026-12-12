@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Kopfbilder ins Repository holen.
+
+Liest in index.html die Bilder im Block <div class="diptych">. Jedes Bild hat
+src="bilder/<datei>.jpg" (lokale Datei) und data-quelle="<URL der gemeinfreien Vorlage>".
+Fehlt die lokale Datei, wird sie von data-quelle geladen, auf höchstens 1600 px
+verkleinert und als JPEG gespeichert. Dateien in bilder/, die index.html nicht mehr
+verwendet, werden gelöscht. Läuft als GitHub-Aktion (.github/workflows/kopfbilder.yml),
+weil die Claude-Umgebung die Bildserver nicht erreicht.
+
+So bekommen Besucher die Bilder von GitHub Pages selbst; ihre IP-Adresse geht beim
+Seitenaufruf nicht an Wikimedia, Museen oder andere Dritte.
+"""
+import io
+import re
+import sys
+from pathlib import Path
+
+import requests
+from PIL import Image
+
+BASIS = Path(__file__).resolve().parent
+ORDNER = BASIS / "bilder"
+MAX_KANTE = 1600
+UA = "Ausstellungskalender-Bildabruf/1.0 (+https://github.com/hmaltzahn/ausstellungskalender)"
+
+
+def bilder_aus_index() -> list[tuple[str, str]]:
+    html = (BASIS / "index.html").read_text(encoding="utf-8")
+    block = re.search(r'<div class="diptych".*?</header>', html, re.S)
+    if not block:
+        sys.exit("Block <div class=\"diptych\"> nicht gefunden")
+    paare = []
+    for tag in re.findall(r"<img\b[^>]*>", block.group(0)):
+        src = re.search(r'\bsrc="([^"]+)"', tag)
+        quelle = re.search(r'\bdata-quelle="([^"]+)"', tag)
+        if not src:
+            continue
+        src = src.group(1)
+        if not src.startswith("bilder/"):
+            sys.exit(f"Kopfbild nicht lokal eingebunden: {src} (src muss mit bilder/ beginnen)")
+        if not quelle:
+            sys.exit(f"Kopfbild {src} ohne data-quelle")
+        paare.append((src.split("?")[0], quelle.group(1).replace("&amp;", "&")))
+    return paare
+
+
+def holen(datei: Path, url: str) -> None:
+    r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
+    r.raise_for_status()
+    bild = Image.open(io.BytesIO(r.content))
+    bild = bild.convert("RGB")
+    bild.thumbnail((MAX_KANTE, MAX_KANTE), Image.LANCZOS)
+    datei.parent.mkdir(parents=True, exist_ok=True)
+    bild.save(datei, "JPEG", quality=84, progressive=True)
+    print(f"geladen: {datei.name} ({bild.width}×{bild.height}, {datei.stat().st_size // 1024} KB) von {url}")
+
+
+def main() -> None:
+    paare = bilder_aus_index()
+    benutzt = set()
+    fehler = 0
+    for src, url in paare:
+        datei = BASIS / src
+        benutzt.add(datei.name)
+        if datei.exists():
+            print(f"vorhanden: {datei.name}")
+            continue
+        try:
+            holen(datei, url)
+        except Exception as e:  # ein kaputtes Bild soll das andere nicht aufhalten
+            fehler += 1
+            print(f"FEHLER bei {datei.name}: {e}", file=sys.stderr)
+    if ORDNER.exists():
+        for alt in ORDNER.glob("*.jpg"):
+            if alt.name not in benutzt:
+                alt.unlink()
+                print(f"entfernt: {alt.name}")
+    if fehler:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
