@@ -1020,7 +1020,7 @@ function openNeu(){
   neuS.hidden=false;render();
 }
 document.getElementById('miNeu').addEventListener('click',openNeu);
-document.getElementById('neuView').addEventListener('click',openNeu);
+document.getElementById('neuView').addEventListener('click',()=>{if(neuUnseen().length){st.neu=true;st.merk=false;st.watch=false;near=null;save();render();document.getElementById('merkHint').scrollIntoView({block:'start',behavior:'smooth'})}else openNeu()});
 document.getElementById('neuClose').addEventListener('click',()=>{neuS.hidden=true});
 neuS.addEventListener('click',e=>{if(e.target===neuS)neuS.hidden=true});
 document.getElementById('neuShow').addEventListener('click',()=>{neuS.hidden=true;st.neu=true;st.merk=false;st.watch=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
