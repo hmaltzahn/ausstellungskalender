@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-186y93k-20260930@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20270201
 SUMMARY:Vier Wände voller Kunst. Jüdische Familien und ihre Sammlungen in
   Leipzig
 LOCATION:Museum der bildenden Künste\, Leipzig
 DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
- e/en/exhibitions/
-URL:https://mdbk.de/en/exhibitions/
+ e/ausstellungen/vier-waende-voller-kunst/
+URL:https://mdbk.de/ausstellungen/vier-waende-voller-kunst/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

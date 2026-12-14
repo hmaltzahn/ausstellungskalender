@@ -5,17 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1l05v7f-20260905@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20270104
 SUMMARY:Ali Cherri: Soul Witness
 LOCATION:WIELS\, Brüssel
-DESCRIPTION:Kunst · WIELS\, Brüssel\nhttps://www.visit.brussels/content/d
- am/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/2026-
- 09-04-CP-Art-contemporain-automne.pdf
-URL:https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/pres
- se/cp/art-contemporain-automne-26/2026-09-04-CP-Art-contemporain-automne.p
- df
+DESCRIPTION:Kunst · WIELS\, Brüssel\nhttps://wiels.org/en/exhibitions/sou
+ l-witness
+URL:https://wiels.org/en/exhibitions/soul-witness
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1orrjli-20260918@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270111
 SUMMARY:Katrin Plavčak: Painting Reality in Surreal Times
 LOCATION:Lentos Kunstmuseum\, Linz
-DESCRIPTION:Kunst · Lentos Kunstmuseum\, Linz\nhttps://www.creativeaustria
- .at/en/2026/08/13/katrin-plavcak-painting-reality-in-surreal-times-lentos-
- kunstmuseum-linz/
-URL:https://www.creativeaustria.at/en/2026/08/13/katrin-plavcak-painting-re
- ality-in-surreal-times-lentos-kunstmuseum-linz/
+DESCRIPTION:Kunst · Lentos Kunstmuseum\, Linz\nhttps://www.lentos.at/ausst
+ ellungen/katrin-plavcak
+URL:https://www.lentos.at/ausstellungen/katrin-plavcak
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

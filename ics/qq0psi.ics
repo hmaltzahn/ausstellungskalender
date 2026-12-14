@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-qq0psi-20270130@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270503
 SUMMARY:DAM Preis 2027. Die 24 besten Bauten in/aus Deutschland (Architektu
  r)
 LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
 DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
- nhttps://dam-online.de/en/?p-page=10
-URL:https://dam-online.de/en/?p-page=10
+ nhttps://dam-online.de/en/veranstaltung/dam-preis-2027/
+URL:https://dam-online.de/en/veranstaltung/dam-preis-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

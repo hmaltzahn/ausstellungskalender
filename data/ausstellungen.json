@@ -711,7 +711,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/",
+"quelle": "https://www.mam.paris.fr/en/node/2250",
 "erfasst": "2026-12-01"
 },
 {
@@ -1041,7 +1041,7 @@
 "start": "2026-10-09",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.palazzoesposizioni.it/",
+"quelle": "https://www.palazzoesposizioniroma.it/mostra/richard-avedon-in-the-american-west-1979-1984",
 "erfasst": "2026-12-01"
 },
 {
@@ -2121,7 +2121,7 @@
 "start": "2026-09-15",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://petitpalais.paris.fr/expositions/eva-gonzales",
+"quelle": "https://www.petitpalais.paris.fr/expositions/eva-gonzal%C3%A8s",
 "erfasst": "2026-12-01"
 },
 {
@@ -3819,25 +3819,25 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Daniel Chodowiecki zum 300. Geburtstag",
+"titel": "Erziehen, aber wie? Pädagogik und Moral in den Kupferstichen Daniel Chodowieckis",
 "ort": "Staatliches Museum Schwerin",
 "stadt": "Schwerin",
 "land": "DE",
-"start": "2026-10-09",
+"start": "2026-10-08",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.museum-schwerin.de/",
+"quelle": "https://www.ssgk-mv.de/presse/mediathek/?id=224060&processor=processor.sa.pressemitteilung",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Life_Ticker. Bildpublizistik im 20. Jahrhundert (Capa bis McCurry)",
+"titel": "Life_Ticker. Bildjournalismus im 20./21. Jahrhundert (Capa bis McCurry)",
 "ort": "Kunsthalle Erfurt",
 "stadt": "Erfurt",
 "land": "DE",
 "start": "2026-11-29",
 "ende": "2027-02-21",
 "art": "Fotografie",
-"quelle": "https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/ausstellung-life-ticker-bildpublizistik-im-20-jahrhundert",
+"quelle": "https://kunstmuseen.erfurt.de/km/de/service/aktuelles/ausstellungen/2026/154681.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -3925,7 +3925,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-18",
 "art": "Kunst",
-"quelle": "https://www.berlin.de/en/tickets/exhibitions/on-to-new-works-max-slevogt-bruno-cassirer-and-max-liebermann-b3f05148-8e9c-4eee-8b3d-145fa23c268c/",
+"quelle": "https://liebermann-villa.de/ausstellungen/auf-zu-neuen-werken/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3936,7 +3936,7 @@
 "start": "2026-06-20",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/",
+"quelle": "https://dam-online.de/en/veranstaltung/too-hot-scorching-cities-new-ideas-2/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3947,7 +3947,7 @@
 "start": "2026-09-19",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/",
+"quelle": "https://dam-online.de/en/veranstaltung/more-is-now-new-czech-architecture-villa-tugendhat-restoration/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3969,7 +3969,7 @@
 "start": "2026-11-05",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.dam-online.de/en/",
+"quelle": "https://dam-online.de/en/veranstaltung/best-high-rises-international-high-rise-award-2026-27/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3980,7 +3980,7 @@
 "start": "2027-01-30",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://dam-online.de/en/?p-page=10",
+"quelle": "https://dam-online.de/en/veranstaltung/dam-preis-2027/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4013,7 +4013,7 @@
 "start": "2026-04-25",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.mmk.art/en/whats-on/fritz-scholder",
 "erfasst": "2026-12-01"
 },
 {
@@ -4090,7 +4090,7 @@
 "start": "2026-09-17",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.struwwelpeter-museum.de/sonderausstellungen/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4112,7 +4112,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/",
+"quelle": "https://www.portikus.de/de/exhibitions/245_my_skeleton",
 "erfasst": "2026-12-01"
 },
 {
@@ -4956,10 +4956,10 @@
 "ort": "Museum für Angewandte Kunst Gera",
 "stadt": "Gera",
 "land": "DE",
-"start": null,
+"start": "2026-09-23",
 "ende": "2027-02-14",
 "art": "Fotografie",
-"quelle": "https://www.museen-gera.de/",
+"quelle": "https://www.gera.de/biermann-preis/die-ausstellung",
 "erfasst": "2026-12-01"
 },
 {
@@ -5121,10 +5121,10 @@
 "ort": "Richard-Haizmann-Museum",
 "stadt": "Niebüll",
 "land": "DE",
-"start": null,
+"start": "2026-11-28",
 "ende": "2027-03-07",
 "art": "Fotografie",
-"quelle": "https://www.richard-haizmann-museum.de/",
+"quelle": "https://www.haizmann-museum.de/termin/image-and-gesture/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5254,10 +5254,10 @@
 "ort": "Museum Ratingen",
 "stadt": "Ratingen",
 "land": "DE",
-"start": null,
-"ende": "2027-01-24",
+"start": "2026-09-18",
+"ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.museum-ratingen.de/",
+"quelle": "https://www.stadt-ratingen.de/kultur-und-tourismus/museum-ratingen/ausstellungen",
 "erfasst": "2026-12-01"
 },
 {
@@ -5587,10 +5587,10 @@
 "ort": "Museum Haus Löwenberg",
 "stadt": "Gengenbach",
 "land": "DE",
-"start": null,
+"start": "2026-03-21",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.haus-loewenberg.de/",
+"quelle": "https://www.museum-haus-loewenberg.de/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5865,7 +5865,7 @@
 "start": "2026-12-04",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.ostlicht.org/westlicht/en/program/exhibitions/falschewahrheiten",
+"quelle": "https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten",
 "erfasst": "2026-12-01"
 },
 {
@@ -5885,10 +5885,10 @@
 "ort": "Landesgalerie Niederösterreich",
 "stadt": "Krems",
 "land": "AT",
-"start": null,
-"ende": "2027-01-24",
+"start": "2026-03-14",
+"ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.lgnoe.at/",
+"quelle": "https://www.kunstmeile.at/en/exhibitions/inge-dick",
 "erfasst": "2026-12-01"
 },
 {
@@ -5896,10 +5896,10 @@
 "ort": "Francisco Carolinum",
 "stadt": "Linz",
 "land": "AT",
-"start": null,
+"start": "2026-09-09",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://www.ooelkg.at/",
+"quelle": "https://www.ooekultur.at/events-exhibitions?location%5B%5D=1",
 "erfasst": "2026-12-01"
 },
 {
@@ -6071,10 +6071,10 @@
 "ort": "Galerie Anita Beckers",
 "stadt": "Frankfurt am Main",
 "land": "DE",
-"start": null,
+"start": "2026-11-04",
 "ende": "2027-01-23",
 "art": "Fotografie",
-"quelle": "https://www.anitabeckers.com/",
+"quelle": "https://galerie-beckers.com/exhibitions/wendungen",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6363,7 +6363,7 @@
 "start": "2026-10-10",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.vrt.be/vrtnws/nl/2026/07/02/jenny-montigny-gent-msk-tentoonstelling/",
+"quelle": "https://mskgent.be/en/exhibitions/jenny-montigny",
 "erfasst": "2026-12-01"
 },
 {
@@ -6396,7 +6396,7 @@
 "start": "2026-09-05",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/2026-09-04-CP-Art-contemporain-automne.pdf",
+"quelle": "https://wiels.org/en/exhibitions/soul-witness",
 "erfasst": "2026-12-01"
 },
 {
@@ -6426,10 +6426,10 @@
 "ort": "MoMu – Modemuseum Antwerpen",
 "stadt": "Antwerpen",
 "land": "BE",
-"start": null,
+"start": "2026-03-28",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.vrt.be/vrtnws/nl/2026/06/05/zomervakantie-expo-waarnaartoe-tentoonstelling-juli-augustus-202/",
+"quelle": "https://www.momu.be/en/exhibitions/the-antwerp-six",
 "erfasst": "2026-12-01"
 },
 {
@@ -6440,7 +6440,7 @@
 "start": "2026-10-07",
 "ende": "2027-01-18",
 "art": "Fotografie",
-"quelle": "https://www.pinaultcollection.com/en/node/2174",
+"quelle": "https://www.pinaultcollection.com/en/boursedecommerce/remember-me",
 "erfasst": "2026-12-01"
 },
 {
@@ -6565,14 +6565,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Kurt Schwitters",
+"titel": "Kurt Schwitters. Le chaos-monde 1918–1948",
 "ort": "Musée national Picasso",
 "stadt": "Paris",
 "land": "FR",
-"start": null,
+"start": "2026-10-06",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://75.agendaculturel.fr/exposition/rodin-selon-rilke.html",
+"quelle": "https://museepicassoparis.fr/fr/kurt-schwitters-le-chaos-monde-1918-1948",
 "erfasst": "2026-12-01"
 },
 {
@@ -6580,10 +6580,10 @@
 "ort": "Musée d'Art Moderne de Paris",
 "stadt": "Paris",
 "land": "FR",
-"start": "2026-11-06",
+"start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.jds.fr/paris/expos/musee-rodin-1616006_A",
+"quelle": "https://www.mam.paris.fr/en/node/2262",
 "erfasst": "2026-12-01"
 },
 {
@@ -6690,10 +6690,10 @@
 "ort": "Tate Britain",
 "stadt": "London",
 "land": "UK",
-"start": "2026-05-12",
+"start": "2026-05-13",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://fadmagazine.com/?p=321225",
+"quelle": "https://www.tate.org.uk/whats-on/tate-britain/zineb-sedira",
 "erfasst": "2026-12-01"
 },
 {
@@ -6880,7 +6880,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/?p=61131",
+"quelle": "https://www.whitechapelgallery.org/?p=61135",
 "erfasst": "2026-12-01"
 },
 {
@@ -6913,7 +6913,7 @@
 "start": "2026-10-13",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.esmadrid.com/node/108245",
+"quelle": "https://www.museodelprado.es/actualidad/exposicion/ricardo-de-madrazo-1852-1917-dibujos-y-acuarelas/1a449f97-e4bc-73bf-4034-a3580abe45c1",
 "erfasst": "2026-12-01"
 },
 {
@@ -6957,7 +6957,7 @@
 "start": "2026-11-25",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.arte.it/calendario-arte/roma/mostra-racconti-di-luce-un-viaggio-immersivo-nella-storia-della-galleria-borghese-104119",
+"quelle": "https://www.maxxi.art/en/events/sensing-the-future/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7089,7 +7089,7 @@
 "start": "2026-08-28",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.museums.ch/it/visita-al-museo/musei/mostre/rot-n-meisterwerke-der-chinesischen-lackkunst-8613.html",
+"quelle": "https://rietberg.ch/en/exhibitions/red",
 "erfasst": "2026-12-01"
 },
 {
@@ -7144,7 +7144,7 @@
 "start": "2026-09-24",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2026-3411867",
+"quelle": "https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/to-the-sea",
 "erfasst": "2026-12-01"
 },
 {
@@ -7254,7 +7254,7 @@
 "start": "2026-10-01",
 "ende": "2027-03-27",
 "art": "Kunst",
-"quelle": "https://glyptoteket.com/exhibitions/upcoming-exhibitions/power-fashion",
+"quelle": "https://glyptoteket.com/exhibitions/current-exhibitions/power-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -7298,7 +7298,7 @@
 "start": "2025-12-03",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://museenkoeln.de/portal/current-exhibitions?Inst=9",
+"quelle": "https://museum-fuer-ostasiatische-kunst.de/Zum-Mondjahr-des-Pferdes",
 "erfasst": "2026-12-01"
 },
 {
@@ -7331,7 +7331,7 @@
 "start": "2026-09-30",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://mdbk.de/en/exhibitions/",
+"quelle": "https://mdbk.de/ausstellungen/vier-waende-voller-kunst/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7368,14 +7368,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Aki Sasamoto",
+"titel": "Aki Sasamoto: XYZ",
 "ort": "Pirelli HangarBicocca",
 "stadt": "Mailand",
 "land": "IT",
 "start": "2026-09-17",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.e-flux.com/announcements/6784103/exhibition-program-2026-27",
+"quelle": "https://pirellihangarbicocca.org/mostra/aki-sasamoto/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7408,7 +7408,7 @@
 "start": "2026-11-11",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.arte.it/calendario-arte/roma/mostra-botero-98959",
+"quelle": "https://triennale.org/en/events/costantino-nivola",
 "erfasst": "2026-12-01"
 },
 {
@@ -7460,10 +7460,10 @@
 "ort": "Nationalgalerie Prag, Messepalast",
 "stadt": "Prag",
 "land": "CZ",
-"start": "2026-03-27",
+"start": "2026-03-26",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac",
+"quelle": "https://www.ngprague.cz/en/event/4659/230-Years-of-the-NGP",
 "erfasst": "2026-12-01"
 },
 {
@@ -7471,10 +7471,10 @@
 "ort": "Nationalgalerie Prag, Messepalast",
 "stadt": "Prag",
 "land": "CZ",
-"start": "2026-09-25",
+"start": "2026-09-24",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac",
+"quelle": "https://www.ngprague.cz/udalost/4892/zbynek-sekal-modry-kvet",
 "erfasst": "2026-12-01"
 },
 {
@@ -7529,7 +7529,7 @@
 "start": "2026-06-18",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026",
+"quelle": "https://www.serralves.pt/en/ciclo-serralves/2606-jenny-holzer/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7540,7 +7540,7 @@
 "start": "2026-07-16",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibitions-2026",
+"quelle": "https://www.serralves.pt/en/ciclo-serralves/2607-alice-neel/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7617,7 +7617,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.creativeaustria.at/en/2026/08/13/katrin-plavcak-painting-reality-in-surreal-times-lentos-kunstmuseum-linz/",
+"quelle": "https://www.lentos.at/ausstellungen/katrin-plavcak",
 "erfasst": "2026-12-01"
 },
 {
@@ -7628,7 +7628,7 @@
 "start": null,
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.tips.at/nachrichten/linz/kultur/737563-lentos-entdeckt-die-kuenstlerin-erika-roessing-neu",
+"quelle": "https://www.lentos.at/ausstellungen/erika-roessing-1903-1977",
 "erfasst": "2026-12-01"
 },
 {
@@ -8660,5 +8660,27 @@
 "art": "Kunst",
 "quelle": "https://www.megaron.gr/en/event/annech-m-danae-stratou-afales-navels/",
 "erfasst": "2026-12-01"
+},
+{
+"titel": "Frenzy Höhne. Friede Freude Eierkuchen",
+"ort": "BLMK Packhof",
+"stadt": "Frankfurt (Oder)",
+"land": "DE",
+"start": "2026-10-11",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/frenzy-hoehne/",
+"erfasst": "2026-12-14"
+},
+{
+"titel": "Stefan Plenkers. Aus Cottbuser Wohnzimmern",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/stefan-plenkers-aus-cottbuser-wohnzimmern/",
+"erfasst": "2026-12-14"
 }
 ]

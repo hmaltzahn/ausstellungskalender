@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-bktfnm-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-bktfnm-20260321@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20270201
 SUMMARY:Tom Hegen. Terra Extract. Spuren der Menschen
 LOCATION:Museum Haus Löwenberg\, Gengenbach
 DESCRIPTION:Fotografie · Museum Haus Löwenberg\, Gengenbach\nhttps://www.
- haus-loewenberg.de/
-URL:https://www.haus-loewenberg.de/
+ museum-haus-loewenberg.de/
+URL:https://www.museum-haus-loewenberg.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

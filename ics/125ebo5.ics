@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-125ebo5-20261111@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270215
 SUMMARY:Costantino Nivola. Scolpire il vento
 LOCATION:Triennale Milano\, Mailand
-DESCRIPTION:Kunst · Triennale Milano\, Mailand\nhttps://www.arte.it/calend
- ario-arte/roma/mostra-botero-98959
-URL:https://www.arte.it/calendario-arte/roma/mostra-botero-98959
+DESCRIPTION:Kunst · Triennale Milano\, Mailand\nhttps://triennale.org/en/e
+ vents/costantino-nivola
+URL:https://triennale.org/en/events/costantino-nivola
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

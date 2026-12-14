@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1r6fbba-20260716@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20270118
 SUMMARY:Alice Neel: Beautifully Imperfect
 LOCATION:Museu de Serralves\, Porto
-DESCRIPTION:Kunst · Museu de Serralves\, Porto\nhttps://www.e-flux.com/ann
- ouncements/6787803/autumn-and-winter-exhibitions-2026
-URL:https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibiti
- ons-2026
+DESCRIPTION:Kunst · Museu de Serralves\, Porto\nhttps://www.serralves.pt/e
+ n/ciclo-serralves/2607-alice-neel/
+URL:https://www.serralves.pt/en/ciclo-serralves/2607-alice-neel/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

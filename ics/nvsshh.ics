@@ -4,16 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-nvsshh-20260327@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
-DTSTART;VALUE=DATE:20260327
+UID:ak-nvsshh-20260326@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20270104
 SUMMARY:NGP 230 let – 230 Jahre Nationalgalerie
 LOCATION:Nationalgalerie Prag\, Messepalast\, Prag
 DESCRIPTION:Kunst · Nationalgalerie Prag\, Messepalast\, Prag\nhttps://www
- .prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrzni-palac
-URL:https://www.prague.eu/cs/objekt/mista/781/narodni-galerie-praha-veletrz
- ni-palac
+ .ngprague.cz/en/event/4659/230-Years-of-the-NGP
+URL:https://www.ngprague.cz/en/event/4659/230-Years-of-the-NGP
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

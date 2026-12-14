@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1w4jqxj-20261211@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
-DTSTART;VALUE=DATE:20261211
+UID:ak-1w4jqxj-20261104@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270124
 SUMMARY:Christiane Feser. Wendungen
 LOCATION:Galerie Anita Beckers\, Frankfurt am Main
 DESCRIPTION:Fotografie · Galerie Anita Beckers\, Frankfurt am Main\nhttps:
- //www.anitabeckers.com/
-URL:https://www.anitabeckers.com/
+ //galerie-beckers.com/exhibitions/wendungen
+URL:https://galerie-beckers.com/exhibitions/wendungen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-rwj58a-20261008@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20270111
+SUMMARY:Erziehen\, aber wie? Pädagogik und Moral in den Kupferstichen Dani
+ el Chodowieckis
+LOCATION:Staatliches Museum Schwerin\, Schwerin
+DESCRIPTION:Kunst · Staatliches Museum Schwerin\, Schwerin\nhttps://www.ss
+ gk-mv.de/presse/mediathek/?id=224060&processor=processor.sa.pressemitteilu
+ ng
+URL:https://www.ssgk-mv.de/presse/mediathek/?id=224060&processor=processor.
+ sa.pressemitteilung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

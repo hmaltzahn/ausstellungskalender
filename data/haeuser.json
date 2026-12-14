@@ -489,10 +489,8 @@
   "website_automatisch": true
  },
  "Francisco Carolinum|Linz": {
-  "automatisch": true,
-  "uebersicht": "https://www.ooelkg.at/",
-  "website": "ooelkg.at",
-  "website_automatisch": true
+  "uebersicht": "https://www.ooekultur.at/events-exhibitions?location%5B%5D=1",
+  "website": "ooekultur.at"
  },
  "Frankfurter Kunstverein|Frankfurt am Main": {
   "automatisch": true,
@@ -549,8 +547,7 @@
   "website_automatisch": true
  },
  "Galerie Anita Beckers|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.anitabeckers.com/",
+  "uebersicht": "https://galerie-beckers.com/exhibitions/",
   "website": "galerie-beckers.com"
  },
  "Galerie Bene Taschen|Köln": {
@@ -997,8 +994,7 @@
   "website_automatisch": true
  },
  "Kunsthalle Schweinfurt|Schweinfurt": {
-  "automatisch": true,
-  "uebersicht": "https://museen-in-bayern.de/en/exhibitions/exhibition/kunsthalle-schweinfurt/exhibition/",
+  "uebersicht": "https://www.kunsthalle-schweinfurt.de/ausstellungen/sonderausstellungen/index.html",
   "website": "kunsthalle-schweinfurt.de"
  },
  "Kunsthalle Tübingen|Tübingen": {
@@ -1310,10 +1306,8 @@
   "website_automatisch": true
  },
  "Lentos Kunstmuseum|Linz": {
-  "automatisch": true,
-  "uebersicht": "https://www.creativeaustria.at/en/2026/08/13/",
-  "website": "tips.at",
-  "website_automatisch": true
+  "uebersicht": "https://www.lentos.at/ausstellungen/aktuell",
+  "website": "lentos.at"
  },
  "Leopold Museum|Wien": {
   "automatisch": true,
@@ -1410,10 +1404,8 @@
   "website": "makk.de"
  },
  "MAXXI|Rom": {
-  "automatisch": true,
-  "uebersicht": "https://www.maxxi.art/en/",
-  "website": "maxxi.art",
-  "website_automatisch": true
+  "uebersicht": "https://www.maxxi.art/events/categories/mostre/",
+  "website": "maxxi.art"
  },
  "MNAC – Museu Nacional d'Art de Catalunya|Barcelona": {
   "automatisch": true,
@@ -1458,10 +1450,8 @@
   "website_automatisch": true
  },
  "MSK – Museum voor Schone Kunsten|Gent": {
-  "automatisch": true,
-  "uebersicht": "https://www.vrt.be/vrtnws/nl/2026/07/02/",
-  "website": "mskgent.be",
-  "website_automatisch": true
+  "uebersicht": "https://www.mskgent.be/programma/tentoonstellingen",
+  "website": "mskgent.be"
  },
  "MUDEC|Mailand": {
   "automatisch": true,
@@ -1514,8 +1504,7 @@
  "MoMu – Modemuseum Antwerpen|Antwerpen": {
   "automatisch": true,
   "uebersicht": "https://www.vrt.be/vrtnws/nl/2026/06/05/",
-  "website": "vrt.be",
-  "website_automatisch": true
+  "website": "momu.be"
  },
  "Moderna Museet|Stockholm": {
   "automatisch": true,
@@ -1548,10 +1537,8 @@
   "website_automatisch": true
  },
  "Museo Nacional del Prado|Madrid": {
-  "automatisch": true,
-  "uebersicht": "https://www.esmadrid.com/agenda/",
-  "website": "esmadrid.com",
-  "website_automatisch": true
+  "uebersicht": "https://www.museodelprado.es/actualidad/exposiciones",
+  "website": "museodelprado.es"
  },
  "Museo Picasso Málaga|Málaga": {
   "automatisch": true,
@@ -1584,10 +1571,8 @@
   "website_automatisch": true
  },
  "Museu de Serralves|Porto": {
-  "automatisch": true,
-  "uebersicht": "https://www.e-flux.com/announcements/6787803/",
-  "website": "serralves.pt",
-  "website_automatisch": true
+  "uebersicht": "https://www.serralves.pt/locais-atividades-e-ciclos/museu/",
+  "website": "serralves.pt"
  },
  "Museum Angewandte Kunst|Frankfurt am Main": {
   "uebersicht": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/",
@@ -1641,10 +1626,8 @@
   "website": "mggu.de"
  },
  "Museum Haus Löwenberg|Gengenbach": {
-  "automatisch": true,
-  "uebersicht": "https://www.haus-loewenberg.de/",
-  "website": "haus-loewenberg.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.museum-haus-loewenberg.de/",
+  "website": "museum-haus-loewenberg.de"
  },
  "Museum Kunst der Westküste|Alkersum/Föhr": {
   "automatisch": true,
@@ -1677,10 +1660,8 @@
   "website_automatisch": true
  },
  "Museum Ratingen|Ratingen": {
-  "automatisch": true,
-  "uebersicht": "https://www.museum-ratingen.de/",
-  "website": "museum-ratingen.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.stadt-ratingen.de/kultur-und-tourismus/museum-ratingen/ausstellungen",
+  "website": "stadt-ratingen.de"
  },
  "Museum Reinhard Ernst|Wiesbaden": {
   "automatisch": true,
@@ -1691,8 +1672,7 @@
  "Museum Rietberg|Zürich": {
   "automatisch": true,
   "uebersicht": "https://www.museums.ch/it/visita-al-museo/musei/mostre/",
-  "website": "museums.ch",
-  "website_automatisch": true
+  "website": "rietberg.ch"
  },
  "Museum Ritter|Waldenbuch": {
   "automatisch": true,
@@ -1743,10 +1723,8 @@
   "website_automatisch": true
  },
  "Museum für Angewandte Kunst Gera|Gera": {
-  "automatisch": true,
-  "uebersicht": "https://www.museen-gera.de/",
-  "website": "museen-gera.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.gera.de/tourismus-freizeit-kultur/museen/museum-fuer-angewandte-kunst/aktuelle-ausstellungen",
+  "website": "gera.de"
  },
  "Museum für Fotografie / Helmut Newton Stiftung|Berlin": {
   "automatisch": true,
@@ -1761,10 +1739,8 @@
   "website_automatisch": true
  },
  "Museum für Kunst und Gewerbe (MK&G)|Hamburg": {
-  "automatisch": true,
   "uebersicht": "https://www.mkg-hamburg.de/en/exhibitions/",
-  "website": "hamburg.de",
-  "website_automatisch": true
+  "website": "mkg-hamburg.de"
  },
  "Museum für Kykladische Kunst|Athen": {
   "automatisch": true,
@@ -1779,10 +1755,8 @@
   "website_automatisch": true
  },
  "Museum für Ostasiatische Kunst|Köln": {
-  "automatisch": true,
-  "uebersicht": "https://museenkoeln.de/portal/",
-  "website": "museenkoeln.de",
-  "website_automatisch": true
+  "uebersicht": "https://museum-fuer-ostasiatische-kunst.de/Ausstellungen",
+  "website": "museum-fuer-ostasiatische-kunst.de"
  },
  "Museum für zeitgenössische Kunst Kreta|Rethymno": {
   "automatisch": true,
@@ -1949,10 +1923,8 @@
   "website_automatisch": true
  },
  "Musée national Picasso|Paris": {
-  "automatisch": true,
-  "uebersicht": "https://www.museepicassoparis.fr/",
-  "website": "museepicassoparis.fr",
-  "website_automatisch": true
+  "uebersicht": "https://www.museepicassoparis.fr/fr/agenda/types/exposition/",
+  "website": "museepicassoparis.fr"
  },
  "Muzeul Național de Artă al României (MNAR)|Bukarest": {
   "automatisch": true,
@@ -2011,10 +1983,8 @@
   "website_automatisch": true
  },
  "Nationalgalerie Prag, Messepalast|Prag": {
-  "automatisch": true,
-  "uebersicht": "https://www.prague.eu/cs/objekt/mista/781/",
-  "website": "prague.eu",
-  "website_automatisch": true
+  "uebersicht": "https://www.ngprague.cz/vystavy-a-akce/vystavy",
+  "website": "ngprague.cz"
  },
  "Nationalgalerie Prag, Waldstein-Reitschule|Prag": {
   "automatisch": true,
@@ -2041,10 +2011,8 @@
   "website_automatisch": true
  },
  "Nationalmuseum|Stockholm": {
-  "automatisch": true,
-  "uebersicht": "https://www.mynewsdesk.com/nationalmuseum/pressreleases/",
-  "website": "mynewsdesk.com",
-  "website_automatisch": true
+  "uebersicht": "https://www.nationalmuseum.se/en/exhibitions",
+  "website": "nationalmuseum.se"
  },
  "Nederlands Fotomuseum|Rotterdam": {
   "automatisch": true,
@@ -2076,8 +2044,7 @@
   "website_automatisch": true
  },
  "Ny Carlsberg Glyptotek|Kopenhagen": {
-  "automatisch": true,
-  "uebersicht": "https://artdaily.com/news/",
+  "uebersicht": "https://glyptoteket.com/exhibitions/current-exhibitions",
   "website": "glyptoteket.com"
  },
  "OGR Torino|Turin": {
@@ -2177,10 +2144,8 @@
   "website_automatisch": true
  },
  "Palazzo delle Esposizioni|Rom": {
-  "automatisch": true,
-  "uebersicht": "https://www.palazzoesposizioni.it/",
-  "website": "palazzoesposizioni.it",
-  "website_automatisch": true
+  "uebersicht": "https://www.palazzoesposizioniroma.it/pagine/palazzo-esposizioni-roma-mostre-in-programma",
+  "website": "palazzoesposizioniroma.it"
  },
  "Paula Modersohn-Becker Museum|Bremen": {
   "automatisch": true,
@@ -2249,12 +2214,12 @@
   "website_automatisch": true
  },
  "Pirelli HangarBicocca|Mailand": {
-  "automatisch": true,
-  "uebersicht": "https://www.e-flux.com/announcements/6784103/"
+  "uebersicht": "https://pirellihangarbicocca.org/en/exhibitions/whats-on/",
+  "website": "pirellihangarbicocca.org"
  },
  "Portikus|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.portikus.de/en/exhibitions/",
+  "website": "portikus.de"
  },
  "Prague City Gallery (Stadtbibliothek)|Prag": {
   "automatisch": true,
@@ -2275,10 +2240,8 @@
   "website_automatisch": true
  },
  "Richard-Haizmann-Museum|Niebüll": {
-  "automatisch": true,
-  "uebersicht": "https://www.richard-haizmann-museum.de/",
-  "website": "richard-haizmann-museum.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.haizmann-museum.de/aktuelle-ausstellung/",
+  "website": "haizmann-museum.de"
  },
  "Rijksmuseum|Amsterdam": {
   "automatisch": true,
@@ -2471,8 +2434,8 @@
   "website_automatisch": true
  },
  "Struwwelpeter Museum|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.struwwelpeter-museum.de/sonderausstellungen/",
+  "website": "struwwelpeter-museum.de"
  },
  "Städel Museum|Frankfurt am Main": {
   "uebersicht": "https://www.staedelmuseum.de/de/ausstellungen-programm",
@@ -2485,8 +2448,8 @@
   "website_automatisch": true
  },
  "TOWER MMK|Frankfurt am Main": {
-  "automatisch": true,
-  "uebersicht": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/"
+  "uebersicht": "https://www.mmk.art/de/exhibitions",
+  "website": "mmk.art"
  },
  "TU Kunstforum Darmstadt|Darmstadt": {
   "automatisch": true,
@@ -2627,10 +2590,8 @@
   "website_automatisch": true
  },
  "WIELS|Brüssel": {
-  "automatisch": true,
-  "uebersicht": "https://www.visit.brussels/content/dam/visitbrussels/pdf-brochures/presse/cp/art-contemporain-automne-26/",
-  "website": "documenta.de",
-  "website_automatisch": true
+  "uebersicht": "https://wiels.org/en/exhibitions",
+  "website": "wiels.org"
  },
  "Weltmuseum Wien|Wien": {
   "automatisch": true,
@@ -2644,8 +2605,7 @@
  },
  "WestLicht|Wien": {
   "uebersicht": "https://www.westlicht.com/westlicht/de/programm",
-  "website": "ostlicht.org",
-  "website_automatisch": true
+  "website": "westlicht.com"
  },
  "White Cube (Mason's Yard)|London": {
   "automatisch": true,

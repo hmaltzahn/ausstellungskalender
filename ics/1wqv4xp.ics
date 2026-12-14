@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1wqv4xp-20261003@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270104
 SUMMARY:Kobby Adi: My Skeleton
 LOCATION:Portikus\, Frankfurt am Main
-DESCRIPTION:Kunst · Portikus\, Frankfurt am Main\nhttps://www.museumsufer.
- de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuell
- e-ausstellungen/
+DESCRIPTION:Kunst · Portikus\, Frankfurt am Main\nhttps://www.portikus.de/
+ de/exhibitions/245_my_skeleton
+URL:https://www.portikus.de/de/exhibitions/245_my_skeleton
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

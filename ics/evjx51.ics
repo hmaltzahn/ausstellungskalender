@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-evjx51-20260917@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20270118
+SUMMARY:Aki Sasamoto: XYZ
+LOCATION:Pirelli HangarBicocca\, Mailand
+DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://pirellihangar
+ bicocca.org/mostra/aki-sasamoto/
+URL:https://pirellihangarbicocca.org/mostra/aki-sasamoto/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

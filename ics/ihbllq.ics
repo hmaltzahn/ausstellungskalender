@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ihbllq-20261011@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20270104
+SUMMARY:Frenzy Höhne. Friede Freude Eierkuchen
+LOCATION:BLMK Packhof\, Frankfurt (Oder)
+DESCRIPTION:Kunst · BLMK Packhof\, Frankfurt (Oder)\nhttps://www.blmk.de/p
+ rogramm/frenzy-hoehne/
+URL:https://www.blmk.de/programm/frenzy-hoehne/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

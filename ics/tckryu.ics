@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-tckryu-20260919@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270118
 SUMMARY:MORE IS NOW! Neue tschechische Architektur + Villa Tugendhat (Archi
  tektur)
 LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
 DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
- nhttps://dam-online.de/en/veranstaltungen/category/ausstellung-en/
-URL:https://dam-online.de/en/veranstaltungen/category/ausstellung-en/
+ nhttps://dam-online.de/en/veranstaltung/more-is-now-new-czech-architecture
+ -villa-tugendhat-restoration/
+URL:https://dam-online.de/en/veranstaltung/more-is-now-new-czech-architectu
+ re-villa-tugendhat-restoration/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

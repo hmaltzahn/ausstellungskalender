@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1y15q1t-20261129@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270222
+SUMMARY:Life_Ticker. Bildjournalismus im 20./21. Jahrhundert (Capa bis McCu
+ rry)
+LOCATION:Kunsthalle Erfurt\, Erfurt
+DESCRIPTION:Fotografie · Kunsthalle Erfurt\, Erfurt\nhttps://kunstmuseen.e
+ rfurt.de/km/de/service/aktuelles/ausstellungen/2026/154681.html
+URL:https://kunstmuseen.erfurt.de/km/de/service/aktuelles/ausstellungen/202
+ 6/154681.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

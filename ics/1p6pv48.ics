@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1p6pv48-20261121@hmaltzahn.github.io
+DTSTAMP:20261214T050222Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270125
+SUMMARY:Stefan Plenkers. Aus Cottbuser Wohnzimmern
+LOCATION:BLMK Dieselkraftwerk\, Cottbus
+DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/pr
+ ogramm/stefan-plenkers-aus-cottbuser-wohnzimmern/
+URL:https://www.blmk.de/programm/stefan-plenkers-aus-cottbuser-wohnzimmern/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

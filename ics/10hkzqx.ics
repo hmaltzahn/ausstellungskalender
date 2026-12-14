@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-10hkzqx-20261013@hmaltzahn.github.io
-DTSTAMP:20261211T224318Z
+DTSTAMP:20261214T050222Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ricardo de Madrazo (1852–1917): Zeichnungen und Aquarelle
 LOCATION:Museo Nacional del Prado\, Madrid
-DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.esmadri
- d.com/node/108245
-URL:https://www.esmadrid.com/node/108245
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.museode
+ lprado.es/actualidad/exposicion/ricardo-de-madrazo-1852-1917-dibujos-y-acu
+ arelas/1a449f97-e4bc-73bf-4034-a3580abe45c1
+URL:https://www.museodelprado.es/actualidad/exposicion/ricardo-de-madrazo-1
+ 852-1917-dibujos-y-acuarelas/1a449f97-e4bc-73bf-4034-a3580abe45c1
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
