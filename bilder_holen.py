@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kopfbilder ins Repository holen.
 
-Liest in index.html die Bilder im Block <div class="diptych">. Jedes Bild hat
+Liest in index.html die Bilder im Block <div class="diptych"> und das Bilder-Set in data/kopfbilder.json. Jedes Bild hat
 src="bilder/<datei>.jpg" (lokale Datei) und data-quelle="<URL der gemeinfreien Vorlage>".
 Fehlt die lokale Datei, wird sie von data-quelle geladen, auf höchstens 1600 px
 verkleinert und als JPEG gespeichert. Dateien in bilder/, die index.html nicht mehr
@@ -96,8 +96,17 @@ def holen(datei: Path, url: str) -> None:
     print(f"geladen: {datei.name} ({bild.width}×{bild.height}, {datei.stat().st_size // 1024} KB) von {url}")
 
 
+def bilder_aus_set() -> list[tuple[str, str]]:
+    """Bilder-Set für den täglichen Wechsel (data/kopfbilder.json)."""
+    import json
+    datei = BASIS / "data" / "kopfbilder.json"
+    if not datei.exists():
+        return []
+    return [(e["datei"], e["quelle"]) for e in json.loads(datei.read_text(encoding="utf-8"))]
+
+
 def main() -> None:
-    paare = bilder_aus_index()
+    paare = bilder_aus_index() + bilder_aus_set()
     benutzt = set()
     fehler = 0
     for src, url in paare:

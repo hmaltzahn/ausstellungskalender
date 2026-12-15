@@ -1075,6 +1075,18 @@ document.getElementById('watchView').addEventListener('click',()=>{st.watch=true
 document.getElementById('watchDismiss').addEventListener('click',()=>{newHits().forEach(x=>seen.add(kid(x)));saveWatch();render()});
 document.getElementById('watchQ').addEventListener('click',()=>{const v=(st.q||'').trim();if(addWatch(v)){const m=document.getElementById('merkMsg');m.textContent='🔔 „'+v+'“ wird beobachtet';setTimeout(()=>m.textContent='',3500)}});
 fetch('data/neuigkeiten.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{news=j.sort((a,b)=>b.datum.localeCompare(a.datum));if(neuerNutzer&&news.length)lsSet('ak-news-seen',news[0].datum);if(data.length)render()}).catch(()=>{});
+// ---------- Kopfbilder: jeden Tag ein anderes Paar aus dem Bilder-Set (data/kopfbilder.json) ----------
+fetch('data/kopfbilder.json',{cache:'no-store'}).then(r=>r.json()).then(set=>{
+  const t=new Date(),tag=Math.floor(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5);
+  const figs=document.querySelectorAll('.diptych figure');
+  [['Kunst',figs[0],0],['Fotografie',figs[1],3]].forEach(([sp,fig,versatz])=>{
+    const L=set.filter(e=>e.sparte===sp);if(!fig||!L.length)return;
+    const e=L[(tag+versatz)%L.length],img=fig.querySelector('img');
+    if(!img||img.getAttribute('src')===e.datei)return;
+    const v=new Image();v.onload=()=>{img.src=e.datei;img.alt=e.alt;img.style.objectPosition=e.pos||'50% 50%';
+      fig.querySelector('figcaption').innerHTML='<b>'+esc(e.titel)+'</b>'+esc(e.kuenstler+', '+e.jahr+' · '+e.sammlung)};
+    v.src=e.datei});
+}).catch(()=>{});
 fetch('data/ausstellungen.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;buildTerms();
   if(neuerNutzer){neuItems().forEach(x=>neuSeen.add(kid(x)));saveNeu()}
   let back=null;try{back=JSON.parse(sessionStorage.getItem(RKEY)||'null');sessionStorage.removeItem(RKEY)}catch(e){}

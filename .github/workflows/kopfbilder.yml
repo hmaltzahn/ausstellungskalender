@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - index.html
+      - data/kopfbilder.json
       - bilder_holen.py
       - .github/workflows/kopfbilder.yml
   workflow_dispatch: {}
