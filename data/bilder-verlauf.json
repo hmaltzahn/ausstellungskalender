@@ -3,5 +3,6 @@
 {"datum": "2026-12-07", "sparte": "Fotografie", "titel": "Die große Welle, Sète", "kuenstler": "Gustave Le Gray", "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/261941/619287/main-image", "datei": "bilder/archiv/le-gray-grosse-welle-sete.jpg"},
 {"datum": "2026-12-15", "sparte": "Kunst", "titel": "Der heilige Benedikt", "kuenstler": "Francisco de Zurbarán", "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437970/2116596/main-image", "datei": "bilder/zurbaran-heiliger-benedikt.jpg"},
 {"datum": "2026-12-15", "sparte": "Fotografie", "titel": "Canal Grande bei Nacht, Venedig", "kuenstler": "Carlo Naya", "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/270389/1674950/main-image", "datei": "bilder/naya-canal-grande-bei-nacht.jpg"},
-{"datum": "2026-12-15", "sparte": "Kunst", "titel": "Alessandro de’ Medici", "kuenstler": "Jacopo da Pontormo", "url": "https://api.artic.edu/api/v1/artworks/110759", "datei": "bilder/pontormo-alessandro-de-medici.jpg"}
+{"datum": "2026-12-15", "sparte": "Kunst", "titel": "Alessandro de’ Medici", "kuenstler": "Jacopo da Pontormo", "url": "https://api.artic.edu/api/v1/artworks/110759", "datei": "bilder/pontormo-alessandro-de-medici.jpg"},
+{"datum": "2026-12-15", "sparte": "Kunst", "titel": "Bildnis eines Hellebardiers", "kuenstler": "Jacopo da Pontormo", "url": "https://en.wikipedia.org/wiki/Portrait_of_a_Halberdier", "datei": "bilder/pontormo-hellebardier.jpg"}
 ]

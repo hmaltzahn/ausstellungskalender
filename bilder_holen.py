@@ -63,8 +63,29 @@ def aic_bild_url(url: str) -> str:
     return f"https://www.artic.edu/iiif/2/{d['image_id']}/full/1686,/0/default.jpg"
 
 
+def wikipedia_bild_url(url: str) -> str:
+    """Wikipedia-Artikel über ein Werk: das Hauptbild des Artikels (liegt auf Wikimedia Commons).
+
+    data-quelle="https://<sprache>.wikipedia.org/wiki/<Artikel>" ist erlaubt, wenn die direkte
+    Bildadresse nicht bekannt ist. Nur für gemeinfreie Werke verwenden (Urheber seit über 70 Jahren tot).
+    """
+    m = re.match(r"https://([a-z-]+)\.wikipedia\.org/wiki/(.+)", url)
+    if not m:
+        return url
+    from urllib.parse import unquote
+    r = requests.get(f"https://{m.group(1)}.wikipedia.org/w/api.php",
+                     params={"action": "query", "titles": unquote(m.group(2)), "prop": "pageimages",
+                             "piprop": "thumbnail", "pithumbsize": MAX_KANTE, "redirects": 1, "format": "json"},
+                     headers={"User-Agent": UA}, timeout=60)
+    r.raise_for_status()
+    for seite in r.json()["query"]["pages"].values():
+        if seite.get("thumbnail", {}).get("source"):
+            return seite["thumbnail"]["source"]
+    raise ValueError(f"Kein Hauptbild im Artikel {url}")
+
+
 def holen(datei: Path, url: str) -> None:
-    url = aic_bild_url(url)
+    url = wikipedia_bild_url(aic_bild_url(url))
     r = requests.get(url, headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
     r.raise_for_status()
     bild = Image.open(io.BytesIO(r.content))
