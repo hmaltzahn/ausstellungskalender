@@ -1051,7 +1051,7 @@ fT.addEventListener('click',()=>setFOpen(true));
 sBg.addEventListener('click',()=>setFOpen(false));
 document.getElementById('sheetDone').addEventListener('click',()=>{setFOpen(false);document.getElementById('count').scrollIntoView({block:'start',behavior:'smooth'})});
 document.getElementById('qNoteX').addEventListener('click',()=>setQ(''));
-document.getElementById('sheetReset').addEventListener('click',()=>document.getElementById('reset').click());
+document.getElementById('sheetReset').addEventListener('click',()=>{document.getElementById('reset').click();if(MOB.matches){setFOpen(false);window.scrollTo({top:0,behavior:'smooth'})}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&MOB.matches&&!fB.hidden)setFOpen(false)});
 const wMsg=document.getElementById('watchMsg');
 function renderWatch(){
