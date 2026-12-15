@@ -117,6 +117,12 @@
   "website": "blmk.de",
   "website_automatisch": true
  },
+ "BLMK Packhof|Frankfurt (Oder)": {
+  "automatisch": true,
+  "uebersicht": "https://www.blmk.de/programm/",
+  "website": "blmk.de",
+  "website_automatisch": true
+ },
  "Barbican Art Gallery|London": {
   "automatisch": true,
   "uebersicht": "https://www.barbican.org.uk/whats-on/",
@@ -954,7 +960,7 @@
  "Kunsthalle Erfurt|Erfurt": {
   "automatisch": true,
   "uebersicht": "https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/",
-  "website": "uni-erfurt.de",
+  "website": "kunstmuseen.erfurt.de",
   "website_automatisch": true
  },
  "Kunsthalle Jesuitenkirche|Aschaffenburg": {
@@ -1188,7 +1194,7 @@
  "Landesgalerie Niederösterreich|Krems": {
   "automatisch": true,
   "uebersicht": "https://www.lgnoe.at/",
-  "website": "lgnoe.at",
+  "website": "kunstmeile.at",
   "website_automatisch": true
  },
  "Landesmuseum Hannover|Hannover": {
@@ -1336,7 +1342,7 @@
  "Liebermann-Villa am Wannsee|Berlin": {
   "automatisch": true,
   "uebersicht": "https://www.berlin.de/en/tickets/exhibitions/",
-  "website": "berlin.de",
+  "website": "liebermann-villa.de",
   "website_automatisch": true
  },
  "Liebieghaus Skulpturensammlung|Frankfurt am Main": {
@@ -1440,7 +1446,7 @@
  "MOMus – Museum für Fotografie|Thessaloniki": {
   "automatisch": true,
   "uebersicht": "https://backend.momus.gr/en/exhibitions/",
-  "website": "backend.momus.gr",
+  "website": "momus.gr",
   "website_automatisch": true
  },
  "MOMus – Museum für zeitgenössische Kunst|Thessaloniki": {
@@ -2365,7 +2371,7 @@
  "Staatliches Museum Schwerin|Schwerin": {
   "automatisch": true,
   "uebersicht": "https://www.museum-schwerin.de/",
-  "website": "museum-schwerin.de",
+  "website": "ssgk-mv.de",
   "website_automatisch": true
  },
  "Staatliches Museum Ägyptischer Kunst|München": {
