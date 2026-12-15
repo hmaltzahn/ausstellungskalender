@@ -1079,7 +1079,7 @@ fetch('data/neuigkeiten.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{new
 fetch('data/kopfbilder.json',{cache:'no-store'}).then(r=>r.json()).then(set=>{
   const t=new Date(),tag=Math.floor(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5);
   const figs=document.querySelectorAll('.diptych figure');
-  [['Kunst',figs[0],0],['Fotografie',figs[1],3]].forEach(([sp,fig,versatz])=>{
+  [['Kunst',figs[0],6],['Fotografie',figs[1],3]].forEach(([sp,fig,versatz])=>{
     const L=set.filter(e=>e.sparte===sp);if(!fig||!L.length)return;
     const e=L[(tag+versatz)%L.length],img=fig.querySelector('img');
     if(!img||img.getAttribute('src')===e.datei)return;
