@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-yv88dh-20261122@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20270204
+SUMMARY:Meisterwerke des Expressionismus
+LOCATION:Lehmbruck Museum\, Duisburg
+DESCRIPTION:Kunst · Lehmbruck Museum\, Duisburg\nhttps://lehmbruckmuseum.d
+ e/de/
+URL:https://lehmbruckmuseum.de/de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

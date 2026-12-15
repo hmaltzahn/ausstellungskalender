@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1apgg8n-20261009@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270222
 SUMMARY:David Novros. Painting
 LOCATION:Hamburger Kunsthalle\, Hamburg
 DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
- kunsthalle.de/
-URL:https://www.hamburger-kunsthalle.de/
+ kunsthalle.de/de/ausstellungen/david-novros
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/david-novros
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

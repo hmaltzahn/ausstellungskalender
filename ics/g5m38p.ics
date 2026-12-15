@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-g5m38p-20261126@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270518
 SUMMARY:L'era atòmica
 LOCATION:CCCB\, Barcelona
-DESCRIPTION:Kunst · CCCB\, Barcelona\nhttps://surtdecasa.cat/barcelona/age
- nda/2026/exposicio-lera-atomica/268460
-URL:https://surtdecasa.cat/barcelona/agenda/2026/exposicio-lera-atomica/268
- 460
+DESCRIPTION:Kunst · CCCB\, Barcelona\nhttps://www.cccb.org/ca/w/exposicion
+ s/lera-atomica
+URL:https://www.cccb.org/ca/w/exposicions/lera-atomica
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

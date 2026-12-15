@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1hv48qj-20261017@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270315
 SUMMARY:Jan Håfström
 LOCATION:Moderna Museet\, Stockholm
 DESCRIPTION:Kunst · Moderna Museet\, Stockholm\nhttps://www.modernamuseet.
- se/stockholm/en/?p=172335
-URL:https://www.modernamuseet.se/stockholm/en/?p=172335
+ se/en/stockholm/?p=172335
+URL:https://www.modernamuseet.se/en/stockholm/?p=172335
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

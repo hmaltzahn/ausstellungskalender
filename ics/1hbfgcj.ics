@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1hbfgcj-20271104@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20280221
+SUMMARY:Grace Weaver. Körper
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
+ e/ausstellungen/grace-weaver/
+URL:https://mdbk.de/ausstellungen/grace-weaver/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11h9yg0-20271112@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20280410
+SUMMARY:Álvaro Urbano. Habitable Dioramas
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/habitable-dioramas
+URL:https://www.mudam.com/fr/agenda/expositions/habitable-dioramas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1st9yxr-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
+UID:ak-1st9yxr-20261002@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270201
 SUMMARY:Painting the French Riviera
 LOCATION:Royal Academy of Arts\, London
 DESCRIPTION:Kunst · Royal Academy of Arts\, London\nhttps://www.royalacade
- my.org.uk/exhibitions-and-events
-URL:https://www.royalacademy.org.uk/exhibitions-and-events
+ my.org.uk/exhibition/painting-the-french-riviera
+URL:https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

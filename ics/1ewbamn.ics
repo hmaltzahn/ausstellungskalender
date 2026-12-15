@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ewbamn-20261009@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270301
+SUMMARY:Shara Hughes. Sink In
+LOCATION:Albertina\, Wien
+DESCRIPTION:Kunst · Albertina\, Wien\nhttps://www.albertina.at/ausstellung
+ en/shara-hughes/
+URL:https://www.albertina.at/ausstellungen/shara-hughes/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

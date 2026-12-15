@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-desxab-20260912@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270121
 SUMMARY:Susanne Kriemann: Im Fieber der Sonne flattern Schmetterlinge im Ba
  uch
 LOCATION:C/O Berlin\, Berlin
-DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/en
-URL:https://co-berlin.org/en
+DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/de/pro
+ gramm/ausstellungen/susanne-kriemann
+URL:https://co-berlin.org/de/programm/ausstellungen/susanne-kriemann
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ahsui5-20270121@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270307
+SUMMARY:Felix Gonzalez-Torres
+LOCATION:David Zwirner London\, London
+DESCRIPTION:Kunst · David Zwirner London\, London\nhttps://www.davidzwirne
+ r.com/exhibitions/2027/felix-gonzalez-torres
+URL:https://www.davidzwirner.com/exhibitions/2027/felix-gonzalez-torres
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

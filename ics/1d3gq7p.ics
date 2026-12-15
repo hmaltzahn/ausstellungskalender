@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1d3gq7p-20261021@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20270308
 SUMMARY:Martine Franck: Images\, presse et luttes féministes
 LOCATION:Fondation Henri Cartier-Bresson\, Paris
 DESCRIPTION:Fotografie · Fondation Henri Cartier-Bresson\, Paris\nhttps://
- www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-2335/martin
- e-franck-images-presse-et-luttes-feministes-108359.html
-URL:https://www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-
- 2335/martine-franck-images-presse-et-luttes-feministes-108359.html
+ www.henricartierbresson.org/
+URL:https://www.henricartierbresson.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

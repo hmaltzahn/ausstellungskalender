@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3byxe2-20270108@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270310
+SUMMARY:Vera Molnár. 1% Disorder
+LOCATION:Thaddaeus Ropac (Ely House)\, London
+DESCRIPTION:Kunst · Thaddaeus Ropac (Ely House)\, London\nhttps://ropac.ne
+ t/exhibitions/819-vera-molnar-1-disorder/
+URL:https://ropac.net/exhibitions/819-vera-molnar-1-disorder/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

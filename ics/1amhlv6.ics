@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1amhlv6-20270210@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270326
+SUMMARY:Harland Miller. All of Time – All of the Time
+LOCATION:White Cube (Bermondsey)\, London
+DESCRIPTION:Kunst · White Cube (Bermondsey)\, London\nhttps://www.whitecub
+ e.com/gallery-exhibitions/harland-miller-bermondsey-2027
+URL:https://www.whitecube.com/gallery-exhibitions/harland-miller-bermondsey
+ -2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

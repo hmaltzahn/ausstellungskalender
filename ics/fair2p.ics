@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fair2p-20261023@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270222
+SUMMARY:Daniela Comani. Orlando’s Library
+LOCATION:Museum Wiesbaden\, Wiesbaden
+DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
+ .de/comani-intervention
+URL:https://museum-wiesbaden.de/comani-intervention
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

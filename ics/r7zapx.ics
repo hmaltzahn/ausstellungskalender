@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-r7zapx-20260904@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20280508
 SUMMARY:This is the modern world. Durchbrüche in der Kunst 1900 bis 1960
 LOCATION:Hamburger Kunsthalle\, Hamburg
 DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
- kunsthalle.de/
-URL:https://www.hamburger-kunsthalle.de/
+ kunsthalle.de/de/ausstellungen/modern-world
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/modern-world
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

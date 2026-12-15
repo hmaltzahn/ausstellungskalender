@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1g3t1uj-20270708@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20271004
+SUMMARY:Arnold Böcklin. Paradies und Schattenreich
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Kunst · Museum der bildenden Künste\, Leipzig\nhttps://mdbk.d
+ e/ausstellungen/arnold-boecklin/
+URL:https://mdbk.de/ausstellungen/arnold-boecklin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

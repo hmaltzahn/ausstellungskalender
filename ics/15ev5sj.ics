@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15ev5sj-20260703@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20270111
+SUMMARY:Erna Rosenstein. Jenseits der Stille
+LOCATION:Unteres Belvedere\, Wien
+DESCRIPTION:Kunst · Unteres Belvedere\, Wien\nhttps://www.belvedere.at/ern
+ a-rosenstein
+URL:https://www.belvedere.at/erna-rosenstein
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

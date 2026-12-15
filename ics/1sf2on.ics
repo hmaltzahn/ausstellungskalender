@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1sf2on-20261209@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270111
+SUMMARY:Signa. Ich lüge\, um zu weinen
+LOCATION:Hamburger Kunsthalle\, Hamburg
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/de/ausstellungen/signa-ich-luege-um-zu-weinen
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/signa-ich-luege-um
+ -zu-weinen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

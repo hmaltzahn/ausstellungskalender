@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ny2k88-20270319@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270816
+SUMMARY:Lotus L. Kang
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/lotus-l-kang
+URL:https://www.mudam.com/fr/agenda/expositions/lotus-l-kang
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

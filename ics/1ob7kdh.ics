@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ob7kdh-20271008@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20280828
+SUMMARY:Nick Cave. I Give You My Hand
+LOCATION:Museum für Kunst und Gewerbe (MK&G)\, Hamburg
+DESCRIPTION:Kunst · Museum für Kunst und Gewerbe (MK&G)\, Hamburg\nhttps:
+ //www.mkg-hamburg.de/ausstellungen/nick-cave
+URL:https://www.mkg-hamburg.de/ausstellungen/nick-cave
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

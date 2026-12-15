@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-o4gm05-20260423@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20270201
+SUMMARY:August Macke. Erwerbung der Zeichnung „Ernte“ (1911)
+LOCATION:Museum Abteiberg\, Mönchengladbach
+DESCRIPTION:Kunst · Museum Abteiberg\, Mönchengladbach\nhttps://www.museu
+ m-abteiberg.de/ausstellungen/erwerbung-der-zeichnung-ernte-1911-von-august
+ -macke
+URL:https://www.museum-abteiberg.de/ausstellungen/erwerbung-der-zeichnung-e
+ rnte-1911-von-august-macke
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

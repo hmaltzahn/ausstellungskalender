@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vrszy7-20270213@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270527
+SUMMARY:Amin Yousefi: Defensive Readiness. C/O Berlin Talent Award 2026
+LOCATION:C/O Berlin\, Berlin
+DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/en/pro
+ gram/exhibitions/amin-yousefi
+URL:https://co-berlin.org/en/program/exhibitions/amin-yousefi
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

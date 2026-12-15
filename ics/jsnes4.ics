@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-jsnes4-20261016@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20271004
 SUMMARY:Anselm Kiefer. Alles\, was der Fall ist
 LOCATION:Kunsthalle Würth\, Schwäbisch Hall
-DESCRIPTION:Kunst · Kunsthalle Würth\, Schwäbisch Hall\nhttps://kunst.wu
- erth.com/
-URL:https://kunst.wuerth.com/
+DESCRIPTION:Kunst · Kunsthalle Würth\, Schwäbisch Hall\nhttps://kunstkul
+ tur.wuerth.com
+URL:https://kunstkultur.wuerth.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

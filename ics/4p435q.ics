@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4p435q-20270226@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270802
 SUMMARY:Vallotton\, la comédie humaine
 LOCATION:Musée Jacquemart-André\, Paris
-DESCRIPTION:Kunst · Musée Jacquemart-André\, Paris\nhttps://www.sortirap
- aris.com/lieux/51751-musee-jacquemart-andre
-URL:https://www.sortiraparis.com/lieux/51751-musee-jacquemart-andre
+DESCRIPTION:Kunst · Musée Jacquemart-André\, Paris\nhttps://www.musee-ja
+ cquemart-andre.com/fr/vallotton
+URL:https://www.musee-jacquemart-andre.com/fr/vallotton
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1vzlu1p-20261031@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270301
 SUMMARY:Portia Zvavahera: Kuzviramba Mamuri (Falling in Surrender)
 LOCATION:WIELS\, Brüssel
-DESCRIPTION:Kunst · WIELS\, Brüssel\nhttps://documenta.de/en/news/portia-
- zvavahera-kassel-bruessel
-URL:https://documenta.de/en/news/portia-zvavahera-kassel-bruessel
+DESCRIPTION:Kunst · WIELS\, Brüssel\nhttps://wiels.org/en/exhibitions/por
+ tia-zvavahera
+URL:https://wiels.org/en/exhibitions/portia-zvavahera
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18r4v04-20271028@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20280313
+SUMMARY:Adriaen de Vries
+LOCATION:Nationalmuseum\, Stockholm
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.nationalmuseum
+ .se/en/exhibitions/upcoming-exhibitions/adriaen-de-vries
+URL:https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/adria
+ en-de-vries
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

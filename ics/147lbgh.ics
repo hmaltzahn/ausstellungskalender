@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-147lbgh-20261105@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20270309
+SUMMARY:Feminist Futures Forever
+LOCATION:Belvedere 21\, Wien
+DESCRIPTION:Kunst · Belvedere 21\, Wien\nhttps://www.belvedere.at/feminist
+ -futures-forever
+URL:https://www.belvedere.at/feminist-futures-forever
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

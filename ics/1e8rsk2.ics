@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1e8rsk2-20260911@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20261220
+SUMMARY:Walter Dahn. Let's Get Married\, Let's Get Lost
+LOCATION:Sprüth Magers\, Berlin
+DESCRIPTION:Kunst · Sprüth Magers\, Berlin\nhttps://spruethmagers.com/exh
+ ibitions/walter-dahn-lets-get-married-lets-get-lost-berlin/
+URL:https://spruethmagers.com/exhibitions/walter-dahn-lets-get-married-lets
+ -get-lost-berlin/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

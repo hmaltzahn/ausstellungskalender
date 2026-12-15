@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vgoyea-20270304@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270607
+SUMMARY:Fotografie als Objekt
+LOCATION:Museum der bildenden Künste\, Leipzig
+DESCRIPTION:Fotografie · Museum der bildenden Künste\, Leipzig\nhttps://m
+ dbk.de/ausstellungen/fotografie-als-objekt/
+URL:https://mdbk.de/ausstellungen/fotografie-als-objekt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

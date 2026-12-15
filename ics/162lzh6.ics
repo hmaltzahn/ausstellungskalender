@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-162lzh6-20260612@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20270315
 SUMMARY:Brâncuși. Sindromul
 LOCATION:Muzeul Național de Artă al României (MNAR)\, Bukarest
 DESCRIPTION:Kunst · Muzeul Național de Artă al României (MNAR)\, Bukare
- st\nhttps://www.mnar.arts.ro/
-URL:https://www.mnar.arts.ro/
+ st\nhttps://mnar.ro/
+URL:https://mnar.ro/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

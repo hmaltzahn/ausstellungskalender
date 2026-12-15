@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-tlxjtn-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
+UID:ak-tlxjtn-20261215@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270222
 SUMMARY:Maria Lassnig und Edvard Munch. Malfluss = Lebensfluss
 LOCATION:Kunsthaus Zürich\, Zürich

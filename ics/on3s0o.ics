@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-on3s0o-20261129@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270405
+SUMMARY:Das Schlafzimmer der Baroness. 9 Zimmer | 9 Gäste
+LOCATION:Museum Morsbroich\, Leverkusen
+DESCRIPTION:Kunst · Museum Morsbroich\, Leverkusen\nhttps://www.museum-mor
+ sbroich.de/ausstellungen/ausstellungen/das-schlafzimmer-der-baroness/
+URL:https://www.museum-morsbroich.de/ausstellungen/ausstellungen/das-schlaf
+ zimmer-der-baroness/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

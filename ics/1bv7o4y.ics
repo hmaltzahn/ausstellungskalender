@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bv7o4y-20261122@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20270104
+SUMMARY:Vor Ort 2026: Interessengemeinschaft Duisburger Künstler
+LOCATION:Lehmbruck Museum\, Duisburg
+DESCRIPTION:Kunst · Lehmbruck Museum\, Duisburg\nhttps://lehmbruckmuseum.d
+ e/ausstellungen/aktuelle-ausstellungen/vor-ort-2026-interessengemeinschaft
+ -duisburger-kuenstler/
+URL:https://lehmbruckmuseum.de/ausstellungen/aktuelle-ausstellungen/vor-ort
+ -2026-interessengemeinschaft-duisburger-kuenstler/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

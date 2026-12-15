@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-12r5fnf-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
+UID:ak-12r5fnf-20260522@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20270118
 SUMMARY:Georg Lührig: Ein Meister aus Dresden
 LOCATION:Museum Wiesbaden\, Wiesbaden
 DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
- .de/
-URL:https://museum-wiesbaden.de/
+ .de/luehrig
+URL:https://museum-wiesbaden.de/luehrig
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

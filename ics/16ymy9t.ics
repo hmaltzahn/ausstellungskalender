@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-16ymy9t-20270604@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270604
-DTEND;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20280117
 SUMMARY:Fabio Mauri: Works and Actions\, 1942–2009
 LOCATION:Mudam\, Luxemburg
-DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/
-URL:https://www.mudam.com/
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/works-and-actions-1942-2009
+URL:https://www.mudam.com/fr/agenda/expositions/works-and-actions-1942-2009
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

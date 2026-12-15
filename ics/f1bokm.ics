@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-f1bokm-20260821@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20270111
 SUMMARY:Carrie Yamaoka (Maria-Lassnig-Preis)
 LOCATION:Hamburger Kunsthalle\, Hamburg
 DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
- kunsthalle.de/
-URL:https://www.hamburger-kunsthalle.de/
+ kunsthalle.de/de/ausstellungen/carrie-yamaoka
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/carrie-yamaoka
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

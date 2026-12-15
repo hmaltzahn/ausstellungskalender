@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-7u4jo7-20270318@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270830
 SUMMARY:Lul Krag og Rosendal
 LOCATION:Nasjonalmuseet\, Oslo
-DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://kommunikasjon.ntb.no/pr
- essemelding/19117208/frida-kahlo-inntar-nasjonalmuseet-i-2027?publisherId=
- 17849085
-URL:https://kommunikasjon.ntb.no/pressemelding/19117208/frida-kahlo-inntar-
- nasjonalmuseet-i-2027?publisherId=17849085
+DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://www.nasjonalmuseet.no/e
+ n/exhibitions-and-events/national-museum/exhibitions/2027/lul-krag/
+URL:https://www.nasjonalmuseet.no/en/exhibitions-and-events/national-museum
+ /exhibitions/2027/lul-krag/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -12,10 +12,8 @@
   "website_automatisch": true
  },
  "Albertina Modern|Wien": {
-  "automatisch": true,
-  "uebersicht": "https://albertina.at/en/albertina-modern/exhibitions/",
-  "website": "albertina.at",
-  "website_automatisch": true
+  "uebersicht": "https://www.albertina.at/en/albertina-modern/",
+  "website": "albertina.at"
  },
  "Albertina|Wien": {
   "automatisch": true,
@@ -207,16 +205,12 @@
   "website_automatisch": true
  },
  "Bundeskunsthalle|Bonn": {
-  "automatisch": true,
-  "uebersicht": "https://www.bundeskunsthalle.de/",
-  "website": "bundeskunsthalle.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.bundeskunsthalle.de/ausstellungen",
+  "website": "bundeskunsthalle.de"
  },
  "C/O Berlin|Berlin": {
-  "automatisch": true,
-  "uebersicht": "https://co-berlin.org/",
-  "website": "co-berlin.org",
-  "website_automatisch": true
+  "uebersicht": "https://co-berlin.org/en/program/exhibitions",
+  "website": "co-berlin.org"
  },
  "CAAC Centro Andaluz de Arte Contemporáneo|Sevilla": {
   "automatisch": true,
@@ -231,10 +225,8 @@
   "website_automatisch": true
  },
  "CCCB|Barcelona": {
-  "automatisch": true,
-  "uebersicht": "https://surtdecasa.cat/barcelona/agenda/2026/exposicio-lera-atomica/",
-  "website": "surtdecasa.cat",
-  "website_automatisch": true
+  "uebersicht": "https://www.cccb.org/ca/calendari",
+  "website": "cccb.org"
  },
  "CaixaForum Barcelona|Barcelona": {
   "automatisch": true,
@@ -335,8 +327,8 @@
   "website_automatisch": true
  },
  "Design Museum|London": {
-  "automatisch": true,
-  "uebersicht": "https://www.timeout.com/london/news/"
+  "uebersicht": "https://designmuseum.org/exhibitions",
+  "website": "designmuseum.org"
  },
  "Deutsche Börse Photography Foundation (The Cube)|Eschborn": {
   "automatisch": true,
@@ -433,10 +425,8 @@
   "website_automatisch": true
  },
  "Fondation Beyeler|Riehen/Basel": {
-  "automatisch": true,
-  "uebersicht": "https://www.fondationbeyeler.ch/",
-  "website": "fondationbeyeler.ch",
-  "website_automatisch": true
+  "uebersicht": "https://www.fondationbeyeler.ch/en/exhibitions",
+  "website": "fondationbeyeler.ch"
  },
  "Fondation Cartier pour l'art contemporain|Paris": {
   "automatisch": true,
@@ -743,10 +733,8 @@
   "website_automatisch": true
  },
  "Haus der Kunst|München": {
-  "automatisch": true,
-  "uebersicht": "https://hausderkunst.de/",
-  "website": "hausderkunst.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.hausderkunst.de/en/whats-on/exhibitions",
+  "website": "hausderkunst.de"
  },
  "Hauser & Wirth (Limmatstrasse)|Zürich": {
   "automatisch": true,
@@ -1076,10 +1064,8 @@
   "website_automatisch": true
  },
  "Kunstmuseum Bonn|Bonn": {
-  "automatisch": true,
-  "uebersicht": "https://www.kunstmuseum-bonn.de/",
-  "website": "kunstmuseum-bonn.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.kunstmuseum-bonn.de/de/ausstellungen/",
+  "website": "kunstmuseum-bonn.de"
  },
  "Kunstmuseum Den Haag|Den Haag": {
   "automatisch": true,
@@ -1496,10 +1482,8 @@
   "website_automatisch": true
  },
  "Mart|Rovereto": {
-  "automatisch": true,
-  "uebersicht": "https://www.arte.it/calendario-arte/roma/",
-  "website": "arte.it",
-  "website_automatisch": true
+  "uebersicht": "https://www.mart.tn.it/mostre-in-corso",
+  "website": "mart.tn.it"
  },
  "Mauritshuis|Den Haag": {
   "automatisch": true,
@@ -1525,10 +1509,8 @@
   "website_automatisch": true
  },
  "Mudam|Luxemburg": {
-  "automatisch": true,
-  "uebersicht": "https://www.mudam.com/",
-  "website": "mudam.com",
-  "website_automatisch": true
+  "uebersicht": "https://mudam.com/fr/expositions",
+  "website": "mudam.com"
  },
  "Museo Guggenheim Bilbao|Bilbao": {
   "automatisch": true,
@@ -1697,8 +1679,7 @@
   "website": "kunst-und-natur.de"
  },
  "Museum Villa Stuck|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/",
+  "uebersicht": "https://www.villastuck.de/programm",
   "website": "villastuck.de"
  },
  "Museum Voorlinden|Wassenaar": {
@@ -1708,10 +1689,8 @@
   "website_automatisch": true
  },
  "Museum Wiesbaden|Wiesbaden": {
-  "automatisch": true,
-  "uebersicht": "https://museum-wiesbaden.de/",
-  "website": "museum-wiesbaden.de",
-  "website_automatisch": true
+  "uebersicht": "https://museum-wiesbaden.de/ausstellungen",
+  "website": "museum-wiesbaden.de"
  },
  "Museum der Moderne Salzburg|Salzburg": {
   "automatisch": true,
@@ -1953,10 +1932,8 @@
   "uebersicht": "https://www.visitduesseldorf.de/storys/2026/06/15/"
  },
  "Nasjonalmuseet|Oslo": {
-  "automatisch": true,
-  "uebersicht": "https://www.nasjonalmuseet.no/en/news/2026/",
-  "website": "nasjonalmuseet.no",
-  "website_automatisch": true
+  "uebersicht": "https://www.nasjonalmuseet.no/en/news/2027/program-2027/",
+  "website": "nasjonalmuseet.no"
  },
  "National Galleries Scotland: Modern One|Edinburgh": {
   "automatisch": true,
@@ -2220,7 +2197,7 @@
   "website_automatisch": true
  },
  "Pirelli HangarBicocca|Mailand": {
-  "uebersicht": "https://pirellihangarbicocca.org/en/exhibitions/whats-on/",
+  "uebersicht": "https://pirellihangarbicocca.org/en/exhibitions/upcoming/",
   "website": "pirellihangarbicocca.org"
  },
  "Portikus|Frankfurt am Main": {

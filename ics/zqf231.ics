@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-zqf231-20261016@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270308
 SUMMARY:Lee Ufan: Fragments of Infinity
 LOCATION:Museu de Serralves\, Porto
-DESCRIPTION:Kunst · Museu de Serralves\, Porto\nhttps://www.e-flux.com/ann
- ouncements/6787803/autumn-and-winter-exhibitions-2026
-URL:https://www.e-flux.com/announcements/6787803/autumn-and-winter-exhibiti
- ons-2026
+DESCRIPTION:Kunst · Museu de Serralves\, Porto\nhttps://www.serralves.pt/e
+ n/ciclo-serralves/2607-lee-ufan/
+URL:https://www.serralves.pt/en/ciclo-serralves/2607-lee-ufan/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

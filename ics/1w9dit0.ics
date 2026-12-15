@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1w9dit0-20261117@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20270308
 SUMMARY:Rilke und die spanische Kunst
 LOCATION:Museo Nacional del Prado\, Madrid
-DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.bonart.
- cat/en/n/46086/the-prado-in-2026-art-history-and-experiences-that-invite-y
- ou-to-look-more-slowly
-URL:https://www.bonart.cat/en/n/46086/the-prado-in-2026-art-history-and-exp
- eriences-that-invite-you-to-look-more-slowly
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.museode
+ lprado.es/en/whats-on/new/the-museo-del-prado-is-presenting-its-2026/86430
+ 222-cc18-1025-1b64-cdaf29fd92d0
+URL:https://www.museodelprado.es/en/whats-on/new/the-museo-del-prado-is-pre
+ senting-its-2026/86430222-cc18-1025-1b64-cdaf29fd92d0
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

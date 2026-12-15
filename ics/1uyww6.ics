@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1uyww6-20260917@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20270524
 SUMMARY:Asia Pop
 LOCATION:NRW-Forum\, Düsseldorf
-DESCRIPTION:Kunst · NRW-Forum\, Düsseldorf\nhttps://www.visitduesseldorf.
- de/storys/2026/06/15/aktuelle-ausstellungen-in-duesseldorf/
-URL:https://www.visitduesseldorf.de/storys/2026/06/15/aktuelle-ausstellunge
- n-in-duesseldorf/
+DESCRIPTION:Kunst · NRW-Forum\, Düsseldorf\nhttps://www.nrw-forum.de/auss
+ tellungen/asia-pop
+URL:https://www.nrw-forum.de/ausstellungen/asia-pop
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

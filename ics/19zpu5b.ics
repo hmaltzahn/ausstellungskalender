@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19zpu5b-20270115@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270228
+SUMMARY:Karel Appel. Landscapes\, Cityscapes and Trees
+LOCATION:Galerie Max Hetzler (Bleibtreustraße)\, Berlin
+DESCRIPTION:Kunst · Galerie Max Hetzler (Bleibtreustraße)\, Berlin\nhttps
+ ://www.maxhetzler.com/exhibitions
+URL:https://www.maxhetzler.com/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

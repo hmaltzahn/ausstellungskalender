@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7mon68-20260523@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20270518
+SUMMARY:Dimensionen der Freiheit. Carl-Henning Pedersen und Else Alfelt
+LOCATION:Kunsthalle St. Annen\, Lübeck
+DESCRIPTION:Kunst · Kunsthalle St. Annen\, Lübeck\nhttps://kunsthalle-st-
+ annen.de/dimensionen-der-freiheit
+URL:https://kunsthalle-st-annen.de/dimensionen-der-freiheit
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

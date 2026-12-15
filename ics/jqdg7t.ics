@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jqdg7t-20261107@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270207
+SUMMARY:FEAR. Art in the Age of Anxiety
+LOCATION:Thaddaeus Ropac (Paris Pantin)\, Paris
+DESCRIPTION:Kunst · Thaddaeus Ropac (Paris Pantin)\, Paris\nhttps://ropac.
+ net/exhibitions/815-fear-art-in-the-age-of-anxiety/
+URL:https://ropac.net/exhibitions/815-fear-art-in-the-age-of-anxiety/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

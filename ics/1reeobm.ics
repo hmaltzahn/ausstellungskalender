@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1reeobm-20270515@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20271011
+SUMMARY:Viktoria Binschtok. Liberty for All
+LOCATION:Weserburg Museum für moderne Kunst\, Bremen
+DESCRIPTION:Fotografie · Weserburg Museum für moderne Kunst\, Bremen\nhtt
+ ps://weserburg.de/ausstellung/viktoria-binschtok-liberty-for-all/
+URL:https://weserburg.de/ausstellung/viktoria-binschtok-liberty-for-all/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

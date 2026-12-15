@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-bftkir-20261023@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270614
 SUMMARY:Hella Jongerius: Whispering Things (Design)
 LOCATION:Museum für Kunst und Gewerbe (MK&G)\, Hamburg
 DESCRIPTION:Kunst · Museum für Kunst und Gewerbe (MK&G)\, Hamburg\nhttps:
- //www.hamburg.de/kultur/ausstellung/hella-jongerius-whispering-things-1131
- 802
-URL:https://www.hamburg.de/kultur/ausstellung/hella-jongerius-whispering-th
- ings-1131802
+ //www.mkg-hamburg.de/ausstellungen/hella-jongerius-whispering-things
+URL:https://www.mkg-hamburg.de/ausstellungen/hella-jongerius-whispering-thi
+ ngs
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

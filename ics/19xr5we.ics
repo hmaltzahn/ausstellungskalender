@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-19xr5we-20261203@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270330
 SUMMARY:Metis. Ole Jørgen Ness
 LOCATION:Nasjonalmuseet\, Oslo
 DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://www.nasjonalmuseet.no/e
- n/news/2026/program-2026/
-URL:https://www.nasjonalmuseet.no/en/news/2026/program-2026/
+ n/exhibitions-and-events/national-museum/exhibitions/2026/ole-jorgen-ness/
+URL:https://www.nasjonalmuseet.no/en/exhibitions-and-events/national-museum
+ /exhibitions/2026/ole-jorgen-ness/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

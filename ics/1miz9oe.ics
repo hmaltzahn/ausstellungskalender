@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1miz9oe-20270221@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270607
+SUMMARY:WELTUMARMUNG. Von hier aus ins Gemeinschaftsglück
+LOCATION:Ernst Barlach Haus\, Hamburg
+DESCRIPTION:Kunst · Ernst Barlach Haus\, Hamburg\nhttps://www.barlach-haus
+ .de/ausstellungen/weltumarmung/
+URL:https://www.barlach-haus.de/ausstellungen/weltumarmung/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

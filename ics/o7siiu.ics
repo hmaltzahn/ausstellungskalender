@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-o7siiu-20260530@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20270111
 SUMMARY:Chambres d'Amis wird 40
 LOCATION:S.M.A.K.\, Gent
-DESCRIPTION:Kunst · S.M.A.K.\, Gent\nhttps://smak.be/en/exhibitions/40-jaa
- r-chambres-damis
-URL:https://smak.be/en/exhibitions/40-jaar-chambres-damis
+DESCRIPTION:Kunst · S.M.A.K.\, Gent\nhttps://smak.be/en/exhibitions/chambr
+ es-damis-turns-40
+URL:https://smak.be/en/exhibitions/chambres-damis-turns-40
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

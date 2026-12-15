@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-35hkj9-20270213@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270527
 SUMMARY:Helen Levitt: City at Play
 LOCATION:C/O Berlin\, Berlin
-DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/
-URL:https://co-berlin.org/
+DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/en/pro
+ gram/exhibitions/helen-levitt
+URL:https://co-berlin.org/en/program/exhibitions/helen-levitt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

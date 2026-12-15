@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-3w6qlf-20261006@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20270118
 SUMMARY:Seba Calfuqueo. Cautín
 LOCATION:Museo Nacional Thyssen-Bornemisza\, Madrid
 DESCRIPTION:Kunst · Museo Nacional Thyssen-Bornemisza\, Madrid\nhttps://ww
- w.museothyssen.org/en/node/6021
-URL:https://www.museothyssen.org/en/node/6021
+ w.museothyssen.org/en/exhibitions
+URL:https://www.museothyssen.org/en/exhibitions
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

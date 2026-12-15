@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-43gs56-20261119@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270308
 SUMMARY:Adrián Villar Rojas. The End of Imagination
 LOCATION:Nasjonalmuseet\, Oslo
 DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://www.nasjonalmuseet.no/e
- n/news/2026/program-2026/
-URL:https://www.nasjonalmuseet.no/en/news/2026/program-2026/
+ n/exhibitions-and-events/national-museum/exhibitions/2026/adrian-villar-ro
+ jas/
+URL:https://www.nasjonalmuseet.no/en/exhibitions-and-events/national-museum
+ /exhibitions/2026/adrian-villar-rojas/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

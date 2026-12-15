@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1yfo1yq-20261031@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270614
 SUMMARY:Man Ray: Kiki
 LOCATION:Museum Ludwig\, Köln
 DESCRIPTION:Fotografie · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.
- de/en/home/exhibitions/2025
-URL:https://www.museum-ludwig.de/en/home/exhibitions/2025
+ de/en/home/exhibitions/2027
+URL:https://www.museum-ludwig.de/en/home/exhibitions/2027
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

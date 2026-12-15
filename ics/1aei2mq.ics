@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1aei2mq-20261201@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270329
 SUMMARY:Mariana de Austria
 LOCATION:Museo Nacional del Prado\, Madrid
-DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.esmadri
- d.com/agenda/mariana-austria-museo-prado
-URL:https://www.esmadrid.com/agenda/mariana-austria-museo-prado
+DESCRIPTION:Kunst · Museo Nacional del Prado\, Madrid\nhttps://www.museode
+ lprado.es/en/whats-on/new/the-museo-del-prado-is-presenting-its-2026/86430
+ 222-cc18-1025-1b64-cdaf29fd92d0
+URL:https://www.museodelprado.es/en/whats-on/new/the-museo-del-prado-is-pre
+ senting-its-2026/86430222-cc18-1025-1b64-cdaf29fd92d0
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

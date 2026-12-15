@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-suyfs4-20270925@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20280612
+SUMMARY:Sun in Your Head. Künstlerfilme der 1960er und 1970er Jahre
+LOCATION:Weserburg Museum für moderne Kunst\, Bremen
+DESCRIPTION:Kunst · Weserburg Museum für moderne Kunst\, Bremen\nhttps://
+ weserburg.de/ausstellung/sun-in-your-head/
+URL:https://weserburg.de/ausstellung/sun-in-your-head/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rpdt00-20270425@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270830
+SUMMARY:Office Kim Lenschow. Not Made to Last (Architektur)
+LOCATION:Nasjonalmuseet – Arkitektur\, Oslo
+DESCRIPTION:Kunst · Nasjonalmuseet – Arkitektur\, Oslo\nhttps://www.nasj
+ onalmuseet.no/en/exhibitions-and-events/the-national-museum--architecture/
+ exhibitions/2027/office-kim-lenschow.-not-made-to-last/
+URL:https://www.nasjonalmuseet.no/en/exhibitions-and-events/the-national-mu
+ seum--architecture/exhibitions/2027/office-kim-lenschow.-not-made-to-last/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

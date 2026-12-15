@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1lrwbus-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20270125
+UID:ak-1lrwbus-20261108@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20270517
 SUMMARY:Herlinde Koelbl. Fadenkreuze für das Leben
 LOCATION:Kunstmuseum Bonn\, Bonn
 DESCRIPTION:Fotografie · Kunstmuseum Bonn\, Bonn\nhttps://www.kunstmuseum-
- bonn.de/
-URL:https://www.kunstmuseum-bonn.de/
+ bonn.de/de/ausstellungen/herlinde-koelbl/
+URL:https://www.kunstmuseum-bonn.de/de/ausstellungen/herlinde-koelbl/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-uxsjy6-20261124@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270124
+SUMMARY:Janaina Tschäpe. the sky beneath my skin
+LOCATION:Galerie Max Hetzler\, London
+DESCRIPTION:Kunst · Galerie Max Hetzler\, London\nhttps://www.maxhetzler.c
+ om/exhibitions
+URL:https://www.maxhetzler.com/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

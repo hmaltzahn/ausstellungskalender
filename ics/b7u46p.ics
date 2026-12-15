@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-b7u46p-20270213@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270527
+SUMMARY:Nicolas Polli: To Make Everything You Need a Flower
+LOCATION:C/O Berlin\, Berlin
+DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/en/pro
+ gram/exhibitions/nicolas-polli
+URL:https://co-berlin.org/en/program/exhibitions/nicolas-polli
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

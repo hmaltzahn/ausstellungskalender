@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zj9v71-20261002@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20270125
+SUMMARY:Tilo Schulz. ENDLESS CANVAS
+LOCATION:Museum Morsbroich\, Leverkusen
+DESCRIPTION:Kunst · Museum Morsbroich\, Leverkusen\nhttps://www.museum-mor
+ sbroich.de/ausstellungen/ausstellungen/tilo-schulz-endless-canvas/
+URL:https://www.museum-morsbroich.de/ausstellungen/ausstellungen/tilo-schul
+ z-endless-canvas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

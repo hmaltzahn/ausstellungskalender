@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ksxboa-20270430@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20280124
+SUMMARY:Pol Taburet
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/pol-taburet
+URL:https://www.mudam.com/fr/agenda/expositions/pol-taburet
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-rskpbi-20270408@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270726
+SUMMARY:Janet Cardiff & George Bures Miller
+LOCATION:Pirelli HangarBicocca\, Mailand
+DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://pirellihangar
+ bicocca.org/en/exhibition/janet-cardiff-george-bures-miller/
+URL:https://pirellihangarbicocca.org/en/exhibition/janet-cardiff-george-bur
+ es-miller/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

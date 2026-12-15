@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-xm65dn-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
+UID:ak-xm65dn-20261128@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270301
 SUMMARY:Falten! Sorbische Identitäten in der Repräsentation von Körper\,
   Kleidung und Landschaft
 LOCATION:BLMK Dieselkraftwerk\, Cottbus
-DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/
-URL:https://www.blmk.de/
+DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/pr
+ ogramm/falten/
+URL:https://www.blmk.de/programm/falten/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

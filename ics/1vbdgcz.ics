@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vbdgcz-20260209@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20270426
+SUMMARY:Neupräsentation Moderne und Zeitgenössische Kunst
+LOCATION:Museum Wiesbaden\, Wiesbaden
+DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
+ .de/sammlung-gegenwart
+URL:https://museum-wiesbaden.de/sammlung-gegenwart
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

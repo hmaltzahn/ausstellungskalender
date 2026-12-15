@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1xcda1-20270619@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20271108
 SUMMARY:Frida Kahlo. Mellom verdener
 LOCATION:Nasjonalmuseet\, Oslo
-DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://kommunikasjon.ntb.no/pr
- essemelding/19117208/frida-kahlo-inntar-nasjonalmuseet-i-2027?publisherId=
- 17849085
-URL:https://kommunikasjon.ntb.no/pressemelding/19117208/frida-kahlo-inntar-
- nasjonalmuseet-i-2027?publisherId=17849085
+DESCRIPTION:Kunst · Nasjonalmuseet\, Oslo\nhttps://www.nasjonalmuseet.no/e
+ n/exhibitions-and-events/national-museum/exhibitions/2027/frida-kahlo.-bet
+ ween-worlds/
+URL:https://www.nasjonalmuseet.no/en/exhibitions-and-events/national-museum
+ /exhibitions/2027/frida-kahlo.-between-worlds/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

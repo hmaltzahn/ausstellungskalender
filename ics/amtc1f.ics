@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-amtc1f-20261013@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261224
+SUMMARY:Cindy Sherman
+LOCATION:Hauser & Wirth London\, London
+DESCRIPTION:Fotografie · Hauser & Wirth London\, London\nhttps://www.hause
+ rwirth.com/hauser-wirth-exhibitions/cindy-sherman-london/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/cindy-sherman-lond
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

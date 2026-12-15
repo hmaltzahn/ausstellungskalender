@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10lvzjz-20270424@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20271004
+SUMMARY:Face to Face. Cindy Sherman Meets MASI
+LOCATION:MASI Lugano (mit der Sammlung Goetz)\, Lugano
+DESCRIPTION:Fotografie · MASI Lugano (mit der Sammlung Goetz)\, Lugano\nht
+ tps://www.sammlung-goetz.de/en/exhibitions/
+URL:https://www.sammlung-goetz.de/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

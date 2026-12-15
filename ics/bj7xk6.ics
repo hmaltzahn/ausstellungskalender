@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bj7xk6-20260626@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20270208
+SUMMARY:Maria VMier. I follow the wind through the stone
+LOCATION:Haus der Kunst\, München
+DESCRIPTION:Kunst · Haus der Kunst\, München\nhttps://www.hausderkunst.de
+ /en/eintauchen/maria-vmier
+URL:https://www.hausderkunst.de/en/eintauchen/maria-vmier
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-42knm6-20270923@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20280124
 SUMMARY:Epic. When Painting Meets Cinema
 LOCATION:Nationalmuseum\, Stockholm
-DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.mynewsdesk.com
- /nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2027-3479118
-URL:https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-
- nationalmuseum-2027-3479118
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.nationalmuseum
+ .se/en/exhibitions/upcoming-exhibitions/epic-when-painting-meets-cinema
+URL:https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/epic-
+ when-painting-meets-cinema
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

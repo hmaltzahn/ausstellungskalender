@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-dqeizd-20270321@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270816
 SUMMARY:Flüsse. Das Recht zu fließen
 LOCATION:Museum Sinclair-Haus\, Bad Homburg
-DESCRIPTION:Kunst · Museum Sinclair-Haus\, Bad Homburg\nhttps://www.museum
- sufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellungen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorscha
- u-ausstellungen/
+DESCRIPTION:Kunst · Museum Sinclair-Haus\, Bad Homburg\nhttps://kunst-und-
+ natur.de/museum-sinclair-haus/ausstellungen/flüsse
+URL:https://kunst-und-natur.de/museum-sinclair-haus/ausstellungen/flüsse
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

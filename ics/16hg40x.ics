@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-16hg40x-20261212@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270328
+SUMMARY:Max Ernst. Deep Time
+LOCATION:Hauser & Wirth St. Moritz\, St. Moritz
+DESCRIPTION:Kunst · Hauser & Wirth St. Moritz\, St. Moritz\nhttps://www.ha
+ userwirth.com/hauser-wirth-exhibitions/max-ernst-deep-time/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/max-ernst-deep-tim
+ e/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

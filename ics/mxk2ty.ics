@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-mxk2ty-20261106@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270124
+SUMMARY:Hyun-Sook Song
+LOCATION:Sprüth Magers\, London
+DESCRIPTION:Kunst · Sprüth Magers\, London\nhttps://spruethmagers.com/exh
+ ibitions/hyun-sook-song-london/
+URL:https://spruethmagers.com/exhibitions/hyun-sook-song-london/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

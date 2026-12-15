@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1h63zjx-20270423@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Down Under. Kunst aus Australien
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Kunst · Albertina Modern\, Wien\nhttps://www.albertina.at/albe
+ rtina-modern/ausstellungen/down-under/
+URL:https://www.albertina.at/albertina-modern/ausstellungen/down-under/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

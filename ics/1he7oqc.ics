@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1he7oqc-20261214@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
-DTSTART;VALUE=DATE:20261214
+UID:ak-1he7oqc-20261215@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20271115
 SUMMARY:Impressionismus. Deutsch-französische Begegnungen
 LOCATION:Hamburger Kunsthalle\, Hamburg
-DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://hamburger-kuns
- thalle.de/en/exhibitions/impressionism
-URL:https://hamburger-kunsthalle.de/en/exhibitions/impressionism
+DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
+ kunsthalle.de/de/ausstellungen/impressionismus
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/impressionismus
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

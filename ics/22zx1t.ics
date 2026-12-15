@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-22zx1t-20270112@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Roy DeCarava. the playback
+LOCATION:David Zwirner Paris\, Paris
+DESCRIPTION:Fotografie · David Zwirner Paris\, Paris\nhttps://www.davidzwi
+ rner.com/exhibitions/2027/roy-decarava
+URL:https://www.davidzwirner.com/exhibitions/2027/roy-decarava
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

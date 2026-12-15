@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vixddz-20270917@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20280501
+SUMMARY:Marina Abramović und Marina Abramović Institute (MAI): The Head
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/the-head
+URL:https://www.mudam.com/fr/agenda/expositions/the-head
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

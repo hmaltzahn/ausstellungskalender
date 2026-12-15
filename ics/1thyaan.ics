@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1thyaan-20270318@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270816
 SUMMARY:Akseli Gallen-Kallela
 LOCATION:Nationalmuseum\, Stockholm
-DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.mynewsdesk.com
- /nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2027-3479118
-URL:https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-
- nationalmuseum-2027-3479118
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.nationalmuseum
+ .se/en/exhibitions/upcoming-exhibitions/akseli-gallen-kallela
+URL:https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/aksel
+ i-gallen-kallela
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

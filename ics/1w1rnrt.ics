@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1w1rnrt-20271125@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20280228
 SUMMARY:Ursula Arnold
 LOCATION:Museum der bildenden Künste\, Leipzig
 DESCRIPTION:Fotografie · Museum der bildenden Künste\, Leipzig\nhttps://m
- dbk.de/en/exhibitions/
-URL:https://mdbk.de/en/exhibitions/
+ dbk.de/ausstellungen/ursula-arnold/
+URL:https://mdbk.de/ausstellungen/ursula-arnold/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

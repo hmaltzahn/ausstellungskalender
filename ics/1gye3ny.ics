@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1gye3ny-20261204@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270315
 SUMMARY:John Savio – Stimme des Widerstands
 LOCATION:MUNCH\, Oslo
-DESCRIPTION:Kunst · MUNCH\, Oslo\nhttps://www.munch.no/en/exhibitions
-URL:https://www.munch.no/en/exhibitions
+DESCRIPTION:Kunst · MUNCH\, Oslo\nhttps://www.munch.no/en/whats-on/?tab=ex
+ hibitions
+URL:https://www.munch.no/en/whats-on/?tab=exhibitions
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

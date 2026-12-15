@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1mj055m-20260924@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270208
 SUMMARY:To the Sea!
 LOCATION:Nationalmuseum\, Stockholm
 DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.nationalmuseum
- .se/en/exhibitions/upcoming-exhibitions/to-the-sea
-URL:https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/to-th
- e-sea
+ .se/en/exhibitions/to-the-sea
+URL:https://www.nationalmuseum.se/en/exhibitions/to-the-sea
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

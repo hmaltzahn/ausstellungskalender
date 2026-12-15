@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-rmpkf8-20270409@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:8 Geschichten aus der modernen Welt. 1915–1980
 LOCATION:Hamburger Kunsthalle\, Hamburg
 DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
- kunsthalle.de/en/programme?page=7
-URL:https://www.hamburger-kunsthalle.de/en/programme?page=7
+ kunsthalle.de/de/ausstellungen/modernism-move
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/modernism-move
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

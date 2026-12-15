@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rxm6pw-20260430@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20280101
+SUMMARY:Zoom in: Hito Steyerl. Animal Spirits
+LOCATION:Kunstmuseum Bonn\, Bonn
+DESCRIPTION:Kunst · Kunstmuseum Bonn\, Bonn\nhttps://www.kunstmuseum-bonn.
+ de/de/ausstellungen/zoom-in/
+URL:https://www.kunstmuseum-bonn.de/de/ausstellungen/zoom-in/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

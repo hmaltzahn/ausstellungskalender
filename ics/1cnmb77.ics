@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1cnmb77-20260924@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270330
 SUMMARY:Asta Gröting: Things
 LOCATION:Oberes Belvedere\, Wien
-DESCRIPTION:Kunst · Oberes Belvedere\, Wien\nhttps://www.belvedere.at/
-URL:https://www.belvedere.at/
+DESCRIPTION:Kunst · Oberes Belvedere\, Wien\nhttps://www.belvedere.at/carl
+ one-contemporary-asta-groeting
+URL:https://www.belvedere.at/carlone-contemporary-asta-groeting
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-evww2i-20261019@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261217
+SUMMARY:Elmgreen & Dragset. Les Fous d'En Face
+LOCATION:Galerie Max Hetzler\, Paris
+DESCRIPTION:Kunst · Galerie Max Hetzler\, Paris\nhttps://www.maxhetzler.co
+ m/exhibitions
+URL:https://www.maxhetzler.com/exhibitions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

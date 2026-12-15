@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1lflfj5-20271012@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20280424
 SUMMARY:Die Künstlerinnen des Blauen Reiter
 LOCATION:Lenbachhaus\, München
-DESCRIPTION:Kunst · Lenbachhaus\, München\nhttps://www.lenbachhaus.de/
-URL:https://www.lenbachhaus.de/
+DESCRIPTION:Kunst · Lenbachhaus\, München\nhttps://www.lenbachhaus.de/pro
+ gramm/ausstellungen/detail/die-blauen-reiterreiterinnen
+URL:https://www.lenbachhaus.de/programm/ausstellungen/detail/die-blauen-rei
+ terreiterinnen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

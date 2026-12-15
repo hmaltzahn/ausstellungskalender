@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n84pc8-20271211@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20280327
+SUMMARY:What's Going On? Collection Mudam
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/whats-going-on
+URL:https://www.mudam.com/fr/agenda/expositions/whats-going-on
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

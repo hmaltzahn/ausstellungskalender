@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-k4i4cj-20261013@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261224
+SUMMARY:Lorna Simpson. Previous & Ongoing
+LOCATION:Hauser & Wirth London\, London
+DESCRIPTION:Kunst · Hauser & Wirth London\, London\nhttps://www.hauserwirt
+ h.com/hauser-wirth-exhibitions/lorna-simpson-previous-and-ongoing/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/lorna-simpson-prev
+ ious-and-ongoing/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

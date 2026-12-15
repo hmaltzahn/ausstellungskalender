@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-117g295-20261113@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270309
+SUMMARY:Civa – Contemporary Immersive Virtual Art. postacceleration
+LOCATION:Belvedere 21\, Wien
+DESCRIPTION:Kunst · Belvedere 21\, Wien\nhttps://www.belvedere.at/civa-202
+ 6
+URL:https://www.belvedere.at/civa-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

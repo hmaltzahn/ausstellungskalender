@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1nrdmwj-20261017@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270222
 SUMMARY:Museum as Sundial
 LOCATION:Van Abbemuseum\, Eindhoven
-DESCRIPTION:Kunst · Van Abbemuseum\, Eindhoven\nhttps://www.e-flux.com/ann
- ouncements/6787788/museum-as-sundial
-URL:https://www.e-flux.com/announcements/6787788/museum-as-sundial
+DESCRIPTION:Kunst · Van Abbemuseum\, Eindhoven\nhttps://vanabbemuseum.nl/e
+ n/see-and-do/exhibitions/museum-as-sundial
+URL:https://vanabbemuseum.nl/en/see-and-do/exhibitions/museum-as-sundial
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

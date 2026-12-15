@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8mumo5-20270430@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270816
+SUMMARY:Dan Lie
+LOCATION:Mudam\, Luxemburg
+DESCRIPTION:Kunst · Mudam\, Luxemburg\nhttps://www.mudam.com/fr/agenda/exp
+ ositions/dan-lie
+URL:https://www.mudam.com/fr/agenda/expositions/dan-lie
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

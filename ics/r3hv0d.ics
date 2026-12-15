@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-r3hv0d-20261215@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270111
+SUMMARY:Vasarely & Adrian. Dynamic Grids
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Kunst · Albertina Modern\, Wien\nhttps://www.albertina.at/en/a
+ lbertina-modern/exhibitions/vasarely-adrian/
+URL:https://www.albertina.at/en/albertina-modern/exhibitions/vasarely-adria
+ n/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ovklo5-20270605@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270916
+SUMMARY:Dana Lixenberg: American Images
+LOCATION:C/O Berlin\, Berlin
+DESCRIPTION:Fotografie · C/O Berlin\, Berlin\nhttps://co-berlin.org/en/pro
+ gram/exhibitions/dana-lixenberg
+URL:https://co-berlin.org/en/program/exhibitions/dana-lixenberg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

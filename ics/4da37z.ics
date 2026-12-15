@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4da37z-20270916@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20280313
 SUMMARY:Nicolas Party
 LOCATION:Mauritshuis\, Den Haag
 DESCRIPTION:Kunst · Mauritshuis\, Den Haag\nhttps://www.mauritshuis.nl/en/
- discover/exhibitions/
-URL:https://www.mauritshuis.nl/en/discover/exhibitions/
+ what-s-on/exhibitions
+URL:https://www.mauritshuis.nl/en/what-s-on/exhibitions
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

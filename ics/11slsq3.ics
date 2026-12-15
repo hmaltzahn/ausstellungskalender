@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11slsq3-20261010@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Susanne Hanus. Verstrickung
+LOCATION:Kunstforum Ostdeutsche Galerie\, Regensburg
+DESCRIPTION:Kunst · Kunstforum Ostdeutsche Galerie\, Regensburg\nhttps://w
+ ww.kunstforum.net/ausstellungen/verstrickung
+URL:https://www.kunstforum.net/ausstellungen/verstrickung
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

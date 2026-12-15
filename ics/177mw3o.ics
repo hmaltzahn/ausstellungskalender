@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-177mw3o-20270313@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20280103
 SUMMARY:Punk to Pop
 LOCATION:V&A South Kensington\, London
-DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.timeout.com
- /london/news/v-and-a-museums-london-programme-2027-071626
-URL:https://www.timeout.com/london/news/v-and-a-museums-london-programme-20
- 27-071626
+DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.vam.ac.uk/e
+ xhibitions/punk-to-pop
+URL:https://www.vam.ac.uk/exhibitions/punk-to-pop
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

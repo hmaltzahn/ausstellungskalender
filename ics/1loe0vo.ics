@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1loe0vo-20261018@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ruth Asawa
 LOCATION:Fondation Beyeler\, Riehen/Basel
 DESCRIPTION:Kunst · Fondation Beyeler\, Riehen/Basel\nhttps://www.fondatio
- nbeyeler.ch/
-URL:https://www.fondationbeyeler.ch/
+ nbeyeler.ch/en/exhibitions/ruth-asawa
+URL:https://www.fondationbeyeler.ch/en/exhibitions/ruth-asawa
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

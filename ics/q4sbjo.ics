@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-q4sbjo-20261206@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20270125
 SUMMARY:Ei Arakawa-Nash: Mega Please Draw Freely
 LOCATION:Bundeskunsthalle\, Bonn
 DESCRIPTION:Kunst · Bundeskunsthalle\, Bonn\nhttps://www.bundeskunsthalle.
- de/en/exhibitions
-URL:https://www.bundeskunsthalle.de/en/exhibitions
+ de/ei-arakawa-nash
+URL:https://www.bundeskunsthalle.de/ei-arakawa-nash
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ardnnl-20260424@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260424
-DTEND;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20280501
 SUMMARY:Skulptural. Die neuen Galerien
 LOCATION:Hamburger Kunsthalle\, Hamburg
 DESCRIPTION:Kunst · Hamburger Kunsthalle\, Hamburg\nhttps://www.hamburger-
- kunsthalle.de/
-URL:https://www.hamburger-kunsthalle.de/
+ kunsthalle.de/de/ausstellungen/skulptural
+URL:https://www.hamburger-kunsthalle.de/de/ausstellungen/skulptural
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

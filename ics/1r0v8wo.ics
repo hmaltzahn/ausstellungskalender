@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1r0v8wo-20261029@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20270330
 SUMMARY:Mater. Gonzalo Borondo
 LOCATION:Museum Villa Stuck\, München
-DESCRIPTION:Kunst · Museum Villa Stuck\, München\nhttps://www.muenchen.de
- /veranstaltungen/freizeit/ausstellung-museen/mater-gonzalo-borondo
-URL:https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/mat
- er-gonzalo-borondo
+DESCRIPTION:Kunst · Museum Villa Stuck\, München\nhttps://www.villastuck.
+ de/programm/detail/mater
+URL:https://www.villastuck.de/programm/detail/mater
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

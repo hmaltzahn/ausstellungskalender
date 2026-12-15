@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bb5xmh-20271113@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20280417
+SUMMARY:Franco Mazzucchelli. Out of Thin Air
+LOCATION:Weserburg Museum für moderne Kunst\, Bremen
+DESCRIPTION:Kunst · Weserburg Museum für moderne Kunst\, Bremen\nhttps://
+ weserburg.de/ausstellung/franco-mazzucchelli-out-of-thin-air/
+URL:https://weserburg.de/ausstellung/franco-mazzucchelli-out-of-thin-air/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

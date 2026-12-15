@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-a8k2ms-20261006@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kurt Schwitters. Le chaos-monde 1918–1948
 LOCATION:Musée national Picasso\, Paris
-DESCRIPTION:Kunst · Musée national Picasso\, Paris\nhttps://museepicassop
- aris.fr/fr/kurt-schwitters-le-chaos-monde-1918-1948
-URL:https://museepicassoparis.fr/fr/kurt-schwitters-le-chaos-monde-1918-194
- 8
+DESCRIPTION:Kunst · Musée national Picasso\, Paris\nhttps://www.museepica
+ ssoparis.fr/fr/agenda/kurt-schwitters-le-chaos-monde-1918-1948/
+URL:https://www.museepicassoparis.fr/fr/agenda/kurt-schwitters-le-chaos-mon
+ de-1918-1948/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

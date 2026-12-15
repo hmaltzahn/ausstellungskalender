@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1auixyk-20260920@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20270208
+SUMMARY:Renate Behla. Die Ergänzerin. Zeichnungen und Objekte
+LOCATION:Museum Morsbroich\, Leverkusen
+DESCRIPTION:Kunst · Museum Morsbroich\, Leverkusen\nhttps://www.museum-mor
+ sbroich.de/ausstellungen/ausstellungen/renate-behla-die-ergaenzerin-zeichn
+ ungen-und-objekte/
+URL:https://www.museum-morsbroich.de/ausstellungen/ausstellungen/renate-beh
+ la-die-ergaenzerin-zeichnungen-und-objekte/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

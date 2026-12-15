@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-m1y0m3-20261126@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270315
+SUMMARY:Freiräume. Zwischen Wandel und Widerstand
+LOCATION:Kunstmuseum Bonn\, Bonn
+DESCRIPTION:Kunst · Kunstmuseum Bonn\, Bonn\nhttps://www.kunstmuseum-bonn.
+ de/de/ausstellungen/freiraeume/
+URL:https://www.kunstmuseum-bonn.de/de/ausstellungen/freiraeume/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

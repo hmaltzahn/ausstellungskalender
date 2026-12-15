@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jm8u6n-20261019@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261220
+SUMMARY:Oscar Murillo. Unfinished thinking: Paintings and Social Maps
+LOCATION:David Zwirner Paris\, Paris
+DESCRIPTION:Kunst · David Zwirner Paris\, Paris\nhttps://www.davidzwirner.
+ com/exhibitions/2026/oscar-murillo-unfinished-thinking-paintings-and-socia
+ l-maps
+URL:https://www.davidzwirner.com/exhibitions/2026/oscar-murillo-unfinished-
+ thinking-paintings-and-social-maps
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-24m6yb-20260423@hmaltzahn.github.io
-DTSTAMP:20261214T050222Z
+DTSTAMP:20261215T033442Z
 DTSTART;VALUE=DATE:20260423
-DTEND;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270111
 SUMMARY:Wilhelm Kåge & Shōji Hamada
 LOCATION:Nationalmuseum\, Stockholm
-DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.mynewsdesk.com
- /nationalmuseum/pressreleases/exhibitions-at-nationalmuseum-2026-3411867
-URL:https://www.mynewsdesk.com/nationalmuseum/pressreleases/exhibitions-at-
- nationalmuseum-2026-3411867
+DESCRIPTION:Kunst · Nationalmuseum\, Stockholm\nhttps://www.nationalmuseum
+ .se/en/exhibitions/wilhelm-k%C3%A5ge-sh%C5%8Dji-hamada
+URL:https://www.nationalmuseum.se/en/exhibitions/wilhelm-k%C3%A5ge-sh%C5%8D
+ ji-hamada
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

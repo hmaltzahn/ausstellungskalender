@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wfp5nd-20270916@hmaltzahn.github.io
+DTSTAMP:20261215T033442Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20280117
+SUMMARY:Hicham Berrada
+LOCATION:Pirelli HangarBicocca\, Mailand
+DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://pirellihangar
+ bicocca.org/en/exhibition/hicham-berrada/
+URL:https://pirellihangarbicocca.org/en/exhibition/hicham-berrada/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
