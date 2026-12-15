@@ -45,8 +45,27 @@ def bilder_aus_index() -> list[tuple[str, str]]:
     return paare
 
 
+def aic_bild_url(url: str) -> str:
+    """Art Institute of Chicago: aus der API-Adresse eines Werks die IIIF-Bildadresse machen.
+
+    data-quelle="https://api.artic.edu/api/v1/artworks/<id>" ist erlaubt, weil das Museum
+    keine feste Bildadresse auf der Werkseite nennt. Nur Werke mit is_public_domain (CC0).
+    """
+    m = re.match(r"https://api\.artic\.edu/api/v1/artworks/(\d+)", url)
+    if not m:
+        return url
+    r = requests.get(f"https://api.artic.edu/api/v1/artworks/{m.group(1)}?fields=image_id,is_public_domain,title",
+                     headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
+    r.raise_for_status()
+    d = r.json()["data"]
+    if not d.get("is_public_domain") or not d.get("image_id"):
+        raise ValueError(f"Werk {m.group(1)} ist nicht gemeinfrei oder hat kein Bild")
+    return f"https://www.artic.edu/iiif/2/{d['image_id']}/full/1686,/0/default.jpg"
+
+
 def holen(datei: Path, url: str) -> None:
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
+    url = aic_bild_url(url)
+    r = requests.get(url, headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
     r.raise_for_status()
     bild = Image.open(io.BytesIO(r.content))
     bild = bild.convert("RGB")
