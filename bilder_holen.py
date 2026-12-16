@@ -105,7 +105,26 @@ def bilder_aus_set() -> list[tuple[str, str]]:
     return [(e["datei"], e["quelle"]) for e in json.loads(datei.read_text(encoding="utf-8"))]
 
 
+def set_in_index_kopieren() -> None:
+    """Kopiert data/kopfbilder.json als Inline-Daten in index.html, damit die Startseite das
+    Bild des Tages ohne Nachladen wählt (kein kurzes Aufblitzen des Ersatzbildes)."""
+    import json
+    quelle = BASIS / "data" / "kopfbilder.json"
+    index = BASIS / "index.html"
+    if not quelle.exists():
+        return
+    daten = json.dumps(json.loads(quelle.read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":"))
+    daten = daten.replace("</", "<\\/")
+    text = index.read_text(encoding="utf-8")
+    neu = re.sub(r"<!-- KOPFBILDER-ANFANG -->.*?<!-- KOPFBILDER-ENDE -->",
+                 lambda m: f"<!-- KOPFBILDER-ANFANG -->{daten}<!-- KOPFBILDER-ENDE -->", text, flags=re.S)
+    if neu != text:
+        index.write_text(neu, encoding="utf-8")
+        print("Bilder-Set in index.html aktualisiert")
+
+
 def main() -> None:
+    set_in_index_kopieren()
     paare = bilder_aus_index() + bilder_aus_set()
     benutzt = set()
     fehler = 0
