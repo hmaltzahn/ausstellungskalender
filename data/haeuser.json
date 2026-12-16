@@ -130,7 +130,7 @@
  "Bargheer Museum|Hamburg": {
   "automatisch": true,
   "uebersicht": "https://www.hamburg.de/kultur/",
-  "website": "hamburg.de",
+  "website": "bargheer-museum.de",
   "website_automatisch": true
  },
  "Basil & Elise Goulandris Foundation|Athen": {
@@ -143,6 +143,12 @@
   "automatisch": true,
   "uebersicht": "https://www.bayerisches-nationalmuseum.de/",
   "website": "bayerisches-nationalmuseum.de",
+  "website_automatisch": true
+ },
+ "Belvedere 21|Wien": {
+  "automatisch": true,
+  "uebersicht": "https://www.belvedere.at/feminist-futures-forever/",
+  "website": "belvedere.at",
   "website_automatisch": true
  },
  "Belvedere|Wien": {
@@ -320,6 +326,18 @@
   "uebersicht": "https://kunststiftungdzbank.de/ausstellen/",
   "website": "kunststiftungdzbank.de"
  },
+ "David Zwirner London|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.davidzwirner.com/exhibitions/2027/",
+  "website": "davidzwirner.com",
+  "website_automatisch": true
+ },
+ "David Zwirner Paris|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.davidzwirner.com/exhibitions/2026/",
+  "website": "davidzwirner.com",
+  "website_automatisch": true
+ },
  "Deichtorhallen, Halle für aktuelle Kunst|Hamburg": {
   "automatisch": true,
   "uebersicht": "https://www.deichtorhallen.de/en/",
@@ -399,7 +417,7 @@
  "Ernst Barlach Haus|Hamburg": {
   "automatisch": true,
   "uebersicht": "https://www.hamburg.de/kultur/",
-  "website": "hamburg.de",
+  "website": "barlach-haus.de",
   "website_automatisch": true
  },
  "Ernst Leitz Museum|Wetzlar": {
@@ -437,7 +455,7 @@
  "Fondation Henri Cartier-Bresson|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-2335/",
-  "website": "offi.fr",
+  "website": "henricartierbresson.org",
   "website_automatisch": true
  },
  "Fondation Louis Vuitton|Paris": {
@@ -570,6 +588,30 @@
   "website": "galerie-karsten-greve.com",
   "website_automatisch": true
  },
+ "Galerie Max Hetzler (Bleibtreustraße)|Berlin": {
+  "automatisch": true,
+  "uebersicht": "https://www.maxhetzler.com/exhibitions/",
+  "website": "maxhetzler.com",
+  "website_automatisch": true
+ },
+ "Galerie Max Hetzler (Potsdamer Straße)|Berlin": {
+  "automatisch": true,
+  "uebersicht": "https://www.maxhetzler.com/exhibitions/",
+  "website": "maxhetzler.com",
+  "website_automatisch": true
+ },
+ "Galerie Max Hetzler|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.maxhetzler.com/exhibitions/",
+  "website": "maxhetzler.com",
+  "website_automatisch": true
+ },
+ "Galerie Max Hetzler|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.maxhetzler.com/exhibitions/",
+  "website": "maxhetzler.com",
+  "website_automatisch": true
+ },
  "Galerie Nikolaus Ruzicska|Salzburg": {
   "automatisch": true,
   "uebersicht": "https://www.ruzicska.com/",
@@ -623,7 +665,7 @@
  "Gallerie d'Italia|Neapel": {
   "automatisch": true,
   "uebersicht": "https://www.arte.it/art-calendar/2023/",
-  "website": "arte.it",
+  "website": "group.intesasanpaolo.com",
   "website_automatisch": true
  },
  "Gedenkstätte Berliner Mauer (Besucherzentrum)|Berlin": {
@@ -742,6 +784,12 @@
   "website": "hauserwirth.com",
   "website_automatisch": true
  },
+ "Hauser & Wirth London|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.hauserwirth.com/hauser-wirth-exhibitions/",
+  "website": "hauserwirth.com",
+  "website_automatisch": true
+ },
  "Hauser & Wirth Paris|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.hauserwirth.com/hauser-wirth-exhibitions/",
@@ -749,6 +797,12 @@
   "website_automatisch": true
  },
  "Hauser & Wirth Somerset|Bruton": {
+  "automatisch": true,
+  "uebersicht": "https://www.hauserwirth.com/hauser-wirth-exhibitions/",
+  "website": "hauserwirth.com",
+  "website_automatisch": true
+ },
+ "Hauser & Wirth St. Moritz|St. Moritz": {
   "automatisch": true,
   "uebersicht": "https://www.hauserwirth.com/hauser-wirth-exhibitions/",
   "website": "hauserwirth.com",
@@ -900,6 +954,10 @@
   "website": "kumu.ekm.ee",
   "website_automatisch": true
  },
+ "Kunstforum Ostdeutsche Galerie|Regensburg": {
+  "automatisch": true,
+  "uebersicht": "https://www.kunstforum.net/ausstellungen/"
+ },
  "Kunstforum der TU Darmstadt|Darmstadt": {
   "automatisch": true,
   "uebersicht": "https://www.tu-darmstadt.de/kunstforum/exhibitions/current_exhibitions/threads_of_life/",
@@ -991,6 +1049,12 @@
   "uebersicht": "https://www.kunsthalle-schweinfurt.de/ausstellungen/sonderausstellungen/index.html",
   "website": "kunsthalle-schweinfurt.de"
  },
+ "Kunsthalle St. Annen|Lübeck": {
+  "automatisch": true,
+  "uebersicht": "https://kunsthalle-st-annen.de/dimensionen-der-freiheit/",
+  "website": "kunsthalle-st-annen.de",
+  "website_automatisch": true
+ },
  "Kunsthalle Tübingen|Tübingen": {
   "automatisch": true,
   "uebersicht": "https://kunsthalle-tuebingen.de/en/",
@@ -1006,7 +1070,7 @@
  "Kunsthalle Würth|Schwäbisch Hall": {
   "automatisch": true,
   "uebersicht": "https://kunst.wuerth.com/",
-  "website": "kunst.wuerth.com",
+  "website": "kunstkultur.wuerth.com",
   "website_automatisch": true
  },
  "Kunsthaus Graz|Graz": {
@@ -1168,7 +1232,7 @@
  "LVR-LandesMuseum Bonn|Bonn": {
   "automatisch": true,
   "uebersicht": "https://landesmuseum-bonn.lvr.de/",
-  "website": "landesmuseum-bonn.lvr.de",
+  "website": "lvr.de",
   "website_automatisch": true
  },
  "La Biennale di Venezia, Giardini / Arsenale|Venedig": {
@@ -1211,6 +1275,12 @@
   "automatisch": true,
   "uebersicht": "https://www.langenfoundation.de/",
   "website": "langenfoundation.de",
+  "website_automatisch": true
+ },
+ "Lehmbruck Museum|Duisburg": {
+  "automatisch": true,
+  "uebersicht": "https://lehmbruckmuseum.de/de/",
+  "website": "lehmbruckmuseum.de",
   "website_automatisch": true
  },
  "Leica Galerie Düsseldorf|Düsseldorf": {
@@ -1395,6 +1465,12 @@
   "uebersicht": "https://makk.de/besuchen/ausstellungen/sonderausstellungen",
   "website": "makk.de"
  },
+ "MASI Lugano (mit der Sammlung Goetz)|Lugano": {
+  "automatisch": true,
+  "uebersicht": "https://www.sammlung-goetz.de/en/",
+  "website": "sammlung-goetz.de",
+  "website_automatisch": true
+ },
  "MAXXI|Rom": {
   "uebersicht": "https://www.maxxi.art/events/categories/mostre/",
   "website": "maxxi.art"
@@ -1537,7 +1613,7 @@
  "Museo Reina Sofía|Madrid": {
   "automatisch": true,
   "uebersicht": "https://www.esmadrid.com/node/",
-  "website": "esmadrid.com",
+  "website": "museoreinasofia.es",
   "website_automatisch": true
  },
  "Museo di Roma – Palazzo Braschi|Rom": {
@@ -1561,6 +1637,12 @@
  "Museu de Serralves|Porto": {
   "uebersicht": "https://www.serralves.pt/locais-atividades-e-ciclos/museu/",
   "website": "serralves.pt"
+ },
+ "Museum Abteiberg|Mönchengladbach": {
+  "automatisch": true,
+  "uebersicht": "https://www.museum-abteiberg.de/ausstellungen/",
+  "website": "museum-abteiberg.de",
+  "website_automatisch": true
  },
  "Museum Angewandte Kunst|Frankfurt am Main": {
   "uebersicht": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/",
@@ -1633,6 +1715,12 @@
   "automatisch": true,
   "uebersicht": "https://www.museum-ludwig.de/en/home/exhibitions/",
   "website": "museum-ludwig.de",
+  "website_automatisch": true
+ },
+ "Museum Morsbroich|Leverkusen": {
+  "automatisch": true,
+  "uebersicht": "https://www.museum-morsbroich.de/ausstellungen/ausstellungen/",
+  "website": "museum-morsbroich.de",
   "website_automatisch": true
  },
  "Museum Ostwall im Dortmunder U|Dortmund": {
@@ -1914,7 +2002,7 @@
  "Muzeul Național de Artă al României (MNAR)|Bukarest": {
   "automatisch": true,
   "uebersicht": "https://www.mnar.arts.ro/",
-  "website": "mnar.arts.ro",
+  "website": "mnar.ro",
   "website_automatisch": true
  },
  "Muzeum Sztuki Nowoczesnej|Warschau": {
@@ -1929,7 +2017,15 @@
  },
  "NRW-Forum|Düsseldorf": {
   "automatisch": true,
-  "uebersicht": "https://www.visitduesseldorf.de/storys/2026/06/15/"
+  "uebersicht": "https://www.visitduesseldorf.de/storys/2026/06/15/",
+  "website": "nrw-forum.de",
+  "website_automatisch": true
+ },
+ "Nasjonalmuseet – Arkitektur|Oslo": {
+  "automatisch": true,
+  "uebersicht": "https://www.nasjonalmuseet.no/en/exhibitions-and-events/the-national-museum--architecture/exhibitions/2027/",
+  "website": "nasjonalmuseet.no",
+  "website_automatisch": true
  },
  "Nasjonalmuseet|Oslo": {
   "uebersicht": "https://www.nasjonalmuseet.no/en/news/2027/program-2027/",
@@ -2333,6 +2429,12 @@
   "website": "spruethmagers.com",
   "website_automatisch": true
  },
+ "Sprüth Magers|London": {
+  "automatisch": true,
+  "uebersicht": "https://spruethmagers.com/exhibitions/",
+  "website": "spruethmagers.com",
+  "website_automatisch": true
+ },
  "Staatliche Antikensammlungen|München": {
   "automatisch": true,
   "uebersicht": "https://www.antike-am-koenigsplatz.mwn.de/",
@@ -2470,7 +2572,25 @@
   "website": "ropac.net",
   "website_automatisch": true
  },
+ "Thaddaeus Ropac (Palazzo Belgioioso)|Mailand": {
+  "automatisch": true,
+  "uebersicht": "https://ropac.net/exhibitions/",
+  "website": "ropac.net",
+  "website_automatisch": true
+ },
  "Thaddaeus Ropac (Paris Marais)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://ropac.net/exhibitions/",
+  "website": "ropac.net",
+  "website_automatisch": true
+ },
+ "Thaddaeus Ropac (Paris Pantin)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://ropac.net/exhibitions/",
+  "website": "ropac.net",
+  "website_automatisch": true
+ },
+ "Thaddaeus Ropac (Villa Kast)|Salzburg": {
   "automatisch": true,
   "uebersicht": "https://ropac.net/exhibitions/",
   "website": "ropac.net",
@@ -2521,7 +2641,7 @@
  "V&A East Museum|London": {
   "automatisch": true,
   "uebersicht": "https://www.countryandtownhouse.com/culture/",
-  "website": "countryandtownhouse.com",
+  "website": "vam.ac.uk",
   "website_automatisch": true
  },
  "V&A South Kensington|London": {
@@ -2584,11 +2704,19 @@
  },
  "Weserburg Museum für moderne Kunst|Bremen": {
   "automatisch": true,
-  "uebersicht": "https://www.e-flux.com/announcements/6784948/"
+  "uebersicht": "https://www.e-flux.com/announcements/6784948/",
+  "website": "weserburg.de",
+  "website_automatisch": true
  },
  "WestLicht|Wien": {
   "uebersicht": "https://www.westlicht.com/westlicht/de/programm",
   "website": "westlicht.com"
+ },
+ "White Cube (Bermondsey)|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.whitecube.com/gallery-exhibitions/",
+  "website": "whitecube.com",
+  "website_automatisch": true
  },
  "White Cube (Mason's Yard)|London": {
   "automatisch": true,
@@ -2659,7 +2787,7 @@
  "documenta (Fridericianum u. a.)|Kassel": {
   "automatisch": true,
   "uebersicht": "https://documenta.de/en/",
-  "website": "documenta.de",
+  "website": "documentasixteen.com",
   "website_automatisch": true
  },
  "f³ – freiraum für fotografie|Berlin": {
