@@ -205,6 +205,7 @@ main.band{padding-top:24px}
 .merkhint{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:light-dark(#fff6d6,#2d2714);border:1px solid light-dark(#e9cf7a,#6b5a22);border-radius:10px;padding:12px 14px;margin:0 0 16px;font-size:15px;color:light-dark(#3b3214,#f3e6b8)}
 .merkhint[hidden]{display:none}
 body.merk-on #filterBody>.grp,body.merk-on .filters .sbox{opacity:.45;transition:opacity .2s}
+body.neu-on #filterBody>.grp:has([data-zeit]){opacity:.45;transition:opacity .2s}
 .merkhint.neunew{background:light-dark(#eef7ee,#15281a);border-color:light-dark(#9fcf9f,#2f5e38);color:light-dark(#173b17,#cfeccf)}
 .neutag{display:inline-block;background:#2e7d32;color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:4px;padding:2px 6px;vertical-align:middle}
 .sheet .lbl2{font-weight:700;margin:14px 0 6px}
@@ -531,8 +532,10 @@ function match(x,ohneStadt,ohneLand){
   // Merkliste hat Vorrang: alle gemerkten, noch nicht beendeten Ausstellungen zeigen, gesetzte Filter werden übergangen
   if(st.merk)return merk.has(kid(x))&&!past;
   if(st.watch)return watchMatch(x)&&!past;
-  if(st.neu)return isNeu(x)&&!past;
-  if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
+  // Ansicht „Neu“: nur neu aufgenommene, nicht beendete Ausstellungen; die übrigen Filter (außer Zeitraum) grenzen weiter ein
+  if(st.neu&&!(isNeu(x)&&!past))return false;
+  if(st.neu){}
+  else if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
   else if(st.zeit==='vorbei'?!past:past)return false;
   if(st.art!=='alle'&&x.art!==st.art)return false;
   if(st.typ==='galerie'&&!x.galerie)return false;
@@ -550,9 +553,11 @@ function match(x,ohneStadt,ohneLand){
   }
   }
   const running=(!s||s<=today)&&(!e||e>=today);
+  if(!st.neu){
   if(st.zeit==='jetzt'&&!running)return false;
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
   if(st.zeit==='neu'&&!(s&&s>today))return false;
+  }
   if(st.q){const t=hay(x);if(!norm(st.q).split(' ').filter(Boolean).every(w=>t.includes(w)))return false}
   return true;
 }
@@ -675,9 +680,10 @@ function render(){
   document.getElementById('nearHint').hidden=!near||mode;document.body.classList.toggle('near-on',!!near&&!mode);
   if(near){document.getElementById('nearHintT').innerHTML='📍 <b>Im Umkreis von '+near.r+' km</b> um deinen Standort, die nächsten zuerst (Luftlinie). Land und Stadt sind so lange pausiert.';
     document.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('aria-pressed',+c.dataset.r===near.r))}
-  document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!mode);
-  {const mn=document.getElementById('modeNote');mn.hidden=!mode;if(mode)document.getElementById('modeNoteT').textContent=(st.merk?'★ Die Merkliste':st.watch?'🔔 Die Ansicht „Beobachtete Künstler“':'✨ Die Ansicht „Neu“')+' ist aktiv, die Filter sind so lange pausiert. Tippst du einen Filter an, siehst du wieder alle Ausstellungen mit diesem Filter.'}
-  document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
+  const pause=st.merk||st.watch;
+  document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!pause);document.body.classList.toggle('neu-on',!!st.neu&&!pause);
+  {const mn=document.getElementById('modeNote');mn.hidden=!mode;if(mode)document.getElementById('modeNoteT').textContent=st.neu&&!pause?'✨ Die Ansicht „Neu“ ist aktiv. Sparte, Museen/Galerien, Land, Bundesland, Stadt und Suche grenzen sie weiter ein; der Zeitraum gilt hier nicht. Tippst du einen Zeitraum an, wird die Ansicht beendet.':(st.merk?'★ Die Merkliste':st.watch?'🔔 Die Ansicht „Beobachtete Künstler“':'✨ Die Ansicht „Neu“')+' ist aktiv, die Filter sind so lange pausiert. Tippst du einen Filter an, siehst du wieder alle Ausstellungen mit diesem Filter.'}
+  document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Mit den Filtern kannst du die Auswahl weiter eingrenzen, etwa auf Deutschland oder eine Stadt.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
   if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
   const nh=newHits().length;
   document.getElementById('watchHint').hidden=!nh||mode;
@@ -695,11 +701,11 @@ function render(){
   document.getElementById('fCount').textContent=nf?String(nf):'';
   {const P=[],add=(k,t)=>P.push(`<button class="apill" data-pclear="${k}" type="button" aria-label="${esc(t)} entfernen">${esc(t)} <span class="x" aria-hidden="true">✕</span></button>`);
    if(st.q)add('q','🔍 „'+st.q+'“');
-   if(!mode){
+   if(!pause){
     if(st.art!=='alle')add('art',st.art==='Kunst'?'🎨 Kunst':'📷 Fotografie');
     if(st.typ==='galerie')add('typ','Nur Galerien');
-    if(st.zeit==='vorbei')add('zeit','Vorbei');
-    if(st.zeit==='datum'&&st.datum)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
+    if(st.zeit==='vorbei'&&!st.neu)add('zeit','Vorbei');
+    if(st.zeit==='datum'&&st.datum&&!st.neu)add('zeit','Geöffnet am '+fmt(pd(st.datum)));
     if(!near){if(st.lk)add('lk',LANDNAME[st.lk]||st.lk);else if(st.bl.length){st.bl.forEach(b=>{const cs=[...st.cities].filter(c=>BL[c]===b);if(cs.length)cs.forEach(c=>add('city:'+c,(BLKURZ[b]||b)+': '+c));else add('bl:'+b,b)})}else if(st.land!=='alle')add('land',st.land==='DE'?'Deutschland':'Übriges Europa');
      [...st.cities].filter(c=>!(st.land==='DE'&&st.bl.includes(BL[c]))).forEach(c=>add('city:'+c,c))}
    }
@@ -719,13 +725,13 @@ function render(){
   document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`+(st.q?` für „${st.q}“`:'');
   document.querySelector('.sbox').classList.toggle('aktiv',!!st.q);
   {const qn=document.getElementById('qNote');qn.hidden=!st.q;if(st.q)document.getElementById('qNoteT').textContent='🔍 Suche aktiv: „'+st.q+'“ grenzt die Ergebnisse zusätzlich ein.'}
-  {const gb=document.getElementById('galBtn');const md=st.merk||st.watch||st.neu;
+  {const gb=document.getElementById('galBtn');const md=st.merk||st.watch;
    if(md||st.typ==='galerie'){gb.hidden=true}
    else if(st.typ==='museum'){st.typ='alle';const n=data.filter(x=>x.galerie&&match(x)).length;st.typ='museum';
      gb.hidden=!n;gb.textContent='+ '+n+(n===1?' Ausstellung':' Ausstellungen')+' in Galerien anzeigen';gb.dataset.to='alle'}
    else{const n=list.filter(x=>x.galerie).length;gb.hidden=!n;gb.textContent='− Galerien ausblenden ('+n+')';gb.dataset.to='museum'}}
   document.getElementById('sheetDone').textContent=list.length?`${list.length} Ausstellung${list.length===1?'':'en'} anzeigen`:'Keine Treffer, Filter lockern';
-  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.':st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
+  if(!list.length){document.getElementById('out').innerHTML=`<p class="empty">${st.neu?(neuItems().length?'Mit diesen Filtern ist nichts Neues dabei. Lockere die Filter oder setze sie zurück.':'Seit der letzten Aktualisierung ist noch nichts Neues dazugekommen.'):st.watch?'Zurzeit sind keine Ausstellungen deiner beobachteten Künstler im Kalender.':st.merk?'Deine Merkliste ist leer. Tippe bei einer Ausstellung auf ☆, um sie zu merken.':'Keine Ausstellungen für diese Auswahl.'}</p>`;return}
   const groups=[];let cur=null;
   for(const x of list){
     const s=pd(x.start),e=pd(x.ende);const key=st.zeit==='datum'?'Geöffnet am '+fmt(pd(st.datum)):PAST?`Beendet im ${MON[e.getMonth()]} ${e.getFullYear()}`:(s&&s>today)?`${MON[s.getMonth()]} ${s.getFullYear()}`:'Läuft gerade';
@@ -749,7 +755,8 @@ document.addEventListener('click',ev=>{
   if(near&&(b.dataset.land||b.dataset.lk!==undefined||b.dataset.bl!==undefined||b.dataset.city!==undefined))near=null;
   if(b.id==='merkOnly'){st.merk=!st.merk;st.watch=false;st.neu=false;save();render();return}
   if(b.id==='merkExit'){st.merk=false;st.watch=false;st.neu=false;save();render();return}
-  if((st.merk||st.watch||st.neu)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.bl!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false;st.neu=false}
+  if(st.neu&&b.dataset.zeit)st.neu=false;
+  if((st.merk||st.watch)&&(b.dataset.art||b.dataset.typ||b.dataset.zeit||b.dataset.land||b.dataset.lk!==undefined||b.dataset.bl!==undefined||b.dataset.city!==undefined)){st.merk=false;st.watch=false;st.neu=false}
   if(b.id==='merkClear'){if(!merk.size)return;if(!confirm('Wirklich alle '+merk.size+' gemerkten Ausstellungen aus der Merkliste entfernen?'))return;merk.clear();saveMerk();st.merk=false;st.watch=false;st.neu=false;save();render();const m=document.getElementById('merkMsg');m.textContent='Merkliste geleert';setTimeout(()=>m.textContent='',2500);return}
   if(b.id==='merkPdf'){merkPdf();return}
   if(b.id==='merkShare'){merkShare();return}
@@ -940,9 +947,9 @@ function showSugg(){
     html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
   sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
 const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
-const setQ=v=>{if(v){st.merk=false;st.watch=false;st.neu=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
+const setQ=v=>{if(v){st.merk=false;st.watch=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
 const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
-q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.neu=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
 q.addEventListener('focus',showSugg);
 q.addEventListener('keydown',e=>{
   const lis=[...sugg.querySelectorAll('li[data-i]')];
