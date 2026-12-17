@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-15xp8oj-20270227@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270607
 SUMMARY:Folly Beyond Words. Bruegel und die Sprichwörter
 LOCATION:KMSKA\, Antwerpen
-DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/overview/exhibi
- tions
-URL:https://kmska.be/en/overview/exhibitions
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/folly-beyond-wo
+ rds-bruegel-and-proverbs-in-art
+URL:https://kmska.be/en/folly-beyond-words-bruegel-and-proverbs-in-art
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

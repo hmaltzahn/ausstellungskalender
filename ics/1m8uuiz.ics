@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1m8uuiz-20261111@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20270405
+SUMMARY:Dan Flavin: Some Light
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/dan-flavin
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/dan-flavin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

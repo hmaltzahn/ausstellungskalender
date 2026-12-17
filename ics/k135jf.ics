@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-k135jf-20261001@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270222
+SUMMARY:Ever Is Over All. Pipilotti Rist
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/ever-is-over-all-pipilotti-rist
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/ever-is-over-all-pipil
+ otti-rist
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

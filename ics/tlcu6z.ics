@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-tlcu6z-20261002@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270201
 SUMMARY:Jean Brusselmans. Maler von Natur
 LOCATION:Bozar\, Brüssel
-DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/
-URL:https://www.bozar.be/
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/jea
+ n-brusselmans
+URL:https://www.bozar.be/en/calendar/jean-brusselmans
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

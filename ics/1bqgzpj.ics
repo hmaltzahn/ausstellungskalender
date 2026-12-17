@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-ucl24b-20261112@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20270405
-SUMMARY:Dan Flavin
+UID:ak-1bqgzpj-20261119@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270412
+SUMMARY:in situ: Zadie Xa. Seed Pattern
 LOCATION:Museo Guggenheim Bilbao\, Bilbao
 DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
- im-bilbao.eus/
-URL:https://www.guggenheim-bilbao.eus/
+ im-bilbao.eus/en/exhibitions/in-situ-zadie-xa
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-zadie-xa
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

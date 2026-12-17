@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1c3i5ow-20270212@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270517
+UID:ak-1c3i5ow-20271009@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20280117
 SUMMARY:Rubens and the World
 LOCATION:KMSKA\, Antwerpen
-DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/overview/exhibi
- tions
-URL:https://kmska.be/en/overview/exhibitions
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/rubens-and-the-
+ world
+URL:https://kmska.be/en/rubens-and-the-world
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

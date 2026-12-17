@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-77ocn1-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-77ocn1-20261011@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20270209
 SUMMARY:Katharina Sieverding im Dialog mit Joseph Beuys
 LOCATION:Museum Schloss Moyland\, Bedburg-Hau
-DESCRIPTION:Fotografie · Museum Schloss Moyland\, Bedburg-Hau\nhttps://www
- .moyland.de/
-URL:https://www.moyland.de/
+DESCRIPTION:Fotografie · Museum Schloss Moyland\, Bedburg-Hau\nhttps://moy
+ land.de/ausstellungen/katharina-sieverding-im-dialog-mit-joseph-beuys/
+URL:https://moyland.de/ausstellungen/katharina-sieverding-im-dialog-mit-jos
+ eph-beuys/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

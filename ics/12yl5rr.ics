@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-b21pd5-20261118@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+UID:ak-12yl5rr-20261118@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270726
-SUMMARY:Athena\, the Stage is Yours. The Parthenon Puzzle
+SUMMARY:Bühne frei für Athena. Das Parthenon-Puzzle
 LOCATION:Liebieghaus Skulpturensammlung\, Frankfurt am Main
 DESCRIPTION:Kunst · Liebieghaus Skulpturensammlung\, Frankfurt am Main\nht
- tps://www.liebieghaus.de/en
-URL:https://www.liebieghaus.de/en
+ tps://liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena
+URL:https://liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-11pqfjb-20261020@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20270111
 SUMMARY:Stan Douglas. Parallax
 LOCATION:Jeu de Paume\, Paris
-DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/
-URL:https://jeudepaume.org/en/
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/even
+ ement/stan-douglas/
+URL:https://jeudepaume.org/evenement/stan-douglas/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

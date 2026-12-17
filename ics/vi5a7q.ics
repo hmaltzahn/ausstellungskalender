@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vi5a7q-20270203@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270426
+SUMMARY:Melissa Shook: Daily Self-Portraits\, 1972–1973
+LOCATION:Maison Européenne de la Photographie (MEP)\, Paris
+DESCRIPTION:Fotografie · Maison Européenne de la Photographie (MEP)\, Par
+ is\nhttps://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour
+ -la-nouvelle-annee-2027-2/
+URL:https://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour-
+ la-nouvelle-annee-2027-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-nyhey1-20261006@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20270412
 SUMMARY:Keith Haring
 LOCATION:Museo di Roma – Palazzo Braschi\, Rom
 DESCRIPTION:Kunst · Museo di Roma – Palazzo Braschi\, Rom\nhttps://www.m
- useodiroma.it/
-URL:https://www.museodiroma.it/
+ useodiroma.it/it/mostra-evento/keith-haring
+URL:https://www.museodiroma.it/it/mostra-evento/keith-haring
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

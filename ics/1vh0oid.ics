@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1vh0oid-20260924@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270111
 SUMMARY:Minor White
 LOCATION:Fundación Mapfre\, Sala Recoletos\, Madrid
 DESCRIPTION:Fotografie · Fundación Mapfre\, Sala Recoletos\, Madrid\nhttp
- s://www.fundacionmapfre.org/
-URL:https://www.fundacionmapfre.org/
+ s://www.fundacionmapfre.org/en/art-and-culture/exhibitions/recoletos-hall/
+ minor-white-exhibition-madrid/
+URL:https://www.fundacionmapfre.org/en/art-and-culture/exhibitions/recoleto
+ s-hall/minor-white-exhibition-madrid/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

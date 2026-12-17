@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lls0gj-20270925@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20280124
+SUMMARY:Philip Guston. Seeking the New
+LOCATION:Zentrum Paul Klee\, Bern
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
+ 14551
+URL:https://www.zpk.org/de/node/14551
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

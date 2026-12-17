@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-s1fj1v-20261127@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270405
 SUMMARY:Nel segno di Leonardo. Allievi e seguaci a Milano
 LOCATION:Gallerie d'Italia\, Mailand
-DESCRIPTION:Kunst · Gallerie d'Italia\, Mailand\nhttps://www.arte.it/calen
- dario-arte/roma/mostra-racconti-di-luce-un-viaggio-immersivo-nella-storia-
- della-galleria-borghese-104119
-URL:https://www.arte.it/calendario-arte/roma/mostra-racconti-di-luce-un-via
- ggio-immersivo-nella-storia-della-galleria-borghese-104119
+DESCRIPTION:Kunst · Gallerie d'Italia\, Mailand\nhttps://group.intesasanpa
+ olo.com/it/sezione-editoriale/eventi-progetti/tutti-i-progetti/cultura/202
+ 6/11/mostra-nel-segno-di-leonardo-allievi-e-seguaci
+URL:https://group.intesasanpaolo.com/it/sezione-editoriale/eventi-progetti/
+ tutti-i-progetti/cultura/2026/11/mostra-nel-segno-di-leonardo-allievi-e-se
+ guaci
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

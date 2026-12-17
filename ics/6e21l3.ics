@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6e21l3-20260924@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20270111
+SUMMARY:Women Artists. Pathways through Pre-Raphaelitism (1850–1914)
+LOCATION:Fundación Mapfre\, Sala Recoletos\, Madrid
+DESCRIPTION:Kunst · Fundación Mapfre\, Sala Recoletos\, Madrid\nhttps://w
+ ww.fundacionmapfre.org/en/art-and-culture/exhibitions/recoletos-hall/women
+ -artists-pathways-through-pre-raphaelitism/
+URL:https://www.fundacionmapfre.org/en/art-and-culture/exhibitions/recoleto
+ s-hall/women-artists-pathways-through-pre-raphaelitism/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-r1jbf0-20261030@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270301
 SUMMARY:The Quantum Effect – Yayoi Kusama
 LOCATION:OGR Torino\, Turin
-DESCRIPTION:Kunst · OGR Torino\, Turin\nhttps://ogrtorino.it/
-URL:https://ogrtorino.it/
+DESCRIPTION:Kunst · OGR Torino\, Turin\nhttps://ogrtorino.it/events/the-qu
+ antum-effect
+URL:https://ogrtorino.it/events/the-quantum-effect
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

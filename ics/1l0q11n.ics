@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1l0q11n-20261002@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
 SUMMARY:Expedition: Finno-Ugrians and the Power of Images
 LOCATION:Kumu\, Tallinn
-DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/
-URL:https://kumu.ekm.ee/
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/en/syndmus/expedit
+ ion-finno-ugrians-and-the-power-of-images/
+URL:https://kumu.ekm.ee/en/syndmus/expedition-finno-ugrians-and-the-power-o
+ f-images/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

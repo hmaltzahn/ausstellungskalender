@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ln70ac-20261209@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270322
+SUMMARY:Girls. Adolescence\, mode\, rébellion
+LOCATION:Grand Palais\, Paris
+DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/fr/pr
+ ogramme/girls-adolescence-mode-rebellion
+URL:https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellio
+ n
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

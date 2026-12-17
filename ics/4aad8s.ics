@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4aad8s-20261003@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270301
 SUMMARY:REBELLINNEN
 LOCATION:Kunsthalle Emden\, Emden
 DESCRIPTION:Kunst · Kunsthalle Emden\, Emden\nhttps://kunsthalle-emden.de/
-URL:https://kunsthalle-emden.de/
+ ausstellungen/rebellinnen
+URL:https://kunsthalle-emden.de/ausstellungen/rebellinnen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

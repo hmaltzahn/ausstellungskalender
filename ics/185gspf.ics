@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-185gspf-20261106@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270426
+SUMMARY:Marge Monko: A Human is Born
+LOCATION:Kumu\, Tallinn
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/en/syndmus/marge-m
+ onko-a-human-is-born/
+URL:https://kumu.ekm.ee/en/syndmus/marge-monko-a-human-is-born/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

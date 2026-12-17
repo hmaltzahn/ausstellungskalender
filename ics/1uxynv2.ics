@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1uxynv2-20270423@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270726
 SUMMARY:And This Is Us 2027. Junge Kunst aus Frankfurt
 LOCATION:Frankfurter Kunstverein\, Frankfurt am Main
 DESCRIPTION:Kunst · Frankfurter Kunstverein\, Frankfurt am Main\nhttps://w
- ww.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorschau-ausstellun
- gen/
-URL:https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/vorscha
- u-ausstellungen/
+ ww.fkv.de/en/exhibition/45999/
+URL:https://www.fkv.de/en/exhibition/45999/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

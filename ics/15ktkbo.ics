@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-15ktkbo-20261003@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270117
 SUMMARY:VALIE EXPORT & Ketty La Rocca. BODY SIGN
 LOCATION:Thaddaeus Ropac (Villa Kast)\, Salzburg
 DESCRIPTION:Kunst · Thaddaeus Ropac (Villa Kast)\, Salzburg\nhttps://ropac
- .net/exhibitions/805-valie-export-ketty-la-rocca-body-sign/
-URL:https://ropac.net/exhibitions/805-valie-export-ketty-la-rocca-body-sign
- /
+ .net/online-exhibitions/260-valie-export-ketty-la-rocca-body-sign/
+URL:https://ropac.net/online-exhibitions/260-valie-export-ketty-la-rocca-bo
+ dy-sign/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

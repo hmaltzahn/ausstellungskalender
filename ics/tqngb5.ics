@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-tqngb5-20260901@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20270208
+SUMMARY:Freundschaft\, Sammeln\, Kunstsinn. Karl und Marianne Im Obersteg-B
+ uess
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2026/freundschaft-sammeln-kunstsinn-karl-und-marianne-im
+ -obersteg
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2026/freundschaft-sammeln-
+ kunstsinn-karl-und-marianne-im-obersteg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

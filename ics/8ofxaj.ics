@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-8ofxaj-20270113@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270503
 SUMMARY:Dina Vierny\, l'art et la liberté
 LOCATION:Musée Maillol\, Paris
-DESCRIPTION:Kunst · Musée Maillol\, Paris\nhttps://museemaillol.com/exhib
- itions
-URL:https://museemaillol.com/exhibitions
+DESCRIPTION:Kunst · Musée Maillol\, Paris\nhttps://museemaillol.com/pages
+ /exposition/dina-vierny-l-art-et-la-liberte
+URL:https://museemaillol.com/pages/exposition/dina-vierny-l-art-et-la-liber
+ te
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

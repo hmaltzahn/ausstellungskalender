@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12olxyw-20270417@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270712
+SUMMARY:BelgianArtPrize 2027: Rossella Biscotti
+LOCATION:Bozar\, Brüssel
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/bel
+ gianartprize-2027-rossella-biscotti
+URL:https://www.bozar.be/en/calendar/belgianartprize-2027-rossella-biscotti
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

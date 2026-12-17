@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-264dq0-20261217@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270201
+SUMMARY:Edith Dekyndt x Cristóbal Balenciaga. The Fabric Decides
+LOCATION:Bozar\, Brüssel
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/edi
+ th-dekyndt-x-cristobal-balenciaga
+URL:https://www.bozar.be/en/calendar/edith-dekyndt-x-cristobal-balenciaga
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

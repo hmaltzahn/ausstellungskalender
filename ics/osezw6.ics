@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-osezw6-20261120@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270323
+SUMMARY:Voyage à l'anglaise. Turner et les artistes du "Grand Tour" (1700
+ –1850)
+LOCATION:Palais des Beaux-Arts de Lille\, Lille
+DESCRIPTION:Kunst · Palais des Beaux-Arts de Lille\, Lille\nhttps://grandp
+ alaisrmn.fr/programme/voyage-langlaise
+URL:https://grandpalaisrmn.fr/programme/voyage-langlaise
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

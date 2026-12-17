@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-z5rtof-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-z5rtof-20260929@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20270419
 SUMMARY:Blutregen. Fotografie und Waffenhandel
 LOCATION:Weltmuseum Wien\, Wien
 DESCRIPTION:Fotografie · Weltmuseum Wien\, Wien\nhttps://www.weltmuseumwie
- n.at/
-URL:https://www.weltmuseumwien.at/
+ n.at/presse/blutregen
+URL:https://www.weltmuseumwien.at/presse/blutregen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

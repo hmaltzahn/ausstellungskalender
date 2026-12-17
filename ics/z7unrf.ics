@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-z7unrf-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+UID:ak-z7unrf-20261217@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Richard Schabetsberger. See the Echo
 LOCATION:Leica Galerie Salzburg\, Salzburg
 DESCRIPTION:Fotografie · Leica Galerie Salzburg\, Salzburg\nhttps://leica-

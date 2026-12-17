@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1hc6dk4-20261029@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20270215
+SUMMARY:StadtLandschaft. Bayern in historischen Ansichten
+LOCATION:Bayerisches Nationalmuseum\, München
+DESCRIPTION:Kunst · Bayerisches Nationalmuseum\, München\nhttps://www.bay
+ erisches-nationalmuseum.de/besuch/ausstellungen/stadtlandschaft
+URL:https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen/stadtlan
+ dschaft
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

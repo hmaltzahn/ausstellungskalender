@@ -140,10 +140,8 @@
   "website_automatisch": true
  },
  "Bayerisches Nationalmuseum|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.bayerisches-nationalmuseum.de/",
-  "website": "bayerisches-nationalmuseum.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen",
+  "website": "bayerisches-nationalmuseum.de"
  },
  "Belvedere 21|Wien": {
   "automatisch": true,
@@ -193,10 +191,8 @@
   "website_automatisch": true
  },
  "Bozar|Brüssel": {
-  "automatisch": true,
-  "uebersicht": "https://www.bozar.be/",
-  "website": "bozar.be",
-  "website_automatisch": true
+  "uebersicht": "https://www.bozar.be/en/exhibitions",
+  "website": "bozar.be"
  },
  "British Museum|London": {
   "automatisch": true,
@@ -531,10 +527,8 @@
   "website_automatisch": true
  },
  "Fundación Mapfre, Sala Recoletos|Madrid": {
-  "automatisch": true,
-  "uebersicht": "https://www.fundacionmapfre.org/",
-  "website": "fundacionmapfre.org",
-  "website_automatisch": true
+  "uebersicht": "https://www.fundacionmapfre.org/en/art-and-culture/",
+  "website": "fundacionmapfre.org"
  },
  "Gagosian (Grosvenor Hill)|London": {
   "automatisch": true,
@@ -657,10 +651,8 @@
   "website_automatisch": true
  },
  "Gallerie d'Italia|Mailand": {
-  "automatisch": true,
-  "uebersicht": "https://www.arte.it/calendario-arte/roma/",
-  "website": "arte.it",
-  "website_automatisch": true
+  "uebersicht": "https://gallerieditalia.com/",
+  "website": "gallerieditalia.com"
  },
  "Gallerie d'Italia|Neapel": {
   "automatisch": true,
@@ -699,10 +691,8 @@
   "website_automatisch": true
  },
  "Grand Palais|Paris": {
-  "automatisch": true,
-  "uebersicht": "https://www.grandpalais.fr/",
-  "website": "grandpalais.fr",
-  "website_automatisch": true
+  "uebersicht": "https://www.grandpalais.fr/fr/programme?typeEvent=exposition",
+  "website": "grandpalais.fr"
  },
  "Grimaldi Forum Monaco|Monaco": {
   "automatisch": true,
@@ -769,10 +759,8 @@
   "website_automatisch": true
  },
  "Haus am Lützowplatz|Berlin": {
-  "automatisch": true,
-  "uebersicht": "https://www.hal-berlin.de/",
-  "website": "hal-berlin.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.hal-berlin.de/ausstellung/",
+  "website": "hal-berlin.de"
  },
  "Haus der Kunst|München": {
   "uebersicht": "https://www.hausderkunst.de/en/whats-on/exhibitions",
@@ -827,10 +815,8 @@
   "website_automatisch": true
  },
  "Huis Marseille|Amsterdam": {
-  "automatisch": true,
-  "uebersicht": "https://huismarseille.nl/en/",
-  "website": "huismarseille.nl",
-  "website_automatisch": true
+  "uebersicht": "https://huismarseille.nl/en/exhibitions/",
+  "website": "huismarseille.nl"
  },
  "IVAM|Valencia": {
   "automatisch": true,
@@ -891,10 +877,8 @@
   "website_automatisch": true
  },
  "KMSKA|Antwerpen": {
-  "automatisch": true,
-  "uebersicht": "https://kmska.be/en/overview/",
-  "website": "kmska.be",
-  "website_automatisch": true
+  "uebersicht": "https://kmska.be/en/overview/exhibitions",
+  "website": "kmska.be"
  },
  "Kaiser Wilhelm Museum (Kunstmuseen Krefeld)|Krefeld": {
   "automatisch": true,
@@ -949,14 +933,12 @@
   "website_automatisch": true
  },
  "Kumu|Tallinn": {
-  "automatisch": true,
-  "uebersicht": "https://kumu.ekm.ee/",
-  "website": "kumu.ekm.ee",
-  "website_automatisch": true
+  "uebersicht": "https://kumu.ekm.ee/en/current-exhibitions/",
+  "website": "kumu.ekm.ee"
  },
  "Kunstforum Ostdeutsche Galerie|Regensburg": {
-  "automatisch": true,
-  "uebersicht": "https://www.kunstforum.net/ausstellungen/"
+  "uebersicht": "https://www.kunstforum.net/ausstellungen/",
+  "website": "kunstforum.net"
  },
  "Kunstforum der TU Darmstadt|Darmstadt": {
   "automatisch": true,
@@ -998,10 +980,8 @@
   "website": "kunsthalle-duesseldorf.de"
  },
  "Kunsthalle Emden|Emden": {
-  "automatisch": true,
   "uebersicht": "https://kunsthalle-emden.de/",
-  "website": "kunsthalle-emden.de",
-  "website_automatisch": true
+  "website": "kunsthalle-emden.de"
  },
  "Kunsthalle Erfurt|Erfurt": {
   "automatisch": true,
@@ -1110,16 +1090,12 @@
   "website_automatisch": true
  },
  "Kunstmuseum Basel | Gegenwart|Basel": {
-  "automatisch": true,
-  "uebersicht": "https://kunstmuseumbasel.ch/",
-  "website": "kunstmuseumbasel.ch",
-  "website_automatisch": true
+  "uebersicht": "https://kunstmuseumbasel.ch/de/ausstellungen/aktuell",
+  "website": "kunstmuseumbasel.ch"
  },
  "Kunstmuseum Basel|Basel": {
-  "automatisch": true,
-  "uebersicht": "https://kunstmuseumbasel.ch/en/exhibitions/2027/",
-  "website": "kunstmuseumbasel.ch",
-  "website_automatisch": true
+  "uebersicht": "https://kunstmuseumbasel.ch/de/ausstellungen/aktuell",
+  "website": "kunstmuseumbasel.ch"
  },
  "Kunstmuseum Bern|Bern": {
   "automatisch": true,
@@ -1150,10 +1126,8 @@
   "website_automatisch": true
  },
  "Kunstmuseum Kloster Unser Lieben Frauen|Magdeburg": {
-  "automatisch": true,
-  "uebersicht": "https://kunstmuseum-magdeburg.de/",
-  "website": "kunstmuseum-magdeburg.de",
-  "website_automatisch": true
+  "uebersicht": "https://kunstmuseum-magdeburg.de/en/exhibition/",
+  "website": "kunstmuseum-magdeburg.de"
  },
  "Kunstmuseum Luzern|Luzern": {
   "automatisch": true,
@@ -1432,10 +1406,8 @@
   "website_automatisch": true
  },
  "M HKA|Antwerpen": {
-  "automatisch": true,
-  "uebersicht": "https://www.muhka.be/",
-  "website": "muhka.be",
-  "website_automatisch": true
+  "uebersicht": "https://www.muhka.be/en/",
+  "website": "muhka.be"
  },
  "MAAT|Lissabon": {
   "automatisch": true,
@@ -1476,10 +1448,8 @@
   "website": "maxxi.art"
  },
  "MNAC – Museu Nacional d'Art de Catalunya|Barcelona": {
-  "automatisch": true,
-  "uebersicht": "https://www.bonart.cat/en/n/46011/",
-  "website": "bonart.cat",
-  "website_automatisch": true
+  "uebersicht": "https://www.museunacional.cat/en",
+  "website": "museunacional.cat"
  },
  "MO Museum|Vilnius": {
   "automatisch": true,
@@ -1528,10 +1498,8 @@
   "website_automatisch": true
  },
  "MUNCH|Oslo": {
-  "automatisch": true,
   "uebersicht": "https://www.munch.no/en/",
-  "website": "munch.no",
-  "website_automatisch": true
+  "website": "munch.no"
  },
  "Mai 36 Galerie|Zürich": {
   "automatisch": true,
@@ -1540,10 +1508,8 @@
   "website_automatisch": true
  },
  "Maison Européenne de la Photographie (MEP)|Paris": {
-  "automatisch": true,
-  "uebersicht": "https://www.mep-fr.org/",
-  "website": "mep-fr.org",
-  "website_automatisch": true
+  "uebersicht": "https://www.mep-fr.org/que-faire-a-la-mep/expositions/",
+  "website": "mep-fr.org"
  },
  "Marta Herford|Herford": {
   "automatisch": true,
@@ -1568,8 +1534,7 @@
   "website_automatisch": true
  },
  "MoMu – Modemuseum Antwerpen|Antwerpen": {
-  "automatisch": true,
-  "uebersicht": "https://www.vrt.be/vrtnws/nl/2026/06/05/",
+  "uebersicht": "https://www.momu.be/en/exhibitions",
   "website": "momu.be"
  },
  "Moderna Museet|Stockholm": {
@@ -1589,10 +1554,8 @@
   "website": "mudam.com"
  },
  "Museo Guggenheim Bilbao|Bilbao": {
-  "automatisch": true,
-  "uebersicht": "https://www.guggenheim-bilbao.eus/",
-  "website": "guggenheim-bilbao.eus",
-  "website_automatisch": true
+  "uebersicht": "https://www.guggenheim-bilbao.eus/en/exhibitions",
+  "website": "guggenheim-bilbao.eus"
  },
  "Museo Nacional Thyssen-Bornemisza|Madrid": {
   "automatisch": true,
@@ -1605,10 +1568,8 @@
   "website": "museodelprado.es"
  },
  "Museo Picasso Málaga|Málaga": {
-  "automatisch": true,
-  "uebersicht": "https://www.museopicassomalaga.org/",
-  "website": "museopicassomalaga.org",
-  "website_automatisch": true
+  "uebersicht": "https://www.museopicassomalaga.org/exposiciones",
+  "website": "museopicassomalaga.org"
  },
  "Museo Reina Sofía|Madrid": {
   "automatisch": true,
@@ -1757,10 +1718,8 @@
   "website_automatisch": true
  },
  "Museum Schloss Moyland|Bedburg-Hau": {
-  "automatisch": true,
-  "uebersicht": "https://www.moyland.de/",
-  "website": "moyland.de",
-  "website_automatisch": true
+  "uebersicht": "https://moyland.de/ausstellungen/",
+  "website": "moyland.de"
  },
  "Museum Sinclair-Haus|Bad Homburg": {
   "uebersicht": "https://kunst-und-natur.de/museum-sinclair-haus/ausstellungen",
@@ -1771,10 +1730,8 @@
   "website": "villastuck.de"
  },
  "Museum Voorlinden|Wassenaar": {
-  "automatisch": true,
-  "uebersicht": "https://whichmuseum.com/exhibition/",
-  "website": "whichmuseum.com",
-  "website_automatisch": true
+  "uebersicht": "https://www.voorlinden.nl/visit/exhibitions/?lang=en",
+  "website": "voorlinden.nl"
  },
  "Museum Wiesbaden|Wiesbaden": {
   "uebersicht": "https://museum-wiesbaden.de/ausstellungen",
@@ -2187,10 +2144,8 @@
   "website_automatisch": true
  },
  "Palazzo Citterio (MNAD)|Mailand": {
-  "automatisch": true,
-  "uebersicht": "https://pinacotecabrera.org/",
-  "website": "pinacotecabrera.org",
-  "website_automatisch": true
+  "uebersicht": "https://palazzocitterio.org/en/exhibitions-and-events/exhibitions/",
+  "website": "palazzocitterio.org"
  },
  "Palazzo Ducale|Genua": {
   "automatisch": true,
@@ -2761,10 +2716,8 @@
   "website_automatisch": true
  },
  "Zentrum Paul Klee|Bern": {
-  "automatisch": true,
-  "uebersicht": "https://www.zpk.org/en/",
-  "website": "zpk.org",
-  "website_automatisch": true
+  "uebersicht": "https://www.zpk.org/de/ausstellung",
+  "website": "zpk.org"
  },
  "Zollverein (Kohlenwäsche)|Essen": {
   "automatisch": true,
@@ -2791,10 +2744,8 @@
   "website_automatisch": true
  },
  "f³ – freiraum für fotografie|Berlin": {
-  "automatisch": true,
-  "uebersicht": "https://fhochdrei.org/",
-  "website": "fhochdrei.org",
-  "website_automatisch": true
+  "uebersicht": "https://fhochdrei.org/ausstellungen/",
+  "website": "fhochdrei.org"
  },
  "mumok|Wien": {
   "automatisch": true,

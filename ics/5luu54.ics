@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5luu54-20261113@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270111
+SUMMARY:Shirin Neshat. Do U Dare!
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Kunst · MAXXI\, Rom\nhttps://www.maxxi.art/events/shirin-nesha
+ t-do-u-dare/
+URL:https://www.maxxi.art/events/shirin-neshat-do-u-dare/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

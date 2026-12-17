@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1v94vbm-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-1v94vbm-20261217@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270111
 SUMMARY:Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre
   Welt

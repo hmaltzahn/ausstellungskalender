@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1v7ro5x-20260307@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20270503
+SUMMARY:Marc Bauer. Fear Rage Desire\, Still Standing
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2026/marc-bauer
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2026/marc-bauer
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

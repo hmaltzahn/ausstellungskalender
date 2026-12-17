@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1xdgk2p-20261021@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261224
 SUMMARY:David Salle. The Venice Paintings
 LOCATION:Thaddaeus Ropac (Paris Pantin)\, Paris
 DESCRIPTION:Kunst · Thaddaeus Ropac (Paris Pantin)\, Paris\nhttps://ropac.
- net/exhibitions/813-david-salle-the-venice-paintings/
-URL:https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/
+ net/online-exhibitions/265-david-salle-the-venice-paintings/
+URL:https://ropac.net/online-exhibitions/265-david-salle-the-venice-paintin
+ gs/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

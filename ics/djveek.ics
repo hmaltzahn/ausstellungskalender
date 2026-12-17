@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-djveek-20261030@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
 SUMMARY:Munch – Picasso. Einflüsse und Affinitäten
 LOCATION:Museo Picasso Málaga\, Málaga
 DESCRIPTION:Kunst · Museo Picasso Málaga\, Málaga\nhttps://www.museopica
- ssomalaga.org/
-URL:https://www.museopicassomalaga.org/
+ ssomalaga.org/en/exposiciones/munch-picasso-en
+URL:https://www.museopicassomalaga.org/en/exposiciones/munch-picasso-en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1qe8qp8-20261114@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270412
 SUMMARY:Poul & Aase Gernes: Better Together!
 LOCATION:Weserburg Museum für moderne Kunst\, Bremen
 DESCRIPTION:Kunst · Weserburg Museum für moderne Kunst\, Bremen\nhttps://
- weserburg.de/ausstellung/better-together-poul-und-aase-gernes/
-URL:https://weserburg.de/ausstellung/better-together-poul-und-aase-gernes/
+ weserburg.de/ausstellung/better-together-aase-poul-gernes/
+URL:https://weserburg.de/ausstellung/better-together-aase-poul-gernes/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

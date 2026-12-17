@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jtl1an-20261016@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tatiana Bilbao Estudio. Campo aperto (Architektur)
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Kunst · MAXXI\, Rom\nhttps://www.maxxi.art/events/tatiana-bilb
+ ao-estudio-campo-aperto/
+URL:https://www.maxxi.art/events/tatiana-bilbao-estudio-campo-aperto/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

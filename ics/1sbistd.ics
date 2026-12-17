@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1sbistd-20261029@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20270405
 SUMMARY:Marisa Merz. La danza delle ore
 LOCATION:Castello di Rivoli\, Turin
 DESCRIPTION:Kunst · Castello di Rivoli\, Turin\nhttps://www.castellodirivo
- li.org/
-URL:https://www.castellodirivoli.org/
+ li.org/mostra/marisa-merz-la-danza-delle-ore-2/
+URL:https://www.castellodirivoli.org/mostra/marisa-merz-la-danza-delle-ore-
+ 2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

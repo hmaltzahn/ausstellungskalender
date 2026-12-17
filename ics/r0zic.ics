@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-r0zic-20270404@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20271101
+SUMMARY:Mischa Kuball: archive & nerven – in all directions
+LOCATION:Museum Schloss Moyland\, Bedburg-Hau
+DESCRIPTION:Kunst · Museum Schloss Moyland\, Bedburg-Hau\nhttps://moyland.
+ de/ausstellungen/mischa-kuball-archive-nerven-in-all-directions/
+URL:https://moyland.de/ausstellungen/mischa-kuball-archive-nerven-in-all-di
+ rections/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

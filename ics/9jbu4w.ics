@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-9jbu4w-20260918@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270308
 SUMMARY:William Kentridge
 LOCATION:Bozar\, Brüssel
-DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/
-URL:https://www.bozar.be/
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/wil
+ liam-kentridge-0
+URL:https://www.bozar.be/en/calendar/william-kentridge-0
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-fgcr4i-20261208@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270426
+SUMMARY:Alice Bailly. Farbexperimente
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2026/alice-bailly
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2026/alice-bailly
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1sk39ex-20260822@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20270315
+SUMMARY:Roy Lichtenstein. Sweet Dreams\, Baby!
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2026/roy-lichtenstein-sweet-dreams-baby
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2026/roy-lichtenstein-swee
+ t-dreams-baby
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

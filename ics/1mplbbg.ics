@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mplbbg-20260527@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20270125
+SUMMARY:Thomas Demand. Räume\, die von gestern träumen
+LOCATION:MAK Contemporary\, Wien
+DESCRIPTION:Fotografie · MAK Contemporary\, Wien\nhttps://www.mak.at/progr
+ amm/ausstellungen/thomas_demand
+URL:https://www.mak.at/programm/ausstellungen/thomas_demand
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

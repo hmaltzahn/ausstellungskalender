@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1yyy1m8-20270203@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270426
 SUMMARY:Miyako Ishiuchi: Textures du temps
 LOCATION:Maison Européenne de la Photographie (MEP)\, Paris
 DESCRIPTION:Fotografie · Maison Européenne de la Photographie (MEP)\, Par
- is\nhttps://www.mep-fr.org/
-URL:https://www.mep-fr.org/
+ is\nhttps://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour
+ -la-nouvelle-annee-2027-2/
+URL:https://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour-
+ la-nouvelle-annee-2027-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

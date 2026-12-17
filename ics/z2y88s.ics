@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-z2y88s-20261024@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
 SUMMARY:Maya Inès Touam – Belongings
 LOCATION:Huis Marseille\, Amsterdam
 DESCRIPTION:Fotografie · Huis Marseille\, Amsterdam\nhttps://huismarseille
- .nl/en/
-URL:https://huismarseille.nl/en/
+ .nl/en/exhibitions/maya-ines-touam/
+URL:https://huismarseille.nl/en/exhibitions/maya-ines-touam/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

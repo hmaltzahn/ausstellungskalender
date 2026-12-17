@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1llmdmn-20261024@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270215
+SUMMARY:Adolphe de Meyer. The Substance of a Venetian Dream
+LOCATION:Huis Marseille\, Amsterdam
+DESCRIPTION:Fotografie · Huis Marseille\, Amsterdam\nhttps://huismarseille
+ .nl/en/exhibitions/venetian-dream/
+URL:https://huismarseille.nl/en/exhibitions/venetian-dream/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

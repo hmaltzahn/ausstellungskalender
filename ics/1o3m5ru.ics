@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1o3m5ru-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-1o3m5ru-20261024@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270201
 SUMMARY:Dominik Zietlow. Nur die Berge begegnen sich nie
 LOCATION:Kunstmuseum Luzern\, Luzern
 DESCRIPTION:Fotografie · Kunstmuseum Luzern\, Luzern\nhttps://www.kunstmus
- eumluzern.ch/
-URL:https://www.kunstmuseumluzern.ch/
+ eumluzern.ch/ausstellungen/dominik-zietlow-manor/
+URL:https://www.kunstmuseumluzern.ch/ausstellungen/dominik-zietlow-manor/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

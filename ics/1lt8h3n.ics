@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lt8h3n-20261016@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270118
+SUMMARY:Guy Vandenbranden in the European avant-garde
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/guy-vandenbrand
+ en-in-the-european-avant-garde
+URL:https://kmska.be/en/guy-vandenbranden-in-the-european-avant-garde
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

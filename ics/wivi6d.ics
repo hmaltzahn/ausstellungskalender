@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-wivi6d-20260919@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270118
 SUMMARY:Tony Rizzi: Work Hard\, Don't Lie\, and Try Not to Hurt Anybody
 LOCATION:Fotografie Forum Frankfurt\, Frankfurt am Main
 DESCRIPTION:Fotografie · Fotografie Forum Frankfurt\, Frankfurt am Main\nh
- ttps://fffrankfurt.com/
-URL:https://fffrankfurt.com/
+ ttps://www.fffrankfurt.com/aktuell/prd.749.tony-rizziwork-hard-dont-lie-an
+ d-try-not-to-hurt-anybody-div/
+URL:https://www.fffrankfurt.com/aktuell/prd.749.tony-rizziwork-hard-dont-li
+ e-and-try-not-to-hurt-anybody-div/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

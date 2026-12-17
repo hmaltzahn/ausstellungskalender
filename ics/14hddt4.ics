@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-14hddt4-20261017@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270208
 SUMMARY:Roberto Burle Marx. Modernismo tropical
 LOCATION:Zentrum Paul Klee\, Bern
-DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/en
-URL:https://www.zpk.org/en
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
+ 11349
+URL:https://www.zpk.org/de/node/11349
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

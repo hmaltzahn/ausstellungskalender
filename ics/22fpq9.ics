@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-22fpq9-20261030@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20270111
+SUMMARY:I Maestri di Brera. Insegnare l'arte
+LOCATION:Palazzo Citterio (MNAD)\, Mailand
+DESCRIPTION:Kunst · Palazzo Citterio (MNAD)\, Mailand\nhttps://palazzocitt
+ erio.org/en/news/mostra/i-maestri-di-brera-insegnare-larte/
+URL:https://palazzocitterio.org/en/news/mostra/i-maestri-di-brera-insegnare
+ -larte/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

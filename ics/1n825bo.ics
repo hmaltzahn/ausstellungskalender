@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1n825bo-20270220@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270621
+SUMMARY:August Sander. A Larger Story
+LOCATION:Huis Marseille\, Amsterdam
+DESCRIPTION:Fotografie · Huis Marseille\, Amsterdam\nhttps://huismarseille
+ .nl/en/exhibitions/august-sander/
+URL:https://huismarseille.nl/en/exhibitions/august-sander/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

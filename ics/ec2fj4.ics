@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ec2fj4-20270314@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270830
+SUMMARY:Pretty Dollars. Andy Warhol\, Joseph Beuys und Horst Janssens Blick
+  auf den Kunstmarkt
+LOCATION:Museum Schloss Moyland\, Bedburg-Hau
+DESCRIPTION:Kunst · Museum Schloss Moyland\, Bedburg-Hau\nhttps://moyland.
+ de/ausstellungen/pretty-dollars-andy-warhol-joseph-beuys-und-horst-janssen
+ s-blick-auf-den-kunstmarkt/
+URL:https://moyland.de/ausstellungen/pretty-dollars-andy-warhol-joseph-beuy
+ s-und-horst-janssens-blick-auf-den-kunstmarkt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

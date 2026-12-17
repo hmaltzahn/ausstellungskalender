@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pxjsoq-20270312@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270614
+SUMMARY:Aleksandra Kasuba. Shelters for the Senses
+LOCATION:Bozar\, Brüssel
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/ale
+ ksandra-kasuba
+URL:https://www.bozar.be/en/calendar/aleksandra-kasuba
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

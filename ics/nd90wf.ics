@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-nd90wf-20270710@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270906
+SUMMARY:Camiel Van Breedam
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/camiel-van-bree
+ dam
+URL:https://kmska.be/en/camiel-van-breedam
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-ftiasn-20260916@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260916
-DTEND;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270111
 SUMMARY:Andy Warhol: Line and Image
 LOCATION:Musée du Luxembourg\, Paris
 DESCRIPTION:Kunst · Musée du Luxembourg\, Paris\nhttps://museeduluxembour
- g.fr/
-URL:https://museeduluxembourg.fr/
+ g.fr/fr/agenda/evenement/andy-warhol
+URL:https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

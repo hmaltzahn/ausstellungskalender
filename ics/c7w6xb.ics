@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-c7w6xb-20260911@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20270315
+SUMMARY:no beginning\, no end. Decolonial Gestures in Sámi Worldbuilding
+LOCATION:Kumu\, Tallinn
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/en/syndmus/no-begi
+ nning-no-end-decolonial-gestures-in-sami-worldbuilding/
+URL:https://kumu.ekm.ee/en/syndmus/no-beginning-no-end-decolonial-gestures-
+ in-sami-worldbuilding/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

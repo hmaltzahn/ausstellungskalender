@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1tr77sx-20261003@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270117
 SUMMARY:Marc Brandenburg. All Hail the Berlinian
 LOCATION:Thaddaeus Ropac (Villa Kast)\, Salzburg
 DESCRIPTION:Kunst · Thaddaeus Ropac (Villa Kast)\, Salzburg\nhttps://ropac
- .net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/
-URL:https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlini
- an/
+ .net/online-exhibitions/259-marc-brandenburg-all-hail-the-berlinian/
+URL:https://ropac.net/online-exhibitions/259-marc-brandenburg-all-hail-the-
+ berlinian/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

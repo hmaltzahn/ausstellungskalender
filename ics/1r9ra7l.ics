@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1r9ra7l-20261204@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ritrovarsi. Opere dalla Collezione del MAXXI
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Kunst · MAXXI\, Rom\nhttps://www.maxxi.art/events/collezione-m
+ axxi-ritrovarsi/
+URL:https://www.maxxi.art/events/collezione-maxxi-ritrovarsi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

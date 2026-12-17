@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-12eu1a2-20261106@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270426
 SUMMARY:Who Is Afraid of Motherhood?
 LOCATION:Kumu\, Tallinn
-DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/
-URL:https://kumu.ekm.ee/
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/en/syndmus/who-is-
+ afraid-of-motherhood/
+URL:https://kumu.ekm.ee/en/syndmus/who-is-afraid-of-motherhood/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

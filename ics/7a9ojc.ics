@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-7a9ojc-20260923@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270118
 SUMMARY:Cézanne et nous
 LOCATION:Grand Palais\, Paris
-DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/
-URL:https://www.grandpalais.fr/
+DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/fr/pr
+ ogramme/cezanne-et-nous
+URL:https://www.grandpalais.fr/fr/programme/cezanne-et-nous
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

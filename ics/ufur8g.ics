@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-ufur8g-20251023@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20270201
 SUMMARY:Long Story Short. Eine Kunstgeschichte aus der Sammlung Brandhorst
 LOCATION:Museum Brandhorst\, München
 DESCRIPTION:Kunst · Museum Brandhorst\, München\nhttps://www.museum-brand
- horst.de/
-URL:https://www.museum-brandhorst.de/
+ horst.de/ausstellungen/long-story-short/
+URL:https://www.museum-brandhorst.de/ausstellungen/long-story-short/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

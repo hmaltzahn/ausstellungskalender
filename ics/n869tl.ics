@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-n869tl-20261031@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270823
 SUMMARY:Das große Drama. Auguste Rodin und der Streit um die Moderne
 LOCATION:Albertinum\, Dresden
-DESCRIPTION:Kunst · Albertinum\, Dresden\nhttps://albertinum.skd.museum/
-URL:https://albertinum.skd.museum/
+DESCRIPTION:Kunst · Albertinum\, Dresden\nhttps://albertinum.skd.museum/au
+ sstellungen/das-grosse-drama-auguste-rodin-und-der-streit-um-die-moderne/
+URL:https://albertinum.skd.museum/ausstellungen/das-grosse-drama-auguste-ro
+ din-und-der-streit-um-die-moderne/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

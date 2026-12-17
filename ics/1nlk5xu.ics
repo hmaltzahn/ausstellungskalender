@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1nlk5xu-20260924@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270118
 SUMMARY:Liminal Spaces. Hinterglasbilder von Fride Wirtl-Walser
 LOCATION:Bayerisches Nationalmuseum\, München
 DESCRIPTION:Kunst · Bayerisches Nationalmuseum\, München\nhttps://www.bay
- erisches-nationalmuseum.de/
-URL:https://www.bayerisches-nationalmuseum.de/
+ erisches-nationalmuseum.de/besuch/ausstellungen/liminal-spaces
+URL:https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen/liminal-
+ spaces
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

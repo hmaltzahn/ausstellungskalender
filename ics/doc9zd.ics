@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-doc9zd-20260910@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20270104
+SUMMARY:On Landscape. Zwischen Eskapismus und Entzauberung
+LOCATION:Haus am Lützowplatz\, Berlin
+DESCRIPTION:Kunst · Haus am Lützowplatz\, Berlin\nhttps://www.hal-berlin.
+ de/ausstellung/on-landscape/
+URL:https://www.hal-berlin.de/ausstellung/on-landscape/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

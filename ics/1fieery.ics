@@ -4,14 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1fieery-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-1fieery-20261113@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270308
 SUMMARY:Lee Bul: From 1998 to Now
 LOCATION:M HKA\, Antwerpen
-DESCRIPTION:Kunst · M HKA\, Antwerpen\nhttps://www.muhka.be/
-URL:https://www.muhka.be/
+DESCRIPTION:Kunst · M HKA\, Antwerpen\nhttps://www.muhka.be/en/exhibitions
+ /lee-bul-from-1998-to-now/
+URL:https://www.muhka.be/en/exhibitions/lee-bul-from-1998-to-now/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

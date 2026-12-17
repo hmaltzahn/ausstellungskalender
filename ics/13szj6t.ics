@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-13szj6t-20261218@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270426
+SUMMARY:Frontiere. La geopolitica dell'architettura (Architektur)
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Kunst · MAXXI\, Rom\nhttps://www.maxxi.art/events/frontiere-la
+ -geopolitica-dellarchitettura/
+URL:https://www.maxxi.art/events/frontiere-la-geopolitica-dellarchitettura/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1g7hacp-20260903@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20270809
+SUMMARY:Köler 200: Interpretations
+LOCATION:Kumu\, Tallinn
+DESCRIPTION:Kunst · Kumu\, Tallinn\nhttps://kumu.ekm.ee/en/syndmus/koler-2
+ 00-interpretations/
+URL:https://kumu.ekm.ee/en/syndmus/koler-200-interpretations/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

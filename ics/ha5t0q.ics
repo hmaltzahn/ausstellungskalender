@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ha5t0q-20261009@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270111
+SUMMARY:Carlo Maria Mariani. L'eternità della pittura
+LOCATION:Palazzo Citterio (MNAD)\, Mailand
+DESCRIPTION:Kunst · Palazzo Citterio (MNAD)\, Mailand\nhttps://palazzocitt
+ erio.org/en/news/mostra/carlo-maria-mariani-leternita-della-pittura/
+URL:https://palazzocitterio.org/en/news/mostra/carlo-maria-mariani-leternit
+ a-della-pittura/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

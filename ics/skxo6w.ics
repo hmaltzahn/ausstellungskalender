@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-skxo6w-20261001@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270105
 SUMMARY:Yoshitoshi. Master of the Moon
 LOCATION:Van Gogh Museum\, Amsterdam
 DESCRIPTION:Kunst · Van Gogh Museum\, Amsterdam\nhttps://www.vangoghmuseum
- .nl/
-URL:https://www.vangoghmuseum.nl/
+ .nl/en/visit/whats-on/exhibitions/yoshitoshi-master-of-the-moon
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
+ aster-of-the-moon
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

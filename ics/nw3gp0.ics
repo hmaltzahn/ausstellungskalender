@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-nw3gp0-20270522@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270830
+SUMMARY:Paul Joostens. Poezeloes
+LOCATION:KMSKA\, Antwerpen
+DESCRIPTION:Kunst · KMSKA\, Antwerpen\nhttps://kmska.be/en/paul-joostens-p
+ oezeloes
+URL:https://kmska.be/en/paul-joostens-poezeloes
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

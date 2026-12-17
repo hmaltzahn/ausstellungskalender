@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-dx7xgo-20261215@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
-DTSTART;VALUE=DATE:20261215
+UID:ak-dx7xgo-20261217@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270113
 SUMMARY:Lauren Greenfield: Social Studies
 LOCATION:Fotografiska Berlin\, Berlin
-DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://www.fotogra
- fiska.com/whats-on
-URL:https://www.fotografiska.com/whats-on
+DESCRIPTION:Fotografie · Fotografiska Berlin\, Berlin\nhttps://berlin.foto
+ grafiska.com/en/exhibitions/lauren-greenfield
+URL:https://berlin.fotografiska.com/en/exhibitions/lauren-greenfield
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

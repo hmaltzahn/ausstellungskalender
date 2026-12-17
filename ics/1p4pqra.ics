@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1p4pqra-20261002@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270405
 SUMMARY:Es Devlin: Other Worlds (Design)
 LOCATION:Design Museum\, London
 DESCRIPTION:Kunst · Design Museum\, London\nhttps://designmuseum.org/exhib
- itions/es-devlin-other-worlds
-URL:https://designmuseum.org/exhibitions/es-devlin-other-worlds
+ itions-and-displays/es-devlin-other-worlds
+URL:https://designmuseum.org/exhibitions-and-displays/es-devlin-other-world
+ s
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

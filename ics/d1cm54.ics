@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-d1cm54-20270417@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270830
+SUMMARY:Rachel Whiteread. Conversation Pieces
+LOCATION:Bozar\, Brüssel
+DESCRIPTION:Kunst · Bozar\, Brüssel\nhttps://www.bozar.be/en/calendar/rac
+ hel-whiteread
+URL:https://www.bozar.be/en/calendar/rachel-whiteread
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-125bcyz-20261106@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270308
+SUMMARY:MAXXI Bvlgari Prize 2026
+LOCATION:MAXXI\, Rom
+DESCRIPTION:Kunst · MAXXI\, Rom\nhttps://www.maxxi.art/events/maxxi-bvlgar
+ i-prize-2026/
+URL:https://www.maxxi.art/events/maxxi-bvlgari-prize-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

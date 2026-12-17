@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18zf0f1-20260326@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20270111
+SUMMARY:Armin Stern: Maler und Zionist
+LOCATION:Jüdisches Museum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Kunst · Jüdisches Museum Frankfurt\, Frankfurt am Main\nhttps
+ ://www.juedischesmuseum.de/besuch/detail/armin-stern-maler-und-zionist
+URL:https://www.juedischesmuseum.de/besuch/detail/armin-stern-maler-und-zio
+ nist
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

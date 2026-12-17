@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-vrtiy-20260920@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20270301
+SUMMARY:Brigitte Waldach im Dialog mit Joseph Beuys
+LOCATION:Museum Schloss Moyland\, Bedburg-Hau
+DESCRIPTION:Kunst · Museum Schloss Moyland\, Bedburg-Hau\nhttps://moyland.
+ de/ausstellungen/brigitte-waldach-im-dialog-mit-joseph-beuys/
+URL:https://moyland.de/ausstellungen/brigitte-waldach-im-dialog-mit-joseph-
+ beuys/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

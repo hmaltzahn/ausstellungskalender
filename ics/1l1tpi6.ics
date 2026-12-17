@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1l1tpi6-20270623@hmaltzahn.github.io
+DTSTAMP:20261217T050014Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270927
+SUMMARY:Hito Steyerl: How Artificial Intelligence Will Abolish the Photogra
+ pher's Professions
+LOCATION:Maison Européenne de la Photographie (MEP)\, Paris
+DESCRIPTION:Fotografie · Maison Européenne de la Photographie (MEP)\, Par
+ is\nhttps://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour
+ -la-nouvelle-annee-2027-2/
+URL:https://www.mep-fr.org/actualite/decouvrez-la-saison-dexpositions-pour-
+ la-nouvelle-annee-2027-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

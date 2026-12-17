@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-7znbuo-20261124@hmaltzahn.github.io
-DTSTAMP:20261215T033442Z
+DTSTAMP:20261217T050014Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20270123
 SUMMARY:Martha Jungwirth. Minna's Bedroom
 LOCATION:Thaddaeus Ropac (Palazzo Belgioioso)\, Mailand
 DESCRIPTION:Kunst · Thaddaeus Ropac (Palazzo Belgioioso)\, Mailand\nhttps:
- //ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/
-URL:https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/
+ //ropac.net/online-exhibitions/264-martha-jungwirth-minnas-bedroom/
+URL:https://ropac.net/online-exhibitions/264-martha-jungwirth-minnas-bedroo
+ m/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
