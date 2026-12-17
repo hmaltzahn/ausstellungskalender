@@ -432,7 +432,9 @@ const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.g
 const fmt=d=>d?d.toLocaleDateString('de-DE',{day:'numeric',month:'short',year:'numeric'}):'offen';
 const DAY=864e5;
 let data=[];
-const st={art:'alle',typ:'museum',zeit:'alle',datum:'',land:'alle',lk:'',bl:[],cities:new Set(),q:'',merk:false};
+const st={art:'alle',typ:'museum',zeit:'alle',datum:'',land:'alle',lk:'',bl:[],cities:new Set(),q:'',qf:'',merk:false};
+// qf: Suchfeld, wenn ein Vorschlag gewählt wurde ('stadt', 'ort' = Museum, 'titel'); leer = Volltextsuche
+const QF={stadt:['Stadt','🏙️'],ort:['Museum','🏛️'],titel:['Ausstellung','🖼️']};
 // Auf Handys und Tablets „Mehr Informationen“ im selben Tab öffnen, damit der Zurück-Pfeil funktioniert
 const SAMETAB=matchMedia('(pointer: coarse)').matches;
 // Route: iPhone/iPad öffnet Apple Karten, alle anderen Google Maps (Ziel = Haus + Stadt, Start = aktueller Standort der Karten-App)
@@ -558,7 +560,8 @@ function match(x,ohneStadt,ohneLand){
   if(st.zeit==='bald'&&!(running&&e&&(e-today)/DAY<=30))return false;
   if(st.zeit==='neu'&&!(s&&s>today))return false;
   }
-  if(st.q){const t=hay(x);if(!norm(st.q).split(' ').filter(Boolean).every(w=>t.includes(w)))return false}
+  if(st.q){if(QF[st.qf]){if(norm(x[st.qf]||'')!==norm(st.q))return false}
+    else{const t=hay(x);if(!norm(st.q).split(' ').filter(Boolean).every(w=>t.includes(w)))return false}}
   return true;
 }
 
@@ -696,11 +699,11 @@ function render(){
   document.getElementById('menuDot').hidden=!(nh||nu||nn);
   const wn=document.getElementById('miWatchN');wn.hidden=!nh;wn.textContent=nh+' neu';
   const wq=document.getElementById('watchQ');const qv=(st.q||'').trim();
-  wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv));wq.textContent='🔔 „'+qv+'“ beobachten';
+  wq.hidden=!(qv.length>=3&&!mode&&!isWatched(qv)&&!st.qf);wq.textContent='🔔 „'+qv+'“ beobachten';
   const nf=(st.art!=='alle')+((st.typ||'museum')==='galerie')+(st.zeit!=='alle')+(st.land!=='alle')+(st.cities.size>0||!!st.lk);
   document.getElementById('fCount').textContent=nf?String(nf):'';
   {const P=[],add=(k,t)=>P.push(`<button class="apill" data-pclear="${k}" type="button" aria-label="${esc(t)} entfernen">${esc(t)} <span class="x" aria-hidden="true">✕</span></button>`);
-   if(st.q)add('q','🔍 „'+st.q+'“');
+   if(st.q)add('q',QF[st.qf]?QF[st.qf][1]+' '+QF[st.qf][0]+': '+st.q:'🔍 „'+st.q+'“');
    if(!pause){
     if(st.art!=='alle')add('art',st.art==='Kunst'?'🎨 Kunst':'📷 Fotografie');
     if(st.typ==='galerie')add('typ','Nur Galerien');
@@ -722,9 +725,9 @@ function render(){
     if(near&&!mode&&ma!==mb)return ma-mb;
     if(near&&!mode){const da=distKm(a),db=distKm(b);if(Math.round(da)!==Math.round(db))return da-db}
     return ka-kb||(pd(a.ende)||9e15)-(pd(b.ende)||9e15)});
-  document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`+(st.q?` für „${st.q}“`:'');
+  document.getElementById('count').textContent=`${list.length} Ausstellung${list.length===1?'':'en'}`+(st.q?(QF[st.qf]?` in ${st.qf==='stadt'?'der Stadt':st.qf==='ort'?'dem Museum':'der Ausstellung'} „${st.q}“`:` für „${st.q}“`):'');
   document.querySelector('.sbox').classList.toggle('aktiv',!!st.q);
-  {const qn=document.getElementById('qNote');qn.hidden=!st.q;if(st.q)document.getElementById('qNoteT').textContent='🔍 Suche aktiv: „'+st.q+'“ grenzt die Ergebnisse zusätzlich ein.'}
+  {const qn=document.getElementById('qNote');qn.hidden=!st.q;if(st.q)document.getElementById('qNoteT').textContent=QF[st.qf]?'🔍 Suche aktiv: nur '+QF[st.qf][0]+' „'+st.q+'“. Tippst du selbst im Suchfeld, wird wieder überall gesucht.':'🔍 Suche aktiv: „'+st.q+'“ grenzt die Ergebnisse zusätzlich ein.'}
   {const gb=document.getElementById('galBtn');const md=st.merk||st.watch;
    if(md||st.typ==='galerie'){gb.hidden=true}
    else if(st.typ==='museum'){st.typ='alle';const n=data.filter(x=>x.galerie&&match(x)).length;st.typ='museum';
@@ -778,7 +781,7 @@ document.addEventListener('click',ev=>{
   else if(b.id==='moreCities'){alleStaedte=!alleStaedte;renderCities();return}
   else if(b.id==='moreBL'){alleBL=!alleBL;renderBL();return}
   else if(b.dataset.city!==undefined){const c=b.dataset.city;if(!c)st.cities.clear();else st.cities.has(c)?st.cities.delete(c):st.cities.add(c)}
-  else if(b.id==='reset'){st.art='alle';st.typ='museum';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
+  else if(b.id==='reset'){st.art='alle';st.typ='museum';st.zeit='alle';st.datum='';st.land='alle';st.lk='';st.bl=[];st.cities.clear();st.q='';st.qf='';st.merk=false;near=null;document.getElementById('q').value='';document.getElementById('qClear').hidden=true}
   else if(b.dataset.pclear){const k=b.dataset.pclear;
     if(k==='all'){document.getElementById('reset').click();return}
     if(k==='q'){setQ('');return}
@@ -944,12 +947,12 @@ function showSugg(){
   else if(v.length>=2){const ws=norm(v).split(' ').filter(Boolean);
     const hits=terms.filter(o=>ws.every(w=>o.n.includes(w))).map(o=>({...o,s:(o.n.startsWith(ws[0])||o.n.includes(' '+ws[0])?0:1)*10+o.r}))
       .sort((a,b)=>a.s-b.s||a.t.localeCompare(b.t,'de')).slice(0,8);
-    html=hits.map((o,i)=>{items.push(o.t);return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
+    html=hits.map((o,i)=>{items.push({t:o.t,f:o.k==='Stadt'?'stadt':o.k==='Museum'?'ort':'titel'});return `<li role="option" data-i="${i}"><span class="t">${esc(o.t)}</span><span class="k">${o.k}</span></li>`}).join('')}
   sugg.innerHTML=html;sugg.hidden=!html;q.setAttribute('aria-expanded',String(!!html))}
 const hideSugg=()=>{sugg.hidden=true;q.setAttribute('aria-expanded','false')};
-const setQ=v=>{if(v){st.merk=false;st.watch=false}q.value=v;st.q=v.trim();qClear.hidden=!q.value;save();render()};
-const pick=i=>{const v=items[i];if(v==null)return;setQ(v);addHist(v);hideSugg();q.blur()};
-q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.q=q.value.trim();qClear.hidden=!q.value;save();render();showSugg()});
+const setQ=(v,f='')=>{if(v){st.merk=false;st.watch=false}q.value=v;st.q=v.trim();st.qf=v?f:'';qClear.hidden=!q.value;save();render()};
+const pick=i=>{const v=items[i];if(v==null)return;if(typeof v==='object'){setQ(v.t,v.f);addHist(v.t)}else{setQ(v);addHist(v)}hideSugg();q.blur()};
+q.addEventListener('input',()=>{st.merk=false;st.watch=false;st.q=q.value.trim();st.qf='';qClear.hidden=!q.value;save();render();showSugg()});
 q.addEventListener('focus',showSugg);
 q.addEventListener('keydown',e=>{
   const lis=[...sugg.querySelectorAll('li[data-i]')];
@@ -1006,7 +1009,7 @@ document.getElementById('psGrp').addEventListener('click',e=>{const b=e.target.c
   else if(b.id==='psManage'){if(MOB.matches)setFOpen(false);renderPsList();psL.hidden=false}});
 function applyPreset(i){const p=presets[i];if(!p)return;const f=p.f;
   st.art=f.art;st.typ=f.typ;st.zeit=f.zeit;st.datum=f.datum;st.land=f.land;st.lk=f.lk;st.bl=[...f.bl];st.cities=new Set(f.cities);
-  st.merk=false;st.watch=false;st.neu=false;near=null;st.q='';document.getElementById('q').value='';document.getElementById('qClear').hidden=true;
+  st.merk=false;st.watch=false;st.neu=false;near=null;st.q='';st.qf='';document.getElementById('q').value='';document.getElementById('qClear').hidden=true;
   save();render();}
 const psS=document.getElementById('psSave'),psL=document.getElementById('psList');
 function openSave(){const f=snap();const m=document.getElementById('psMsg');m.textContent='';
