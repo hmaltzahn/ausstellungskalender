@@ -103,7 +103,8 @@ def commons_dateiname(bild_url: str) -> str:
     """Dateiname aus einer upload.wikimedia.org-Adresse; nur Dateien von Commons, nie lokale Wikipedia-Dateien
     (die englische Wikipedia hält dort auch nicht freie Fair-Use-Bilder)."""
     from urllib.parse import unquote
-    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)", bild_url)
+    m = re.match(r"https://(?:upload|thumb)\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/?#]+)",
+                 bild_url)
     if not m:
         raise Verweigert(f"Bild liegt nicht auf Wikimedia Commons: {bild_url}")
     return unquote(m.group(1))
@@ -131,7 +132,7 @@ def bild_url(url: str) -> str:
         return met_bild_url(url)
     if re.match(r"https://[a-z-]+\.wikipedia\.org/wiki/.+", url):
         return wikipedia_bild_url(url)
-    if url.startswith("https://upload.wikimedia.org/"):
+    if re.match(r"https://(upload|thumb)\.wikimedia\.org/", url):
         commons_pruefen(commons_dateiname(url))
         return url
     raise Verweigert(f"Bildquelle nicht erlaubt (nur Met Open Access, Art Institute of Chicago, Wikimedia Commons): {url}")
@@ -196,9 +197,7 @@ def main() -> None:
                 bericht.append(f"GELADEN   {src}")
         except Verweigert as e:
             fehler += 1
-            gesperrt.add(src)
-            if datei.exists():
-                datei.unlink()
+            gesperrt.add(src)  # nicht anzeigen; vorhandene Datei bleibt, damit ein Prüffehler nichts zerstört
             print(f"VERWEIGERT {datei.name}: {e}", file=sys.stderr)
             bericht.append(f"VERWEIGERT {src}: {e}")
         except Exception as e:  # Netzfehler o. Ä.: vorhandene Datei behalten, nur melden
@@ -215,8 +214,8 @@ def main() -> None:
                 print(f"entfernt: {alt.name}")
     (BASIS / "data" / "bilderpruefung.txt").write_text(
         "Prüfung der Kopfbilder durch bilder_holen.py (Rechtestatus der Quelle)\n"
-        "OK/GELADEN = Quelle als gemeinfrei bestätigt; VERWEIGERT = nicht nachweislich frei, Bild entfernt und\n"
-        "nicht angezeigt; FEHLER = Prüfung technisch fehlgeschlagen (vorhandene Datei bleibt).\n\n"
+        "OK/GELADEN = Quelle als gemeinfrei bestätigt; VERWEIGERT = nicht nachweislich frei, Bild wird nicht\n"
+        "angezeigt (vorhandene Datei bleibt bis zur Klärung liegen); FEHLER = Prüfung technisch fehlgeschlagen (vorhandene Datei bleibt).\n\n"
         + "\n".join(bericht) + "\n", encoding="utf-8")
     if fehler:
         sys.exit(1)
