@@ -223,7 +223,7 @@
  "CAM – Centro de Arte Moderna Gulbenkian|Lissabon": {
   "automatisch": true,
   "uebersicht": "https://gulbenkian.pt/",
-  "website": "gulbenkian.pt",
+  "website": "dn.pt",
   "website_automatisch": true
  },
  "CCCB|Barcelona": {
@@ -1478,7 +1478,7 @@
  "MOMus – Museum für Fotografie|Thessaloniki": {
   "automatisch": true,
   "uebersicht": "https://backend.momus.gr/en/exhibitions/",
-  "website": "momus.gr",
+  "website": "backend.momus.gr",
   "website_automatisch": true
  },
  "MOMus – Museum für zeitgenössische Kunst|Thessaloniki": {
@@ -2123,6 +2123,12 @@
   "automatisch": true,
   "uebersicht": "https://parisjetaime.com/evenement/",
   "website": "parisjetaime.com",
+  "website_automatisch": true
+ },
+ "Palais des Beaux-Arts de Lille|Lille": {
+  "automatisch": true,
+  "uebersicht": "https://grandpalaisrmn.fr/programme/",
+  "website": "grandpalaisrmn.fr",
   "website_automatisch": true
  },
  "Palazzo Bentivoglio|Bologna": {
