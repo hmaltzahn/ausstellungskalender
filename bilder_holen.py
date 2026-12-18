@@ -45,47 +45,100 @@ def bilder_aus_index() -> list[tuple[str, str]]:
     return paare
 
 
-def aic_bild_url(url: str) -> str:
-    """Art Institute of Chicago: aus der API-Adresse eines Werks die IIIF-Bildadresse machen.
+class Verweigert(Exception):
+    """Quelle ist nicht nachweislich frei nutzbar: Bild wird nicht geladen."""
 
-    data-quelle="https://api.artic.edu/api/v1/artworks/<id>" ist erlaubt, weil das Museum
-    keine feste Bildadresse auf der Werkseite nennt. Nur Werke mit is_public_domain (CC0).
-    """
-    m = re.match(r"https://api\.artic\.edu/api/v1/artworks/(\d+)", url)
-    if not m:
-        return url
-    r = requests.get(f"https://api.artic.edu/api/v1/artworks/{m.group(1)}?fields=image_id,is_public_domain,title",
-                     headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
+
+def _json(url: str, **params) -> dict:
+    r = requests.get(url, params=params or None, headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
     r.raise_for_status()
-    d = r.json()["data"]
+    return r.json()
+
+
+def aic_bild_url(url: str) -> str:
+    """Art Institute of Chicago: nur Werke mit is_public_domain (CC0)."""
+    m = re.match(r"https://api\.artic\.edu/api/v1/artworks/(\d+)", url)
+    d = _json(f"https://api.artic.edu/api/v1/artworks/{m.group(1)}", fields="image_id,is_public_domain,title")["data"]
     if not d.get("is_public_domain") or not d.get("image_id"):
-        raise ValueError(f"Werk {m.group(1)} ist nicht gemeinfrei oder hat kein Bild")
+        raise Verweigert(f"Art Institute of Chicago führt Werk {m.group(1)} nicht als gemeinfrei (oder ohne Bild)")
     return f"https://www.artic.edu/iiif/2/{d['image_id']}/full/1686,/0/default.jpg"
 
 
-def wikipedia_bild_url(url: str) -> str:
-    """Wikipedia-Artikel über ein Werk: das Hauptbild des Artikels (liegt auf Wikimedia Commons).
+def met_bild_url(url: str) -> str:
+    """Metropolitan Museum: nur Objekte, die das Met als gemeinfrei führt (isPublicDomain, Open Access CC0).
 
-    data-quelle="https://<sprache>.wikipedia.org/wiki/<Artikel>" ist erlaubt, wenn die direkte
-    Bildadresse nicht bekannt ist. Nur für gemeinfreie Werke verwenden (Urheber seit über 70 Jahren tot).
+    Erlaubt sind die IIIF-Adresse collectionapi.metmuseum.org/api/collection/v1/iiif/<objektnummer>/...
+    und die Werkseite www.metmuseum.org/art/collection/search/<objektnummer>.
     """
-    m = re.match(r"https://([a-z-]+)\.wikipedia\.org/wiki/(.+)", url)
+    m = (re.search(r"collectionapi\.metmuseum\.org/api/collection/v1/iiif/(\d+)/", url)
+         or re.search(r"metmuseum\.org/(?:[a-z]{2}/)?art/collection/search/(\d+)", url))
     if not m:
+        raise Verweigert("Met-Quelle ohne Objektnummer, Open-Access-Status nicht prüfbar "
+                         "(collectionapi-IIIF-Adresse oder Werkseite /art/collection/search/<nr> verwenden)")
+    d = _json(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{m.group(1)}")
+    if d.get("isPublicDomain") is not True:
+        raise Verweigert(f"Met führt Objekt {m.group(1)} nicht als gemeinfrei (kein Open Access)")
+    if "/iiif/" in url:
         return url
+    if not d.get("primaryImage"):
+        raise Verweigert(f"Met-Objekt {m.group(1)} hat kein Open-Access-Bild")
+    return d["primaryImage"]
+
+
+def commons_pruefen(dateiname: str) -> None:
+    """Datei auf Wikimedia Commons: nur gemeinfrei markierte oder CC0-Dateien."""
+    d = _json("https://commons.wikimedia.org/w/api.php", action="query", titles=f"File:{dateiname}",
+              prop="imageinfo", iiprop="extmetadata", format="json")
+    for seite in d["query"]["pages"].values():
+        meta = (seite.get("imageinfo") or [{}])[0].get("extmetadata", {})
+        geschuetzt = meta.get("Copyrighted", {}).get("value", "")
+        lizenz = re.sub("<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
+        if geschuetzt == "False" or re.match(r"(?i)(public domain|pd\b|pd-|cc0)", lizenz):
+            return
+        raise Verweigert(f"Commons-Datei {dateiname} ist nicht als gemeinfrei markiert (Lizenz: {lizenz or 'unbekannt'})")
+    raise Verweigert(f"Commons-Datei {dateiname} nicht gefunden")
+
+
+def commons_dateiname(bild_url: str) -> str:
+    """Dateiname aus einer upload.wikimedia.org-Adresse; nur Dateien von Commons, nie lokale Wikipedia-Dateien
+    (die englische Wikipedia hält dort auch nicht freie Fair-Use-Bilder)."""
     from urllib.parse import unquote
-    r = requests.get(f"https://{m.group(1)}.wikipedia.org/w/api.php",
-                     params={"action": "query", "titles": unquote(m.group(2)), "prop": "pageimages",
-                             "piprop": "thumbnail", "pithumbsize": MAX_KANTE, "redirects": 1, "format": "json"},
-                     headers={"User-Agent": UA}, timeout=60)
-    r.raise_for_status()
-    for seite in r.json()["query"]["pages"].values():
-        if seite.get("thumbnail", {}).get("source"):
-            return seite["thumbnail"]["source"]
-    raise ValueError(f"Kein Hauptbild im Artikel {url}")
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)", bild_url)
+    if not m:
+        raise Verweigert(f"Bild liegt nicht auf Wikimedia Commons: {bild_url}")
+    return unquote(m.group(1))
+
+
+def wikipedia_bild_url(url: str) -> str:
+    """Wikipedia-Artikel über ein Werk: Hauptbild des Artikels, nur wenn es auf Commons liegt und frei ist."""
+    from urllib.parse import unquote
+    m = re.match(r"https://([a-z-]+)\.wikipedia\.org/wiki/(.+)", url)
+    d = _json(f"https://{m.group(1)}.wikipedia.org/w/api.php", action="query", titles=unquote(m.group(2)),
+              prop="pageimages", piprop="thumbnail", pithumbsize=MAX_KANTE, redirects=1, format="json")
+    for seite in d["query"]["pages"].values():
+        quelle = seite.get("thumbnail", {}).get("source")
+        if quelle:
+            commons_pruefen(commons_dateiname(quelle))
+            return quelle
+    raise Verweigert(f"Kein Hauptbild im Artikel {url}")
+
+
+def bild_url(url: str) -> str:
+    """Prüft die Quelle und liefert die Adresse der Bilddatei. Andere Quellen als diese vier werden verweigert."""
+    if re.match(r"https://api\.artic\.edu/api/v1/artworks/\d+", url):
+        return aic_bild_url(url)
+    if re.match(r"https://(collectionapi|www|images)\.metmuseum\.org/", url) or url.startswith("https://metmuseum.org/"):
+        return met_bild_url(url)
+    if re.match(r"https://[a-z-]+\.wikipedia\.org/wiki/.+", url):
+        return wikipedia_bild_url(url)
+    if url.startswith("https://upload.wikimedia.org/"):
+        commons_pruefen(commons_dateiname(url))
+        return url
+    raise Verweigert(f"Bildquelle nicht erlaubt (nur Met Open Access, Art Institute of Chicago, Wikimedia Commons): {url}")
 
 
 def holen(datei: Path, url: str) -> None:
-    url = wikipedia_bild_url(aic_bild_url(url))
+    url = bild_url(url)
     r = requests.get(url, headers={"User-Agent": UA, "AIC-User-Agent": UA}, timeout=60)
     r.raise_for_status()
     bild = Image.open(io.BytesIO(r.content))
@@ -105,15 +158,18 @@ def bilder_aus_set() -> list[tuple[str, str]]:
     return [(e["datei"], e["quelle"]) for e in json.loads(datei.read_text(encoding="utf-8"))]
 
 
-def set_in_index_kopieren() -> None:
+def set_in_index_kopieren(gesperrt: set[str] = frozenset()) -> None:
     """Kopiert data/kopfbilder.json als Inline-Daten in index.html, damit die Startseite das
-    Bild des Tages ohne Nachladen wählt (kein kurzes Aufblitzen des Ersatzbildes)."""
+    Bild des Tages ohne Nachladen wählt (kein kurzes Aufblitzen des Ersatzbildes).
+    Nur Einträge, deren Datei vorhanden ist und deren Quelle die Prüfung bestanden hat."""
     import json
     quelle = BASIS / "data" / "kopfbilder.json"
     index = BASIS / "index.html"
     if not quelle.exists():
         return
-    daten = json.dumps(json.loads(quelle.read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":"))
+    eintraege = [e for e in json.loads(quelle.read_text(encoding="utf-8"))
+                 if (BASIS / e["datei"]).exists() and e["datei"] not in gesperrt]
+    daten = json.dumps(eintraege, ensure_ascii=False, separators=(",", ":"))
     daten = daten.replace("</", "<\\/")
     text = index.read_text(encoding="utf-8")
     neu = re.sub(r"<!-- KOPFBILDER-ANFANG -->.*?<!-- KOPFBILDER-ENDE -->",
@@ -124,26 +180,44 @@ def set_in_index_kopieren() -> None:
 
 
 def main() -> None:
-    set_in_index_kopieren()
-    paare = bilder_aus_index() + bilder_aus_set()
-    benutzt = set()
+    paare = list(dict.fromkeys(bilder_aus_index() + bilder_aus_set()))
+    benutzt, gesperrt, bericht = set(), set(), []
     fehler = 0
     for src, url in paare:
         datei = BASIS / src
         benutzt.add(datei.name)
-        if datei.exists():
-            print(f"vorhanden: {datei.name}")
-            continue
         try:
-            holen(datei, url)
-        except Exception as e:  # ein kaputtes Bild soll das andere nicht aufhalten
+            if datei.exists():
+                bild_url(url)  # auch vorhandene Bilder bei jedem Lauf erneut prüfen
+                print(f"vorhanden, Quelle geprüft: {datei.name}")
+                bericht.append(f"OK        {src}")
+            else:
+                holen(datei, url)
+                bericht.append(f"GELADEN   {src}")
+        except Verweigert as e:
             fehler += 1
+            gesperrt.add(src)
+            if datei.exists():
+                datei.unlink()
+            print(f"VERWEIGERT {datei.name}: {e}", file=sys.stderr)
+            bericht.append(f"VERWEIGERT {src}: {e}")
+        except Exception as e:  # Netzfehler o. Ä.: vorhandene Datei behalten, nur melden
+            fehler += 1
+            if not datei.exists():
+                gesperrt.add(src)
             print(f"FEHLER bei {datei.name}: {e}", file=sys.stderr)
+            bericht.append(f"FEHLER    {src}: {e}")
+    set_in_index_kopieren(gesperrt)
     if ORDNER.exists():
         for alt in ORDNER.glob("*.jpg"):
             if alt.name not in benutzt:
                 alt.unlink()
                 print(f"entfernt: {alt.name}")
+    (BASIS / "data" / "bilderpruefung.txt").write_text(
+        "Prüfung der Kopfbilder durch bilder_holen.py (Rechtestatus der Quelle)\n"
+        "OK/GELADEN = Quelle als gemeinfrei bestätigt; VERWEIGERT = nicht nachweislich frei, Bild entfernt und\n"
+        "nicht angezeigt; FEHLER = Prüfung technisch fehlgeschlagen (vorhandene Datei bleibt).\n\n"
+        + "\n".join(bericht) + "\n", encoding="utf-8")
     if fehler:
         sys.exit(1)
 

@@ -34,14 +34,23 @@ jobs:
       - name: Abhängigkeiten
         run: pip install --quiet requests pillow
 
-      - name: Bilder holen
+      - name: Bilder holen und Rechtestatus prüfen
+        id: holen
+        continue-on-error: true
         run: python bilder_holen.py
 
       - name: Bilder committen
         run: |
           git config user.name "Kopfbilder"
           git config user.email "hmaltzahn@users.noreply.github.com"
-          git add -A bilder index.html
+          git add -A bilder index.html data/bilderpruefung.txt
           if git diff --cached --quiet; then echo "Keine Änderungen"; exit 0; fi
           git commit -m "Kopfbilder ins Repository geholt, Bilder-Set in index.html aktualisiert"
           for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 10; done
+
+      - name: Verweigerte oder fehlerhafte Bilder melden
+        if: steps.holen.outcome == 'failure'
+        run: |
+          echo "Mindestens ein Kopfbild wurde verweigert oder konnte nicht geprüft werden:"
+          grep -E "^(VERWEIGERT|FEHLER)" data/bilderpruefung.txt || true
+          exit 1
