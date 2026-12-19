@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* iPad und andere Touch-Tablets: Handy-Darstellung. iPadOS meldet sich in Safari wie ein Mac, daher über die Touch-Punkte erkennen. */
+if((navigator.maxTouchPoints>1||matchMedia('(hover:none) and (pointer:coarse)').matches)&&Math.min(screen.width,screen.height)<=1100)document.documentElement.classList.add('tablet');</script>
 <title>Ausstellungskalender</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="manifest" href="manifest.webmanifest">
@@ -251,14 +253,14 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .savep2{width:100%;min-height:42px;margin-bottom:8px;background:none;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px}
 .psrow{display:flex;align-items:center;gap:6px}.psrow.on .psn{font-weight:600}.psrow.on .psn::after{content:' · aktiv';color:var(--mute);font-weight:400;font-size:14px}.psrow .psn{flex:1;text-align:left;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;padding:8px 0;cursor:pointer}.psrow .pss{display:block;color:var(--mute);font-size:13px}
 .shead,.sfoot,.sheetbg{display:none}
-@media (min-width:761px) and (hover:hover),(min-width:1401px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
-@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){
+@media (min-width:761px){html:not(.tablet) #filterToggle,html:not(.tablet) .qz{display:none!important}html:not(.tablet) #filterBody[hidden]{display:grid}html:not(.tablet) .apills{display:none}}
+@media (max-width:760px){
 .toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
 .toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}
 
 .tb .ic{margin-right:5px}.tb .tn:not(:empty){margin-left:6px;font-size:12px;font-weight:700;min-width:18px;padding:1px 6px;border-radius:999px;background:light-dark(#2f6fd6,#8fb0ff);color:light-dark(#fff,#0d1533)}
 .tb[aria-pressed=true] .tn:not(:empty){background:var(--card);color:var(--ink)}
-@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){
+@media (max-width:760px){
 .toprow{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible;margin-right:0;padding-right:0}
 .toprow .tb{position:relative;flex-direction:column;display:flex;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 2px!important;border-radius:14px;font-size:13px;line-height:1.1;white-space:nowrap}
 .tb .ic{margin:0;font-size:18px;line-height:1}.tb .tl{overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -275,10 +277,40 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .sfoot{display:block;position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(12px + env(safe-area-inset-bottom))}
 .sdone{width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--ink);color:var(--card);border:0;border-radius:12px;font-size:16px;font-weight:600}
 body.sheet-open{overflow:hidden}
-@media (hover:none) and (pointer:coarse) and (min-width:761px) and (max-width:1400px){#filterBody{left:50%;right:auto;width:680px;margin-left:-340px}}
+
 }
-@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){header.band .hero>div:first-child{padding-right:84px}}
-@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
+/* Tablets (iPad): gleiche Darstellung wie auf dem Handy; die Klasse "tablet" setzt das Skript im Kopf */
+html.tablet{
+.toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
+.toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}
+
+.tb .ic{margin-right:5px}.tb .tn:not(:empty){margin-left:6px;font-size:12px;font-weight:700;min-width:18px;padding:1px 6px;border-radius:999px;background:light-dark(#2f6fd6,#8fb0ff);color:light-dark(#fff,#0d1533)}
+.tb[aria-pressed=true] .tn:not(:empty){background:var(--card);color:var(--ink)}
+@media (min-width:0px){
+.toprow{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible;margin-right:0;padding-right:0}
+.toprow .tb{position:relative;flex-direction:column;display:flex;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 2px!important;border-radius:14px;font-size:13px;line-height:1.1;white-space:nowrap}
+.tb .ic{margin:0;font-size:18px;line-height:1}.tb .tl{overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.tb .tn:not(:empty){position:absolute;top:4px;right:6px;margin:0;font-size:11px;padding:0 5px;min-width:16px}
+}
+.qz{display:flex;gap:3px;padding:3px;border-radius:14px;background:var(--chip)}
+.qz button{flex:1 1 auto;white-space:nowrap;min-height:40px;padding:6px 6px;border:0;border-radius:11px;background:none;color:var(--ink);font:inherit;font-size:14px;line-height:1.15;cursor:pointer}
+.qz button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:600}
+@media(max-width:360px){.qz button{white-space:normal;padding:6px 3px}}.toprow .resetbtn{display:none!important}
+.sheetbg:not([hidden]){display:block;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:59}
+#filterBody{position:fixed;left:0;right:0;bottom:0;z-index:60;max-height:86vh;overflow-y:auto;overscroll-behavior:contain;background:var(--card);border-radius:18px 18px 0 0;padding:0 16px;box-shadow:0 -8px 30px rgba(0,0,0,.3)}
+.shead{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--card);padding:16px 0 8px;z-index:1;font-size:17px}
+.grip{position:absolute;left:50%;top:6px;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:var(--line)}
+.sfoot{display:block;position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(12px + env(safe-area-inset-bottom))}
+.sdone{width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--ink);color:var(--card);border:0;border-radius:12px;font-size:16px;font-weight:600}
+body.sheet-open{overflow:hidden}
+
+}
+@media (min-width:761px){html.tablet #filterBody{left:50%;right:auto;width:680px;margin-left:-340px}}
+
+@media (max-width:760px){header.band .hero>div:first-child{padding-right:84px}}
+html.tablet{header.band .hero>div:first-child{padding-right:84px}}
+@media (max-width:760px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
+html.tablet{.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
 .count{color:var(--mute);margin:0 0 20px;font-size:15px}
 .month{margin:32px 0 12px;font-size:22px;font-weight:700;display:flex;gap:10px;align-items:baseline}
 .month small{font:500 14px Inter,sans-serif;color:var(--mute)}
@@ -1089,8 +1121,8 @@ document.getElementById('mapSheet').addEventListener('click',e=>{const a=e.targe
   if(a){lsSet('ak-map',a.id==='mapG'?'g':'a');mapResetShow();setTimeout(render,500)}
   if(a||e.target.id==='mapSheet'||e.target.id==='mapClose')document.getElementById('mapSheet').hidden=true});
 const fT=document.getElementById('filterToggle'),fB=document.getElementById('filterBody');
-// Handy-Darstellung auch auf Tablets mit Touch (iPad), Desktop nur mit Maus oder sehr breitem Bildschirm
-const MOB=matchMedia('(max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px)'),sBg=document.getElementById('sheetBg');
+// Handy-Darstellung auch auf Tablets (Klasse "tablet" am html-Element, siehe Kopf)
+const MOB=(()=>{const q=matchMedia('(max-width:760px)'),t=document.documentElement.classList.contains('tablet');return{get matches(){return t||q.matches},addEventListener:(e,f)=>q.addEventListener(e,f)}})(),sBg=document.getElementById('sheetBg');
 const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o));const sh=o&&MOB.matches;sBg.hidden=!sh;document.body.classList.toggle('sheet-open',sh)};
 setFOpen(!MOB.matches);MOB.addEventListener('change',()=>setFOpen(!MOB.matches));
 fT.addEventListener('click',()=>setFOpen(true));
