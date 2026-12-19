@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7r3p5x-20261219@hmaltzahn.github.io
+DTSTAMP:20261219T013449Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Joseph Beuys: Block Beuys
+LOCATION:Hessisches Landesmuseum Darmstadt\, Darmstadt
+DESCRIPTION:Kunst · Hessisches Landesmuseum Darmstadt\, Darmstadt\nhttps:/
+ /www.hlmd.de/en/discover/art-and-cultural-history/block-beuys/
+URL:https://www.hlmd.de/en/discover/art-and-cultural-history/block-beuys/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

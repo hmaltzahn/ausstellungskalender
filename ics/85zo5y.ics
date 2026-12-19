@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-85zo5y-20261219@hmaltzahn.github.io
+DTSTAMP:20261219T013449Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gustav Klimt: Beethovenfries
+LOCATION:Secession\, Wien
+DESCRIPTION:Kunst · Secession\, Wien\nhttps://secession.at/beethovenfrieze
+URL:https://secession.at/beethovenfrieze
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

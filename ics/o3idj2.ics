@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-o3idj2-20261219@hmaltzahn.github.io
+DTSTAMP:20261219T013449Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Richard Serra: The Matter of Time
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://guggenheim-b
+ ilbao.eus/en/the-collection/works/the-matter-of-time
+URL:https://guggenheim-bilbao.eus/en/the-collection/works/the-matter-of-tim
+ e
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
