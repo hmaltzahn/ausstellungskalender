@@ -223,7 +223,7 @@
  "CAM – Centro de Arte Moderna Gulbenkian|Lissabon": {
   "automatisch": true,
   "uebersicht": "https://gulbenkian.pt/",
-  "website": "dn.pt",
+  "website": "gulbenkian.pt",
   "website_automatisch": true
  },
  "CCCB|Barcelona": {
@@ -280,6 +280,12 @@
   "automatisch": true,
   "uebersicht": "https://www.centrephotogeneve.ch/",
   "website": "centrephotogeneve.ch",
+  "website_automatisch": true
+ },
+ "Chapelle du Rosaire (Matisse-Kapelle)|Vence": {
+  "automatisch": true,
+  "uebersicht": "https://chapellematisse.com/",
+  "website": "chapellematisse.com",
   "website_automatisch": true
  },
  "Christian Schad Museum|Aschaffenburg": {
@@ -1478,7 +1484,7 @@
  "MOMus – Museum für Fotografie|Thessaloniki": {
   "automatisch": true,
   "uebersicht": "https://backend.momus.gr/en/exhibitions/",
-  "website": "backend.momus.gr",
+  "website": "momus.gr",
   "website_automatisch": true
  },
  "MOMus – Museum für zeitgenössische Kunst|Thessaloniki": {
@@ -2354,6 +2360,12 @@
   "website": "schirn.de",
   "website_automatisch": true
  },
+ "Schloss Clervaux (Centre national de l'audiovisuel)|Clervaux": {
+  "automatisch": true,
+  "uebersicht": "https://steichencollections-cna.lu/deu/collections/",
+  "website": "steichencollections-cna.lu",
+  "website_automatisch": true
+ },
  "Scottish National Gallery (National)|Edinburgh": {
   "automatisch": true,
   "uebersicht": "https://www.nationalgalleries.org/art-and-artists/features/",
@@ -2364,6 +2376,12 @@
   "automatisch": true,
   "uebersicht": "https://www.scuderiequirinale.it/",
   "website": "scuderiequirinale.it",
+  "website_automatisch": true
+ },
+ "Secession|Wien": {
+  "automatisch": true,
+  "uebersicht": "https://secession.at/beethovenfrieze/",
+  "website": "secession.at",
   "website_automatisch": true
  },
  "Serpentine North Gallery|London": {
