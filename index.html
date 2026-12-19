@@ -188,7 +188,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
     <button class="chip" data-typ="museum" aria-pressed="false" type="button"><span class="emo">🏛️</span> Museen &amp; Institutionen</button>
     <button class="chip" data-typ="galerie" aria-pressed="false" type="button"><span class="emo">🖼️</span> Galerien</button>
   </div>
-  <div class="grp"><span class="lbl">Dauerausstellungen</span>
+  <div class="grp"><span class="lbl">Dauer&shy;ausstellungen</span>
     <button class="chip" data-dauer="aus" aria-pressed="true" type="button">Ausblenden</button>
     <button class="chip" data-dauer="ein" aria-pressed="false" type="button">Einblenden</button>
     <button class="chip" data-dauer="nur" aria-pressed="false" type="button"><span class="emo">♾️</span> Nur Dauerausstellungen</button>
@@ -251,14 +251,14 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .savep2{width:100%;min-height:42px;margin-bottom:8px;background:none;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px}
 .psrow{display:flex;align-items:center;gap:6px}.psrow.on .psn{font-weight:600}.psrow.on .psn::after{content:' · aktiv';color:var(--mute);font-weight:400;font-size:14px}.psrow .psn{flex:1;text-align:left;background:none;border:0;color:var(--ink);font:inherit;font-size:16px;padding:8px 0;cursor:pointer}.psrow .pss{display:block;color:var(--mute);font-size:13px}
 .shead,.sfoot,.sheetbg{display:none}
-@media(min-width:761px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
-@media(max-width:760px){
+@media (min-width:761px) and (hover:hover),(min-width:1401px){#filterToggle,.qz{display:none!important}#filterBody[hidden]{display:grid}.apills{display:none}}
+@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){
 .toprow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:-16px;padding-right:16px}
 .toprow::-webkit-scrollbar{display:none}.toprow>*{flex:0 0 auto}
 
 .tb .ic{margin-right:5px}.tb .tn:not(:empty){margin-left:6px;font-size:12px;font-weight:700;min-width:18px;padding:1px 6px;border-radius:999px;background:light-dark(#2f6fd6,#8fb0ff);color:light-dark(#fff,#0d1533)}
 .tb[aria-pressed=true] .tn:not(:empty){background:var(--card);color:var(--ink)}
-@media(max-width:760px){
+@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){
 .toprow{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible;margin-right:0;padding-right:0}
 .toprow .tb{position:relative;flex-direction:column;display:flex;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 2px!important;border-radius:14px;font-size:13px;line-height:1.1;white-space:nowrap}
 .tb .ic{margin:0;font-size:18px;line-height:1}.tb .tl{overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -275,9 +275,10 @@ body.near-on .filters #filterBody .lgrp,body.near-on .filters #filterBody .cgrp{
 .sfoot{display:block;position:sticky;bottom:0;background:var(--card);padding:10px 0 calc(12px + env(safe-area-inset-bottom))}
 .sdone{width:100%;min-height:46px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--ink);color:var(--card);border:0;border-radius:12px;font-size:16px;font-weight:600}
 body.sheet-open{overflow:hidden}
+@media (hover:none) and (pointer:coarse) and (min-width:761px) and (max-width:1400px){#filterBody{left:50%;right:auto;width:680px;margin-left:-340px}}
 }
-@media(max-width:760px){header.band .hero>div:first-child{padding-right:84px}}
-@media(max-width:760px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
+@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){header.band .hero>div:first-child{padding-right:84px}}
+@media (max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px){.toprow .resetbtn:not(.on){display:none}.toprow .chip,.toprow .resetbtn{padding-left:12px;padding-right:12px}}
 .count{color:var(--mute);margin:0 0 20px;font-size:15px}
 .month{margin:32px 0 12px;font-size:22px;font-weight:700;display:flex;gap:10px;align-items:baseline}
 .month small{font:500 14px Inter,sans-serif;color:var(--mute)}
@@ -1088,7 +1089,8 @@ document.getElementById('mapSheet').addEventListener('click',e=>{const a=e.targe
   if(a){lsSet('ak-map',a.id==='mapG'?'g':'a');mapResetShow();setTimeout(render,500)}
   if(a||e.target.id==='mapSheet'||e.target.id==='mapClose')document.getElementById('mapSheet').hidden=true});
 const fT=document.getElementById('filterToggle'),fB=document.getElementById('filterBody');
-const MOB=matchMedia('(max-width:760px)'),sBg=document.getElementById('sheetBg');
+// Handy-Darstellung auch auf Tablets mit Touch (iPad), Desktop nur mit Maus oder sehr breitem Bildschirm
+const MOB=matchMedia('(max-width:760px),(hover:none) and (pointer:coarse) and (max-width:1400px)'),sBg=document.getElementById('sheetBg');
 const setFOpen=o=>{fB.hidden=!o;fT.setAttribute('aria-expanded',String(o));const sh=o&&MOB.matches;sBg.hidden=!sh;document.body.classList.toggle('sheet-open',sh)};
 setFOpen(!MOB.matches);MOB.addEventListener('change',()=>setFOpen(!MOB.matches));
 fT.addEventListener('click',()=>setFOpen(true));
