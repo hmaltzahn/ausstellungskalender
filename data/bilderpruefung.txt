@@ -2,16 +2,16 @@ Prüfung der Kopfbilder durch bilder_holen.py (Rechtestatus der Quelle)
 OK/GELADEN = Quelle als gemeinfrei bestätigt; VERWEIGERT = nicht nachweislich frei, Bild wird nicht
 angezeigt (vorhandene Datei bleibt bis zur Klärung liegen); FEHLER = Prüfung technisch fehlgeschlagen (vorhandene Datei bleibt).
 
-GELADEN   bilder/pontormo-hellebardier.jpg
+OK        bilder/pontormo-hellebardier.jpg
 OK        bilder/naya-canal-grande-bei-nacht.jpg
-GELADEN   bilder/monet-impression-sonnenaufgang.jpg
-GELADEN   bilder/marc-tierschicksale.jpg
-GELADEN   bilder/kandinsky-komposition-vii.jpg
-GELADEN   bilder/matisse-der-tanz.jpg
-GELADEN   bilder/signac-felix-feneon.jpg
-GELADEN   bilder/van-gogh-cafeterrasse.jpg
-GELADEN   bilder/hokusai-grosse-welle.jpg
+OK        bilder/monet-impression-sonnenaufgang.jpg
+OK        bilder/marc-tierschicksale.jpg
+OK        bilder/kandinsky-komposition-vii.jpg
+OK        bilder/matisse-der-tanz.jpg
+OK        bilder/signac-felix-feneon.jpg
+OK        bilder/van-gogh-cafeterrasse.jpg
+OK        bilder/hokusai-grosse-welle.jpg
 OK        bilder/le-gray-grosse-welle-sete.jpg
 OK        bilder/watkins-lower-yosemite-falls.jpg
-GELADEN   bilder/niepce-blick-aus-dem-fenster.jpg
-GELADEN   bilder/prokudin-gorski-selbstbildnis.jpg
+OK        bilder/niepce-blick-aus-dem-fenster.jpg
+OK        bilder/prokudin-gorski-selbstbildnis.jpg
