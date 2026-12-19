@@ -10232,5 +10232,18 @@
 "art": "Fotografie",
 "quelle": "https://www.kunsthalle-muc.de/en/preview/",
 "erfasst": "2026-12-17"
+},
+{
+"titel": "The Family of Man",
+"ort": "Schloss Clervaux (Centre national de l'audiovisuel)",
+"stadt": "Clervaux",
+"land": "LU",
+"start": null,
+"ende": null,
+"art": "Fotografie",
+"dauer": true,
+"seit": "1994",
+"quelle": "https://steichencollections-cna.lu/deu/collections/1_the-family-of-man",
+"erfasst": "2026-12-19"
 }
 ]

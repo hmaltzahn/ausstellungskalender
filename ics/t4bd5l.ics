@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-t4bd5l-20261219@hmaltzahn.github.io
+DTSTAMP:20261219T012648Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:The Family of Man
+LOCATION:Schloss Clervaux (Centre national de l'audiovisuel)\, Clervaux
+DESCRIPTION:Fotografie · Schloss Clervaux (Centre national de l'audiovisue
+ l)\, Clervaux\nhttps://steichencollections-cna.lu/deu/collections/1_the-fa
+ mily-of-man
+URL:https://steichencollections-cna.lu/deu/collections/1_the-family-of-man
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

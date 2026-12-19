@@ -157,6 +157,8 @@ def main():
     ]
     n = 0
     for it in items:
+        if it.get("dauer"):
+            continue  # Dauerausstellungen stehen nur in der App, nicht im Kalender-Abo
         start, ende = d(it.get("start")), d(it.get("ende"))
         if ende and ende < today:
             continue
