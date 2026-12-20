@@ -17,6 +17,6 @@ OK        bilder/niepce-blick-aus-dem-fenster.jpg
 OK        bilder/prokudin-gorski-selbstbildnis.jpg
 OK        bilder/stieglitz-the-steerage.jpg
 OK        bilder/daguerre-boulevard-du-temple.jpg
-GELADEN   bilder/fenton-valley-of-the-shadow-of-death.jpg
-VERWEIGERT bilder/muybridge-horse-in-motion.jpg: Commons-Datei The_Horse_in_motion._"Abe_Edgington,"_owned_by_Leland_Stanford;_driven_by_C._Marvin,_trotting_at_a_2-24_gait_over_the_Palo_Alto_track,_15th_June_1878_LOC_13624627695.jpg ist nicht als gemeinfrei markiert (Lizenz: No restrictions)
-VERWEIGERT bilder/cameron-julia-jackson.jpg: Commons-Datei Julia_Prinsep_Stephen_(née_Jackson,_formerly_Mrs_Duckworth).jpg ist nicht als gemeinfrei markiert (Lizenz: CC BY 3.0)
+OK        bilder/fenton-valley-of-the-shadow-of-death.jpg
+GELADEN   bilder/talbot-the-open-door.jpg
+GELADEN   bilder/cameron-julia-jackson.jpg
