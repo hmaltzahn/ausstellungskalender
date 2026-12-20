@@ -182,7 +182,7 @@
  {
   "sparte": "Fotografie",
   "datei": "bilder/fenton-valley-of-the-shadow-of-death.jpg",
-  "quelle": "https://en.wikipedia.org/wiki/The_Valley_of_the_Shadow_of_Death_(photograph)",
+  "quelle": "https://en.wikipedia.org/wiki/Roger_Fenton",
   "titel": "Das Tal des Todesschattens",
   "kuenstler": "Roger Fenton",
   "jahr": "1855",
@@ -194,8 +194,8 @@
  {
   "sparte": "Fotografie",
   "datei": "bilder/muybridge-horse-in-motion.jpg",
-  "quelle": "https://en.wikipedia.org/wiki/The_Horse_in_Motion",
-  "titel": "The Horse in Motion",
+  "quelle": "https://en.wikipedia.org/wiki/Sallie_Gardner_at_a_Gallop",
+  "titel": "Sallie Gardner im Galopp",
   "kuenstler": "Eadweard Muybridge",
   "jahr": "1878",
   "sammlung": "Serienaufnahme",
@@ -205,14 +205,14 @@
  },
  {
   "sparte": "Fotografie",
-  "datei": "bilder/atkins-british-algae.jpg",
-  "quelle": "https://en.wikipedia.org/wiki/Photographs_of_British_Algae",
-  "titel": "Photographs of British Algae",
-  "kuenstler": "Anna Atkins",
-  "jahr": "1843–1853",
-  "sammlung": "Cyanotypie",
-  "alt": "Anna Atkins, Photographs of British Algae: Alge als weißer Abdruck auf blauem Grund",
-  "pos": "50% 50%",
+  "datei": "bilder/cameron-julia-jackson.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/Julia_Stephen",
+  "titel": "Julia Jackson",
+  "kuenstler": "Julia Margaret Cameron",
+  "jahr": "1867",
+  "sammlung": "Albuminabzug",
+  "alt": "Julia Margaret Cameron, Bildnis Julia Jackson: junge Frau im Profil vor dunklem Grund",
+  "pos": "50% 25%",
   "ausstellung": "Light & Magic, London"
  }
 ]
