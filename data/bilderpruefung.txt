@@ -15,8 +15,8 @@ OK        bilder/le-gray-grosse-welle-sete.jpg
 OK        bilder/watkins-lower-yosemite-falls.jpg
 OK        bilder/niepce-blick-aus-dem-fenster.jpg
 OK        bilder/prokudin-gorski-selbstbildnis.jpg
-GELADEN   bilder/stieglitz-the-steerage.jpg
-GELADEN   bilder/daguerre-boulevard-du-temple.jpg
-VERWEIGERT bilder/fenton-valley-of-the-shadow-of-death.jpg: Kein Hauptbild im Artikel https://en.wikipedia.org/wiki/The_Valley_of_the_Shadow_of_Death_(photograph)
+OK        bilder/stieglitz-the-steerage.jpg
+OK        bilder/daguerre-boulevard-du-temple.jpg
+GELADEN   bilder/fenton-valley-of-the-shadow-of-death.jpg
 VERWEIGERT bilder/muybridge-horse-in-motion.jpg: Commons-Datei The_Horse_in_motion._"Abe_Edgington,"_owned_by_Leland_Stanford;_driven_by_C._Marvin,_trotting_at_a_2-24_gait_over_the_Palo_Alto_track,_15th_June_1878_LOC_13624627695.jpg ist nicht als gemeinfrei markiert (Lizenz: No restrictions)
-VERWEIGERT bilder/atkins-british-algae.jpg: Kein Hauptbild im Artikel https://en.wikipedia.org/wiki/Photographs_of_British_Algae
+VERWEIGERT bilder/cameron-julia-jackson.jpg: Commons-Datei Julia_Prinsep_Stephen_(née_Jackson,_formerly_Mrs_Duckworth).jpg ist nicht als gemeinfrei markiert (Lizenz: CC BY 3.0)
