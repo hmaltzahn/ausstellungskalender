@@ -94,7 +94,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.04;font-weight:800;text-wrap:bal
   var t=new Date(),tag=Math.floor(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5);
   var e=function(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var figs=document.querySelectorAll('.diptych figure');
-  [['Kunst',figs[0],6],['Fotografie',figs[1],3]].forEach(function(z){
+  [['Kunst',figs[0],6],['Fotografie',figs[1],8]].forEach(function(z){
     var L=set.filter(function(x){return x.sparte===z[0]});if(!z[1]||!L.length)return;
     var b=L[(tag+z[2])%L.length],img=z[1].querySelector('img');if(!img)return;
     img.src=b.datei;img.alt=b.alt;img.style.objectPosition=b.pos||'50% 50%';
