@@ -154,5 +154,65 @@
   "alt": "Sergei Prokudin-Gorski, frühe Farbfotografie: der Fotograf sitzt an einem Fluss im Kaukasus",
   "pos": "50% 15%",
   "ausstellung": ""
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/stieglitz-the-steerage.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/The_Steerage",
+  "titel": "The Steerage (Zwischendeck)",
+  "kuenstler": "Alfred Stieglitz",
+  "jahr": "1907",
+  "sammlung": "Photogravüre",
+  "alt": "Alfred Stieglitz, The Steerage: Passagiere im Zwischendeck eines Dampfers, Treppe und Gangway",
+  "pos": "50% 40%",
+  "ausstellung": ""
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/daguerre-boulevard-du-temple.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph)",
+  "titel": "Boulevard du Temple, Paris",
+  "kuenstler": "Louis Daguerre",
+  "jahr": "1838",
+  "sammlung": "Daguerreotypie",
+  "alt": "Louis Daguerre, Boulevard du Temple: Pariser Straße von oben, älteste Aufnahme mit einem Menschen",
+  "pos": "50% 50%",
+  "ausstellung": ""
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/fenton-valley-of-the-shadow-of-death.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/The_Valley_of_the_Shadow_of_Death_(photograph)",
+  "titel": "Das Tal des Todesschattens",
+  "kuenstler": "Roger Fenton",
+  "jahr": "1855",
+  "sammlung": "Salzpapierabzug",
+  "alt": "Roger Fenton, Das Tal des Todesschattens: Kanonenkugeln auf einem Weg im Krimkrieg",
+  "pos": "50% 50%",
+  "ausstellung": "Light & Magic, London"
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/muybridge-horse-in-motion.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/The_Horse_in_Motion",
+  "titel": "The Horse in Motion",
+  "kuenstler": "Eadweard Muybridge",
+  "jahr": "1878",
+  "sammlung": "Serienaufnahme",
+  "alt": "Eadweard Muybridge, The Horse in Motion: galoppierendes Pferd in einer Bildfolge",
+  "pos": "50% 30%",
+  "ausstellung": ""
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/atkins-british-algae.jpg",
+  "quelle": "https://en.wikipedia.org/wiki/Photographs_of_British_Algae",
+  "titel": "Photographs of British Algae",
+  "kuenstler": "Anna Atkins",
+  "jahr": "1843–1853",
+  "sammlung": "Cyanotypie",
+  "alt": "Anna Atkins, Photographs of British Algae: Alge als weißer Abdruck auf blauem Grund",
+  "pos": "50% 50%",
+  "ausstellung": "Light & Magic, London"
  }
 ]
