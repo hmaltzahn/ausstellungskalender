@@ -5,17 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-s1fj1v-20261127@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270405
 SUMMARY:Nel segno di Leonardo. Allievi e seguaci a Milano
 LOCATION:Gallerie d'Italia\, Mailand
-DESCRIPTION:Kunst · Gallerie d'Italia\, Mailand\nhttps://group.intesasanpa
- olo.com/it/sezione-editoriale/eventi-progetti/tutti-i-progetti/cultura/202
- 6/11/mostra-nel-segno-di-leonardo-allievi-e-seguaci
-URL:https://group.intesasanpaolo.com/it/sezione-editoriale/eventi-progetti/
- tutti-i-progetti/cultura/2026/11/mostra-nel-segno-di-leonardo-allievi-e-se
- guaci
+DESCRIPTION:Kunst · Gallerie d'Italia\, Mailand\nhttps://gallerieditalia.c
+ om/it/milano/mostre-e-iniziative/mostre/2026/11/27/mostra-nel-segno-di-leo
+ nardo-allievi-e-seguaci-a-milano/
+URL:https://gallerieditalia.com/it/milano/mostre-e-iniziative/mostre/2026/1
+ 1/27/mostra-nel-segno-di-leonardo-allievi-e-seguaci-a-milano/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

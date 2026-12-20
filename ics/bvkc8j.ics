@@ -4,11 +4,11 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-13gpumt-20260918@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+UID:ak-bvkc8j-20260918@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270301
-SUMMARY:Elger Esser. Tempus pingendi
+SUMMARY:Elger Esser. Tempus pingendi. Die Zeit des Malens
 LOCATION:Museum Ratingen\, Ratingen
 DESCRIPTION:Fotografie · Museum Ratingen\, Ratingen\nhttps://www.stadt-rat
  ingen.de/kultur-und-tourismus/museum-ratingen/ausstellungen

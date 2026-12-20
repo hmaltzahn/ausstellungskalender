@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-197vjsl-20270312@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Herlinde Koelbl. Points of View
 LOCATION:Kunsthalle München\, München
 DESCRIPTION:Fotografie · Kunsthalle München\, München\nhttps://www.kunst
- halle-muc.de/en/preview/
-URL:https://www.kunsthalle-muc.de/en/preview/
+ halle-muc.de/en/vorschau/
+URL:https://www.kunsthalle-muc.de/en/vorschau/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

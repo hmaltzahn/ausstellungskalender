@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-16q8k2j-20261202@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+UID:ak-1og7yqs-20261202@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270315
-SUMMARY:Daniel Nikolaus Chodowiecki
+SUMMARY:Daniel Nikolaus Chodowiecki. Menschen. Mode. Moral.
 LOCATION:Landesmuseum Mainz (Graphische Sammlung)\, Mainz
 DESCRIPTION:Kunst · Landesmuseum Mainz (Graphische Sammlung)\, Mainz\nhttp
- s://www.landesmuseum-mainz.de/veranstaltungen
-URL:https://www.landesmuseum-mainz.de/veranstaltungen
+ s://www.landesmuseum-mainz.de/ausstellungen/nikolaus-chodowiecki-menschen-
+ mode-moral
+URL:https://www.landesmuseum-mainz.de/ausstellungen/nikolaus-chodowiecki-me
+ nschen-mode-moral
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

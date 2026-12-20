@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1x6cuwp-20270305@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270628
 SUMMARY:Ursula. Blühendes Gift
 LOCATION:Zentrum Paul Klee\, Bern
-DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
- 14469
-URL:https://www.zpk.org/de/node/14469
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/ausst
+ ellung/ursula
+URL:https://www.zpk.org/de/ausstellung/ursula
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

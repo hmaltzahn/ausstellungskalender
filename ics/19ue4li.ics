@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-3t0t6i-20261219@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20261219
+UID:ak-19ue4li-20261022@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20270216
-SUMMARY:Beyond the Sweet and Obvious. African Feminisms Refracted
+SUMMARY:Beyond the Sweet and Obvious: African Feminisms Refracted
 LOCATION:Iwalewahaus\, Bayreuth
 DESCRIPTION:Fotografie · Iwalewahaus\, Bayreuth\nhttps://www.iwalewahaus.u
- ni-bayreuth.de/
-URL:https://www.iwalewahaus.uni-bayreuth.de/
+ ni-bayreuth.de/de/besuch/
+URL:https://www.iwalewahaus.uni-bayreuth.de/de/besuch/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1x70vwb-20261004@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+UID:ak-6gyzng-20261004@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20270308
-SUMMARY:Art x Craft. HLHE Dialog
+SUMMARY:Slavs and Tatars: Handdschob
 LOCATION:Haus Esters (Kunstmuseen Krefeld)\, Krefeld
 DESCRIPTION:Kunst · Haus Esters (Kunstmuseen Krefeld)\, Krefeld\nhttps://k
- unstmuseenkrefeld.de/en/Exhibitions/Preview
-URL:https://kunstmuseenkrefeld.de/en/Exhibitions/Preview
+ unstmuseenkrefeld.de/en/Exhibitions/2026/Slavs-And-Tatars-Handdschob-Kunst
+ -X-Handwerk-HLHE-DIALOG
+URL:https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Slavs-And-Tatars-Hand
+ dschob-Kunst-X-Handwerk-HLHE-DIALOG
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

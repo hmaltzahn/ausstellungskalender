@@ -4,16 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-10deqk-20261219@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20261219
+UID:ak-10deqk-20261006@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20270315
 SUMMARY:Tapta meets Judd
 LOCATION:Königliche Museen der Schönen Künste (Fine Arts Museum)\, Brüs
  sel
 DESCRIPTION:Kunst · Königliche Museen der Schönen Künste (Fine Arts Mus
- eum)\, Brüssel\nhttps://belspo.be/Belspo/organisation/agenda_en.stm
-URL:https://belspo.be/Belspo/organisation/agenda_en.stm
+ eum)\, Brüssel\nhttps://fine-arts-museum.be/en/exhibitions/tapta-meets-ju
+ dd
+URL:https://fine-arts-museum.be/en/exhibitions/tapta-meets-judd
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1lls0gj-20270925@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20280124
 SUMMARY:Philip Guston. Seeking the New
 LOCATION:Zentrum Paul Klee\, Bern
-DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
- 14551
-URL:https://www.zpk.org/de/node/14551
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/ausst
+ ellung/philip-guston
+URL:https://www.zpk.org/de/ausstellung/philip-guston
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

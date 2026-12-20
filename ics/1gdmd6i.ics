@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1krdnl9-20261030@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+UID:ak-1gdmd6i-20261030@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270201
-SUMMARY:Capri – Skagen – Monte Verità
+SUMMARY:Reise in die Freiheit. Capri – Skagen – Monte Verità
 LOCATION:Kunstmuseum Bern\, Bern
 DESCRIPTION:Kunst · Kunstmuseum Bern\, Bern\nhttps://www.kunstmuseumbern.c
- h/en/press
-URL:https://www.kunstmuseumbern.ch/en/press
+ h/de/ausstellung/reise-die-freiheit
+URL:https://www.kunstmuseumbern.ch/de/ausstellung/reise-die-freiheit
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

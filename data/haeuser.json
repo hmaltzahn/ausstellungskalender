@@ -283,10 +283,8 @@
   "website_automatisch": true
  },
  "Chapelle du Rosaire (Matisse-Kapelle)|Vence": {
-  "automatisch": true,
-  "uebersicht": "https://chapellematisse.com/",
-  "website": "chapellematisse.com",
-  "website_automatisch": true
+  "uebersicht": "http://chapellematisse.com/",
+  "website": "chapellematisse.com"
  },
  "Christian Schad Museum|Aschaffenburg": {
   "automatisch": true,
@@ -455,10 +453,8 @@
   "website_automatisch": true
  },
  "Fondation Henri Cartier-Bresson|Paris": {
-  "automatisch": true,
-  "uebersicht": "https://www.offi.fr/expositions-musees/fondation-henri-cartier-bresson-2335/",
-  "website": "henricartierbresson.org",
-  "website_automatisch": true
+  "uebersicht": "https://fhcb.paris/",
+  "website": "fhcb.paris"
  },
  "Fondation Louis Vuitton|Paris": {
   "automatisch": true,
@@ -755,8 +751,7 @@
  "Haus Esters (Kunstmuseen Krefeld)|Krefeld": {
   "automatisch": true,
   "uebersicht": "https://kunstmuseenkrefeld.de/en/Exhibitions/",
-  "website": "kunstmuseenkrefeld.de",
-  "website_automatisch": true
+  "website": "kunstmuseenkrefeld.de"
  },
  "Haus am Kleistpark|Berlin": {
   "automatisch": true,
@@ -843,8 +838,7 @@
  "Iwalewahaus|Bayreuth": {
   "automatisch": true,
   "uebersicht": "https://www.iwalewahaus.uni-bayreuth.de/",
-  "website": "iwalewahaus.uni-bayreuth.de",
-  "website_automatisch": true
+  "website": "iwalewahaus.uni-bayreuth.de"
  },
  "Jeu de Paume – Tours|Tours": {
   "automatisch": true,
@@ -2397,10 +2391,8 @@
   "website_automatisch": true
  },
  "Sprengel Museum|Hannover": {
-  "automatisch": true,
-  "uebersicht": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/",
-  "website": "hannover.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.sprengel-museum.de/",
+  "website": "sprengel-museum.de"
  },
  "Sprüth Magers|Berlin": {
   "automatisch": true,

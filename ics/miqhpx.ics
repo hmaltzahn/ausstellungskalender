@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-miqhpx-20260626@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20270628
 SUMMARY:Im Zoo. Künstlerische Perspektiven des 20. Jahrhunderts
 LOCATION:Landesmuseum Hannover\, Hannover
 DESCRIPTION:Kunst · Landesmuseum Hannover\, Hannover\nhttps://www.hannover
- .de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-Kün
- stlerische-Perspektiven-des-20.-Jahrhunderts
+ .de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-K%C3
+ %BCnstlerische-Perspektiven-des-20.-Jahrhunderts
 URL:https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuse
- um-Hannover/Im-Zoo-Künstlerische-Perspektiven-des-20.-Jahrhunderts
+ um-Hannover/Im-Zoo-K%C3%BCnstlerische-Perspektiven-des-20.-Jahrhunderts
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

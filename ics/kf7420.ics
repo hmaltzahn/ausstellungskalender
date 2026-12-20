@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-kf7420-20261023@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270117
 SUMMARY:Erwin Fieger: Ein Pionier der Farbfotografie
 LOCATION:Leica Galerie Stuttgart\, Stuttgart
 DESCRIPTION:Fotografie · Leica Galerie Stuttgart\, Stuttgart\nhttps://leic
- a-camera.com/de-DE/leica-galleries-program
-URL:https://leica-camera.com/de-DE/leica-galleries-program
+ a-camera.com/de-AT/event/ein-pionier-der-farbfotografie-erwin-fieger
+URL:https://leica-camera.com/de-AT/event/ein-pionier-der-farbfotografie-erw
+ in-fieger
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

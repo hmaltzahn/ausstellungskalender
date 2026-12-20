@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-158xvcu-20261021@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20270308
 SUMMARY:Susan Meiselas: Nicaragua\, Histoire\, Mémoire
 LOCATION:Fondation Henri Cartier-Bresson\, Paris
 DESCRIPTION:Fotografie · Fondation Henri Cartier-Bresson\, Paris\nhttps://
- www.henricartierbresson.org/
-URL:https://www.henricartierbresson.org/
+ fhcb.paris/exhibition/nicaragua-histoire-memoire
+URL:https://fhcb.paris/exhibition/nicaragua-histoire-memoire
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

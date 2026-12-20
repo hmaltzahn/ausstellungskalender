@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-g97lm6-20270313@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270817
+SUMMARY:Sem Palavras. Desenhos de Álvaro Lapa
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Lissabon
+DESCRIPTION:Kunst · CAM – Centro de Arte Moderna Gulbenkian\, Lissabon\n
+ https://gulbenkian.pt/cam/agenda/sem-palavras-desenhos-de-alvaro-lapa/
+URL:https://gulbenkian.pt/cam/agenda/sem-palavras-desenhos-de-alvaro-lapa/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

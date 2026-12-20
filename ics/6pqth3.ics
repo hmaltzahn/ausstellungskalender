@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-6pqth3-20261204@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270412
 SUMMARY:Alles surreal?! Surrealistische Fotografie aus der Sammlung Siegert
 LOCATION:Staatsgalerie\, Stuttgart
 DESCRIPTION:Fotografie · Staatsgalerie\, Stuttgart\nhttps://www.staatsgale
- rie.de/de/ausstellungen/vorschau/alles-surreal
-URL:https://www.staatsgalerie.de/de/ausstellungen/vorschau/alles-surreal
+ rie.de/de/ausstellungen/aktuell/alles-surreal
+URL:https://www.staatsgalerie.de/de/ausstellungen/aktuell/alles-surreal
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

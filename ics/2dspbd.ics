@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-2dspbd-20270320@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270906
 SUMMARY:Olafur Eliasson
 LOCATION:Museum Voorlinden\, Wassenaar
 DESCRIPTION:Kunst · Museum Voorlinden\, Wassenaar\nhttps://www.voorlinden.
- nl/tentoonstelling/olafur-eliasson/?lang=en
-URL:https://www.voorlinden.nl/tentoonstelling/olafur-eliasson/?lang=en
+ nl/exhibition/olafur-eliasson/?lang=en
+URL:https://www.voorlinden.nl/exhibition/olafur-eliasson/?lang=en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

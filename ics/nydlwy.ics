@@ -4,16 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1qe8cg1-20261017@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+UID:ak-nydlwy-20261017@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270110
-SUMMARY:multiple realities: Fotografische Serien zwischen Symmetrie und Spi
- egelung
+SUMMARY:Peter Kuhnle: multiple realities. Fotografische Serien zwischen Sym
+ metrie und Spiegelung
 LOCATION:Leica Galerie Konstanz\, Konstanz
 DESCRIPTION:Fotografie · Leica Galerie Konstanz\, Konstanz\nhttps://leica-
- camera.com/de-DE/leica-galleries-program
-URL:https://leica-camera.com/de-DE/leica-galleries-program
+ camera.com/de-DE/event/multiple-realities-peter-kuhnle
+URL:https://leica-camera.com/de-DE/event/multiple-realities-peter-kuhnle
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

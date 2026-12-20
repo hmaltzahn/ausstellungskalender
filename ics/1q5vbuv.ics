@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1q5vbuv-20260710@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20260710
-DTEND;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20261005
 SUMMARY:Dana Schutz. Trouble and Appearance
 LOCATION:Pinakothek der Moderne (Staatliche Graphische Sammlung)\, München
 DESCRIPTION:Kunst · Pinakothek der Moderne (Staatliche Graphische Sammlung
- )\, München\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/
-URL:https://www.pinakothek-der-moderne.de/en/exhibitions/
+ )\, München\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/dana-sc
+ hutz-trouble-and-appearance/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/dana-schutz-troubl
+ e-and-appearance/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

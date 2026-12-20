@@ -4,18 +4,18 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-168vgct-20260920@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20260920
+UID:ak-168vgct-20260923@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270118
 SUMMARY:Zerfallende Wirklichkeiten. Jaap van den Ende\, Ralph Fleck\, Carol
  ine von Grone
 LOCATION:Situation Kunst (für Max Imdahl)\, Bochum
 DESCRIPTION:Kunst · Situation Kunst (für Max Imdahl)\, Bochum\nhttps://si
- tuation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirklichkeiten/Ein
- ladung_Zerfallende_Wirklichkeiten.pdf
-URL:https://situation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirkl
- ichkeiten/Einladung_Zerfallende_Wirklichkeiten.pdf
+ tuation-kunst.de/ausstellungen/ausstellungen-2026/zerfallende-wirklichkeit
+ en-jaap-van-den-ende-ralph-fleck-caroline-von-grone
+URL:https://situation-kunst.de/ausstellungen/ausstellungen-2026/zerfallende
+ -wirklichkeiten-jaap-van-den-ende-ralph-fleck-caroline-von-grone
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

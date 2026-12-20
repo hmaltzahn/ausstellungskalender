@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-znq0lq-20261126@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20270329
-SUMMARY:Jujol\, de Perejaume
+UID:ak-q1vfth-20261216@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270412
+SUMMARY:Jujol 400 metres. Maniobra de Perejaume
 LOCATION:MNAC – Museu Nacional d'Art de Catalunya\, Barcelona
 DESCRIPTION:Kunst · MNAC – Museu Nacional d'Art de Catalunya\, Barcelona
- \nhttps://www.museunacional.cat/en/print/jujol-perejaume
-URL:https://www.museunacional.cat/en/print/jujol-perejaume
+ \nhttps://www.museunacional.cat/ca/jujol-400-metres
+URL:https://www.museunacional.cat/ca/jujol-400-metres
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

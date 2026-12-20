@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ecrc9o-20270122@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270426
 SUMMARY:Pablo Bronstein. Ur-Utz
 LOCATION:Palazzo Bentivoglio\, Bologna
-DESCRIPTION:Kunst · Palazzo Bentivoglio\, Bologna\nhttps://www.arte.it/cal
- endario-arte/2027/02/18/
-URL:https://www.arte.it/calendario-arte/2027/02/18/
+DESCRIPTION:Kunst · Palazzo Bentivoglio\, Bologna\nhttps://www.palazzobent
+ ivoglio.org/
+URL:https://www.palazzobentivoglio.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

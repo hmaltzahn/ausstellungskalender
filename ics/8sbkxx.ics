@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8sbkxx-20260923@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20270111
+SUMMARY:Una força del passat. Col·lecció d'Art Contemporani Fundació "l
+ a Caixa"
+LOCATION:CaixaForum Barcelona\, Barcelona
+DESCRIPTION:Kunst · CaixaForum Barcelona\, Barcelona\nhttps://caixaforum.o
+ rg/ca/barcelona/p/una-forca-del-passat-barcelona
+URL:https://caixaforum.org/ca/barcelona/p/una-forca-del-passat-barcelona
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ieipc5-20261006@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20270329
 SUMMARY:Charlotte Perriand. La llibertat de repensar el món
 LOCATION:Fundació Joan Miró\, Barcelona
 DESCRIPTION:Kunst · Fundació Joan Miró\, Barcelona\nhttps://www.fmirobcn
- .org/en/exhibitions/futures
-URL:https://www.fmirobcn.org/en/exhibitions/futures
+ .org/en/exhibitions/7357/charlotte-perriand-free-to-rethink-the-world
+URL:https://www.fmirobcn.org/en/exhibitions/7357/charlotte-perriand-free-to
+ -rethink-the-world
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

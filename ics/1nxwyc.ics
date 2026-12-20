@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1nxwyc-20270116@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270524
 SUMMARY:Fokus. Petra Petitpierre (1905–1959)
 LOCATION:Zentrum Paul Klee\, Bern
-DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
- 14556
-URL:https://www.zpk.org/de/node/14556
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/ausst
+ ellung/fokus-petra-petitpierre
+URL:https://www.zpk.org/de/ausstellung/fokus-petra-petitpierre
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

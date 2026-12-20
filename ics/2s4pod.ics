@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-2s4pod-20270904@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20280117
 SUMMARY:Fokus. Guido Llinás (1923–2005)
 LOCATION:Zentrum Paul Klee\, Bern
-DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/node/
- 14552
-URL:https://www.zpk.org/de/node/14552
+DESCRIPTION:Kunst · Zentrum Paul Klee\, Bern\nhttps://www.zpk.org/de/ausst
+ ellung/fokus-guido-llinas
+URL:https://www.zpk.org/de/ausstellung/fokus-guido-llinas
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

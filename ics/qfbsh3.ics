@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-qfbsh3-20270925@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20280313
 SUMMARY:Nicolas Party
 LOCATION:Museum Voorlinden\, Wassenaar
 DESCRIPTION:Kunst · Museum Voorlinden\, Wassenaar\nhttps://www.voorlinden.
- nl/tentoonstelling/nicolas-party/?lang=en
-URL:https://www.voorlinden.nl/tentoonstelling/nicolas-party/?lang=en
+ nl/exhibition/nicolas-party/?lang=en
+URL:https://www.voorlinden.nl/exhibition/nicolas-party/?lang=en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

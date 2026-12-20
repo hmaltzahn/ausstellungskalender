@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-82skie-20261219@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270315
+UID:ak-82skie-20261022@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20270329
 SUMMARY:Anna Jagiellonica: Königin an der Schwelle einer neuen Zeit
 LOCATION:Nationalgalerie Prag\, Waldstein-Reitschule\, Prag
 DESCRIPTION:Kunst · Nationalgalerie Prag\, Waldstein-Reitschule\, Prag\nht
- tps://www.ngprague.cz/en/exhibitions-and-events
-URL:https://www.ngprague.cz/en/exhibitions-and-events
+ tps://www.ngprague.cz/en/event/4654/anne-jagiellon-1503-1547-queen-at-the-
+ dawn-of-a-new-era
+URL:https://www.ngprague.cz/en/event/4654/anne-jagiellon-1503-1547-queen-at
+ -the-dawn-of-a-new-era
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

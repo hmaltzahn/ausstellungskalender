@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-135xz0p-20270313@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270830
 SUMMARY:Die Blauen Reiterinnen
 LOCATION:Paula Modersohn-Becker Museum\, Bremen
 DESCRIPTION:Kunst · Paula Modersohn-Becker Museum\, Bremen\nhttps://www.mu
- seen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen-2
+ seen-boettcherstrasse.de/ausstellungen/die-blauen-reiterinnen/
 URL:https://www.museen-boettcherstrasse.de/ausstellungen/die-blauen-reiteri
- nnen-2
+ nnen/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

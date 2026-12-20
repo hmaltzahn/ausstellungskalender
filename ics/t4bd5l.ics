@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-t4bd5l-20261219@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:ak-t4bd5l-20261220@hmaltzahn.github.io
+DTSTAMP:20261220T050423Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:The Family of Man
 LOCATION:Schloss Clervaux (Centre national de l'audiovisuel)\, Clervaux
 DESCRIPTION:Fotografie · Schloss Clervaux (Centre national de l'audiovisue

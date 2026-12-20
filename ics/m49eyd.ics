@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-m49eyd-20260912@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270301
 SUMMARY:Celebrating the Icons of Art
 LOCATION:Museum Voorlinden\, Wassenaar
 DESCRIPTION:Kunst · Museum Voorlinden\, Wassenaar\nhttps://www.voorlinden.
- nl/tentoonstelling/icons/?lang=en
-URL:https://www.voorlinden.nl/tentoonstelling/icons/?lang=en
+ nl/exhibition/icons/?lang=en
+URL:https://www.voorlinden.nl/exhibition/icons/?lang=en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

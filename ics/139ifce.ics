@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-139ifce-20270703@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20271108
 SUMMARY:Fotopapier: Die Haut der Bilder
 LOCATION:Museum Ludwig\, Köln
 DESCRIPTION:Fotografie · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.
- de/en/home/exhibitions/2027
-URL:https://www.museum-ludwig.de/en/home/exhibitions/2027
+ de/de/ausstellungen/ausstellungen-2027
+URL:https://www.museum-ludwig.de/de/ausstellungen/ausstellungen-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

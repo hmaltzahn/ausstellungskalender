@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1bt5iiu-20270410@hmaltzahn.github.io
-DTSTAMP:20261219T013449Z
+DTSTAMP:20261220T050423Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270830
 SUMMARY:Claes Oldenburg: Soft Serve
 LOCATION:Moderna Museet\, Stockholm
 DESCRIPTION:Kunst · Moderna Museet\, Stockholm\nhttps://www.modernamuseet.
- se/
-URL:https://www.modernamuseet.se/
+ se/sv/stockholm/utstallningar/claes-oldenburg/
+URL:https://www.modernamuseet.se/sv/stockholm/utstallningar/claes-oldenburg
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
