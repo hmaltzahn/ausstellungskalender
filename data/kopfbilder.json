@@ -181,12 +181,12 @@
  },
  {
   "sparte": "Fotografie",
-  "datei": "bilder/fenton-valley-of-the-shadow-of-death.jpg",
-  "quelle": "https://en.wikipedia.org/wiki/Roger_Fenton",
+  "datei": "bilder/fenton-tal-des-todesschattens.jpg",
+  "quelle": "https://api.artic.edu/api/v1/artworks/146114",
   "titel": "Das Tal des Todesschattens",
   "kuenstler": "Roger Fenton",
   "jahr": "1855",
-  "sammlung": "Salzpapierabzug",
+  "sammlung": "Art Institute of Chicago",
   "alt": "Roger Fenton, Das Tal des Todesschattens: Kanonenkugeln auf einem Weg im Krimkrieg",
   "pos": "50% 50%",
   "ausstellung": "Light & Magic, London"
