@@ -233,7 +233,7 @@
  "CaixaForum Barcelona|Barcelona": {
   "automatisch": true,
   "uebersicht": "https://agenda500.barcelona.cat/en/detall/",
-  "website": "agenda500.barcelona.cat",
+  "website": "caixaforum.org",
   "website_automatisch": true
  },
  "Camera Austria|Graz": {
@@ -644,7 +644,9 @@
  },
  "Galleria Borghese|Rom": {
   "automatisch": true,
-  "uebersicht": "https://www.visitoslo.com/no/event/"
+  "uebersicht": "https://www.visitoslo.com/no/event/",
+  "website": "nasjonalmuseet.no",
+  "website_automatisch": true
  },
  "Galleria Nazionale d'Arte Moderna|Rom": {
   "automatisch": true,
@@ -1189,7 +1191,9 @@
  },
  "Königliche Museen der Schönen Künste (Fine Arts Museum)|Brüssel": {
   "automatisch": true,
-  "uebersicht": "https://belspo.be/Belspo/organisation/"
+  "uebersicht": "https://belspo.be/Belspo/organisation/",
+  "website": "fine-arts-museum.be",
+  "website_automatisch": true
  },
  "LUMA Arles, The Tower|Arles": {
   "automatisch": true,
@@ -1478,7 +1482,7 @@
  "MOMus – Museum für Fotografie|Thessaloniki": {
   "automatisch": true,
   "uebersicht": "https://backend.momus.gr/en/exhibitions/",
-  "website": "momus.gr",
+  "website": "backend.momus.gr",
   "website_automatisch": true
  },
  "MOMus – Museum für zeitgenössische Kunst|Thessaloniki": {
@@ -1877,7 +1881,7 @@
  "Musée d'Art Moderne de Paris|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.mam.paris.fr/",
-  "website": "mam.paris.fr",
+  "website": "parismusees.paris.fr",
   "website_automatisch": true
  },
  "Musée d'Orsay|Paris": {
@@ -2134,7 +2138,7 @@
  "Palazzo Bentivoglio|Bologna": {
   "automatisch": true,
   "uebersicht": "https://www.arte.it/calendario-arte/2027/02/",
-  "website": "arte.it",
+  "website": "palazzobentivoglio.org",
   "website_automatisch": true
  },
  "Palazzo Blu|Pisa": {
@@ -2168,7 +2172,7 @@
  "Palazzo Pepoli|Bologna": {
   "automatisch": true,
   "uebersicht": "https://www.arte.it/calendario-arte/2027/02/",
-  "website": "arte.it",
+  "website": "palazzopepoli.it",
   "website_automatisch": true
  },
  "Palazzo Reale|Mailand": {
