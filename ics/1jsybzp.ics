@@ -4,14 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1ctdewh-20261014@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+UID:ak-1jsybzp-20261014@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20270308
-SUMMARY:Edward Hopper
+SUMMARY:Edward Hopper: New York e oltre
 LOCATION:Palazzo Blu\, Pisa
-DESCRIPTION:Kunst · Palazzo Blu\, Pisa\nhttps://palazzoblu.it/
-URL:https://palazzoblu.it/
+DESCRIPTION:Kunst · Palazzo Blu\, Pisa\nhttps://palazzoblu.it/mostra/edwar
+ d-hopper/
+URL:https://palazzoblu.it/mostra/edward-hopper/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

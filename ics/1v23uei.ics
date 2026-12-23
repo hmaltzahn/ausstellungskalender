@@ -4,16 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1v23uei-20261011@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
-DTSTART;VALUE=DATE:20261011
+UID:ak-1v23uei-20261013@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
+DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20270215
 SUMMARY:Nezaket Ekici. Was bleibt\, was wird (MO_Kunstpreis 2026)
 LOCATION:Museum Ostwall im Dortmunder U\, Dortmund
-DESCRIPTION:Kunst · Museum Ostwall im Dortmunder U\, Dortmund\nhttps://www
- .dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html
-URL:https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_
- 144472.html
+DESCRIPTION:Kunst · Museum Ostwall im Dortmunder U\, Dortmund\nhttps://dor
+ tmunder-u.de/event/nezaket-ekici-was-bleibt-was-wird/
+URL:https://dortmunder-u.de/event/nezaket-ekici-was-bleibt-was-wird/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

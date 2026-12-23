@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-wca6eh-20270109@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270503
 SUMMARY:Oliver Ullrich. Twisted Landscape
 LOCATION:Alfred Ehrhardt Stiftung\, Berlin
 DESCRIPTION:Fotografie · Alfred Ehrhardt Stiftung\, Berlin\nhttps://www.ae
- stiftung.de/ausstellungen/oliver-ullrich-twisted-landscape/
-URL:https://www.aestiftung.de/ausstellungen/oliver-ullrich-twisted-landscap
- e/
+ stiftung.de/ausstellungen/aktuell/oliver-ullrich-twisted-landscape/
+URL:https://www.aestiftung.de/ausstellungen/aktuell/oliver-ullrich-twisted-
+ landscape/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-or9ig5-20260815@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+UID:ak-129bp0f-20260815@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20270111
-SUMMARY:Simon Hantaï: Unfolding Color
+SUMMARY:Simon Hantaï. Entfaltung der Farbe
 LOCATION:Museum Frieder Burda\, Baden-Baden
 DESCRIPTION:Kunst · Museum Frieder Burda\, Baden-Baden\nhttps://www.museum
- -frieder-burda.de/?lang=eng
-URL:https://www.museum-frieder-burda.de/?lang=eng
+ -frieder-burda.de/ausstellung/entfaltung-der-farbe/
+URL:https://www.museum-frieder-burda.de/ausstellung/entfaltung-der-farbe/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

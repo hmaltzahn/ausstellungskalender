@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-biwltf-20270925@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20280124
 SUMMARY:Basquiat. In Italian
 LOCATION:Palazzo Strozzi\, Florenz
 DESCRIPTION:Kunst · Palazzo Strozzi\, Florenz\nhttps://www.palazzostrozzi.
- org/
-URL:https://www.palazzostrozzi.org/
+ org/en/exhibition/jean-michel-basquiat/
+URL:https://www.palazzostrozzi.org/en/exhibition/jean-michel-basquiat/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

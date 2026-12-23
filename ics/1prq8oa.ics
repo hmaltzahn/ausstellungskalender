@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1prq8oa-20270313@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270906
 SUMMARY:Alice Neel
 LOCATION:Kunstsammlung NRW\, Düsseldorf
 DESCRIPTION:Kunst · Kunstsammlung NRW\, Düsseldorf\nhttps://www.kunstsamm
- lung.de/
-URL:https://www.kunstsammlung.de/
+ lung.de/en/exhibitions/alice-neel-2027-en
+URL:https://www.kunstsammlung.de/en/exhibitions/alice-neel-2027-en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

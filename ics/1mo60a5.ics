@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1mo60a5-20261107@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270222
 SUMMARY:Die Impressionisten. Monet\, Morisot\, Renoir und ihr Netzwerk
 LOCATION:Museum Barberini\, Potsdam
 DESCRIPTION:Kunst · Museum Barberini\, Potsdam\nhttps://www.museum-barberi
- ni.de/en/
-URL:https://www.museum-barberini.de/en/
+ ni.de/de/ausstellungen/22739/die-impressionisten-monet-morisot-renoir-und-
+ ihr-netzwerk
+URL:https://www.museum-barberini.de/de/ausstellungen/22739/die-impressionis
+ ten-monet-morisot-renoir-und-ihr-netzwerk
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

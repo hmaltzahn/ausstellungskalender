@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-8yheun-20260915@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20270215
 SUMMARY:Kandinsky
 LOCATION:Palazzo Bonaparte\, Rom
 DESCRIPTION:Kunst · Palazzo Bonaparte\, Rom\nhttps://www.mostrepalazzobona
- parte.it/
-URL:https://www.mostrepalazzobonaparte.it/
+ parte.it/mostra-kandinsky.php
+URL:https://www.mostrepalazzobonaparte.it/mostra-kandinsky.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

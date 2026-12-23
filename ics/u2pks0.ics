@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-u2pks0-20261204@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270510
 SUMMARY:Stanley Greene. Photography as Revolt
 LOCATION:Jeu de Paume – Tours\, Tours
 DESCRIPTION:Fotografie · Jeu de Paume – Tours\, Tours\nhttps://jeudepaum
- e.org/en/?p=294
-URL:https://jeudepaume.org/en/?p=294
+ e.org/en/evenement/stanley-greene/
+URL:https://jeudepaume.org/en/evenement/stanley-greene/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17i3ej6-20261202@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270405
+SUMMARY:Bernini. Malerei und Marmor
+LOCATION:Palais Lobkowitz (Theatermuseum)\, Lobkowitzplatz 2\, 1010 Wien
+DESCRIPTION:Kunst · Kunsthistorisches Museum\, Wien\nAusweichort: Palais L
+ obkowitz (Theatermuseum)\, Lobkowitzplatz 2\, 1010 Wien (Sonderausstellung
+  des KHM im Theatermuseum)\nhttps://www.khm.at/ausstellungen/bernini-maler
+ ei-und-marmor
+URL:https://www.khm.at/ausstellungen/bernini-malerei-und-marmor
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

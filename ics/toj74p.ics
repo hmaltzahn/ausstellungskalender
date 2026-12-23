@@ -4,14 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-126bt8s-20261126@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+UID:ak-toj74p-20261126@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270405
-SUMMARY:Liaisons françaises. Französische Malerei in Bayern
+SUMMARY:Liaisons françaises. Französische Malerei in Bayern von Claude Lo
+ rrain bis François Boucher
 LOCATION:Alte Pinakothek\, München
 DESCRIPTION:Kunst · Alte Pinakothek\, München\nhttps://www.pinakothek.de/
-URL:https://www.pinakothek.de/
+ de/ausstellung/liaisons-francaises
+URL:https://www.pinakothek.de/de/ausstellung/liaisons-francaises
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

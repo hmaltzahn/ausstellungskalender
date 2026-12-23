@@ -46,10 +46,8 @@
   "website_automatisch": true
  },
  "Alte Pinakothek|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.pinakothek.de/",
-  "website": "pinakothek.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.pinakothek.de/de/ausstellungen",
+  "website": "pinakothek.de"
  },
  "Alte Synagoge Essen|Essen": {
   "uebersicht": "https://www.essen.de/leben/kultur_/alte_synagoge/ausstellungen_startseite.de.html",
@@ -843,10 +841,8 @@
   "website": "iwalewahaus.uni-bayreuth.de"
  },
  "Jeu de Paume – Tours|Tours": {
-  "automatisch": true,
-  "uebersicht": "https://jeudepaume.org/en/",
-  "website": "jeudepaume.org",
-  "website_automatisch": true
+  "uebersicht": "https://jeudepaume.org/en/whatson/?lieu=57",
+  "website": "jeudepaume.org"
  },
  "Jeu de Paume|Paris": {
   "automatisch": true,
@@ -1292,10 +1288,8 @@
   "website_automatisch": true
  },
  "Leica Galerie Salzburg|Salzburg": {
-  "automatisch": true,
-  "uebersicht": "https://leica-camera.com/de-DE/",
-  "website": "leica-camera.com",
-  "website_automatisch": true
+  "uebersicht": "https://leica-camera.com/de-AT/leica-galerien/leica-galerie-salzburg",
+  "website": "leica-camera.com"
  },
  "Leica Galerie Stuttgart|Stuttgart": {
   "automatisch": true,
@@ -1496,10 +1490,8 @@
   "website": "mskgent.be"
  },
  "MUDEC|Mailand": {
-  "automatisch": true,
-  "uebersicht": "https://www.mudec.it/",
-  "website": "mudec.it",
-  "website_automatisch": true
+  "uebersicht": "https://www.mudec.it/mostre-in-corso-2/",
+  "website": "mudec.it"
  },
  "MUNCH|Oslo": {
   "uebersicht": "https://www.munch.no/en/",
@@ -1562,10 +1554,8 @@
   "website": "guggenheim-bilbao.eus"
  },
  "Museo Nacional Thyssen-Bornemisza|Madrid": {
-  "automatisch": true,
-  "uebersicht": "https://www.museothyssen.org/en/node/",
-  "website": "museothyssen.org",
-  "website_automatisch": true
+  "uebersicht": "https://www.museothyssen.org/exposiciones",
+  "website": "museothyssen.org"
  },
  "Museo Nacional del Prado|Madrid": {
   "uebersicht": "https://www.museodelprado.es/actualidad/exposiciones",
@@ -1614,10 +1604,8 @@
   "website": "museumangewandtekunst.de"
  },
  "Museum Barberini|Potsdam": {
-  "automatisch": true,
-  "uebersicht": "https://www.museum-barberini.de/en/",
-  "website": "museum-barberini.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.museum-barberini.de/de/ausstellungen",
+  "website": "museum-barberini.de"
  },
  "Museum Brandhorst|München": {
   "automatisch": true,
@@ -1689,10 +1677,8 @@
   "website_automatisch": true
  },
  "Museum Ostwall im Dortmunder U|Dortmund": {
-  "automatisch": true,
-  "uebersicht": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/",
-  "website": "dortmund.de",
-  "website_automatisch": true
+  "uebersicht": "https://dortmunder-u.de/museum-ostwall/",
+  "website": "dortmunder-u.de"
  },
  "Museum Pankow|Berlin": {
   "automatisch": true,
@@ -1711,8 +1697,7 @@
   "website_automatisch": true
  },
  "Museum Rietberg|Zürich": {
-  "automatisch": true,
-  "uebersicht": "https://www.museums.ch/it/visita-al-museo/musei/mostre/",
+  "uebersicht": "https://rietberg.ch/en/exhibitions",
   "website": "rietberg.ch"
  },
  "Museum Ritter|Waldenbuch": {
@@ -1881,8 +1866,7 @@
  "Musée d'Art Moderne de Paris|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.mam.paris.fr/",
-  "website": "parismusees.paris.fr",
-  "website_automatisch": true
+  "website": "mam.paris.fr"
  },
  "Musée d'Orsay|Paris": {
   "automatisch": true,
@@ -2142,10 +2126,8 @@
   "website_automatisch": true
  },
  "Palazzo Blu|Pisa": {
-  "automatisch": true,
-  "uebersicht": "https://palazzoblu.it/",
-  "website": "palazzoblu.it",
-  "website_automatisch": true
+  "uebersicht": "https://palazzoblu.it/mostre-in-corso-2/",
+  "website": "palazzoblu.it"
  },
  "Palazzo Bonaparte|Rom": {
   "automatisch": true,
@@ -2389,13 +2371,11 @@
   "website_automatisch": true
  },
  "Situation Kunst (für Max Imdahl)|Bochum": {
-  "automatisch": true,
-  "uebersicht": "https://situation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirklichkeiten/",
-  "website": "situation-kunst.de",
-  "website_automatisch": true
+  "uebersicht": "https://situation-kunst.de/ausstellungen/wechselausstellungen/",
+  "website": "situation-kunst.de"
  },
  "Sprengel Museum|Hannover": {
-  "uebersicht": "https://www.sprengel-museum.de/",
+  "uebersicht": "https://www.sprengel-museum.de/ausstellungen/aktuell",
   "website": "sprengel-museum.de"
  },
  "Sprüth Magers|Berlin": {
@@ -2578,10 +2558,8 @@
   "website_automatisch": true
  },
  "The National Gallery|London": {
-  "automatisch": true,
-  "uebersicht": "https://www.nationalgallery.org.uk/",
-  "website": "nationalgallery.org.uk",
-  "website_automatisch": true
+  "uebersicht": "https://www.nationalgallery.org.uk/exhibitions",
+  "website": "nationalgallery.org.uk"
  },
  "The Photo Book Museum|Köln": {
   "automatisch": true,

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-108m40y-20260828@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rot – Meisterwerke der chinesischen Lackkunst
 LOCATION:Museum Rietberg\, Zürich
-DESCRIPTION:Kunst · Museum Rietberg\, Zürich\nhttps://rietberg.ch/en/exhi
- bitions/red
-URL:https://rietberg.ch/en/exhibitions/red
+DESCRIPTION:Kunst · Museum Rietberg\, Zürich\nhttps://rietberg.ch/ausstel
+ lungen/rot
+URL:https://rietberg.ch/ausstellungen/rot
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

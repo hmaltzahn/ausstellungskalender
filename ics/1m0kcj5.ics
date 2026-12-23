@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1m0kcj5-20261202@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270322
+SUMMARY:Hannes Malte Mahler. Ihr werdet schon sehen. Eine Retrospektive
+LOCATION:Sprengel Museum\, Hannover
+DESCRIPTION:Kunst · Sprengel Museum\, Hannover\nhttps://www.sprengel-museu
+ m.de/mahler
+URL:https://www.sprengel-museum.de/mahler
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-11qvbji-20260915@hmaltzahn.github.io
-DTSTAMP:20261220T050423Z
+DTSTAMP:20261223T045657Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20270125
 SUMMARY:Eva Gonzalès. Parcours d'une artiste libre
 LOCATION:Petit Palais\, Paris
 DESCRIPTION:Kunst · Petit Palais\, Paris\nhttps://www.petitpalais.paris.fr
- /decouvrir-la-programmation/expositions/eva-gonzales
-URL:https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions
- /eva-gonzales
+ /en/node/3992
+URL:https://www.petitpalais.paris.fr/en/node/3992
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

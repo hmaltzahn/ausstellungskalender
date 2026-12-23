@@ -348,7 +348,7 @@
 "start": "2026-11-07",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.museum-barberini.de/en/",
+"quelle": "https://www.museum-barberini.de/de/ausstellungen/22739/die-impressionisten-monet-morisot-renoir-und-ihr-netzwerk",
 "erfasst": "2026-12-01"
 },
 {
@@ -484,14 +484,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Liaisons françaises. Französische Malerei in Bayern",
+"titel": "Liaisons françaises. Französische Malerei in Bayern von Claude Lorrain bis François Boucher",
 "ort": "Alte Pinakothek",
 "stadt": "München",
 "land": "DE",
 "start": "2026-11-26",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.pinakothek.de/",
+"quelle": "https://www.pinakothek.de/de/ausstellung/liaisons-francaises",
 "erfasst": "2026-12-01"
 },
 {
@@ -583,14 +583,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Jörg Immendorff. Retrospektive",
+"titel": "Jörg Immendorff",
 "ort": "Kunstpalast",
 "stadt": "Düsseldorf",
 "land": "DE",
-"start": null,
+"start": "2026-09-25",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.kunstpalast.de/",
+"quelle": "https://www.kunstpalast.de/en/event/jorg-immendorff/",
 "erfasst": "2026-12-01"
 },
 {
@@ -660,14 +660,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "La Collection: Revoir Picasso",
+"titel": "La Collection : Revoir Picasso",
 "ort": "Musée national Picasso",
 "stadt": "Paris",
 "land": "FR",
-"start": null,
-"ende": "2027-02-06",
+"start": "2024-03-12",
+"ende": "2027-03-12",
 "art": "Kunst",
-"quelle": "https://www.museepicassoparis.fr/",
+"quelle": "https://www.museepicassoparis.fr/en/agenda/la-collection-revoir-picasso/",
 "erfasst": "2026-12-01"
 },
 {
@@ -854,7 +854,7 @@
 "start": "2027-10-02",
 "ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.org.uk/",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca",
 "erfasst": "2026-12-01"
 },
 {
@@ -957,15 +957,17 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Bernini – Maler und Bildhauer",
+"titel": "Bernini. Malerei und Marmor",
 "ort": "Kunsthistorisches Museum",
 "stadt": "Wien",
 "land": "AT",
 "start": "2026-12-02",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.khm.at/",
-"erfasst": "2026-12-01"
+"quelle": "https://www.khm.at/ausstellungen/bernini-malerei-und-marmor",
+"erfasst": "2026-12-01",
+"ausweichort": "Palais Lobkowitz (Theatermuseum), Lobkowitzplatz 2, 1010 Wien",
+"hinweis": "Sonderausstellung des KHM im Theatermuseum"
 },
 {
 "titel": "Mauritshuis ♥ Thyssen-Bornemisza",
@@ -997,7 +999,7 @@
 "start": "2026-10-20",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.museothyssen.org/",
+"quelle": "https://www.museothyssen.org/en/exhibitions/freudian-universe-dali",
 "erfasst": "2026-12-01"
 },
 {
@@ -1063,7 +1065,7 @@
 "start": "2026-10-08",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.mudec.it/",
+"quelle": "https://www.mudec.it/matisse/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1074,7 +1076,7 @@
 "start": "2027-09-25",
 "ende": "2028-01-23",
 "art": "Kunst",
-"quelle": "https://www.palazzostrozzi.org/",
+"quelle": "https://www.palazzostrozzi.org/en/exhibition/jean-michel-basquiat/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1879,7 +1881,7 @@
 "start": "2027-03-13",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://www.kunstsammlung.de/",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/alice-neel-2027-en",
 "erfasst": "2026-12-01"
 },
 {
@@ -1982,14 +1984,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Simon Hantaï: Unfolding Color",
+"titel": "Simon Hantaï. Entfaltung der Farbe",
 "ort": "Museum Frieder Burda",
 "stadt": "Baden-Baden",
 "land": "DE",
 "start": "2026-08-15",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.museum-frieder-burda.de/?lang=eng",
+"quelle": "https://www.museum-frieder-burda.de/ausstellung/entfaltung-der-farbe/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2121,7 +2123,7 @@
 "start": "2026-09-15",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales",
+"quelle": "https://www.petitpalais.paris.fr/en/node/3992",
 "erfasst": "2026-12-01"
 },
 {
@@ -2143,7 +2145,7 @@
 "start": "2026-12-04",
 "ende": "2027-05-09",
 "art": "Fotografie",
-"quelle": "https://jeudepaume.org/en/?p=294",
+"quelle": "https://jeudepaume.org/en/evenement/stanley-greene/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2961,14 +2963,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Edward Hopper",
+"titel": "Edward Hopper: New York e oltre",
 "ort": "Palazzo Blu",
 "stadt": "Pisa",
 "land": "IT",
 "start": "2026-10-14",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://palazzoblu.it/",
+"quelle": "https://palazzoblu.it/mostra/edward-hopper/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3177,7 +3179,7 @@
 "start": "2026-09-15",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.mostrepalazzobonaparte.it/",
+"quelle": "https://www.mostrepalazzobonaparte.it/mostra-kandinsky.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -3720,25 +3722,25 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Kurt Schwitters Preis 2026: Nevin Aladağ",
+"titel": "Nevin Aladağ. Reverb (Kurt Schwitters Preis 2026)",
 "ort": "Sprengel Museum",
 "stadt": "Hannover",
 "land": "DE",
 "start": "2026-11-28",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Kurt-Schwitters-Preis-Nevin-Alada%C4%9F",
+"quelle": "https://www.sprengel-museum.de/aladag",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Hannes Malte Mahler. Retrospektive",
+"titel": "Hannes Malte Mahler. Ihr werdet schon sehen. Eine Retrospektive",
 "ort": "Sprengel Museum",
 "stadt": "Hannover",
 "land": "DE",
-"start": "2026-12-05",
-"ende": "2027-02-07",
+"start": "2026-12-02",
+"ende": "2027-03-21",
 "art": "Kunst",
-"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Hannes-Malte-Mahler-Retrospektive",
+"quelle": "https://www.sprengel-museum.de/mahler",
 "erfasst": "2026-12-01"
 },
 {
@@ -4560,10 +4562,10 @@
 "ort": "Museum Ostwall im Dortmunder U",
 "stadt": "Dortmund",
 "land": "DE",
-"start": "2026-10-11",
+"start": "2026-10-13",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html",
+"quelle": "https://dortmunder-u.de/event/nezaket-ekici-was-bleibt-was-wird/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4662,7 +4664,7 @@
 "start": "2026-09-23",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://situation-kunst.de/ausstellungen/ausstellungen-2026/zerfallende-wirklichkeiten-jaap-van-den-ende-ralph-fleck-caroline-von-grone",
+"quelle": "https://situation-kunst.de/ausstellungen-sammlungen/zerfallende-wirklichkeiten/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4970,7 +4972,7 @@
 "start": "2027-01-09",
 "ende": "2027-05-02",
 "art": "Fotografie",
-"quelle": "https://www.aestiftung.de/ausstellungen/oliver-ullrich-twisted-landscape/",
+"quelle": "https://www.aestiftung.de/ausstellungen/aktuell/oliver-ullrich-twisted-landscape/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5941,10 +5943,10 @@
 "ort": "Leica Galerie Salzburg",
 "stadt": "Salzburg",
 "land": "AT",
-"start": null,
-"ende": null,
+"start": "2026-11-13",
+"ende": "2027-02-27",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"quelle": "https://leica-camera.com/de-AT/event/see-echo",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6198,7 +6200,7 @@
 "start": "2027-09-16",
 "ende": "2028-03-12",
 "art": "Kunst",
-"quelle": "https://www.mauritshuis.nl/en/what-s-on/exhibitions",
+"quelle": "https://www.mauritshuis.nl/en/what-s-on/exhibitions/nicolas-party",
 "erfasst": "2026-12-01"
 },
 {
@@ -6880,7 +6882,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/?p=61131",
+"quelle": "https://www.whitechapelgallery.org/?p=61135",
 "erfasst": "2026-12-01"
 },
 {
@@ -7089,7 +7091,7 @@
 "start": "2026-08-28",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://rietberg.ch/en/exhibitions/red",
+"quelle": "https://rietberg.ch/ausstellungen/rot",
 "erfasst": "2026-12-01"
 },
 {
@@ -7604,9 +7606,9 @@
 "stadt": "Salzburg",
 "land": "AT",
 "start": "2026-10-02",
-"ende": "2027-04-04",
+"ende": "2027-03-28",
 "art": "Kunst",
-"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-salzburger-kunst-zwischen-aufbruch-und-erinnerung/",
+"quelle": "https://www.museumdermoderne.at/ausstellungen/detail/neugier-im-fluss-salzburger-kunst-zwischen-aufbruch-und-erinnerung/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8457,7 +8459,7 @@
 "start": "2026-06-26",
 "ende": "2027-01-11",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.gr/en/?p=251342",
+"quelle": "https://www.nationalgallery.gr/en/exhibitions/alekos-fassianos-under-the-summer-sun/",
 "erfasst": "2026-12-01"
 },
 {
@@ -10295,7 +10297,7 @@
 "art": "Kunst",
 "dauer": true,
 "seit": "2004",
-"quelle": "https://pirellihangarbicocca.org/en/anselm-kiefer/",
+"quelle": "https://pirellihangarbicocca.org/anselm-kiefer/",
 "erfasst": "2026-12-19"
 },
 {

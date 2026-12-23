@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-16l0ndi-20261128@hmaltzahn.github.io
+DTSTAMP:20261223T045657Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270222
+SUMMARY:Nevin Aladağ. Reverb (Kurt Schwitters Preis 2026)
+LOCATION:Sprengel Museum\, Hannover
+DESCRIPTION:Kunst · Sprengel Museum\, Hannover\nhttps://www.sprengel-museu
+ m.de/aladag
+URL:https://www.sprengel-museum.de/aladag
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
