@@ -1,43 +1,551 @@
 {
  "geaendert": [
   {
-   "geaendert_am": "2026-12-23",
+   "geaendert_am": "2026-12-24",
    "haus": "Amerikahaus München|München",
    "neu_im_text": [
-    "2026 Dinner for One & Breakfast for Three - Gastveranstaltung Theater DE 13. Jan.",
-    "\"The Long Goodbye\" by Raymond Chandler Literary Circle DE hybrid 14. Jan."
+    "2027 Johnny Miller – Unequal Scenes & Salt Works Ausstellung 31. Dez.",
+    "Page Turners' Book Club – \"Heartless\" by Marissa Meyer Sonstiges 22. Jan."
    ],
    "url": "https://amerikahaus.de/"
   },
   {
-   "geaendert_am": "2026-12-23",
+   "geaendert_am": "2026-12-24",
    "haus": "Amos Rex|Helsinki",
    "neu_im_text": [
-    "Auki tänään 11–20 Museo maan alla ja enemmän."
+    "Suljettu Museo maan alla ja enemmän."
    ],
    "url": "https://amosrex.fi/"
   },
   {
-   "geaendert_am": "2026-12-23",
+   "geaendert_am": "2026-12-24",
    "haus": "Muzeum Sztuki Nowoczesnej|Warschau",
    "neu_im_text": [
-    ".2026– .2027 Zobacz wszystkie środa, 23 grudnia Wystawa",
-    "Córki góry wtorek, 29 grudnia Wystawa",
-    "Klub Seniorek i Seniorów Nowoczesnych oprowadza po wystawie Film"
+    ".2026– .2027 Zobacz wszystkie czwartek, 24 grudnia Wystawa",
+    "Niespodziewane środa, 30 grudnia Wystawa"
    ],
    "url": "https://artmuseum.pl/program"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Dommuseum Frankfurt|Frankfurt am Main",
+   "neu_im_text": [
+    "06 Januar Verschlusssache."
+   ],
+   "url": "https://dommuseum-frankfurt.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Photo Elysée|Lausanne",
+   "neu_im_text": [],
+   "url": "https://elysee.ch/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Galerie Anita Beckers|Frankfurt am Main",
+   "neu_im_text": [
+    ".2027 Federico Solmi The Gilded Ones"
+   ],
+   "url": "https://galerie-beckers.com/exhibitions/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "CAM – Centro de Arte Moderna Gulbenkian|Lissabon",
+   "neu_im_text": [
+    "Nos dias 24 e 25 de dezembro, e 1 de janeiro, a Fundação Gulbenkian, o Museu, o CAM e a Biblioteca de Arte estarão encerrados."
+   ],
+   "url": "https://gulbenkian.pt/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Jeu de Paume|Paris",
+   "neu_im_text": [],
+   "url": "https://jeudepaume.org/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "KMSKA|Antwerpen",
+   "neu_im_text": [
+    "Enchanting Modernism 28 September 2024 – 19 January 2025 In your wildest dreams.",
+    "Window on Infinity 23 May 2026 – 20 September 2026 Antony Gormley.",
+    "Infinite Imagination 20 October 2023 – 21 January 2024 Turning Heads 15 November 2025 – 22 February 2026 Magritte.",
+    "La ligne de vie 28 November 2024 – 9 February 2025 What's the Story?",
+    "II 29 May 2025 – 7 September 2025 Trailblazers of the Abstract.",
+    "City in motion 28 March 2026 – 30 August 2026 ArtFactFinders."
+   ],
+   "url": "https://kmska.be/en/overview/exhibitions"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthalle Tübingen|Tübingen",
+   "neu_im_text": [
+    "Upcoming events Friday, 25 December",
+    "Friday, 25 December 15- hrs öffentliche Feiertagsführung Zusätzlich bieten wir an allen Feiertagen öffentliche Führungen an.",
+    "Eintritt ab 3 Teilnehmer*innen Go to the Calendar"
+   ],
+   "url": "https://kunsthalle-tuebingen.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthaus Zürich|Zürich",
+   "neu_im_text": [
+    "Guided Tour Just a few seats left Sammlungsführung Weihnachtsbilder Free Places: 4 Guided Tour Sun",
+    "Ausgewählte Werke der Sammlung Der ideale Einstieg in die Ausstellung Free Places: 12 Guided Tour Sun",
+    "Flow of Paint=Flow of Life The ideal introduction to the exhibition Free Places: 13 Guided Tour Sat 2.1.",
+    "Workshop Kunst erzählen Für Menschen zwischen 66 und 99 Free Places: 11 Workshop Thu 7.1.",
+    "Malfluss = Lebensfluss Der ideale Einstieg in die Ausstellung Free Places: 9 Guided Tour Thu 7.1.",
+    "Guided Tour Sammlungsführung Sakralkunst im Museum Free Places: 24 Guided Tour Sun 10.1."
+   ],
+   "url": "https://kunsthaus.ch/en/besuch-planen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Leica Gallery Porto|Porto",
+   "neu_im_text": [],
+   "url": "https://leica-camera.com/en-US/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Marta Herford|Herford",
+   "neu_im_text": [
+    "Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more closed today, open again on Saturday, 26 Dec from 11 AM Accompanying program No accompanying programme will take place today.",
+    "Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more"
+   ],
+   "url": "https://marta-herford.de/en/ausstellungen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museum der bildenden Künste|Leipzig",
+   "neu_im_text": [
+    ".2021 Die in den 1970er Jahren geprägte Bezeichnung „Leipziger Schule“ geht auf die 1961 durch Bernhard Heisig gegründete Malklasse an der Hochschule für Grafik und Buchkunst (HGB) zurück.",
+    "Hier ist der Ursprung eines Netzwerks von Künstler*innen, welches über die HGB weit hinausgeht.",
+    "Archiv 2021 Sammlung im Blick: Zeitgenössische Kunst aus Leipzig",
+    ".2021 Im MdbK bildet die aktuelle Kunstentwicklung aus Leipzig einen wichtigen Schwerpunkt im Sammlungsbereich der Zeitgenössischen Kunst.",
+    "Archiv 2021 1950–1980. Fotografie aus Leipzig",
+    ".2021 Die Ausstellung ist zugleich eine Bildgeschichte der Stadt und eine Geschichte der Fotografie auf dem Weg zu künstlerischer Eigenständigkeit – erzählt am Beispiel ausgewählter Fotografien von Ursula Arnold, F.O."
+   ],
+   "url": "https://mdbk.de/ausstellungen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée Bonnard|Le Cannet",
+   "neu_im_text": [
+    "Y aller ! L'actualité en direct Musée Bonnard 11 heures il y a À la fin du XIXe siècle, Bonnard rejoint les Nabis, un groupe d’artistes audacieux portés par un idéal nouveau.",
+    "Ils s’inspirent de la rue, de la famille et des plaisirs simples, qu’ils transforment en images lumineuses et stylisées.",
+    "Pierre Bonnard, Le Salon des Cent (avant la lettre) collection musée Bonnard #nabis #pierrebonnard #lecannet ...",
+    "r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 7 jours il y a Et vous devant quelle oeuvre poseriez-vous?",
+    "r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 7 jours il y a Ce Soir #conference animée par une médiatrice du Musée Bonnard ..."
+   ],
+   "url": "https://museebonnard.fr/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthalle Vogelmann|Heilbronn",
+   "neu_im_text": [
+    "KH/ NU Bar Café Öffnungszeiten VORRÜBERGEHEND GESCHLOSSEN ! Do"
+   ],
+   "url": "https://museen.heilbronn.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Nederlands Fotomuseum|Rotterdam",
+   "neu_im_text": [
+    "It is estimated the collection will reach 7.5 million photographic objects by 2028. Globally leading in collection management © Viviane Sassen, D.N.A."
+   ],
+   "url": "https://nederlandsfotomuseum.nl/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Thaddaeus Ropac (Villa Kast)|Salzburg",
+   "neu_im_text": [],
+   "url": "https://ropac.net/exhibitions/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Staatsbibliothek zu Berlin|Berlin",
+   "neu_im_text": [],
+   "url": "https://staatsbibliothek-berlin.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Staatliche Antikensammlungen|München",
+   "neu_im_text": [
+    "13 Staatliche Antikensammlungen Jan.",
+    "20 Staatliche Antikensammlungen Jan.",
+    "27 Staatliche Antikensammlungen Jan."
+   ],
+   "url": "https://www.antike-am-koenigsplatz.mwn.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Palazzo Pepoli|Bologna",
+   "neu_im_text": [
+    "Frammenti e memorie del Rilievo Lenormant Dal 10 Dicembre 2026 al 15 Febbraio 2027 Brescia | Museo Diocesano Brescia Adoremus Dal 10 Dicembre 2026 al 1 Agosto 2027 Bologna | Museo d'arte Lercaro Tullio Vietri.",
+    "Barni, Buscioni, Ruffi dalla donazione Carlo Palli Dal 27 Novembre 2026 al 7 Marzo 2027 Nuoro | Museo MAN Ugo La Pietra.",
+    "Domus, Domo Dal 27 Novembre 2026 al 28 Febbraio 2027 Firenze | Museo Novecento Orlando dopo Orlando.",
+    "Esercizi di riscrittura Dal 27 Novembre 2026 al 16 Maggio 2027 Milano | Museo Bagatti Valsecchi Trama e Ordito.",
+    "Tra Pistoletto, Buren e Boetti dalla collezione Canclini Dal 27 Novembre 2026 al 29 Marzo 2027 Macerata | Musei Civici Palazzo Buonaccorsi Federica Giulianini.",
+    "Neverland Dal 27 Novembre 2026 al 10 Gennaio 2027 Roma | Palazzo Merulana ARE YOU IN LOVE?"
+   ],
+   "url": "https://www.arte.it/calendario-arte/2027/02/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Barbican Art Gallery|London",
+   "neu_im_text": [
+    "Programme Jaws Harry Potter E.T.",
+    "Save for later Event saved More info Event Art & design Robert Ryman: The Real Thing ‘You have to see the real thing… seeing a real painting is the only way to do it.’ Save for later Event saved More info Load More"
+   ],
+   "url": "https://www.barbican.org.uk/whats-on/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Bayerisches Nationalmuseum|München",
+   "neu_im_text": [
+    ".2027 Liminal Spaces Hinterglaskunst von Fride Wirtl-Walser Liminal Spaces Studioausstellung",
+    ".– .2027 VORSCHAU: HASEN Geliebt, gejagt, gebraten Hasen Programm Ausstellungsarchiv In unserem umfangreichen Archiv erhalten Sie Einblicke in die Ausstellungen der letzten Jahre."
+   ],
+   "url": "https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Benaki Museum (Pireos 138)|Athen",
+   "neu_im_text": [],
+   "url": "https://www.benaki.org/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "CCCB|Barcelona",
+   "neu_im_text": [
+    "15 dilluns Debats Poder, riquesa i democràcia Debats Poder, riquesa i democràcia Renata Ávila i Ekaitz Cancela Gegants digitals: tecnologia i poder",
+    "23 dimarts Cursos i tallers Institut d’Humanitats Cursos i tallers Institut d’Humanitats El segle XVIII La tradició clàssica en la cultura occidental, 4",
+    "Debats L’era atòmica Debats L’era atòmica El que queda enrere: residus i promeses energètiques Gabrielle Hecht"
+   ],
+   "url": "https://www.cccb.org/ca/calendari"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)|Genf",
+   "neu_im_text": [
+    "Close Centre de la photographie Genève Maison de l'enfance et de l'adolescence 12 October 2026–12 January 2027 Exhibition Louise Desnos."
+   ],
+   "url": "https://www.centrephotogeneve.ch/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée des Beaux-Arts|Lyon",
+   "neu_im_text": [],
+   "url": "https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "V&A East Museum|London",
+   "neu_im_text": [
+    "Kurup 5 days ago Culture New ‘Super’ Nature Reserve Opens (& More Good News) By CTH Editors 5 days ago Culture Loved Fool Me Once?"
+   ],
+   "url": "https://www.countryandtownhouse.com/culture/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Weserburg Museum für moderne Kunst|Bremen",
+   "neu_im_text": [
+    "Create a free e-flux account to save articles and announcements and build your own archive."
+   ],
+   "url": "https://www.e-flux.com/announcements/6784948/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Van Abbemuseum|Eindhoven",
+   "neu_im_text": [
+    "Create a free e-flux account to save articles and announcements and build your own archive."
+   ],
+   "url": "https://www.e-flux.com/announcements/6787788/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Prague City Gallery (Stadtbibliothek)|Prag",
+   "neu_im_text": [],
+   "url": "https://www.ghmp.cz/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Haus der Kunst|München",
+   "neu_im_text": [
+    "All Threads Exhibitions Guided Tours Join in Concerts Kids & Families Community Garden Ostwiese Talks Performances Admission free Haus Club ECHOES Exhibitions On view Diane Severin Nguyen."
+   ],
+   "url": "https://www.hausderkunst.de/en/whats-on/exhibitions"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Historisches Museum Bielefeld|Bielefeld",
+   "neu_im_text": [
+    "Informationen zur App MUSEUMSINFORMATIONEN Monatsprogramm Januar 2027 Monatsprogramm Januar 2027 Tier und Wir."
+   ],
+   "url": "https://www.historisches-museum-bielefeld.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Istanbul Modern|Istanbul",
+   "neu_im_text": [],
+   "url": "https://www.istanbulmodern.org/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "IVAM|Valencia",
+   "neu_im_text": [
+    "Veure totes les obres Veure tots els artistes Activitats ‘Fons cecs’, projecte de Fermín Jiménez Landa al voltant de la Col·lecció 14 des.",
+    "2027 Col·lecció IVAM Centre Julio González MOGUDA, l’espai per a llegir en família.",
+    "2027 Familiar Grup de lectura Tallers IVAM Centre Julio González Visites comentades a les exposicions 01 feb."
+   ],
+   "url": "https://www.ivam.es/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Jüdisches Museum Westfalen|Dorsten",
+   "neu_im_text": [
+    "Rabbiner David Polnauer Bern (früher Duisburg) Wir brauchen solche Orte, um aus dem Blick zurück unser Heute zu gestalten und den Weg nach vorn zu wagen.",
+    "Neue Zürcher Zeitung Ein Haus zum Sehen, Staunen und Lernen.",
+    "Nordrhein-Westfalen-Stiftung Dorsten kann stolz sein.",
+    "Mitten in der Stadt lädt das Jüdische Museum Westfalen dazu ein, mehr über jüdisches Leben in und um die Lippestadt zu erfahren...",
+    "SPD Dorsten-Rhade I was deeply touched to learn of your volunteers, and I hope that this spirit and this feeling of urgency in remembering and reminding the past while looking to the future will continue.",
+    "Amir Kochavi, Bürgermeister von Dorstens Partnerstadt Hod Hasharon/Israel Der Besuch dieses beeindruckenden Museums lohnt sich sehr."
+   ],
+   "url": "https://www.jmw-dorsten.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kulturstiftung Basel H. Geiger|Basel",
+   "neu_im_text": [
+    "OUT OF PLACE – OUT OF TIME 20. November 2026 - 14. Februar 2027 Wegen den Feiertagen geschlossen."
+   ],
+   "url": "https://www.kbhg.ch/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthistorisches Museum|Wien",
+   "neu_im_text": [],
+   "url": "https://www.khm.at/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthalle München|München",
+   "neu_im_text": [
+    "Mehr erfahren Aktuell Sa.",
+    "Foto: Unbekannt, Els Quatre Gats (Mobile; Vordeseite), 1899, Fundación Cultural Privada Rocamora, Barcelona, Foto © Fundación Cultural Privada Rocamora, Barcelona / Gabriele Merolli Anmeldung Mo."
+   ],
+   "url": "https://www.kunsthalle-muc.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunsthaus Nürnberg|Nürnberg",
+   "neu_im_text": [
+    "Kunsthaus Kunsthaus Frohe Festtage und alles Gute für das Kulturjahr 2027 Zum Jahresende senden wir Ihnen herzliche Grüße, verbunden mit einem großen Dankeschön!",
+    "weiterlesen Das Kunsthaus trauert um Hannes Heer und Katharina Kohl Beide Künstler:innen verbindet eine intensive Zusammenarbeit durch vergangene Ausstellungsprojekte mit dem Haus.",
+    "weiterlesen 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 nächste weitere Beiträge laden"
+   ],
+   "url": "https://www.kunstkulturquartier.de/kunsthaus/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunstmuseum Ahlen|Ahlen",
+   "neu_im_text": [
+    "Demnächst BEI UNS 04/01 Winterferienkurs II 10/01 Stehaufmännchen 21/01 Durch die Blume gedichtet 28/01 Zu schön, um wahr zu sein?"
+   ],
+   "url": "https://www.kunstmuseum-ahlen.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunstpalast|Düsseldorf",
+   "neu_im_text": [
+    "Fit with Art Today Exhibitions Closed Collection / GYM.",
+    "Fit with Art Closed Admission: 17 € / concessions 13 € Children / young people under 18: free Members of Friends of the Kunstpalast: free Ticket-Shop Current 10.9.2026 – 7.2.2027 Niki de Saint Phalle.",
+    "More events Sat 26 Dec 2026 Open Studio",
+    "Themed tour for the International Day for the Elimination of Violence against Women sold out Sat 9 Jan 2027 High Heels Beginner",
+    "Fit mit Kunst sold out Sat 9 Jan 2027 Public Tour in German",
+    "Fit mit Kunst Sun 10 Jan 2027 Give Reformer Pilates a go"
+   ],
+   "url": "https://www.kunstpalast.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Kunstsammlungen am Theaterplatz|Chemnitz",
+   "neu_im_text": [
+    "and decide for yourself which of our four exhibitions you would ...",
+    "and decide for yourself which of our four exhibitions you would ...",
+    "- Café Zukunft Wo ste… 171 Gestern haben wir den dritten Teil der Ausstellungsreihe 𝙈𝙖𝙝𝙡𝙯𝙚𝙞𝙩!"
+   ],
+   "url": "https://www.kunstsammlungen-chemnitz.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Landesmuseum Mainz|Mainz",
+   "neu_im_text": [
+    "Veranstaltungsprogramm Januar bis April 2027 PDF-Datei herunterladen | Flipbook öffnen © GDKE, LMM",
+    "| Landesmuseum Mainz Konzert der Villa Musica Beethoven Klavierzyklus II Mehr erfahren © GDKE, E.",
+    "| Landesmuseum Mainz Handpuppenführung Bei einer gemeinsamen Runde zeigt Kelti euch, euren Freunden und eurer Familie was es im Museum alles zu entdecken gibt.",
+    "Mehr erfahren 1 2 3 4 5 6 7"
+   ],
+   "url": "https://www.landesmuseum-mainz.de/veranstaltungen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Landesgalerie Niederösterreich|Krems",
+   "neu_im_text": [
+    "My Exhibition Virtual Reality Station Mehr Info © KMK, Foto: Agnes Winkler So,"
+   ],
+   "url": "https://www.lgnoe.at/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Liebieghaus Skulpturensammlung|Frankfurt am Main",
+   "neu_im_text": [
+    "pm More Closed Your Visit Welcome!"
+   ],
+   "url": "https://www.liebieghaus.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée du Louvre|Paris",
+   "neu_im_text": [
+    "ée est ouvert aujourd’hui 9h00 à 17h00 Réserver un billet Préparer sa visite Réserver un billet Préparer sa visite"
+   ],
+   "url": "https://www.louvre.fr/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza",
+   "neu_im_text": [],
+   "url": "https://www.mamac-nice.org/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée des Beaux-Arts Le Locle|Le Locle",
+   "neu_im_text": [
+    "r One Solid Time, WET : La piscine dans l’imaginaire"
+   ],
+   "url": "https://www.mbal.ch/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museum Kunst der Westküste|Alkersum/Föhr",
+   "neu_im_text": [],
+   "url": "https://www.mkdw.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Moderna Museet|Stockholm",
+   "neu_im_text": [],
+   "url": "https://www.modernamuseet.se/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée des Beaux-Arts Jules Chéret|Nizza",
+   "neu_im_text": [
+    "read more The Fine Arts Museum is open today from",
+    "- except mondays closed on January 1st, Easter Sunday, May 1st and December 25th hours & admission Contact +334 92 15 28 28 write What's on Family workshop tour Guided tour Workshop The Wednesday 30 December 2026 from",
+    "read more Lecture – “The Rise of Department Stores (1852–1925)” Conference The Saturday 16 January 2027 from",
+    "read more Guided tours and tastings for the exhibition “From the Stage to the Canvas: Artists and Socialites of the Belle Époque” Guided tour The Wednesday 24 February 2027 from"
+   ],
+   "url": "https://www.musee-beaux-arts-nice.org/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museo di Roma – Palazzo Braschi|Rom",
+   "neu_im_text": [
+    "Scopri di più Capodarte 2027 al Museo di Roma - Palazzo Braschi 01/01/2027 Apertura straordinaria del museo con la mostra, un concerto, e una visita guidata per il Capodarte 2027 Scopri di più Una calza carica di..."
+   ],
+   "url": "https://www.museodiroma.it/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museum Abteiberg|Mönchengladbach",
+   "neu_im_text": [],
+   "url": "https://www.museum-abteiberg.de/ausstellungen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museum Brandhorst|München",
+   "neu_im_text": [
+    "Das Museum Brandhorst Happy Holidays Öffnungszeiten Mehr erfahren Aktuelle Veranstaltungen Kalender Workshop Kinder & Familien Workshop Kids Factory | Ich und „Felix the cat“ Sa, 26. Dezember 2026 um",
+    "Führung Führung Overview | In My Head."
+   ],
+   "url": "https://www.museum-brandhorst.de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Museum Folkwang|Essen",
+   "neu_im_text": [],
+   "url": "https://www.museum-folkwang.de/de/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Archäologisches Nationalmuseum|Athen",
+   "neu_im_text": [],
+   "url": "https://www.namuseum.gr/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Neues Museum Nürnberg|Nürnberg",
+   "neu_im_text": [
+    ".2026 Plan a visit today closed Plan a visit design connects What design can achieve today closed today further program Buy online ticket Or an annual pass?"
+   ],
+   "url": "https://www.nmn.de/en/program/ausstellungen/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Palazzo Strozzi|Florenz",
+   "neu_im_text": [],
+   "url": "https://www.palazzostrozzi.org/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Musée Rodin|Paris",
+   "neu_im_text": [],
+   "url": "https://www.paris.fr/evenements/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Pinakothek der Moderne (Staatliche Graphische Sammlung)|München",
+   "neu_im_text": [],
+   "url": "https://www.pinakothek-der-moderne.de/en/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Galerie Nikolaus Ruzicska|Salzburg",
+   "neu_im_text": [
+    "Home axel hütte flowers 23 September – 12 November 2026 previous exhibitions Follow Galerie Nikolaus Ruzicska on Artsy"
+   ],
+   "url": "https://www.ruzicska.com/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Teloglion Foundation of Arts|Thessaloniki",
+   "neu_im_text": [
+    "Ένας κόσμος θαυμάτων» 07 Οκτωβρίου 2026 - 31 Ιανουαρίου 2027 10 Sun January 2027 Ξενάγηση κοινού, στις εκθέσεις «Απο-τύπωμα τέχνης: Η καλλιτεχνική τυπογραφία» και «Μετζικώφ.",
+    "Ένας κόσμος θαυμάτων» Σήμερα μην χάσεις Ανακοινώσεις & νέα Ημέρες αργίας των εορταστικών ημερών Ξενάγηση κοινού, στις εκθέσεις «Απο-τύπωμα τέχνης: Η καλλιτεχνική τυπογραφία» και «Μετζικώφ.",
+    "Ένας κόσμος θαυμάτων» #familytime Μικροί & Μεγάλοι εξερευνητές: Ράβοντας φαντασίες, πλάθοντας μορφές #familytime Μικροί & Μεγάλοι εξερευνητές: Από το τοπίο στη φαντασία!"
+   ],
+   "url": "https://www.teloglion.gr/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Galerie Templon (rue du Grenier Saint-Lazare)|Paris",
+   "neu_im_text": [],
+   "url": "https://www.templon.com/"
+  },
+  {
+   "geaendert_am": "2026-12-24",
+   "haus": "Whitechapel Gallery|London",
+   "neu_im_text": [
+    "Holiday Opening Hours: The Gallery, Café & Bookshop will be closed from 24 December to 1 January inclusive, and open as usual from 2 January."
+   ],
+   "url": "https://www.whitechapelgallery.org/"
   },
   {
    "geaendert_am": "2026-12-23",
    "haus": "Galerie Berinson|Berlin",
    "neu_im_text": [],
    "url": "https://berinson.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Photo Elysée|Lausanne",
-   "neu_im_text": [],
-   "url": "https://elysee.ch/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -66,42 +574,6 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "CAM – Centro de Arte Moderna Gulbenkian|Lissabon",
-   "neu_im_text": [],
-   "url": "https://gulbenkian.pt/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Jeu de Paume|Paris",
-   "neu_im_text": [],
-   "url": "https://jeudepaume.org/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "KMSKA|Antwerpen",
-   "neu_im_text": [
-    "Window on Infinity 11 April 2026 – 30 August 2026 A Red that Sings.",
-    "Enchanting Modernism 20 October 2023 – 21 January 2024 Turning Heads 15 November 2025 – 22 February 2026 Magritte.",
-    "La ligne de vie 23 May 2026 – 20 September 2026 Antony Gormley.",
-    "Infinite Imagination 29 May 2025 – 7 September 2025 Trailblazers of the Abstract.",
-    "City in motion 28 November 2024 – 9 February 2025 What's the Story?",
-    "II 12 September 2025 – 12 October 2025 Fallen Astronaut."
-   ],
-   "url": "https://kmska.be/en/overview/exhibitions"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Kunsthaus Zürich|Zürich",
-   "neu_im_text": [
-    "Guided Tour Sammlungsführung Weihnachtsbilder Free Places: 7 Guided Tour Sun",
-    "Ausgewählte Werke der Sammlung Der ideale Einstieg in die Ausstellung Free Places: 13 Guided Tour Sun",
-    "Workshop Just a few seats left Villa Kun(s)terbunt Für Kinder zwischen 3 und 6 Jahren mit einer Begleitperson Free Places: 2 Workshop Wed 6.1.",
-    "Für Kinder ab 6 Jahren Free Places: 10 Workshop Thu 7.1."
-   ],
-   "url": "https://kunsthaus.ch/en/besuch-planen/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "DZ BANK Kunststiftung|Frankfurt am Main",
    "neu_im_text": [
     "Förderstipendien 2025/2026 15. Oktober 2026 bis 30. Januar 2027 Mehr erfahren Wir erneuern uns.",
@@ -112,29 +584,6 @@
     "Im Mai 2025 prämierte eine Jury Sven Johne und Kirsten Justesen."
    ],
    "url": "https://kunststiftungdzbank.de/ausstellen/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Marta Herford|Herford",
-   "neu_im_text": [
-    "Marta Wednesday Enjoy art after work: Every Wednesday, the Marta invites you to end the day with a relaxed visit to the exhibition until 8 p.m.",
-    "euros plus exhibition entrance fee Registration no registration required Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more open today from 11 AM Accompanying program",
-    "Guided tour Guided Tour through the Exhibitions Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more"
-   ],
-   "url": "https://marta-herford.de/en/ausstellungen/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Museum der bildenden Künste|Leipzig",
-   "neu_im_text": [
-    "Hier ist der Ursprung eines Netzwerks von Künstler*innen, welches über die HGB weit hinausgeht.",
-    "Archiv 2021 Sammlung im Blick: Zeitgenössische Kunst aus Leipzig",
-    ".2021 Im MdbK bildet die aktuelle Kunstentwicklung aus Leipzig einen wichtigen Schwerpunkt im Sammlungsbereich der Zeitgenössischen Kunst.",
-    "Archiv 2021 1950–1980. Fotografie aus Leipzig",
-    ".2021 Die Ausstellung ist zugleich eine Bildgeschichte der Stadt und eine Geschichte der Fotografie auf dem Weg zu künstlerischer Eigenständigkeit – erzählt am Beispiel ausgewählter Fotografien von Ursula Arnold, F.O.",
-    "Bernstein, Willy Gursky, Evelyn Richter, Thomas Steinert und Karin Wieckhorst."
-   ],
-   "url": "https://mdbk.de/ausstellungen/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -163,23 +612,6 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Musée Bonnard|Le Cannet",
-   "neu_im_text": [
-    "r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 6 jours il y a Et vous devant quelle oeuvre poseriez-vous?",
-    "r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 6 jours il y a Ce Soir #conference animée par une médiatrice du Musée Bonnard ..."
-   ],
-   "url": "https://museebonnard.fr/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Kunsthalle Vogelmann|Heilbronn",
-   "neu_im_text": [
-    "KH/ NU Bar Café Öffnungszeiten VORRÜBERGEHEND GESCHLOSSEN ! Mi"
-   ],
-   "url": "https://museen.heilbronn.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Musée national Marc Chagall|Nizza",
    "neu_im_text": [
     "Horaires : Du 1er novembre au 30 avril : tous les jours sauf le mardi, de 10h à 17h . Fermeture méridienne entre 13h et 14h30 . La buvette du musée sera fermée pour congés annuels du 5 janvier au 9 février inclus."
@@ -198,12 +630,6 @@
     "Weiterlesen ​​​​​​​Uni im Museum | Vortrag \"Die Aura des..."
    ],
    "url": "https://museum.bamberg.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Nederlands Fotomuseum|Rotterdam",
-   "neu_im_text": [],
-   "url": "https://nederlandsfotomuseum.nl/en/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -238,24 +664,12 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Thaddaeus Ropac (Villa Kast)|Salzburg",
-   "neu_im_text": [],
-   "url": "https://ropac.net/exhibitions/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Staatliches Museum Ägyptischer Kunst|München",
    "neu_im_text": [
     "Vortrag Unter den Strahlen des Aton Sa",
     "Führung Viertelliebe München Winterspecial alle Veranstaltungen Entdecken Sie die Sammlung Online!"
    ],
    "url": "https://smaek.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Staatsbibliothek zu Berlin|Berlin",
-   "neu_im_text": [],
-   "url": "https://staatsbibliothek-berlin.de/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -281,34 +695,6 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Palazzo Pepoli|Bologna",
-   "neu_im_text": [
-    "Arte Povera dalla Collezione GNAMC Dal 22 Dicembre 2026 al 31 Marzo 2027 Milano | Pinacoteca di Brera Hayez.",
-    "Nel 250° anniversario dell’Accademia di Belle Arti di Brera Dal 21 Dicembre 2026 al 21 Marzo 2027 Firenze | Museo Nazionale del Bargello Ai piedi del Perseo.",
-    "Dal 22 Dicembre 2026 al 6 Marzo 2027 Napoli | Castel Nuovo (Maschio Angioino) Longobardi / Gemito.",
-    "La caduta degli dèi Dal 22 dicembre 2026 al 6 marzo 2027 Castel Nuovo (Maschio Angioino) ospita la mostra Longobardi / Gemito.",
-    "La caduta degli dèi, a cura di Vince...",
-    "Barni, Buscioni, Ruffi dalla donazione Carlo Palli Dal 27 Novembre 2026 al 7 Marzo 2027 Nuoro | Museo MAN Ugo La Pietra."
-   ],
-   "url": "https://www.arte.it/calendario-arte/2027/02/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Barbican Art Gallery|London",
-   "neu_im_text": [
-    "Save for later Event saved More info Event Cinema Relaxed Screening: Arco This animated, time-travelling odyssey is an optimistic look into our future.",
-    "Save for later Event saved More info Event Tours & public spaces Visit the Conservatory Free Visit the second biggest Conservatory in London and explore our hidden tropical oasis."
-   ],
-   "url": "https://www.barbican.org.uk/whats-on/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Benaki Museum (Pireos 138)|Athen",
-   "neu_im_text": [],
-   "url": "https://www.benaki.org/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Galerie Bene Taschen|Köln",
    "neu_im_text": [
     "we have to place cookies on your computer to help make this website better.",
@@ -327,36 +713,6 @@
     "Duración : 90 minutos TEMPORADA 02 / EPISODIO 14. Perder el Norte – Celebramos el 10º Aniversario del C3A 21 de diciembre 31 de diciembre Ver todas La colección Ver más ESCUCHA NUESTRO Podcast El C3A."
    ],
    "url": "https://www.caac.es/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "CCCB|Barcelona",
-   "neu_im_text": [
-    "17 diumenge Escena Escena Poetry Slam Barcelona",
-    "19 dimarts Educació Pensament crític per a adolescents Educació Pensament crític per a adolescents Transició energètica i crisi climàtica Un matí amb Jean-Baptiste Fressoz",
-    "Audiovisuals Xcèntric Audiovisuals Xcèntric «She Shoots Her Colours All Around».",
-    "29 divendres Audiovisuals Xcèntric Audiovisuals Xcèntric «She Shoots Her Colours All Around».",
-    "«Mahagonny», de Harry Smith",
-    "26 divendres Debats L’era atòmica Debats L’era atòmica La cultura de la bomba: debats sobre la normalització del feixisme Seminari amb Maria Stavrinaki"
-   ],
-   "url": "https://www.cccb.org/ca/calendari"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Musée des Beaux-Arts|Lyon",
-   "neu_im_text": [
-    "Maurizio Cattelan and the Centre Pompidou collection May 8 2025 - February 2 2027 Centre Pompidou-Metz Dossier de presse Exposition Shiro Kuramata."
-   ],
-   "url": "https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "V&A East Museum|London",
-   "neu_im_text": [
-    "Kurup 4 days ago Culture New ‘Super’ Nature Reserve Opens (& More Good News) By CTH Editors 4 days ago Culture Loved Fool Me Once?",
-    "By Lizzie Ward 2 weeks ago Culture Dolly Alderton Rumoured To Be Adapting Emma – But Do We Need Another So Soon?"
-   ],
-   "url": "https://www.countryandtownhouse.com/culture/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -401,12 +757,6 @@
    "haus": "Franz Marc Museum|Kochel am See",
    "neu_im_text": [],
    "url": "https://www.franz-marc-museum.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Prague City Gallery (Stadtbibliothek)|Prag",
-   "neu_im_text": [],
-   "url": "https://www.ghmp.cz/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -459,46 +809,6 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Haus der Kunst|München",
-   "neu_im_text": [
-    "All Threads Exhibitions Guided Tours Join in Concerts Kids & Families Open Atelier Community Garden Ostwiese Talks Performances Admission free Haus Club ECHOES Exhibitions On view Diane Severin Nguyen."
-   ],
-   "url": "https://www.hausderkunst.de/en/whats-on/exhibitions"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Istanbul Modern|Istanbul",
-   "neu_im_text": [],
-   "url": "https://www.istanbulmodern.org/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "IVAM|Valencia",
-   "neu_im_text": [
-    "Floración Exposició IVAM Centre Julio González 15 des.",
-    "2027 Visites comentades a les exposicions Visites IVAM Centre Julio González 01 feb.",
-    "Familiar Tallers Visites IVAM Centre Julio González 18 des.",
-    "2027 MARJAL, de Reyes Pe.",
-    "Instal·lació artística de joc Familiar Tallers IVAM Centre Julio González 19 nov.",
-    "2027 La Col·lecció de l’IVAM fins hui Col·lecció Exposició IVAM Centre Julio González 17 jun."
-   ],
-   "url": "https://www.ivam.es/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Jüdisches Museum Westfalen|Dorsten",
-   "neu_im_text": [
-    "Rabbiner David Polnauer Bern (früher Duisburg) Danke und Glückwunsch an die Freiwilligen im Jüdischen Museum Westfalen für ihre Arbeit und ihren Einsatz.",
-    "Was Sie leisten ist bemerkenswert!",
-    "Franz-Josef Kuhn, Verleger Essen You have created a museum of which you can be very proud and for which we are extraordinarily grateful.",
-    "Alison Eisendrath, Director of Collections at Chicago History Museum Chicago Es ist eine Ausstellung, die das Leben feiert!",
-    "Stefan Keim, WDR Wir brauchen solche Orte, um aus dem Blick zurück unser Heute zu gestalten und den Weg nach vorn zu wagen.",
-    "Annette Kurschus, Ratsvorsitzende der EKD ...ein hervorragender außerschulischer Lernort!"
-   ],
-   "url": "https://www.jmw-dorsten.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Jüdisches Museum Frankfurt|Frankfurt am Main",
    "neu_im_text": [
     ".2028 Chawruta - Kunst im Dialog über jüdische Existenz Kabinettpräsentation Mehr erfahren Ausstellungsvorschau Formen der Erinnerung: Benno Elkan Kabinettausstellung Mehr erfahren Aktuelle Veranstaltungen So."
@@ -507,75 +817,11 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Kunsthalle München|München",
-   "neu_im_text": [
-    "Öffnungszeiten Täglich 10–20 Uhr (auch an Sonn- und Feiertagen) Aktuell wegen Ausstellungsumbau geschlossen bis",
-    ".2026. AUSNAHMEN An jedem dritten Mittwoch des Monats ist die Ausstellung zur Afterwork bis 22 Uhr geöffnet:",
-    "Von Gaudí bis Picasso führt in die faszinierende Welt des katalanischen Modernisme und zeigt die außergewöhnliche Vielfalt einer Kunstbewegung zwischen Tradition und Moderne.",
-    "Mehr erfahren Aktuell Mi.",
-    "Öffentliche Führung Preis: € 9 zzgl.",
-    "Eintritt Treffpunkt: 1. Stock Die Münchner Volkshochschule (MVHS) bietet zu jeder Ausstellung öffentliche Führungen mit einer Dauer von 90 Minuten an."
-   ],
-   "url": "https://www.kunsthalle-muc.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Kunstmuseum Ahlen|Ahlen",
-   "neu_im_text": [
-    "von 15–18 Uhr Demnächst BEI UNS 04/01 Winterferienkurs II 10/01 Stehaufmännchen 21/01 Durch die Blume gedichtet 28/01 Zu schön, um wahr zu sein?"
-   ],
-   "url": "https://www.kunstmuseum-ahlen.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Museum Franz Gertsch|Burgdorf",
    "neu_im_text": [
     "A Papper=Worker, of the Very Highest Order 13.8.2027 – 9.1.2028 Exhibition Camille Bombois."
    ],
    "url": "https://www.kunstmuseumbern.ch/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Kunstpalast|Düsseldorf",
-   "neu_im_text": [
-    "More events Wed 23 Dec 2026 Pilates",
-    "Jörg Immendorff Thu 7 Jan 2027 Public Tour in German",
-    "Dream Machine Fri 22 Jan 2027 Public Tour in German",
-    "The GeSoLei and the Architecture of the Ehrenhof-complex Fri 22 Jan 2027 Die Musik von Studio Ghibli",
-    "Close-up Thu 18 Feb 2027 AfterWorkOut",
-    "Close-up Sat 20 Feb 2027 Chopin’s Magic"
-   ],
-   "url": "https://www.kunstpalast.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Kunstsammlungen am Theaterplatz|Chemnitz",
-   "neu_im_text": [
-    "Zu Tisch Event highlights Schloßbergmuseum Public guided tour 'Make a Wish' public guided tour on Boxing Day Please come to the Schloßbergmuseum on 26 December 2026 at",
-    "and decide for yourself which of our five exhibitions you would ...",
-    "'Make a Wish' public guided tour on Boxing Day Schloßbergmuseum Schloßbergmuseum Public guided tour 'Make a Wish' public guided tour on Boxing Day Please come to the Schloßbergmuseum on 26 December 2026 at",
-    "and decide for yourself which of our five exhibitions you would ...",
-    "Tickets Learn More : 'Make a Wish' public guided tour on Boxing Day Public guided tour Sat,",
-    "- Café Zukunft Wo ste… 167 Gestern haben wir den dritten Teil der Ausstellungsreihe 𝙈𝙖𝙝𝙡𝙯𝙚𝙞𝙩!"
-   ],
-   "url": "https://www.kunstsammlungen-chemnitz.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Landesgalerie Niederösterreich|Krems",
-   "neu_im_text": [
-    "Das sind auch die Leitmotive für das Ausstellungsprogramm.",
-    "mehr erfahren Stories © Claudia Larcher/Bildrecht Wien Lift mit Sprachfehler Wie klingt ein Auto, wenn es sich horizontal fortbewegt?"
-   ],
-   "url": "https://www.lgnoe.at/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Musée du Louvre|Paris",
-   "neu_im_text": [
-    "ée est ouvert aujourd’hui 9h00 à 21h00 Réserver un billet Préparer sa visite Réserver un billet Préparer sa visite"
-   ],
-   "url": "https://www.louvre.fr/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -599,36 +845,11 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza",
-   "neu_im_text": [],
-   "url": "https://www.mamac-nice.org/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Musée des Beaux-Arts Le Locle|Le Locle",
-   "neu_im_text": [
-    "r One Solid Time, WET : La piscine dans l’imaginaire",
-    "Conversation autour de l’exposition Les premières photographies.",
-    "Jusqu’à preuve du contraire entre Francesca Seravalle et Urs Stahel."
-   ],
-   "url": "https://www.mbal.ch/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "annexM – Megaron Athener Konzerthaus|Athen",
    "neu_im_text": [
     "By clicking \"Accept\", you consent to the use of cookies."
    ],
    "url": "https://www.megaron.gr/en/event/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Moderna Museet|Stockholm",
-   "neu_im_text": [
-    "2024–30.1 2028 The Collection Pablo Picasso, Luncheon on the Grass, 1962. Part of Pablo Picasso’s sculpture group Luncheon on the Grass.",
-    "© Succession Picasso/ Bildupphovsrätt 2026 . Christmas holidays at Moderna Museet Make the most of the holidays with art and new experiences."
-   ],
-   "url": "https://www.modernamuseet.se/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -641,42 +862,9 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Musée des Beaux-Arts Jules Chéret|Nizza",
-   "neu_im_text": [
-    "read more The Fine Arts Museum is exceptionally closed . Reopening on 23 December at",
-    "Visit Us 33 avenue des Baumettes 06000 Nice access Hours form 1 November to 30 April open daily from"
-   ],
-   "url": "https://www.musee-beaux-arts-nice.org/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Museum Abteiberg|Mönchengladbach",
-   "neu_im_text": [],
-   "url": "https://www.museum-abteiberg.de/ausstellungen/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "Museum Barberini|Potsdam",
    "neu_im_text": [],
    "url": "https://www.museum-barberini.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Museum Brandhorst|München",
-   "neu_im_text": [
-    "Das Museum Brandhorst Happy Holidays Öffnungszeiten Mehr erfahren Aktuelle Veranstaltungen Kalender Führung Führung Overview | In My Head.",
-    "Workshop Kinder & Familien Workshop Kids Factory | Ich und „Felix the cat“ Sa, 26. Dezember 2026 um"
-   ],
-   "url": "https://www.museum-brandhorst.de/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Museum Folkwang|Essen",
-   "neu_im_text": [
-    "Feiertagsöffnung: Volles Programm zum Jahreswechsel 2026/2027 Das Programm JAN/FEB/MÄR 2027 zum Download Alle News Veranstaltungen Führung Familien sprechen über Kunst – Nach Damaskus ...",
-    "Für Taube und hörende Menschen Ihr Besuch Museum Folkwang, Rampe ÖFFNUNGSZEITEN"
-   ],
-   "url": "https://www.museum-folkwang.de/de/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -693,18 +881,6 @@
    "haus": "Nationalgalerie, Außenstelle Korfu|Korfu",
    "neu_im_text": [],
    "url": "https://www.nationalgallery.gr/en/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Palazzo Strozzi|Florenz",
-   "neu_im_text": [],
-   "url": "https://www.palazzostrozzi.org/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
-   "haus": "Musée Rodin|Paris",
-   "neu_im_text": [],
-   "url": "https://www.paris.fr/evenements/"
   },
   {
    "geaendert_am": "2026-12-23",
@@ -772,12 +948,6 @@
   },
   {
    "geaendert_am": "2026-12-23",
-   "haus": "Teloglion Foundation of Arts|Thessaloniki",
-   "neu_im_text": [],
-   "url": "https://www.teloglion.gr/"
-  },
-  {
-   "geaendert_am": "2026-12-23",
    "haus": "V&A South Kensington|London",
    "neu_im_text": [],
    "url": "https://www.vam.ac.uk/whatson/2027/09/24/"
@@ -813,14 +983,6 @@
     "Location: Level 2 Wildwood: Plan your visit Free display: Until 21 January 2027 PLATFORM: Simone Brewster PLATFORM is an annual display dedicated to showcasing contemporary design practice."
    ],
    "url": "https://designmuseum.org/exhibitions"
-  },
-  {
-   "geaendert_am": "2026-12-22",
-   "haus": "Dommuseum Frankfurt|Frankfurt am Main",
-   "neu_im_text": [
-    "Orgelführung Nächste Termine: 18. Dezember, 15 Uhr (Ausgebucht!), 29. Januar, 15 Uhr."
-   ],
-   "url": "https://dommuseum-frankfurt.de/"
   },
   {
    "geaendert_am": "2026-12-22",
@@ -867,23 +1029,9 @@
   },
   {
    "geaendert_am": "2026-12-22",
-   "haus": "Leica Gallery Porto|Porto",
-   "neu_im_text": [],
-   "url": "https://leica-camera.com/en-US/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
    "haus": "OGR Torino|Turin",
    "neu_im_text": [],
    "url": "https://ogrtorino.it/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
-   "haus": "Staatliche Antikensammlungen|München",
-   "neu_im_text": [
-    "und die Antike (verlängert) Sammeln mit Stil."
-   ],
-   "url": "https://www.antike-am-koenigsplatz.mwn.de/"
   },
   {
    "geaendert_am": "2026-12-22",
@@ -930,15 +1078,6 @@
     "Henri Cartier-Bresson Book your ticket EXHIBITION-RELATED EVENTS Discover our lecture series EXHIBITION-RELATED EVENTS Explore the exhibition through music!"
    ],
    "url": "https://www.caumont-centredart.com/en/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
-   "haus": "Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)|Genf",
-   "neu_im_text": [
-    "Rencontres de la photographie L’image en question.",
-    "Rencontres de la photographie Centre de la photographie Genève Maison de l'enfance et de l'adolescence 03 February–08 April 2027 Exhibition Sonia Celma."
-   ],
-   "url": "https://www.centrephotogeneve.ch/"
   },
   {
    "geaendert_am": "2026-12-22",
@@ -1007,17 +1146,6 @@
   },
   {
    "geaendert_am": "2026-12-22",
-   "haus": "Landesmuseum Mainz|Mainz",
-   "neu_im_text": [
-    "Veranstaltungsprogramm Januar bis April 2027 PDF-Datei herunterladen | Flipbook öffnen © Stephan Dinges",
-    "| Landesmuseum Mainz KiM - Kunst in der Mittagspause Kurzführung Mehr erfahren © GDKE, LMM",
-    "| Landesmuseum Mainz Workshop für Erwachsene: Menschen im Mittelpunkt Kurzführung und Workshop zur Ausstellung \"Friedemann Hahn sieht Vincent van Gogh\" Mehr erfahren",
-    "| Landesmuseum Mainz Konzert der Villa Musica Beethoven Klavierzyklus II Mehr erfahren 1 2 3 4 5 6 7"
-   ],
-   "url": "https://www.landesmuseum-mainz.de/veranstaltungen/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
    "haus": "Ernst Leitz Museum|Wetzlar",
    "neu_im_text": [],
    "url": "https://www.leicawelt.com/en/exhibitions"
@@ -1038,12 +1166,6 @@
   },
   {
    "geaendert_am": "2026-12-22",
-   "haus": "Liebieghaus Skulpturensammlung|Frankfurt am Main",
-   "neu_im_text": [],
-   "url": "https://www.liebieghaus.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
    "haus": "Mart|Rovereto",
    "neu_im_text": [],
    "url": "https://www.mart.tn.it/mostre-in-corso"
@@ -1053,14 +1175,6 @@
    "haus": "MAXXI|Rom",
    "neu_im_text": [],
    "url": "https://www.maxxi.art/events/categories/mostre/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
-   "haus": "Museum Kunst der Westküste|Alkersum/Föhr",
-   "neu_im_text": [
-    "Artist Talk mit Nicole Ahland Eine spannende Gelegenheit, mehr über die ausgestellten Fotografien zu erfahren und die Künstlerin persönlich kennenzulernen."
-   ],
-   "url": "https://www.mkdw.de/"
   },
   {
    "geaendert_am": "2026-12-22",
@@ -1082,12 +1196,6 @@
   },
   {
    "geaendert_am": "2026-12-22",
-   "haus": "Museo di Roma – Palazzo Braschi|Rom",
-   "neu_im_text": [],
-   "url": "https://www.museodiroma.it/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
    "haus": "Nasjonalmuseet|Oslo",
    "neu_im_text": [
     "Ole Jørgen Ness 3 December 2026–28 March 2027 The National Museum Exhibition The Pillars 2025—2026 The National Museum"
@@ -1104,25 +1212,9 @@
   },
   {
    "geaendert_am": "2026-12-22",
-   "haus": "Neues Museum Nürnberg|Nürnberg",
-   "neu_im_text": [
-    ".2026 Plan a visit today open",
-    "am– pm Plan a visit design connects What design can achieve today open today from",
-    "pm further program Buy online ticket Or an annual pass?"
-   ],
-   "url": "https://www.nmn.de/en/program/ausstellungen/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
    "haus": "Palazzo Reale|Mailand",
    "neu_im_text": [],
    "url": "https://www.palazzorealemilano.it/"
-  },
-  {
-   "geaendert_am": "2026-12-22",
-   "haus": "Pinakothek der Moderne (Staatliche Graphische Sammlung)|München",
-   "neu_im_text": [],
-   "url": "https://www.pinakothek-der-moderne.de/en/"
   },
   {
    "geaendert_am": "2026-12-22",
@@ -1237,19 +1329,6 @@
   },
   {
    "geaendert_am": "2026-12-21",
-   "haus": "Kunsthalle Tübingen|Tübingen",
-   "neu_im_text": [
-    "Present Perfect und die gezeigten Werke.",
-    "Beim gemeinsamen Kaffee und Kuchen im CAFÉ KUNSTHALLE tauschen Sie sich in entspannter Atmosphäre über den Kunstnachmittag in der Kunsthalle aus.",
-    "Ein Genuss für alle Sinne!",
-    "more Teilnahmegebühr: 16 € (inkl.",
-    "Eintritt) ab 3 Teilnehmer*innen Bitte beachten Sie, dass die Kosten für den Café-Besuch nicht im Eintritt inbegriffen sind.",
-    "nach Voranmeldung info@kunsthalle-tuebingen.de oder telefonisch von Montag–Freitag (vormittags 9–12 Uhr) unter +49 (0)7071 9691 12; keine Anmeldungen von Gruppen möglich Friday, 25 December"
-   ],
-   "url": "https://kunsthalle-tuebingen.de/en/"
-  },
-  {
-   "geaendert_am": "2026-12-21",
    "haus": "Ludwig Museum|Koblenz",
    "neu_im_text": [
     "3.1. Sunday Sun Public guided tour 3 pm 8.1. Friday Fri „Remix the colours!“ 2-4 pm 9.1. Saturday Sat Paper Cut – Encounter between the Ludwig collection and the scalpel",
@@ -1270,24 +1349,6 @@
    "haus": "Grand Palais|Paris",
    "neu_im_text": [],
    "url": "https://www.grandpalais.fr/fr/programme?typeEvent=exposition"
-  },
-  {
-   "geaendert_am": "2026-12-21",
-   "haus": "Historisches Museum Bielefeld|Bielefeld",
-   "neu_im_text": [
-    ". geschlossen Veranstaltungen Urban Sketching – Museums Edition 27 Dezember um",
-    "Laute Stunden Sonntag, Januar 3, 2027 um"
-   ],
-   "url": "https://www.historisches-museum-bielefeld.de/"
-  },
-  {
-   "geaendert_am": "2026-12-21",
-   "haus": "Kunsthaus Nürnberg|Nürnberg",
-   "neu_im_text": [
-    "Remember your self dancing showing - ein Zwischenstand So /",
-    "Kunsthaus Kunsthaus Das Kunsthaus trauert um Hannes Heer und Katharina Kohl Beide Künstler:innen verbindet eine intensive Zusammenarbeit durch vergangene Ausstellungsprojekte mit dem Haus."
-   ],
-   "url": "https://www.kunstkulturquartier.de/kunsthaus/"
   },
   {
    "geaendert_am": "2026-12-21",
@@ -1398,12 +1459,6 @@
     "November 21, 2026—January 16, 2027 Esther Schipper, Seoul Upcoming exhibitions 1977–2027–2077 Consortium Museum."
    ],
    "url": "https://www.estherschipper.com/exhibitions/"
-  },
-  {
-   "geaendert_am": "2026-12-20",
-   "haus": "Kunsthistorisches Museum|Wien",
-   "neu_im_text": [],
-   "url": "https://www.khm.at/"
   },
   {
    "geaendert_am": "2026-12-20",
@@ -1628,12 +1683,6 @@
    "url": "https://www.scuderiequirinale.it/"
   },
   {
-   "geaendert_am": "2026-12-19",
-   "haus": "Whitechapel Gallery|London",
-   "neu_im_text": [],
-   "url": "https://www.whitechapelgallery.org/"
-  },
-  {
    "geaendert_am": "2026-12-18",
    "haus": "Galerie Karsten Greve|Köln",
    "neu_im_text": [
@@ -1674,14 +1723,6 @@
    "haus": "Van der Grinten Galerie|Düsseldorf",
    "neu_im_text": [],
    "url": "https://vandergrintengalerie.com/en/"
-  },
-  {
-   "geaendert_am": "2026-12-18",
-   "haus": "Weserburg Museum für moderne Kunst|Bremen",
-   "neu_im_text": [
-    "seum für moderne Kunst Teerhof 20 28199 Bremen Germany Hours: Tuesday –Sunday 11am–6pm weserburg.de"
-   ],
-   "url": "https://www.e-flux.com/announcements/6784948/"
   },
   {
    "geaendert_am": "2026-12-18",
@@ -1741,15 +1782,6 @@
     "Ausstellungen Besuch planen 20. : Live-Podcast-Folge Franko-viel Ticket 8€"
    ],
    "url": "https://www.museum-re.de/"
-  },
-  {
-   "geaendert_am": "2026-12-18",
-   "haus": "Archäologisches Nationalmuseum|Athen",
-   "neu_im_text": [
-    "Season's Greetings ...and peace on earth Loading....",
-    "p.m, Professor Michael […]"
-   ],
-   "url": "https://www.namuseum.gr/en/"
   },
   {
    "geaendert_am": "2026-12-18",
@@ -1958,14 +1990,6 @@
   },
   {
    "geaendert_am": "2026-12-16",
-   "haus": "Galerie Anita Beckers|Frankfurt am Main",
-   "neu_im_text": [
-    "Christiane Feser Wendungen"
-   ],
-   "url": "https://galerie-beckers.com/exhibitions/"
-  },
-  {
-   "geaendert_am": "2026-12-16",
    "haus": "Kumu|Tallinn",
    "neu_im_text": [
     "Kuraatorituur peredele näitusel „Kes kardab emadust?“",
@@ -1986,14 +2010,6 @@
     "The Desire to Draw Date From 19 Jun."
    ],
    "url": "https://museemaillol.com/exhibitions/"
-  },
-  {
-   "geaendert_am": "2026-12-16",
-   "haus": "Kulturstiftung Basel H. Geiger|Basel",
-   "neu_im_text": [
-    "Eintritt frei Vorschau..."
-   ],
-   "url": "https://www.kbhg.ch/"
   },
   {
    "geaendert_am": "2026-12-16",
@@ -2336,23 +2352,9 @@
     "Wechselnde Sonderausstellungen ergänzen die ständigen Präsentationen."
    ],
    "url": "https://www.museum-ratingen.de/"
-  },
-  {
-   "geaendert_am": "2026-12-10",
-   "haus": "Galerie Templon (rue du Grenier Saint-Lazare)|Paris",
-   "neu_im_text": [],
-   "url": "https://www.templon.com/"
   }
  ],
  "links_pruefen": [
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Alte Pinakothek|München",
-   "titel": "Liaisons françaises. Französische Malerei in Bayern",
-   "url": "https://www.pinakothek.de/"
-  },
   {
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
@@ -2408,6 +2410,14 @@
    "haus": "CAM – Centro de Arte Moderna Gulbenkian|Lissabon",
    "titel": "The Exhibition of a Dream",
    "url": "https://gulbenkian.pt/"
+  },
+  {
+   "gruende": [
+    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
+   ],
+   "haus": "Camera Austria|Graz",
+   "titel": "Seiichi Furuya. Mémoires",
+   "url": "https://camera-austria.at/"
   },
   {
    "gruende": [
@@ -2488,14 +2498,6 @@
    "haus": "Deutsche Börse Photography Foundation (The Cube)|Eschborn",
    "titel": "Jamel Shabazz. New York Vibes",
    "url": "https://www.deutscheboersephotographyfoundation.org/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Diverse Orte|Arles",
-   "titel": "Les Rencontres d'Arles 2027 (58. Ausgabe, Fotofestival)",
-   "url": "https://www.rencontres-arles.com/"
   },
   {
    "gruende": [
@@ -2837,14 +2839,6 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Kunsthistorisches Museum|Wien",
-   "titel": "Bernini – Maler und Bildhauer",
-   "url": "https://www.khm.at/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Kunstmuseum Ahlen|Ahlen",
    "titel": "Anna und Bernhard Blume im Dialog mit zeitgenössischer Videokunst",
    "url": "https://www.kunstmuseum-ahlen.de/"
@@ -2861,22 +2855,6 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Kunstpalast|Düsseldorf",
-   "titel": "Jörg Immendorff. Retrospektive",
-   "url": "https://www.kunstpalast.de/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Kunstsammlung NRW|Düsseldorf",
-   "titel": "Alice Neel",
-   "url": "https://www.kunstsammlung.de/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Langen Foundation (Raketenstation Hombroich)|Neuss",
    "titel": "Alexandra Bircken: Silver Lining",
    "url": "https://www.langenfoundation.de/"
@@ -2888,14 +2866,6 @@
    "haus": "Lehmbruck Museum|Duisburg",
    "titel": "Meisterwerke des Expressionismus",
    "url": "https://lehmbruckmuseum.de/de/"
-  },
-  {
-   "gruende": [
-    "auf der Seite kommt kein Stichwort aus dem Titel vor (richard, schabetsberger, echo)"
-   ],
-   "haus": "Leica Galerie Salzburg|Salzburg",
-   "titel": "Richard Schabetsberger. See the Echo",
-   "url": "https://leica-camera.com/de-DE/leica-galleries-program"
   },
   {
    "gruende": [
@@ -2920,14 +2890,6 @@
    "haus": "MOMEM – Museum of Modern Electronic Music|Frankfurt am Main",
    "titel": "Katja Ruge. To See a Beat. To Hear a Moment",
    "url": "https://momem.org/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "MUDEC|Mailand",
-   "titel": "Matisse. Il mondo in una stanza",
-   "url": "https://www.mudec.it/"
   },
   {
    "gruende": [
@@ -2963,43 +2925,11 @@
   },
   {
    "gruende": [
-    "auf der Seite kommt kein Stichwort aus dem Titel vor (nicolas, party)"
-   ],
-   "haus": "Mauritshuis|Den Haag",
-   "titel": "Nicolas Party",
-   "url": "https://www.mauritshuis.nl/en/what-s-on/exhibitions"
-  },
-  {
-   "gruende": [
     "auf der Seite kommt kein Stichwort aus dem Titel vor (antwerpener, sechs)"
    ],
    "haus": "MoMu – Modemuseum Antwerpen|Antwerpen",
    "titel": "Die Antwerpener Sechs",
    "url": "https://www.momu.be/en/exhibitions/the-antwerp-six"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Museo Nacional Thyssen-Bornemisza|Madrid",
-   "titel": "Das freudsche Universum von Dalí",
-   "url": "https://www.museothyssen.org/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Museum Barberini|Potsdam",
-   "titel": "Die Impressionisten. Monet, Morisot, Renoir und ihr Netzwerk",
-   "url": "https://www.museum-barberini.de/en/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Museum Frieder Burda|Baden-Baden",
-   "titel": "Simon Hantaï: Unfolding Color",
-   "url": "https://www.museum-frieder-burda.de/?lang=eng"
   },
   {
    "gruende": [
@@ -3043,14 +2973,6 @@
   },
   {
    "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Museum Ostwall im Dortmunder U|Dortmund",
-   "titel": "Nezaket Ekici. Was bleibt, was wird (MO_Kunstpreis 2026)",
-   "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html"
-  },
-  {
-   "gruende": [
     "auf der Seite kommt kein Stichwort aus dem Titel vor (elger, esser, tempus, pingendi)"
    ],
    "haus": "Museum Ratingen|Ratingen",
@@ -3067,27 +2989,11 @@
   },
   {
    "gruende": [
-    "auf der Seite kommt kein Stichwort aus dem Titel vor (meisterwerke, chinesischen, lackkunst)"
-   ],
-   "haus": "Museum Rietberg|Zürich",
-   "titel": "Rot – Meisterwerke der chinesischen Lackkunst",
-   "url": "https://rietberg.ch/en/exhibitions/red"
-  },
-  {
-   "gruende": [
     "auf der Seite kommt kein Stichwort aus dem Titel vor (ordnung, leben, konstruktive, heute)"
    ],
    "haus": "Museum Ritter|Waldenbuch",
    "titel": "Zwischen Ordnung und Leben. Konstruktive Kunst heute",
    "url": "https://www.museum-ritter.de/en/inhalt/ausstellungen/preview/between-order-and-life-constructive-art-today2510206-18042027.html"
-  },
-  {
-   "gruende": [
-    "auf der Seite kommt kein Stichwort aus dem Titel vor (neugier, fluss, salzburger, aufbruch)"
-   ],
-   "haus": "Museum der Moderne Salzburg|Salzburg",
-   "titel": "Neugier im Fluss. Salzburger Kunst zwischen Aufbruch und Erinnerung",
-   "url": "https://www.museumdermoderne.at/en/exhibitions/detail/neugier-im-fluss-salzburger-kunst-zwischen-aufbruch-und-erinnerung/"
   },
   {
    "gruende": [
@@ -3131,13 +3037,28 @@
   },
   {
    "gruende": [
-    "fremde Adresse (mam.paris.fr), Website des Hauses ist parismusees.paris.fr",
+    "fremde Adresse (parismusees.paris.fr), Website des Hauses ist mam.paris.fr"
+   ],
+   "haus": "Musée d'Art Moderne de Paris|Paris",
+   "titel": "Kerry James Marshall. The Histories",
+   "url": "https://www.parismusees.paris.fr/en/exposition/kerry-james-marshall"
+  },
+  {
+   "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite",
     "sieht aus wie eine Ticket- oder Shopseite"
    ],
    "haus": "Musée d'Art Moderne de Paris|Paris",
    "titel": "Leonor Fini",
    "url": "https://www.mam.paris.fr/"
+  },
+  {
+   "gruende": [
+    "fremde Adresse (parismusees.paris.fr), Website des Hauses ist mam.paris.fr"
+   ],
+   "haus": "Musée d'Art Moderne de Paris|Paris",
+   "titel": "Simone Fattal. Des villes au fond d'un lac",
+   "url": "https://www.parismusees.paris.fr/fr/exposition/simone-fattal"
   },
   {
    "gruende": [
@@ -3183,14 +3104,6 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Musée national Picasso|Paris",
-   "titel": "La Collection: Revoir Picasso",
-   "url": "https://www.museepicassoparis.fr/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Mönchehaus Museum|Goslar",
    "titel": "Gabriele Stötzer. VERbunden (Kaiserring der Stadt Goslar 2026)",
    "url": "https://www.moenchehaus.de/"
@@ -3231,22 +3144,6 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Palazzo Blu|Pisa",
-   "titel": "Edward Hopper",
-   "url": "https://palazzoblu.it/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "Palazzo Bonaparte|Rom",
-   "titel": "Kandinsky",
-   "url": "https://www.mostrepalazzobonaparte.it/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Palazzo Ducale|Genua",
    "titel": "Renoir, Monet, Toulouse-Lautrec, Cézanne – Sammlung Scharf",
    "url": "https://palazzoducale.genova.it/"
@@ -3263,25 +3160,9 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Palazzo Strozzi|Florenz",
-   "titel": "Basquiat. In Italian",
-   "url": "https://www.palazzostrozzi.org/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Persons Projects|Berlin",
    "titel": "Nothing Quite Happens (Zofia Kulik, KwieKulik, Katarzyna Kozyra, Janne Lehtinen, Paweł Książek)",
    "url": "https://www.personsprojects.com/"
-  },
-  {
-   "gruende": [
-    "sieht aus wie eine Ticket- oder Shopseite"
-   ],
-   "haus": "Petit Palais|Paris",
-   "titel": "Eva Gonzalès. Parcours d'une artiste libre",
-   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales"
   },
   {
    "gruende": [
@@ -3311,14 +3192,6 @@
    "gruende": [
     "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
    ],
-   "haus": "Rencontres d'Arles|Arles",
-   "titel": "Un imaginaire révélé. Photographie et archéologie au Louvre 1839–2026 (Rencontres d'Arles)",
-   "url": "https://www.rencontres-arles.com/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
    "haus": "Ruhr Museum|Essen",
    "titel": "Brigitte Kraemer. Wie man lebt – wo man lebt",
    "url": "https://www.ruhrmuseum.de/"
@@ -3338,22 +3211,6 @@
    "haus": "Schauwerk Sindelfingen|Sindelfingen",
    "titel": "Anatomy of Presence (Caccuri, Koch, Oliveira)",
    "url": "https://www.schauwerk-sindelfingen.de/"
-  },
-  {
-   "gruende": [
-    "fremde Adresse (hannover.de), Website des Hauses ist sprengel-museum.de"
-   ],
-   "haus": "Sprengel Museum|Hannover",
-   "titel": "Hannes Malte Mahler. Retrospektive",
-   "url": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Hannes-Malte-Mahler-Retrospektive"
-  },
-  {
-   "gruende": [
-    "fremde Adresse (hannover.de), Website des Hauses ist sprengel-museum.de"
-   ],
-   "haus": "Sprengel Museum|Hannover",
-   "titel": "Kurt Schwitters Preis 2026: Nevin Aladağ",
-   "url": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Sprengel-Museum/Kurt-Schwitters-Preis-Nevin-Alada%C4%9F"
   },
   {
    "gruende": [
@@ -3418,14 +3275,6 @@
    "haus": "Textilmuseum St. Gallen|St. Gallen",
    "titel": "Barbara Davatz. Porträt einer Schweizer Firma & Mise en Scène. Modefotografie von der Belle Époque bis heute",
    "url": "https://www.textilmuseum.ch/"
-  },
-  {
-   "gruende": [
-    "führt nur auf die Startseite, nicht auf die Ausstellungsseite"
-   ],
-   "haus": "The National Gallery|London",
-   "titel": "Piero della Francesca",
-   "url": "https://www.nationalgallery.org.uk/"
   },
   {
    "gruende": [
@@ -3516,13 +3365,13 @@
    "url": "https://skulptur-projekte.de/en/"
   }
  ],
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "tote_links": [
   {
    "ausstellungen": [
     "Napoli tra i Borbone e la Belle Époque. Arte e impresa, nascita di una capitale moderna"
    ],
-   "fehlschlaege": 12,
+   "fehlschlaege": 13,
    "status": "verbindung",
    "url": "https://capodimonte.cultura.gov.it/apre-la-mostra-napoli-tra-i-borbone-e-la-belle-epoque-arte-e-impresa-nascita-di-una-capitale-moderna/"
   },
@@ -3530,23 +3379,15 @@
    "ausstellungen": [
     "Simone Kappeler. nature vivante"
    ],
-   "fehlschlaege": 5,
+   "fehlschlaege": 6,
    "status": "verbindung",
    "url": "https://kunstmuseum.tg.ch/de/sammlung/ausstellungen/ausstellung.html/7912/exhibition/155"
   },
   {
    "ausstellungen": [
-    "Anselm Kiefer: Die sieben Himmelspaläste (I Sette Palazzi Celesti)"
-   ],
-   "fehlschlaege": 3,
-   "status": "zeitueberschreitung",
-   "url": "https://pirellihangarbicocca.org/en/anselm-kiefer/"
-  },
-  {
-   "ausstellungen": [
     "Carlos Bunga"
    ],
-   "fehlschlaege": 8,
+   "fehlschlaege": 9,
    "status": "zeitueberschreitung",
    "url": "https://pirellihangarbicocca.org/en/exhibition/carlos-bunga/"
   },
@@ -3554,7 +3395,7 @@
    "ausstellungen": [
     "Hicham Berrada"
    ],
-   "fehlschlaege": 8,
+   "fehlschlaege": 9,
    "status": "zeitueberschreitung",
    "url": "https://pirellihangarbicocca.org/en/exhibition/hicham-berrada/"
   },
@@ -3562,7 +3403,7 @@
    "ausstellungen": [
     "Janet Cardiff & George Bures Miller"
    ],
-   "fehlschlaege": 8,
+   "fehlschlaege": 9,
    "status": "zeitueberschreitung",
    "url": "https://pirellihangarbicocca.org/en/exhibition/janet-cardiff-george-bures-miller/"
   },
@@ -3570,7 +3411,7 @@
    "ausstellungen": [
     "Aki Sasamoto: XYZ"
    ],
-   "fehlschlaege": 9,
+   "fehlschlaege": 10,
    "status": "zeitueberschreitung",
    "url": "https://pirellihangarbicocca.org/mostra/aki-sasamoto/"
   },
@@ -3578,17 +3419,17 @@
    "ausstellungen": [
     "Luciano Fabro. Abitare lo spazio"
    ],
-   "fehlschlaege": 8,
+   "fehlschlaege": 9,
    "status": "zeitueberschreitung",
    "url": "https://pirellihangarbicocca.org/mostra/luciano-fabro/"
   },
   {
    "ausstellungen": [
-    "Inji Efflatoun: The Poetics of Justice"
+    "Falsche Wahrheiten"
    ],
-   "fehlschlaege": 6,
-   "status": 404,
-   "url": "https://www.whitechapelgallery.org/?p=61131"
+   "fehlschlaege": 2,
+   "status": "verbindung",
+   "url": "https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten"
   }
  ],
  "uebersicht_unerreichbar": [
@@ -3628,11 +3469,6 @@
    "url": "https://agenda500.barcelona.cat/en/detall/"
   },
   {
-   "haus": "Camera Austria|Graz",
-   "status": "verbindung",
-   "url": "https://camera-austria.at/"
-  },
-  {
    "haus": "Deutsches Architekturmuseum (DAM)|Frankfurt am Main",
    "status": 404,
    "url": "https://dam-online.de/en/veranstaltungen/category/"
@@ -3651,11 +3487,6 @@
    "haus": "Fotografiska Berlin|Berlin",
    "status": 404,
    "url": "https://berlin.fotografiska.com/de/exhibitions"
-  },
-  {
-   "haus": "Galerie Karsten Greve|Köln",
-   "status": "zeitueberschreitung",
-   "url": "https://galerie-karsten-greve.com/en/exhibitions/"
   },
   {
    "haus": "Galleria Borghese|Rom",
@@ -3703,6 +3534,11 @@
    "url": "https://luma.org/hubfs/"
   },
   {
+   "haus": "LVR-LandesMuseum Bonn|Bonn",
+   "status": "verbindung",
+   "url": "https://landesmuseum-bonn.lvr.de/"
+  },
+  {
    "haus": "Liebermann-Villa am Wannsee|Berlin",
    "status": 410,
    "url": "https://www.berlin.de/en/tickets/exhibitions/"
@@ -3718,11 +3554,6 @@
    "url": "https://www.momus.gr/en/museum/"
   },
   {
-   "haus": "Museo Nacional Thyssen-Bornemisza|Madrid",
-   "status": 405,
-   "url": "https://www.museothyssen.org/en/node/"
-  },
-  {
    "haus": "Museo e Real Bosco di Capodimonte|Neapel",
    "status": "verbindung",
    "url": "https://capodimonte.cultura.gov.it/"
@@ -3736,11 +3567,6 @@
    "haus": "Museum Georg Schäfer|Schweinfurt",
    "status": 404,
    "url": "https://www.museumgeorgschaefer.de/Ausstellungen/"
-  },
-  {
-   "haus": "Museum Rietberg|Zürich",
-   "status": 404,
-   "url": "https://www.museums.ch/it/visita-al-museo/musei/mostre/"
   },
   {
    "haus": "Museum of Contemporary Art (Goulandris Foundation)|Andros",
@@ -3768,14 +3594,14 @@
    "url": "https://pirellihangarbicocca.org/en/exhibitions/upcoming/"
   },
   {
+   "haus": "Rencontres d'Arles|Arles",
+   "status": "verbindung",
+   "url": "https://www.rencontres-arles.com/"
+  },
+  {
    "haus": "Rijksmuseum|Amsterdam",
    "status": 404,
    "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/"
-  },
-  {
-   "haus": "Situation Kunst (für Max Imdahl)|Bochum",
-   "status": 404,
-   "url": "https://situation-kunst.de/fileadmin/Redaktion/Presse/Zerfallende_Wirklichkeiten/"
   },
   {
    "haus": "Stedelijk Museum|Amsterdam",
@@ -4042,17 +3868,6 @@
    "url": "https://ropac.net/exhibitions/821-miquel-barcelo-oeuvres-recentes.-peinture.-ceramique.-aquarelle./"
   },
   {
-   "adresse": null,
-   "ende": "2027-03-29",
-   "gefunden_auf": "https://www.belvedere.at/carlone-contemporary-asta-groeting",
-   "haus": null,
-   "ort": null,
-   "start": "2026-09-24",
-   "titel": "CARLONE CONTEMPORARY: Asta Gröting",
-   "typ": "ExhibitionEvent",
-   "url": "https://www.belvedere.at/carlone-contemporary-asta-groeting"
-  },
-  {
    "adresse": "Rathausplatz 2, 25899, Niebüll",
    "ende": "2027-03-07",
    "gefunden_auf": "https://www.haizmann-museum.de/termin/image-and-gesture/",
@@ -4128,6 +3943,17 @@
    "titel": "Vallotton",
    "typ": "Event",
    "url": "https://www.musee-jacquemart-andre.com/fr/vallotton"
+  },
+  {
+   "adresse": "Paseo del Prado, 8, 28014, Madrid",
+   "ende": "2027-01-24",
+   "gefunden_auf": "https://www.museothyssen.org/en/exhibitions/freudian-universe-dali",
+   "haus": null,
+   "ort": "Temporary exhibition rooms, level 0",
+   "start": "2026-10-20",
+   "titel": "The Freudian Universe of Dalí",
+   "typ": "Event",
+   "url": "https://www.museothyssen.org/en/exhibitions/freudian-universe-dali"
   },
   {
    "adresse": "2 rue de Viarmes, 75001, Paris",
@@ -4230,7 +4056,7 @@
   },
   {
    "adresse": null,
-   "ende": "2026-12-30",
+   "ende": "2027-01-30",
    "gefunden_auf": "https://www.castellodirivoli.org/eventi/?ical=1",
    "haus": null,
    "ort": null,
@@ -4242,29 +4068,17 @@
  ],
  "weiterleitungen": [
   {
-   "neu": "https://jeudepaume.org/en/press-room/",
-   "url": "https://jeudepaume.org/en/?p=294"
+   "neu": "https://www.albertina.at/albertina-modern/ausstellungen/aboriginal-art/",
+   "url": "https://www.albertina.at/albertina-modern/ausstellungen/down-under/"
   },
   {
-   "neu": "https://situation-kunst.de/ausstellungen-sammlungen/zerfallende-wirklichkeiten/",
-   "url": "https://situation-kunst.de/ausstellungen/ausstellungen-2026/zerfallende-wirklichkeiten-jaap-van-den-ende-ralph-fleck-caroline-von-grone"
-  },
-  {
-   "neu": "https://www.aestiftung.de/ausstellungen/aktuell/oliver-ullrich-twisted-landscape/",
-   "url": "https://www.aestiftung.de/ausstellungen/oliver-ullrich-twisted-landscape/"
-  },
-  {
-   "neu": "https://www.dortmund.de/",
-   "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_144472.html"
-  },
-  {
-   "neu": "https://www.nationalgallery.gr/en/announcements/june-at-the-national-gallery-alexandros-soutsos-museum/",
-   "url": "https://www.nationalgallery.gr/en/?p=251342"
+   "neu": "https://www.kunstpalast.de/en/event/immendorff/",
+   "url": "https://www.kunstpalast.de/en/event/jorg-immendorff/"
   }
  ],
  "zahlen": {
   "feeds": 17,
-  "links": 742,
-  "uebersichten": 435
+  "links": 739,
+  "uebersichten": 437
  }
 }
