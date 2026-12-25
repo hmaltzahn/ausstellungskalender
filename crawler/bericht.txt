@@ -1,66 +1,122 @@
-BERICHT DES ÄNDERUNGSWÄCHTERS, Stand 2026-12-24
+BERICHT DES ÄNDERUNGSWÄCHTERS, Stand 2026-12-25
 Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
 
-1. GEÄNDERTE AUSSTELLUNGSSEITEN (letzte 16 Tage): 274
+1. GEÄNDERTE AUSSTELLUNGSSEITEN (letzte 16 Tage): 277
+   - Muzeum Sztuki Nowoczesnej|Warschau | https://artmuseum.pl/program | geändert am 2026-12-25
+       neu: .2026– .2027 Zobacz wszystkie piątek, 25 grudnia Wystawa
+       neu: Fiord czwartek, 31 grudnia Wystawa
+   - Photo Elysée|Lausanne | https://elysee.ch/ | geändert am 2026-12-25
+   - Gagosian Athen|Athen | https://gagosian.com/exhibitions/ | geändert am 2026-12-25
+   - Jeu de Paume|Paris | https://jeudepaume.org/en/ | geändert am 2026-12-25
+   - Jeu de Paume – Tours|Tours | https://jeudepaume.org/en/whatson/?lieu=57 | geändert am 2026-12-25
+   - KMSKA|Antwerpen | https://kmska.be/en/overview/exhibitions | geändert am 2026-12-25
+       neu: Window on Infinity 11 April 2026 – 30 August 2026 A Red that Sings.
+       neu: Enchanting Modernism 20 October 2023 – 21 January 2024 Turning Heads 15 November 2025 – 22 February 2026 Magritte.
+       neu: La ligne de vie 23 May 2026 – 20 September 2026 Antony Gormley.
+       neu: Infinite Imagination 29 May 2025 – 7 September 2025 Trailblazers of the Abstract.
+   - Kunsthaus Zürich|Zürich | https://kunsthaus.ch/en/besuch-planen/ | geändert am 2026-12-25
+       neu: Ausgewählte Werke der Sammlung Der ideale Einstieg in die Ausstellung Free Places: 10 Guided Tour Sun
+       neu: Malfluss = Lebensfluss Der ideale Einstieg in die Ausstellung Free Places: 8 Guided Tour Thu 7.1.
+       neu: Malfluss = Lebensfluss Der ideale Einstieg in die Ausstellung Free Places: 19 Guided Tour Wed 13.1.
+       neu: Guided Tour Pipilotti Rist Lichtkunst für den Heimplatz Free Places: 18 Guided Tour Fri 15.1.
+   - Marta Herford|Herford | https://marta-herford.de/en/ausstellungen/ | geändert am 2026-12-25
+       neu: Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more closed today, open again tomorrow from 11 AM Accompanying program No accompanying programme will take place today.
+   - Museum der bildenden Künste|Leipzig | https://mdbk.de/ausstellungen/ | geändert am 2026-12-25
+       neu: .2021 Archiv 2021 Sammlung im Blick: Zeitgenössische Kunst aus Leipzig
+       neu: .2021 Im MdbK bildet die aktuelle Kunstentwicklung aus Leipzig einen wichtigen Schwerpunkt im Sammlungsbereich der Zeitgenössischen Kunst.
+       neu: Archiv 2021 1950–1980. Fotografie aus Leipzig
+       neu: .2021 Die Ausstellung ist zugleich eine Bildgeschichte der Stadt und eine Geschichte der Fotografie auf dem Weg zu künstlerischer Eigenständigkeit – erzählt am Beispiel ausgewählter Fotografien von Ursula Arnold, F.O.
+   - Musée Bonnard|Le Cannet | https://museebonnard.fr/ | geändert am 2026-12-25
+       neu: Y aller ! L'actualité en direct Musée Bonnard 13 heures il y a Photo View on
+       neu: r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 1 semaine il y a Et vous devant quelle oeuvre poseriez-vous?
+       neu: r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 1 semaine il y a Ce Soir #conference animée par une médiatrice du Musée Bonnard ...
+   - Kunsthalle Vogelmann|Heilbronn | https://museen.heilbronn.de/ | geändert am 2026-12-25
+       neu: KH/ NU Bar Café Öffnungszeiten VORRÜBERGEHEND GESCHLOSSEN ! Fr
+   - Nederlands Fotomuseum|Rotterdam | https://nederlandsfotomuseum.nl/en/ | geändert am 2026-12-25
+   - Thaddaeus Ropac (Villa Kast)|Salzburg | https://ropac.net/exhibitions/ | geändert am 2026-12-25
+   - Situation Kunst (für Max Imdahl)|Bochum | https://situation-kunst.de/ausstellungen/wechselausstellungen/ | geändert am 2026-12-25
+       neu: SK1 SK2 Öffentliche Führung: Licht /Raum Öffentliche Führung Standort SK1 SK2 Kategorie Öffentliche Führung Licht erschafft eigene Räume und macht sie erfahrbar.
+   - Musée Picasso (Château Grimaldi)|Antibes | https://www.antibes-juanlespins.com/ | geändert am 2026-12-25
+       neu: Grands Événements, Gratuit Illuminations de Noël Le 26 déc.
+       neu: Manifestations sportives et Jeux Championnat de France Elite 2 - Antibes Sharks vs Levallois Le 28 déc.
+       neu: Enfants, Gratuit Parade de peluches Tous les événements antibes à la carte Installations sportives, lieux culturels, patrimoine, loisirs, services publics, mobilité...
+   - Palazzo Pepoli|Bologna | https://www.arte.it/calendario-arte/2027/02/ | geändert am 2026-12-25
+       neu: Domus, Domo Dal 27 Novembre 2026 al 28 Febbraio 2027 Firenze | Museo Novecento Orlando dopo Orlando.
+       neu: Esercizi di riscrittura Dal 27 Novembre 2026 al 16 Maggio 2027 Milano | Museo Bagatti Valsecchi Trama e Ordito.
+       neu: Tra Pistoletto, Buren e Boetti dalla collezione Canclini Dal 27 Novembre 2026 al 29 Marzo 2027 Macerata | Musei Civici Palazzo Buonaccorsi Federica Giulianini.
+       neu: Neverland Dal 27 Novembre 2026 al 10 Gennaio 2027 Roma | Palazzo Merulana ARE YOU IN LOVE?
+   - Bozar|Brüssel | https://www.bozar.be/en/exhibitions | geändert am 2026-12-25
+       neu: → 11 July'27 BelgianArtPrize 2027: Rossella Biscotti Exhibitions Contemporary Art Last Tickets Sold out Cancelled Postponed 17 Apr.
+       neu: → 29 Aug.'27 Rachel Whiteread Conversation Pieces Performances Exhibitions Films Highly Recommended Last Tickets Sold out Cancelled Postponed 29 Apr.'27 -
+   - CCCB|Barcelona | https://www.cccb.org/ca/calendari | geändert am 2026-12-25
+   - V&A East Museum|London | https://www.countryandtownhouse.com/culture/ | geändert am 2026-12-25
+       neu: Kurup 6 days ago Culture New ‘Super’ Nature Reserve Opens (& More Good News) By CTH Editors 6 days ago Culture Loved Fool Me Once?
+   - Franz Marc Museum|Kochel am See | https://www.franz-marc-museum.de/en/ | geändert am 2026-12-25
+   - Prague City Gallery (Stadtbibliothek)|Prag | https://www.ghmp.cz/ | geändert am 2026-12-25
+   - Grimaldi Forum Monaco|Monaco | https://www.grimaldiforum.com/en/ | geändert am 2026-12-25
+       neu: Read article > Exhibition Magritte Exhibition: pre-sales are now open!
+   - Royal Academy of Arts|London | https://www.guggenheim-venice.it/en/whats-on/exhibitions/ | geändert am 2026-12-25
+   - Peggy Guggenheim Collection|Venedig | https://www.guggenheim-venice.it/it/mostre-eventi/mostre/ | geändert am 2026-12-25
+       neu: Prossime mostre Archivio Mostra In corso Fucina degli Angeli.
+   - Istanbul Modern|Istanbul | https://www.istanbulmodern.org/ | geändert am 2026-12-25
+   - Jüdisches Museum Westfalen|Dorsten | https://www.jmw-dorsten.de/ | geändert am 2026-12-25
+       neu: Rabbiner David Polnauer Bern (früher Duisburg) Dorsten kann stolz sein.
+       neu: SPD Dorsten-Rhade Das Jüdische Museum Westfalen ist unverzichtbar für Nordrhein-Westfalen.
+       neu: Direktor des Landschaftsverbands Westfalen Lippe) Der Besuch dieses beeindruckenden Museums lohnt sich sehr.
+       neu: in einen größeren Kontext.
+   - Kunsthistorisches Museum|Wien | https://www.khm.at/ | geändert am 2026-12-25
+   - Kunstpalast|Düsseldorf | https://www.kunstpalast.de/en/ | geändert am 2026-12-25
+       neu: Jörg Immendorff sold out Thu 7 Jan 2027 AfterWorkOut
+       neu: Fit mit Kunst sold out Sat 9 Jan 2027 High Heels Beginner
+       neu: Themed tour for the International Day for the Elimination of Violence against Women sold out Sat 9 Jan 2027 Public Tour in German
+       neu: Workshop for girlfriends to mark the International Women’s Day sold out Sat 13 Mar 2027 Public Tour in German
+   - Kunstsammlungen am Theaterplatz|Chemnitz | https://www.kunstsammlungen-chemnitz.de/en/ | geändert am 2026-12-25
+       neu: .chemnitz FOLGEN 🌨️ Die Kunstsammlungen Chemnitz wünschen Euch besinnliche und frohe … 220 Wo stehen wir mit unserer Kunst, Kolleg:innen?
+       neu: - Café Zukunft Wo ste… 177 Gestern haben wir den dritten Teil der Ausstellungsreihe 𝙈𝙖𝙝𝙡𝙯𝙚𝙞𝙩!
+       neu: Unsere kreative After-Work-Party Große Staffeleie… 98
+   - La Biennale di Venezia, Giardini / Arsenale|Venedig | https://www.labiennale.org/en/architecture/2027/ | geändert am 2026-12-25
+   - Liebieghaus Skulpturensammlung|Frankfurt am Main | https://www.liebieghaus.de/en/ | geändert am 2026-12-25
+   - Musée du Louvre|Paris | https://www.louvre.fr/ | geändert am 2026-12-25
+       neu: ée est fermé aujourd'hui (25 décembre) Réserver un billet Préparer sa visite Réserver un billet Préparer sa visite
+   - Mai 36 Galerie|Zürich | https://www.mai36.com/ | geändert am 2026-12-25
+   - MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/ | geändert am 2026-12-25
+       neu: . Eintritt frei Mehr ↗ Öffnungszeiten & Tickets Mehr ↗ MAK Permanent Mehr ↗ Vorheriges Bild Nächstes Bild Aktuelle Ausstellungen BEFORE DARK
+   - Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza | https://www.mamac-nice.org/ | geändert am 2026-12-25
+       neu: » La collection en 6 chapitres Visites Activités | Visite commentée Le 16 Jan 2027 à
+       neu: Voir plus M.I.I.M « Fragments d’Arman II », performance chorégraphique Événement Activités | M.I.I.M Le 21 Jan 2027 à
+       neu: Théâtre Francis Gag, Nice Voir plus Mon week-end aux musées ! Événement Activités | M.I.I.M et Atelier Le 30 Jan 2027 à
+   - Musée des Beaux-Arts Le Locle|Le Locle | https://www.mbal.ch/ | geändert am 2026-12-25
+       neu: r One Solid Time, WET : La piscine dans l’imaginaire
+   - Musée des Beaux-Arts Jules Chéret|Nizza | https://www.musee-beaux-arts-nice.org/ | geändert am 2026-12-25
+       neu: read more The Fine Arts Museum is closed . Open Wednesday from
+   - Museo Nacional Thyssen-Bornemisza|Madrid | https://www.museothyssen.org/exposiciones | geändert am 2026-12-25
+       neu: Hoy el museo está cerrado.
+   - Museum Brandhorst|München | https://www.museum-brandhorst.de/ | geändert am 2026-12-25
+   - Museum Folkwang|Essen | https://www.museum-folkwang.de/de/ | geändert am 2026-12-25
+       neu: Morgen: (Sa.) Zweiter Weihnachtsfeiertag 2026
+   - Musée Rodin|Paris | https://www.paris.fr/evenements/ | geändert am 2026-12-25
+   - Galerie Templon (rue du Grenier Saint-Lazare)|Paris | https://www.templon.com/ | geändert am 2026-12-25
    - Amerikahaus München|München | https://amerikahaus.de/ | geändert am 2026-12-24
        neu: 2027 Johnny Miller – Unequal Scenes & Salt Works Ausstellung 31. Dez.
        neu: Page Turners' Book Club – "Heartless" by Marissa Meyer Sonstiges 22. Jan.
    - Amos Rex|Helsinki | https://amosrex.fi/ | geändert am 2026-12-24
        neu: Suljettu Museo maan alla ja enemmän.
-   - Muzeum Sztuki Nowoczesnej|Warschau | https://artmuseum.pl/program | geändert am 2026-12-24
-       neu: .2026– .2027 Zobacz wszystkie czwartek, 24 grudnia Wystawa
-       neu: Niespodziewane środa, 30 grudnia Wystawa
    - Dommuseum Frankfurt|Frankfurt am Main | https://dommuseum-frankfurt.de/ | geändert am 2026-12-24
        neu: 06 Januar Verschlusssache.
-   - Photo Elysée|Lausanne | https://elysee.ch/ | geändert am 2026-12-24
    - Galerie Anita Beckers|Frankfurt am Main | https://galerie-beckers.com/exhibitions/ | geändert am 2026-12-24
        neu: .2027 Federico Solmi The Gilded Ones
    - CAM – Centro de Arte Moderna Gulbenkian|Lissabon | https://gulbenkian.pt/ | geändert am 2026-12-24
        neu: Nos dias 24 e 25 de dezembro, e 1 de janeiro, a Fundação Gulbenkian, o Museu, o CAM e a Biblioteca de Arte estarão encerrados.
-   - Jeu de Paume|Paris | https://jeudepaume.org/en/ | geändert am 2026-12-24
-   - KMSKA|Antwerpen | https://kmska.be/en/overview/exhibitions | geändert am 2026-12-24
-       neu: Enchanting Modernism 28 September 2024 – 19 January 2025 In your wildest dreams.
-       neu: Window on Infinity 23 May 2026 – 20 September 2026 Antony Gormley.
-       neu: Infinite Imagination 20 October 2023 – 21 January 2024 Turning Heads 15 November 2025 – 22 February 2026 Magritte.
-       neu: La ligne de vie 28 November 2024 – 9 February 2025 What's the Story?
    - Kunsthalle Tübingen|Tübingen | https://kunsthalle-tuebingen.de/en/ | geändert am 2026-12-24
        neu: Upcoming events Friday, 25 December
        neu: Friday, 25 December 15- hrs öffentliche Feiertagsführung Zusätzlich bieten wir an allen Feiertagen öffentliche Führungen an.
        neu: Eintritt ab 3 Teilnehmer*innen Go to the Calendar
-   - Kunsthaus Zürich|Zürich | https://kunsthaus.ch/en/besuch-planen/ | geändert am 2026-12-24
-       neu: Guided Tour Just a few seats left Sammlungsführung Weihnachtsbilder Free Places: 4 Guided Tour Sun
-       neu: Ausgewählte Werke der Sammlung Der ideale Einstieg in die Ausstellung Free Places: 12 Guided Tour Sun
-       neu: Flow of Paint=Flow of Life The ideal introduction to the exhibition Free Places: 13 Guided Tour Sat 2.1.
-       neu: Workshop Kunst erzählen Für Menschen zwischen 66 und 99 Free Places: 11 Workshop Thu 7.1.
    - Leica Gallery Porto|Porto | https://leica-camera.com/en-US/ | geändert am 2026-12-24
-   - Marta Herford|Herford | https://marta-herford.de/en/ausstellungen/ | geändert am 2026-12-24
-       neu: Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more closed today, open again on Saturday, 26 Dec from 11 AM Accompanying program No accompanying programme will take place today.
-       neu: Exhibitions Kerstin Brätsch Tickets Learn more Mindset Los Angeles Tickets Learn more
-   - Museum der bildenden Künste|Leipzig | https://mdbk.de/ausstellungen/ | geändert am 2026-12-24
-       neu: .2021 Die in den 1970er Jahren geprägte Bezeichnung „Leipziger Schule“ geht auf die 1961 durch Bernhard Heisig gegründete Malklasse an der Hochschule für Grafik und Buchkunst (HGB) zurück.
-       neu: Hier ist der Ursprung eines Netzwerks von Künstler*innen, welches über die HGB weit hinausgeht.
-       neu: Archiv 2021 Sammlung im Blick: Zeitgenössische Kunst aus Leipzig
-       neu: .2021 Im MdbK bildet die aktuelle Kunstentwicklung aus Leipzig einen wichtigen Schwerpunkt im Sammlungsbereich der Zeitgenössischen Kunst.
-   - Musée Bonnard|Le Cannet | https://museebonnard.fr/ | geändert am 2026-12-24
-       neu: Y aller ! L'actualité en direct Musée Bonnard 11 heures il y a À la fin du XIXe siècle, Bonnard rejoint les Nabis, un groupe d’artistes audacieux portés par un idéal nouveau.
-       neu: Ils s’inspirent de la rue, de la famille et des plaisirs simples, qu’ils transforment en images lumineuses et stylisées.
-       neu: Pierre Bonnard, Le Salon des Cent (avant la lettre) collection musée Bonnard #nabis #pierrebonnard #lecannet ...
-       neu: r sur Twitter (opens in a new tab) Share on LinkedIn (opens in a new tab) Partager par email (opens in a new tab) Musée Bonnard 7 jours il y a Et vous devant quelle oeuvre poseriez-vous?
-   - Kunsthalle Vogelmann|Heilbronn | https://museen.heilbronn.de/ | geändert am 2026-12-24
-       neu: KH/ NU Bar Café Öffnungszeiten VORRÜBERGEHEND GESCHLOSSEN ! Do
-   - Nederlands Fotomuseum|Rotterdam | https://nederlandsfotomuseum.nl/en/ | geändert am 2026-12-24
-       neu: It is estimated the collection will reach 7.5 million photographic objects by 2028. Globally leading in collection management © Viviane Sassen, D.N.A.
-   - Thaddaeus Ropac (Villa Kast)|Salzburg | https://ropac.net/exhibitions/ | geändert am 2026-12-24
    - Staatsbibliothek zu Berlin|Berlin | https://staatsbibliothek-berlin.de/ | geändert am 2026-12-24
    - Staatliche Antikensammlungen|München | https://www.antike-am-koenigsplatz.mwn.de/ | geändert am 2026-12-24
        neu: 13 Staatliche Antikensammlungen Jan.
        neu: 20 Staatliche Antikensammlungen Jan.
        neu: 27 Staatliche Antikensammlungen Jan.
-   - Palazzo Pepoli|Bologna | https://www.arte.it/calendario-arte/2027/02/ | geändert am 2026-12-24
-       neu: Frammenti e memorie del Rilievo Lenormant Dal 10 Dicembre 2026 al 15 Febbraio 2027 Brescia | Museo Diocesano Brescia Adoremus Dal 10 Dicembre 2026 al 1 Agosto 2027 Bologna | Museo d'arte Lercaro Tullio Vietri.
-       neu: Barni, Buscioni, Ruffi dalla donazione Carlo Palli Dal 27 Novembre 2026 al 7 Marzo 2027 Nuoro | Museo MAN Ugo La Pietra.
-       neu: Domus, Domo Dal 27 Novembre 2026 al 28 Febbraio 2027 Firenze | Museo Novecento Orlando dopo Orlando.
-       neu: Esercizi di riscrittura Dal 27 Novembre 2026 al 16 Maggio 2027 Milano | Museo Bagatti Valsecchi Trama e Ordito.
    - Barbican Art Gallery|London | https://www.barbican.org.uk/whats-on/ | geändert am 2026-12-24
        neu: Programme Jaws Harry Potter E.T.
        neu: Save for later Event saved More info Event Art & design Robert Ryman: The Real Thing ‘You have to see the real thing… seeing a real painting is the only way to do it.’ Save for later Event saved More info Load More
@@ -68,37 +124,23 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: .2027 Liminal Spaces Hinterglaskunst von Fride Wirtl-Walser Liminal Spaces Studioausstellung
        neu: .– .2027 VORSCHAU: HASEN Geliebt, gejagt, gebraten Hasen Programm Ausstellungsarchiv In unserem umfangreichen Archiv erhalten Sie Einblicke in die Ausstellungen der letzten Jahre.
    - Benaki Museum (Pireos 138)|Athen | https://www.benaki.org/ | geändert am 2026-12-24
-   - CCCB|Barcelona | https://www.cccb.org/ca/calendari | geändert am 2026-12-24
-       neu: 15 dilluns Debats Poder, riquesa i democràcia Debats Poder, riquesa i democràcia Renata Ávila i Ekaitz Cancela Gegants digitals: tecnologia i poder
-       neu: 23 dimarts Cursos i tallers Institut d’Humanitats Cursos i tallers Institut d’Humanitats El segle XVIII La tradició clàssica en la cultura occidental, 4
-       neu: Debats L’era atòmica Debats L’era atòmica El que queda enrere: residus i promeses energètiques Gabrielle Hecht
    - Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)|Genf | https://www.centrephotogeneve.ch/ | geändert am 2026-12-24
        neu: Close Centre de la photographie Genève Maison de l'enfance et de l'adolescence 12 October 2026–12 January 2027 Exhibition Louise Desnos.
    - Musée des Beaux-Arts|Lyon | https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/ | geändert am 2026-12-24
-   - V&A East Museum|London | https://www.countryandtownhouse.com/culture/ | geändert am 2026-12-24
-       neu: Kurup 5 days ago Culture New ‘Super’ Nature Reserve Opens (& More Good News) By CTH Editors 5 days ago Culture Loved Fool Me Once?
    - Weserburg Museum für moderne Kunst|Bremen | https://www.e-flux.com/announcements/6784948/ | geändert am 2026-12-24
        neu: Create a free e-flux account to save articles and announcements and build your own archive.
    - Van Abbemuseum|Eindhoven | https://www.e-flux.com/announcements/6787788/ | geändert am 2026-12-24
        neu: Create a free e-flux account to save articles and announcements and build your own archive.
-   - Prague City Gallery (Stadtbibliothek)|Prag | https://www.ghmp.cz/ | geändert am 2026-12-24
    - Haus der Kunst|München | https://www.hausderkunst.de/en/whats-on/exhibitions | geändert am 2026-12-24
        neu: All Threads Exhibitions Guided Tours Join in Concerts Kids & Families Community Garden Ostwiese Talks Performances Admission free Haus Club ECHOES Exhibitions On view Diane Severin Nguyen.
    - Historisches Museum Bielefeld|Bielefeld | https://www.historisches-museum-bielefeld.de/ | geändert am 2026-12-24
        neu: Informationen zur App MUSEUMSINFORMATIONEN Monatsprogramm Januar 2027 Monatsprogramm Januar 2027 Tier und Wir.
-   - Istanbul Modern|Istanbul | https://www.istanbulmodern.org/ | geändert am 2026-12-24
    - IVAM|Valencia | https://www.ivam.es/ | geändert am 2026-12-24
        neu: Veure totes les obres Veure tots els artistes Activitats ‘Fons cecs’, projecte de Fermín Jiménez Landa al voltant de la Col·lecció 14 des.
        neu: 2027 Col·lecció IVAM Centre Julio González MOGUDA, l’espai per a llegir en família.
        neu: 2027 Familiar Grup de lectura Tallers IVAM Centre Julio González Visites comentades a les exposicions 01 feb.
-   - Jüdisches Museum Westfalen|Dorsten | https://www.jmw-dorsten.de/ | geändert am 2026-12-24
-       neu: Rabbiner David Polnauer Bern (früher Duisburg) Wir brauchen solche Orte, um aus dem Blick zurück unser Heute zu gestalten und den Weg nach vorn zu wagen.
-       neu: Neue Zürcher Zeitung Ein Haus zum Sehen, Staunen und Lernen.
-       neu: Nordrhein-Westfalen-Stiftung Dorsten kann stolz sein.
-       neu: Mitten in der Stadt lädt das Jüdische Museum Westfalen dazu ein, mehr über jüdisches Leben in und um die Lippestadt zu erfahren...
    - Kulturstiftung Basel H. Geiger|Basel | https://www.kbhg.ch/ | geändert am 2026-12-24
        neu: OUT OF PLACE – OUT OF TIME 20. November 2026 - 14. Februar 2027 Wegen den Feiertagen geschlossen.
-   - Kunsthistorisches Museum|Wien | https://www.khm.at/ | geändert am 2026-12-24
    - Kunsthalle München|München | https://www.kunsthalle-muc.de/ | geändert am 2026-12-24
        neu: Mehr erfahren Aktuell Sa.
        neu: Foto: Unbekannt, Els Quatre Gats (Mobile; Vordeseite), 1899, Fundación Cultural Privada Rocamora, Barcelona, Foto © Fundación Cultural Privada Rocamora, Barcelona / Gabriele Merolli Anmeldung Mo.
@@ -108,15 +150,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: weiterlesen 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 nächste weitere Beiträge laden
    - Kunstmuseum Ahlen|Ahlen | https://www.kunstmuseum-ahlen.de/ | geändert am 2026-12-24
        neu: Demnächst BEI UNS 04/01 Winterferienkurs II 10/01 Stehaufmännchen 21/01 Durch die Blume gedichtet 28/01 Zu schön, um wahr zu sein?
-   - Kunstpalast|Düsseldorf | https://www.kunstpalast.de/en/ | geändert am 2026-12-24
-       neu: Fit with Art Today Exhibitions Closed Collection / GYM.
-       neu: Fit with Art Closed Admission: 17 € / concessions 13 € Children / young people under 18: free Members of Friends of the Kunstpalast: free Ticket-Shop Current 10.9.2026 – 7.2.2027 Niki de Saint Phalle.
-       neu: More events Sat 26 Dec 2026 Open Studio
-       neu: Themed tour for the International Day for the Elimination of Violence against Women sold out Sat 9 Jan 2027 High Heels Beginner
-   - Kunstsammlungen am Theaterplatz|Chemnitz | https://www.kunstsammlungen-chemnitz.de/en/ | geändert am 2026-12-24
-       neu: and decide for yourself which of our four exhibitions you would ...
-       neu: and decide for yourself which of our four exhibitions you would ...
-       neu: - Café Zukunft Wo ste… 171 Gestern haben wir den dritten Teil der Ausstellungsreihe 𝙈𝙖𝙝𝙡𝙯𝙚𝙞𝙩!
    - Landesmuseum Mainz|Mainz | https://www.landesmuseum-mainz.de/veranstaltungen/ | geändert am 2026-12-24
        neu: Veranstaltungsprogramm Januar bis April 2027 PDF-Datei herunterladen | Flipbook öffnen © GDKE, LMM
        neu: | Landesmuseum Mainz Konzert der Villa Musica Beethoven Klavierzyklus II Mehr erfahren © GDKE, E.
@@ -124,32 +157,15 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Mehr erfahren 1 2 3 4 5 6 7
    - Landesgalerie Niederösterreich|Krems | https://www.lgnoe.at/ | geändert am 2026-12-24
        neu: My Exhibition Virtual Reality Station Mehr Info © KMK, Foto: Agnes Winkler So,
-   - Liebieghaus Skulpturensammlung|Frankfurt am Main | https://www.liebieghaus.de/en/ | geändert am 2026-12-24
-       neu: pm More Closed Your Visit Welcome!
-   - Musée du Louvre|Paris | https://www.louvre.fr/ | geändert am 2026-12-24
-       neu: ée est ouvert aujourd’hui 9h00 à 17h00 Réserver un billet Préparer sa visite Réserver un billet Préparer sa visite
-   - Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)|Nizza | https://www.mamac-nice.org/ | geändert am 2026-12-24
-   - Musée des Beaux-Arts Le Locle|Le Locle | https://www.mbal.ch/ | geändert am 2026-12-24
-       neu: r One Solid Time, WET : La piscine dans l’imaginaire
    - Museum Kunst der Westküste|Alkersum/Föhr | https://www.mkdw.de/ | geändert am 2026-12-24
    - Moderna Museet|Stockholm | https://www.modernamuseet.se/ | geändert am 2026-12-24
-   - Musée des Beaux-Arts Jules Chéret|Nizza | https://www.musee-beaux-arts-nice.org/ | geändert am 2026-12-24
-       neu: read more The Fine Arts Museum is open today from
-       neu: - except mondays closed on January 1st, Easter Sunday, May 1st and December 25th hours & admission Contact +334 92 15 28 28 write What's on Family workshop tour Guided tour Workshop The Wednesday 30 December 2026 from
-       neu: read more Lecture – “The Rise of Department Stores (1852–1925)” Conference The Saturday 16 January 2027 from
-       neu: read more Guided tours and tastings for the exhibition “From the Stage to the Canvas: Artists and Socialites of the Belle Époque” Guided tour The Wednesday 24 February 2027 from
    - Museo di Roma – Palazzo Braschi|Rom | https://www.museodiroma.it/ | geändert am 2026-12-24
        neu: Scopri di più Capodarte 2027 al Museo di Roma - Palazzo Braschi 01/01/2027 Apertura straordinaria del museo con la mostra, un concerto, e una visita guidata per il Capodarte 2027 Scopri di più Una calza carica di...
    - Museum Abteiberg|Mönchengladbach | https://www.museum-abteiberg.de/ausstellungen/ | geändert am 2026-12-24
-   - Museum Brandhorst|München | https://www.museum-brandhorst.de/ | geändert am 2026-12-24
-       neu: Das Museum Brandhorst Happy Holidays Öffnungszeiten Mehr erfahren Aktuelle Veranstaltungen Kalender Workshop Kinder & Familien Workshop Kids Factory | Ich und „Felix the cat“ Sa, 26. Dezember 2026 um
-       neu: Führung Führung Overview | In My Head.
-   - Museum Folkwang|Essen | https://www.museum-folkwang.de/de/ | geändert am 2026-12-24
    - Archäologisches Nationalmuseum|Athen | https://www.namuseum.gr/en/ | geändert am 2026-12-24
    - Neues Museum Nürnberg|Nürnberg | https://www.nmn.de/en/program/ausstellungen/ | geändert am 2026-12-24
        neu: .2026 Plan a visit today closed Plan a visit design connects What design can achieve today closed today further program Buy online ticket Or an annual pass?
    - Palazzo Strozzi|Florenz | https://www.palazzostrozzi.org/ | geändert am 2026-12-24
-   - Musée Rodin|Paris | https://www.paris.fr/evenements/ | geändert am 2026-12-24
    - Pinakothek der Moderne (Staatliche Graphische Sammlung)|München | https://www.pinakothek-der-moderne.de/en/ | geändert am 2026-12-24
    - Galerie Nikolaus Ruzicska|Salzburg | https://www.ruzicska.com/ | geändert am 2026-12-24
        neu: Home axel hütte flowers 23 September – 12 November 2026 previous exhibitions Follow Galerie Nikolaus Ruzicska on Artsy
@@ -157,7 +173,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Ένας κόσμος θαυμάτων» 07 Οκτωβρίου 2026 - 31 Ιανουαρίου 2027 10 Sun January 2027 Ξενάγηση κοινού, στις εκθέσεις «Απο-τύπωμα τέχνης: Η καλλιτεχνική τυπογραφία» και «Μετζικώφ.
        neu: Ένας κόσμος θαυμάτων» Σήμερα μην χάσεις Ανακοινώσεις & νέα Ημέρες αργίας των εορταστικών ημερών Ξενάγηση κοινού, στις εκθέσεις «Απο-τύπωμα τέχνης: Η καλλιτεχνική τυπογραφία» και «Μετζικώφ.
        neu: Ένας κόσμος θαυμάτων» #familytime Μικροί & Μεγάλοι εξερευνητές: Ράβοντας φαντασίες, πλάθοντας μορφές #familytime Μικροί & Μεγάλοι εξερευνητές: Από το τοπίο στη φαντασία!
-   - Galerie Templon (rue du Grenier Saint-Lazare)|Paris | https://www.templon.com/ | geändert am 2026-12-24
    - Whitechapel Gallery|London | https://www.whitechapelgallery.org/ | geändert am 2026-12-24
        neu: Holiday Opening Hours: The Gallery, Café & Bookshop will be closed from 24 December to 1 January inclusive, and open as usual from 2 January.
    - Galerie Berinson|Berlin | https://berinson.de/ | geändert am 2026-12-23
@@ -204,9 +219,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Exhibitions Temporary Exhibitions Kylie Manning | In an Overcast Sky
        neu: Scroll down Whats happening today Other Events Christos Papoulias | In Defence of the Crypt
        neu: Πολλαπλές ημερομηνίες Exhibitions Temporary Exhibitions Weak Works | The Architecture of Christos Papoulias and His Friends
-   - Musée Picasso (Château Grimaldi)|Antibes | https://www.antibes-juanlespins.com/ | geändert am 2026-12-23
-       neu: Grands Événements, Gratuit Illuminations de Noël Le 23 déc.
-       neu: Gratuit, Animation locale Marché italien de Noël Le 26 déc.
    - Galerie Bene Taschen|Köln | https://www.benetaschen.com/ | geändert am 2026-12-23
        neu: we have to place cookies on your computer to help make this website better.
        neu: more details can be found in our privacy policy: click to download ACCEPT Button CURRENT EXHIBITION MIRON ZOWNIR – ITALY Lindenstr.
@@ -227,19 +239,9 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: mehr anzeigen weniger anzeigen Aktuelles Alle Artikel Besinnliche Feiertage!
        neu: Aktuelle Sonderausstellung OSTGEBIETE / ZIEMIE ZACHODNIE.
    - Fundació Joan Miró|Barcelona | https://www.fmirobcn.org/en/exhibitions/ | geändert am 2026-12-23
-   - Franz Marc Museum|Kochel am See | https://www.franz-marc-museum.de/en/ | geändert am 2026-12-23
    - Fondation Pierre Gianadda|Martigny | https://www.gianadda.ch/ | geändert am 2026-12-23
    - Museo Guggenheim Bilbao|Bilbao | https://www.guggenheim-bilbao.eus/en/exhibitions | geändert am 2026-12-23
        neu: .2027 Kaihō: Japanese Women Artists after 1945
-   - Royal Academy of Arts|London | https://www.guggenheim-venice.it/en/whats-on/exhibitions/ | geändert am 2026-12-23
-       neu: On December 24, the museum will close at 4 pm.
-       neu: Upcoming exhibitions Archive Exhibition Ongoing Fucina degli Angeli: Peggy Guggenheim and 20th-Century Artistic Glass 14 November 2026 29 March 2027 Exhibition Upcoming Makers and Witnesses.
-       neu: Italian Art of the 1960s 24 April 20 September 2027 Exhibition Upcoming The Urge to Paint: Art Across the Atlantic, 1940s-1990s 16 October 2027 28 February 2028
-   - Peggy Guggenheim Collection|Venedig | https://www.guggenheim-venice.it/it/mostre-eventi/mostre/ | geändert am 2026-12-23
-       neu: Il 24 dicembre il museo chiuderà alle ore 16. Prossime mostre Archivio Mostra In corso Fucina degli Angeli.
-       neu: Peggy Guggenheim e il vetro artistico del Novecento 14 Novembre 2026 29 Marzo 2027 Mostra - prossimamente Fissare e Guardare.
-       neu: Arte italiana negli anni sessanta 24 Aprile 20 Settembre 2027 Mostra - prossimamente La pittura come necessità.
-       neu: Arte attraverso l’Atlantico, 1940-1990 16 Ottobre 2027 28 Febbraio 2028
    - Richard-Haizmann-Museum|Niebüll | https://www.haizmann-museum.de/aktuelle-ausstellung/ | geändert am 2026-12-23
        neu: Folgende Ausstellungen Ellen Ribbe Eigene Wege 12. Dezember 2026 – 7. März 2027 Zur Ausstellung
    - Haus am Kleistpark|Berlin | https://www.hausamkleistpark.de/ | geändert am 2026-12-23
@@ -252,9 +254,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: | Férias de Natal 2026: Um dia no MAAT Image Category Eventos Start Date 21/01/2027 End Date 23/01/2027 Time Duration Start time
        neu: Image Category Oficinas End Date 09/01/2027 Time Duration Start time
        neu: | Conversas em Movimento: com Mariana Veloso e Luís Grilo Image Category Eventos Permanent Schedule 29/01; 5 e 12/02
-   - MAK – Museum für angewandte Kunst|Wien | https://www.mak.at/ | geändert am 2026-12-23
-       neu: . geschlossen Die nächsten Veranstaltungen Sa,
-       neu: .2026 11 Uhr Erwachsene Führungen Gratis MAKtour: Schmuckstücke des MAK MAK – Museum für angewandte Kunst Zum Kalender hinzufügen Teilen Teilen Weitersagen Link kopieren Weitersagen Teilen So,
    - annexM – Megaron Athener Konzerthaus|Athen | https://www.megaron.gr/en/event/ | geändert am 2026-12-23
        neu: By clicking "Accept", you consent to the use of cookies.
    - MUNCH|Oslo | https://www.munch.no/en/ | geändert am 2026-12-23
@@ -316,8 +315,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Ramesch Daha, Unlimited History.
        neu: Fragments Along the Line , 2025 © Ramesch Daha Artist Talk: Ramesch Daha.
        neu: Unlimited History – Sigmund Klein (2020) rekonstruiert anhand historischer Dokumente, Briefe und persönlicher Gegenstände das Schicksal ihres jüdischen Vorfahren Sigmund Klein, der vom NS-Regime ermordet wurde.
-   - Bozar|Brüssel | https://www.bozar.be/en/exhibitions | geändert am 2026-12-22
-       neu: Walk & Talk with Tarek Abou El Fetouh Curator’s Tour in Arab Performances Exhibitions Films Highly Recommended Last Tickets Sold out Cancelled Postponed 25 Feb.'27 -
    - Castello di Rivoli|Turin | https://www.castellodirivoli.org/ | geändert am 2026-12-22
        neu: Acquista i biglietti Mostre Collezione Organizza la tua visita Il Castello e il Museo Calendario eventi Educazione Ricerca Bookshop Organizza il tuo evento Teniamoci in contatto Iscriviti alla nostra
    - Caumont – Centre d'Art|Aix-en-Provence | https://www.caumont-centredart.com/en/ | geändert am 2026-12-22
@@ -328,10 +325,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: .2027 Eric Asamoah, Lucy’s Shoe I, 2026. © Eric Asamoah Opening
        neu: .2027 Yves Saint Laurent and Photography & Jojo Gronostay.
        neu: Models Alice Springs, Yves Saint Laurent, Paris 1983 © Helmut Newton Foundation
-   - Grimaldi Forum Monaco|Monaco | https://www.grimaldiforum.com/en/ | geändert am 2026-12-22
-       neu: PUBLIC ACCESS PUBLIC ACCESS PROFESSIONAL ACCESS PROFESSIONAL ACCESS Upcoming events See event planner LES BALLETS DE MONTE-CARLO - MA BAYADÈRE - JEAN-CHRISTOPHE MAILLOT Mon.
-       neu: 13th February 2027 8:30pm THE SUMMIT (FORBES TRAVEL GUIDE) Tues.
-       neu: 25th February 2027 Congress and cultural centre in Monaco Located in Monaco on the French Riviera, the Grimaldi Forum Monaco is the Principality’s convention and cultural centre.
    - Hessisches Landesmuseum Darmstadt|Darmstadt | https://www.hlmd.de/ | geändert am 2026-12-22
        neu: © Audun Rikardsen Arnold Böcklin, Das Spiel der Nereïden [Ausschnitt], 1886 © Kunstmuseum Basel Frohe Weihnachten und ein gutes neues Jahr!
        neu: Gestaltung: Studio Böreck Kleinlibellen [Ausschnitt] © Alberto Ghizzi Panizza © Audun Rikardsen Arnold Böcklin, Das Spiel der Nereïden [Ausschnitt], 1886 © Kunstmuseum Basel Frohe Weihnachten und ein gutes neues Jahr!
@@ -382,7 +375,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
    - Zentrum Paul Klee|Bern | https://www.zpk.org/de/ausstellung | geändert am 2026-12-22
    - Fotografie Forum Frankfurt|Frankfurt am Main | https://fffrankfurt.com/ | geändert am 2026-12-21
        neu: SPECIAL EVENT TONY IS IN THE HOUSE Tony Rizzi in seiner Ausstellung, © FFF, 2026 Thursday, Jan 14, 2027, 11 am–6 pm The artist Tony Rizzi will be present in the exhibition on three days.
-   - Gagosian Athen|Athen | https://gagosian.com/exhibitions/ | geändert am 2026-12-21
    - Kunsthalle Emden|Emden | https://kunsthalle-emden.de/ | geändert am 2026-12-21
        neu: frei Besuch planen 26 Dez
        neu: Öffentliche Führung Ausstellungsführung am Feiertag mehr 27 Dez
@@ -476,7 +468,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Top stories How to access health and social services during Christmas and the New Year Published
        neu: Lux Helsinki brings paintings to life on Senate Square ahead of New Year Published
        neu: Bridges, parks and tram routes – all of these were completed in Helsinki in 2026 Published
-   - La Biennale di Venezia, Giardini / Arsenale|Venedig | https://www.labiennale.org/en/architecture/2027/ | geändert am 2026-12-19
    - LUMA Arles|Arles | https://www.luma.org/en/ | geändert am 2026-12-19
        neu: View all events Today’s program Don't Miss Last days!
        neu: Get a ticket Learn more Add to my bookmarks Last days!
@@ -604,7 +595,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: .2027 Berit Schneidereit, Entangled Lines ✕ Sigmar Polke
        neu: .2026 – bis aus Weiteres Sammlungspräsentation – Zwischenspiel 2025/26 – bis auf Weiteres Skulpturengarten aktuelle veranstaltungen: Sonntag,
        neu: walk & talk – Berit Schneidereit Sonntag,
-   - Mai 36 Galerie|Zürich | https://www.mai36.com/ | geändert am 2026-12-16
    - Willy-Brandt-Haus|Berlin | https://www.willy-brandt-haus.de/ | geändert am 2026-12-16
        neu: UNICEF Foto des Jahres 2026 22.1.2026 – 23.4.2027 Ausstellung im Willy-Brandt-Haus Weiterlesen Sony World Photography Awards 2026
    - Albertina Modern|Wien | https://albertina.at/en/albertina-modern/exhibitions/ | geändert am 2026-12-15
@@ -716,21 +706,25 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        neu: Das Museum der Stadt beherbergt unter seinem Dach die städtische Sammlung moderner Kunst und die kulturhistorische Ausstellung zur Geschichte und Entwicklung Ratingens.
        neu: Wechselnde Sonderausstellungen ergänzen die ständigen Präsentationen.
 
-2. TOTE LINKS (mindestens 2 Fehlschläge in Folge): 8
+2. TOTE LINKS (mindestens 2 Fehlschläge in Folge): 12
    - https://capodimonte.cultura.gov.it/apre-la-mostra-napoli-tra-i-borbone-e-la-belle-epoque-arte-e-impresa-nascita-di-una-capitale-moderna/ (Status verbindung) bei: Napoli tra i Borbone e la Belle Époque. Arte e impresa, nascita di una capitale moderna
    - https://kunstmuseum.tg.ch/de/sammlung/ausstellungen/ausstellung.html/7912/exhibition/155 (Status verbindung) bei: Simone Kappeler. nature vivante
+   - https://pirellihangarbicocca.org/anselm-kiefer/ (Status zeitueberschreitung) bei: Anselm Kiefer: Die sieben Himmelspaläste (I Sette Palazzi Celesti)
    - https://pirellihangarbicocca.org/en/exhibition/carlos-bunga/ (Status zeitueberschreitung) bei: Carlos Bunga
    - https://pirellihangarbicocca.org/en/exhibition/hicham-berrada/ (Status zeitueberschreitung) bei: Hicham Berrada
    - https://pirellihangarbicocca.org/en/exhibition/janet-cardiff-george-bures-miller/ (Status zeitueberschreitung) bei: Janet Cardiff & George Bures Miller
    - https://pirellihangarbicocca.org/mostra/aki-sasamoto/ (Status zeitueberschreitung) bei: Aki Sasamoto: XYZ
    - https://pirellihangarbicocca.org/mostra/luciano-fabro/ (Status zeitueberschreitung) bei: Luciano Fabro. Abitare lo spazio
+   - https://www.lvr.de/landesmuseum-bonn/ (Status verbindung) bei: Fluchtpunkt Paris. Gisèle Freund, Rogi André, Madame d'Ora
+   - https://www.petitpalais.paris.fr/en/node/3992 (Status 404) bei: Eva Gonzalès. Parcours d'une artiste libre
    - https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten (Status verbindung) bei: Falsche Wahrheiten
+   - https://www.whitechapelgallery.org/?p=61135 (Status 404) bei: Inji Efflatoun: The Poetics of Justice
 
    Weiterleitungen (Link funktioniert, zeigt aber woandershin): 2
    - https://www.albertina.at/albertina-modern/ausstellungen/down-under/ -> https://www.albertina.at/albertina-modern/ausstellungen/aboriginal-art/
    - https://www.kunstpalast.de/en/event/jorg-immendorff/ -> https://www.kunstpalast.de/en/event/immendorff/
 
-   Links prüfen (funktionieren, führen aber vermutlich nicht zur Ausstellungsseite des Museums): 126
+   Links prüfen (funktionieren, führen aber vermutlich nicht zur Ausstellungsseite des Museums): 128
    - Michael Rakowitz: What You Leave Behind Is Not What Is Engraved | Altes Akropolismuseum (NEON)|Athen | https://neon.org.gr/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Johnny Miller. Unequal Scenes & Salt Works | Amerikahaus München|München | https://amerikahaus.de/
@@ -766,6 +760,8 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
    - Deutsche Börse Photography Foundation Prize 2026 (Atwood, Gęsicka, Mahmoodian, Matić) | Deutsche Börse Photography Foundation (The Cube)|Eschborn | https://www.deutscheboersephotographyfoundation.org/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Jamel Shabazz. New York Vibes | Deutsche Börse Photography Foundation (The Cube)|Eschborn | https://www.deutscheboersephotographyfoundation.org/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Les Rencontres d'Arles 2027 (58. Ausgabe, Fotofestival) | Diverse Orte|Arles | https://www.rencontres-arles.com/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Liverpool Biennial 2027: The Age of Magical Thinking | Diverse Orte|Liverpool | https://www.biennial.com/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
@@ -940,6 +936,8 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Jaroslav Čermák: Mythen der europäischen Realität | Prague City Gallery (Stadtbibliothek)|Prag | https://www.ghmp.cz/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
+   - Un imaginaire révélé. Photographie et archéologie au Louvre 1839–2026 (Rencontres d'Arles) | Rencontres d'Arles|Arles | https://www.rencontres-arles.com/
+       Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Brigitte Kraemer. Wie man lebt – wo man lebt | Ruhr Museum|Essen | https://www.ruhrmuseum.de/
        Grund: führt nur auf die Startseite, nicht auf die Ausstellungsseite
    - Ein Neubeginn für Europa. 75 Jahre subjektive fotografie | Saarlandmuseum – Moderne Galerie|Saarbrücken | https://www.modernegalerie.org/
@@ -1036,6 +1034,7 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
    - Bucerius Kunst Forum|Hamburg | https://markk-hamburg.de/wp-content/uploads/2026/06/ | Status 404
    - CaixaForum Barcelona|Barcelona | https://agenda500.barcelona.cat/en/detall/ | Status 404
    - Deutsches Architekturmuseum (DAM)|Frankfurt am Main | https://dam-online.de/en/veranstaltungen/category/ | Status 404
+   - Dommuseum Frankfurt|Frankfurt am Main | https://dommuseum-frankfurt.de/ | Status verbindung
    - Ernst Barlach Haus|Hamburg | https://www.hamburg.de/kultur/ | Status verbindung
    - Fondation Cartier pour l'art contemporain|Paris | https://www.fondationcartier.com/programme/exposition/ | Status 404
    - Fotografiska Berlin|Berlin | https://berlin.fotografiska.com/de/exhibitions | Status 404
@@ -1060,7 +1059,6 @@ Geprüft: 437 Ausstellungsübersichten, 739 Links, 17 Kalender-Feeds.
    - Nasjonalmuseet – Arkitektur|Oslo | https://www.nasjonalmuseet.no/en/exhibitions-and-events/the-national-museum--architecture/exhibitions/2027/ | Status 404
    - Neues Kunstmuseum Tübingen|Tübingen | https://www.eventim.de/artist/ | Status zeitueberschreitung
    - Pirelli HangarBicocca|Mailand | https://pirellihangarbicocca.org/en/exhibitions/upcoming/ | Status zeitueberschreitung
-   - Rencontres d'Arles|Arles | https://www.rencontres-arles.com/ | Status verbindung
    - Rijksmuseum|Amsterdam | https://www.rijksmuseum.nl/en/whats-on/exhibitions/ | Status 404
    - Stedelijk Museum|Amsterdam | https://www.stedelijk.nl/ | Status 202
    - The Photographers' Gallery|London | https://thephotographersgallery.org.uk/taxonomy/term/ | Status 404
