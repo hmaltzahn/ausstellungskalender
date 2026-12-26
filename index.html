@@ -515,6 +515,8 @@ const neuGrenze=()=>{const d=new Date(today);d.setDate(d.getDate()-16);return d.
 const isNeu=x=>!!x.erfasst&&x.erfasst>GRUNDBESTAND&&x.erfasst>=neuGrenze();
 const neuItems=()=>data.filter(x=>isLive(x)&&isNeu(x));
 const neuUnseen=()=>neuItems().filter(x=>!neuSeen.has(kid(x)));
+// Ansicht „Neu“ aus dem Hinweis „Neu seit deinem letzten Besuch“: nur diese Ausstellungen (Momentaufnahme, nicht gespeichert)
+let neuSnap=null;
 const newsUnseen=()=>{const l=lsGet('ak-news-seen')||'';return news.filter(n=>n.datum>l)};
 try{const s=JSON.parse(localStorage.getItem('ak-filter')||'null');if(s){if(!s.typV){if(!s.typ||s.typ==='alle')s.typ='museum';s.typV=2}Object.assign(st,s,{cities:new Set(s.cities||[]),bl:Array.isArray(s.bl)?s.bl:(s.bl?[s.bl]:[])})}}catch(e){}
 // ---------- In meiner Nähe (Standort bleibt nur im Speicher dieser Seite) ----------
@@ -577,6 +579,7 @@ function match(x,ohneStadt,ohneLand){
   if(st.watch)return watchMatch(x)&&!past;
   // Ansicht „Neu“: nur neu aufgenommene, nicht beendete Ausstellungen; die übrigen Filter (außer Zeitraum) grenzen weiter ein
   if(st.neu&&!(isNeu(x)&&!past))return false;
+  if(st.neu&&neuSnap&&!neuSnap.has(kid(x)))return false;
   if(x.dauer?(st.dauer||'aus')==='aus':st.dauer==='nur')return false;
   if(st.neu||x.dauer){if(x.dauer&&!st.neu&&(st.zeit==='vorbei'||st.zeit==='bald'||st.zeit==='neu'))return false}
   else if(st.zeit==='datum'){const d=pd(st.datum);if(!d)return false;if((s&&s>d)||(e&&e<d))return false}
@@ -729,7 +732,8 @@ function render(){
   const pause=st.merk||st.watch;
   document.getElementById('merkHint').hidden=!mode;document.body.classList.toggle('merk-on',!!pause);document.body.classList.toggle('neu-on',!!st.neu&&!pause);
   {const mn=document.getElementById('modeNote');mn.hidden=!mode;if(mode)document.getElementById('modeNoteT').textContent=st.neu&&!pause?'✨ Die Ansicht „Neu“ ist aktiv. Sparte, Museen/Galerien, Land, Bundesland, Stadt und Suche grenzen sie weiter ein; der Zeitraum gilt hier nicht. Tippst du einen Zeitraum an, wird die Ansicht beendet.':(st.merk?'★ Die Merkliste':st.watch?'🔔 Die Ansicht „Beobachtete Künstler“':'✨ Die Ansicht „Neu“')+' ist aktiv, die Filter sind so lange pausiert. Tippst du einen Filter an, siehst du wieder alle Ausstellungen mit diesem Filter.'}
-  document.getElementById('merkHintT').innerHTML=st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Mit den Filtern kannst du die Auswahl weiter eingrenzen, etwa auf Deutschland oder eine Stadt.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
+  if(!st.neu)neuSnap=null;
+  document.getElementById('merkHintT').innerHTML=st.neu&&neuSnap?'✨ <b>Du siehst, was seit deinem letzten Besuch neu ist ('+neuSnap.size+').</b> '+((v=>v<neuSnap.size?(v?v+' davon passen zu deinen Filtern, die übrigen (z. B. Galerien oder andere Sparten) blenden die Filter aus. ':'Keine davon passt zu deinen Filtern. '):'Mit den Filtern kannst du weiter eingrenzen. ')(data.filter(x=>match(x,false)).length))+'<button class="linkbtn" id="neuAlle" type="button">Alles Neue der letzten zwei Wochen zeigen</button>':st.neu?'✨ <b>Du siehst, was in den letzten zwei Wochen neu in den Kalender gekommen ist.</b> Mit den Filtern kannst du die Auswahl weiter eingrenzen, etwa auf Deutschland oder eine Stadt.':st.watch?'🔔 <b>Du siehst die Ausstellungen deiner beobachteten Künstler</b> ('+watch.map(esc).join(', ')+'). Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Ansicht beendet.':'★ <b>Du siehst deine Merkliste.</b> Die Filter oben sind so lange pausiert. Tippst du einen Filter an, wird die Merkliste ausgeblendet.';
   if(st.watch){let ch=false;for(const x of watchHits()){if(!seen.has(kid(x))){seen.add(kid(x));ch=true}}if(ch)saveWatch()}
   const nh=newHits().length;
   document.getElementById('watchHint').hidden=!nh||mode;
@@ -794,7 +798,8 @@ function render(){
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.star!==undefined){const k=b.dataset.star;merk.has(k)?merk.delete(k):merk.add(k);saveMerk();render();return}
-  if(b.id==='neuBtn'){st.neu=!st.neu;st.merk=false;st.watch=false;near=null;save();render();if(st.neu)document.getElementById('merkHint').scrollIntoView({block:'start',behavior:'smooth'});return}
+  if(b.id==='neuAlle'){neuSnap=null;render();return}
+  if(b.id==='neuBtn'){neuSnap=null;st.neu=!st.neu;st.merk=false;st.watch=false;near=null;save();render();if(st.neu)document.getElementById('merkHint').scrollIntoView({block:'start',behavior:'smooth'});return}
   if(b.id==='nearBtn'){if(near&&!(st.merk||st.watch||st.neu)){near=null;render();return}startNear();return}
   if(b.id==='nearExit'){near=null;render();return}
   if(b.dataset.zt){const z=b.dataset.zt;const lauf=st.zeit==='alle'||st.zeit==='jetzt',komm=st.zeit==='alle'||st.zeit==='neu';
@@ -1098,10 +1103,10 @@ function openNeu(){
   neuS.hidden=false;render();
 }
 document.getElementById('miNeu').addEventListener('click',openNeu);
-document.getElementById('neuView').addEventListener('click',()=>{if(neuUnseen().length){st.neu=true;st.merk=false;st.watch=false;near=null;save();render();document.getElementById('merkHint').scrollIntoView({block:'start',behavior:'smooth'})}else openNeu()});
+document.getElementById('neuView').addEventListener('click',()=>{if(neuUnseen().length){neuSnap=new Set(neuUnseen().map(kid));st.neu=true;st.merk=false;st.watch=false;near=null;save();render();document.getElementById('merkHint').scrollIntoView({block:'start',behavior:'smooth'})}else openNeu()});
 document.getElementById('neuClose').addEventListener('click',()=>{neuS.hidden=true});
 neuS.addEventListener('click',e=>{if(e.target===neuS)neuS.hidden=true});
-document.getElementById('neuShow').addEventListener('click',()=>{neuS.hidden=true;st.neu=true;st.merk=false;st.watch=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
+document.getElementById('neuShow').addEventListener('click',()=>{neuS.hidden=true;neuSnap=null;st.neu=true;st.merk=false;st.watch=false;save();render();document.getElementById('merkHint').scrollIntoView({block:'start'})});
 document.getElementById('neuDismiss').addEventListener('click',()=>{neuItems().forEach(x=>neuSeen.add(kid(x)));saveNeu();if(news.length)lsSet('ak-news-seen',news[0].datum);render()});
 // ---------- Menü, Filter ein-/ausklappen, Künstler beobachten ----------
 const menuS=document.getElementById('menuSheet'),watchS=document.getElementById('watchSheet');
