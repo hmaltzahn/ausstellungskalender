@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-yjv8jr-20270306@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270705
+SUMMARY:Histoires de paysages. De Monet à Hockney (1890–2026)
+LOCATION:Musée de Grenoble\, Grenoble
+DESCRIPTION:Kunst · Musée de Grenoble\, Grenoble\nhttps://www.museedegren
+ oble.fr/3348-histoires-de-paysages.-de-monet-a-hockney-1890-2026.htm
+URL:https://www.museedegrenoble.fr/3348-histoires-de-paysages.-de-monet-a-h
+ ockney-1890-2026.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

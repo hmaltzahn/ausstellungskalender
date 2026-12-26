@@ -5,14 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ko9apz-20261107@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270215
 SUMMARY:Ein Neubeginn für Europa. 75 Jahre subjektive fotografie
 LOCATION:Saarlandmuseum – Moderne Galerie\, Saarbrücken
 DESCRIPTION:Fotografie · Saarlandmuseum – Moderne Galerie\, Saarbrücken
- \nhttps://www.modernegalerie.org/
-URL:https://www.modernegalerie.org/
+ \nhttps://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibiti
+ onfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellu
+ ng%5D=359&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&c
+ Hash=200582bebbbc3b643650ca8c9e9ad578
+URL:https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibit
+ ionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstell
+ ung%5D=359&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&
+ cHash=200582bebbbc3b643650ca8c9e9ad578
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

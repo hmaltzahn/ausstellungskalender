@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-qv1r65-20261205@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270322
 SUMMARY:Eleanor Antin: A Retrospective
 LOCATION:MOCAK\, Krakau
-DESCRIPTION:Kunst · MOCAK\, Krakau\nhttps://en.mocak.pl/
-URL:https://en.mocak.pl/
+DESCRIPTION:Kunst · MOCAK\, Krakau\nhttps://en.mocak.pl/eleanor-antin-a-re
+ trospective
+URL:https://en.mocak.pl/eleanor-antin-a-retrospective
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

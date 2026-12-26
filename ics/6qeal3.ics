@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-6qeal3-20261017@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270208
 SUMMARY:Aufmachen! Rethinking High-Rises (Architektur)
 LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
 DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
- nhttps://dam-online.de/en/veranstaltungen/category/ausstellung-en/
-URL:https://dam-online.de/en/veranstaltungen/category/ausstellung-en/
+ nhttps://dam-online.de/en/veranstaltung/aufmachen-rethinking-high-rises-2/
+URL:https://dam-online.de/en/veranstaltung/aufmachen-rethinking-high-rises-
+ 2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

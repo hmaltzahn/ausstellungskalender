@@ -385,7 +385,7 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Im Paradiesgarten. Kunst und Naturwahrnehmung um 1400",
+"titel": "Welcome to Paradise. Kunst und Naturwahrnehmung um 1400",
 "ort": "Städel Museum",
 "stadt": "Frankfurt am Main",
 "land": "DE",
@@ -590,7 +590,7 @@
 "start": "2026-09-25",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.kunstpalast.de/en/event/jorg-immendorff/",
+"quelle": "https://www.kunstpalast.de/en/event/immendorff/",
 "erfasst": "2026-12-01"
 },
 {
@@ -656,7 +656,7 @@
 "start": "2027-02-19",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://www.staatsgalerie.de/",
+"quelle": "https://www.staatsgalerie.de/de/ausstellungen/vorschau/simply-the-best",
 "erfasst": "2026-12-01"
 },
 {
@@ -711,7 +711,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.parismusees.paris.fr/en/exposition/kerry-james-marshall",
+"quelle": "https://www.mam.paris.fr/fr/expositions/exposition-kerry-james-marshall",
 "erfasst": "2026-12-01"
 },
 {
@@ -1175,7 +1175,7 @@
 "start": "2027-05-02",
 "ende": "2027-11-07",
 "art": "Kunst",
-"quelle": "https://www.museum-re.de/",
+"quelle": "https://www.museum-re.de/de/kunst/ausstellungen/friedel-dzubas-heimat-finden-in-der-abstraktion/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2123,7 +2123,7 @@
 "start": "2026-09-15",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.petitpalais.paris.fr/en/node/3992",
+"quelle": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/eva-gonzales",
 "erfasst": "2026-12-01"
 },
 {
@@ -2475,7 +2475,7 @@
 "start": "2026-10-09",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.palazzorealemilano.it/",
+"quelle": "https://www.palazzorealemilano.it/w/picabia.-aprire-le-porte-della-notte",
 "erfasst": "2026-12-01"
 },
 {
@@ -2582,10 +2582,10 @@
 "ort": "MUNCH",
 "stadt": "Oslo",
 "land": "NO",
-"start": "2027-02-05",
+"start": "2027-02-06",
 "ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.munch.no/",
+"quelle": "https://www.munch.no/en/exhibitions/girl-in-red--edvard-munch/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2596,7 +2596,7 @@
 "start": "2027-07-01",
 "ende": "2027-10-10",
 "art": "Kunst",
-"quelle": "https://www.munch.no/",
+"quelle": "https://www.munch.no/en/exhibitions/ali-smith-on-edvard-munch/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2640,7 +2640,7 @@
 "start": "2026-10-14",
 "ende": "2027-03-21",
 "art": "Kunst",
-"quelle": "https://amosrex.fi/",
+"quelle": "https://amosrex.fi/en/exhibitions/the-other-side-of-the-mountain/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2684,7 +2684,7 @@
 "start": "2026-09-19",
 "ende": "2027-02-22",
 "art": "Kunst",
-"quelle": "https://gulbenkian.pt/",
+"quelle": "https://gulbenkian.pt/cam/en/agenda/exhibition-of-a-dream/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2893,7 +2893,7 @@
 "start": "2026-12-05",
 "ende": "2027-03-21",
 "art": "Kunst",
-"quelle": "https://en.mocak.pl/",
+"quelle": "https://en.mocak.pl/eleanor-antin-a-retrospective",
 "erfasst": "2026-12-01"
 },
 {
@@ -3210,20 +3210,20 @@
 "stadt": "Valencia",
 "land": "ES",
 "start": "2026-10-07",
-"ende": "2027-01-17",
+"ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.ivam.es/",
+"quelle": "https://ivam.es/es/exposiciones/melanie-smith-solo-una-cosa-era-extrana-seguir-pensando-como-antes/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Un mundo turbiamente vivo",
+"titel": "Regina de Miguel. Un mundo turbiamente vivo",
 "ort": "IVAM",
 "stadt": "Valencia",
 "land": "ES",
 "start": "2026-10-28",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.ivam.es/",
+"quelle": "https://ivam.es/es/exposiciones/regina-de-miguel-aguas-intoxicadas/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3231,10 +3231,10 @@
 "ort": "CAAC Centro Andaluz de Arte Contemporáneo",
 "stadt": "Sevilla",
 "land": "ES",
-"start": "2026-02-26",
+"start": "2026-02-27",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.caac.es/",
+"quelle": "https://www.caac.es/exposicion/amefrica/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3584,9 +3584,9 @@
 "stadt": "Kochel am See",
 "land": "DE",
 "start": "2026-10-11",
-"ende": "2027-01-17",
+"ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.franz-marc-museum.de/en",
+"quelle": "https://franz-marc-museum.de/aktuelle-ausstellung/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3597,7 +3597,7 @@
 "start": "2026-10-16",
 "ende": "2027-10-03",
 "art": "Kunst",
-"quelle": "https://kunstkultur.wuerth.com",
+"quelle": "https://kunstkultur.wuerth.com/kunstkultur/veranstaltungen/Anselm-Kiefer-%E2%80%93-Alles-was-der-Fall-ist.-Sammlung-W%C3%BCrth-und-Leihgaben-25.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -3652,18 +3652,18 @@
 "start": "2026-12-05",
 "ende": "2027-06-13",
 "art": "Kunst",
-"quelle": "https://www.fondation-maeght.com/",
+"quelle": "https://www.fondation-maeght.com/andre-malraux-lart-et-lamitie/?lang=fr",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Emmanuel Régent – Par n'importe quel ciel",
+"titel": "Emmanuel Régent – What-ever the sky may be",
 "ort": "Fondation Maeght",
 "stadt": "Saint-Paul-de-Vence",
 "land": "FR",
 "start": "2026-12-05",
 "ende": "2027-06-13",
 "art": "Kunst",
-"quelle": "https://www.fondation-maeght.com/",
+"quelle": "https://www.fondation-maeght.com/emmanuel-regent-what-ever-the-sky-may-be/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3671,10 +3671,10 @@
 "ort": "Fondation Pierre Gianadda",
 "stadt": "Martigny",
 "land": "CH",
-"start": "2026-12-05",
+"start": "2026-12-04",
 "ende": "2027-06-13",
 "art": "Kunst",
-"quelle": "https://www.gianadda.ch/",
+"quelle": "https://www.gianadda.ch/explorer/expositions/expositions-recentes?view=article&id=1093%3Ala-nouvelle-ecole-de-paris&catid=79",
 "erfasst": "2026-12-01"
 },
 {
@@ -3861,7 +3861,7 @@
 "start": "2026-11-07",
 "ende": "2027-02-14",
 "art": "Fotografie",
-"quelle": "https://www.modernegalerie.org/",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=359&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=200582bebbbc3b643650ca8c9e9ad578",
 "erfasst": "2026-12-01"
 },
 {
@@ -3958,9 +3958,9 @@
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-10-17",
-"ende": "2027-01-17",
+"ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://dam-online.de/en/veranstaltungen/category/ausstellung-en/",
+"quelle": "https://dam-online.de/en/veranstaltung/aufmachen-rethinking-high-rises-2/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4925,10 +4925,10 @@
 "ort": "GfZK Galerie für Zeitgenössische Kunst",
 "stadt": "Leipzig",
 "land": "DE",
-"start": null,
+"start": "2026-09-05",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://gfzk.de/",
+"quelle": "https://gfzk.de/2026/heidi-specker-damenzimmer-herrenschnitt-eine-hommage-an-aenne-biermann/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5234,10 +5234,10 @@
 "ort": "Ludwiggalerie Schloss Oberhausen",
 "stadt": "Oberhausen",
 "land": "DE",
-"start": null,
+"start": "2026-10-18",
 "ende": "2027-02-14",
 "art": "Fotografie",
-"quelle": "https://www.ludwiggalerie.de/",
+"quelle": "https://www.ludwiggalerie.de/ausstellung/ruth-orkin/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5414,7 +5414,7 @@
 "start": null,
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://www.lvr.de/landesmuseum-bonn/",
+"quelle": "https://www.lvr.de/landesmuseum-bonn/ausstellungen/fluchtpunkt-paris/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5600,10 +5600,10 @@
 "ort": "Amerikahaus München",
 "stadt": "München",
 "land": "DE",
-"start": null,
+"start": "2026-10-17",
 "ende": "2027-01-09",
 "art": "Fotografie",
-"quelle": "https://amerikahaus.de/",
+"quelle": "https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/ausstellung-johnny-miller-unequal-scenes-salt-works",
 "erfasst": "2026-12-01"
 },
 {
@@ -5765,21 +5765,21 @@
 "ort": "Centre de la photographie Genève (zu Gast im MEA Hospital)",
 "stadt": "Genf",
 "land": "CH",
-"start": null,
-"ende": "2027-01-06",
+"start": "2026-10-12",
+"ende": "2027-01-12",
 "art": "Fotografie",
-"quelle": "https://www.centrephotogeneve.ch/",
+"quelle": "https://www.centrephotogeneve.ch/fr/exhibitions/louise-desnos-acedia",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Edmund Clark. Cosmopolemos",
+"titel": "Edmund Clark und Crofton Black. Cosmopolemos",
 "ort": "Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)",
 "stadt": "Genf",
 "land": "CH",
-"start": null,
+"start": "2026-10-29",
 "ende": "2027-02-20",
 "art": "Fotografie",
-"quelle": "https://www.centrephotogeneve.ch/",
+"quelle": "https://www.centrephotogeneve.ch/exhibitions/edmund-clark-et-crofton-black-cosmopolemos",
 "erfasst": "2026-12-01"
 },
 {
@@ -6490,14 +6490,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Histoires de paysages. De Monet à Hockney",
+"titel": "Histoires de paysages. De Monet à Hockney (1890–2026)",
 "ort": "Musée de Grenoble",
 "stadt": "Grenoble",
 "land": "FR",
-"start": "2027-03-05",
+"start": "2027-03-06",
 "ende": "2027-07-04",
 "art": "Kunst",
-"quelle": "https://marmottan.fr/en/",
+"quelle": "https://www.museedegrenoble.fr/3348-histoires-de-paysages.-de-monet-a-hockney-1890-2026.htm",
 "erfasst": "2026-12-01"
 },
 {
@@ -6585,7 +6585,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.parismusees.paris.fr/fr/exposition/simone-fattal",
+"quelle": "https://www.mam.paris.fr/fr/expositions/exposition-simone-fattal",
 "erfasst": "2026-12-01"
 },
 {
@@ -6882,7 +6882,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/?p=61135",
+"quelle": "https://www.whitechapelgallery.org/?p=61131",
 "erfasst": "2026-12-01"
 },
 {
@@ -7997,7 +7997,7 @@
 "start": "2026-10-11",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.antibes-juanlespins.com/",
+"quelle": "https://www.antibes-juanlespins.com/information/agenda/exposition-claude-picasso-une-vie-en-marges-musee-picasso-1",
 "erfasst": "2026-12-01"
 },
 {
@@ -8052,18 +8052,18 @@
 "start": "2026-11-21",
 "ende": "2027-05-23",
 "art": "Kunst",
-"quelle": "https://museebonnard.fr/",
+"quelle": "https://www.museebonnard.fr/en-ce-moment/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Bonnard – Monet",
+"titel": "Bonnard – Monet. L'Obsession de voir",
 "ort": "Musée Bonnard",
 "stadt": "Le Cannet",
 "land": "FR",
 "start": "2027-06-19",
-"ende": "2027-10-31",
+"ende": "2027-10-23",
 "art": "Kunst",
-"quelle": "https://museebonnard.fr/",
+"quelle": "https://www.museebonnard.fr/expos-a-venir/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8250,7 +8250,7 @@
 "start": "2026-10-30",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.namuseum.gr/en/",
+"quelle": "https://www.namuseum.gr/en/temporary_exhibition/imitate-the-sleep-of-stones/",
 "erfasst": "2026-12-01"
 },
 {
@@ -9060,14 +9060,14 @@
 "erfasst": "2026-12-15"
 },
 {
-"titel": "Meisterwerke des Expressionismus",
+"titel": "Begehren und Revolte. Meisterwerke des Expressionismus",
 "ort": "Lehmbruck Museum",
 "stadt": "Duisburg",
 "land": "DE",
 "start": "2026-11-22",
-"ende": "2027-02-03",
+"ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://lehmbruckmuseum.de/de/",
+"quelle": "https://lehmbruckmuseum.de/ausstellungen/aktuelle-ausstellungen/begehren-und-revolte/",
 "erfasst": "2026-12-15"
 },
 {
@@ -9390,14 +9390,14 @@
 "erfasst": "2026-12-15"
 },
 {
-"titel": "Down Under. Kunst aus Australien",
+"titel": "Aboriginal Art. Echoes from Australia",
 "ort": "Albertina Modern",
 "stadt": "Wien",
 "land": "AT",
 "start": "2027-04-23",
-"ende": null,
+"ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/down-under/",
+"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/aboriginal-art/",
 "erfasst": "2026-12-15"
 },
 {
@@ -10337,5 +10337,148 @@
 "seit": "1973",
 "quelle": "https://musees-nationaux-alpesmaritimes.fr/chagall/",
 "erfasst": "2026-12-19"
+},
+{
+"titel": "The End of the Line. Architekturzeichnungen im digitalen Zeitalter (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-02-27",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/veranstaltung/the-end-of-the-line-architectural-drawings-in-the-digital-age/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "How to Save a Building. Erste Hilfe gegen Abriss (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-04-24",
+"ende": "2027-10-31",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/veranstaltung/how-to-save-a-building-first-aid-against-demolition/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "From Church to Knesset. Das Vermächtnis von Ossip Klarwein (Architektur)",
+"ort": "Deutsches Architekturmuseum (DAM)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-05-15",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://dam-online.de/en/program/exhibitions/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Timeless Tintoretto",
+"ort": "Musée Jacquemart-André",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-09-11",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.musee-jacquemart-andre.com/en/timeless-tintoretto",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Geträumte Wirklichkeiten. Blicke auf den Alltag der Jahre 1920–1940",
+"ort": "BLMK Packhof",
+"stadt": "Frankfurt (Oder)",
+"land": "DE",
+"start": "2027-01-17",
+"ende": "2027-03-28",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/getraeumte-wirklichkeiten-ffo/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Monet – Wild and Tamed",
+"ort": "MUNCH",
+"stadt": "Oslo",
+"land": "NO",
+"start": "2027-02-19",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://www.munch.no/en/exhibitions/monet/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Joana Vasconcelos. Floración",
+"ort": "IVAM",
+"stadt": "Valencia",
+"land": "ES",
+"start": "2026-12-15",
+"ende": "2027-04-05",
+"art": "Kunst",
+"quelle": "https://ivam.es/es/exposiciones/joana-vasconcelos/",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Anouk Kruithof. Universal Tongue",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2026-05-09",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=357&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=bd41bb057b949c3d3b3ac38e0f7ab03a",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Monira Al Qadiri. BENZENE FLOAT",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2026-08-15",
+"ende": "2027-01-03",
+"art": "Kunst",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=366&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=e9bb7b7ecf7ec0e9e89a3a4eceed7668",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "EVA & ADELE. Belles Rebelles",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2027-01-30",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=367&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=c290614784f31cfaf00941eaf77426c5",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "eat. play. love. Kindheit in der Kunst von Renoir bis Picasso",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2027-03-13",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=368&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=498df1dd9d81db70f985ecc8299ef856",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Jean-Michel André. Chambre 207",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2027-04-24",
+"ende": "2027-08-08",
+"art": "Fotografie",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=374&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=918bca7f416a3554c4f747c5bbc61f6d",
+"erfasst": "2026-12-26"
+},
+{
+"titel": "Max Pechstein. Retrospektive",
+"ort": "Saarlandmuseum – Moderne Galerie",
+"stadt": "Saarbrücken",
+"land": "DE",
+"start": "2027-07-24",
+"ende": "2027-10-24",
+"art": "Kunst",
+"quelle": "https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D=371&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=9077b63a1fd28bb8c7f6d2296dd579ce",
+"erfasst": "2026-12-26"
 }
 ]

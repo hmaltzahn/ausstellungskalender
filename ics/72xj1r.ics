@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-72xj1r-20261223@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20261223
+UID:ak-72xj1r-20261017@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270110
 SUMMARY:Johnny Miller. Unequal Scenes & Salt Works
 LOCATION:Amerikahaus München\, München
-DESCRIPTION:Fotografie · Amerikahaus München\, München\nhttps://amerikah
- aus.de/
-URL:https://amerikahaus.de/
+DESCRIPTION:Fotografie · Amerikahaus München\, München\nhttps://www.amer
+ ikahaus.de/ausstellungen-und-veranstaltungen/ausstellung-johnny-miller-une
+ qual-scenes-salt-works
+URL:https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/ausstellun
+ g-johnny-miller-unequal-scenes-salt-works
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

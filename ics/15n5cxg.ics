@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-15n5cxg-20261011@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270125
 SUMMARY:Licht wird Farbe. Reisen nach Tunesien (Macke\, Klee u. a.)
 LOCATION:Franz Marc Museum\, Kochel am See
-DESCRIPTION:Kunst · Franz Marc Museum\, Kochel am See\nhttps://www.franz-m
- arc-museum.de/en
-URL:https://www.franz-marc-museum.de/en
+DESCRIPTION:Kunst · Franz Marc Museum\, Kochel am See\nhttps://franz-marc-
+ museum.de/aktuelle-ausstellung/
+URL:https://franz-marc-museum.de/aktuelle-ausstellung/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

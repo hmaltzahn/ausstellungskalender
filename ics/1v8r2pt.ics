@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1v8r2pt-20270219@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270524
+SUMMARY:Monet – Wild and Tamed
+LOCATION:MUNCH\, Oslo
+DESCRIPTION:Kunst · MUNCH\, Oslo\nhttps://www.munch.no/en/exhibitions/mone
+ t/
+URL:https://www.munch.no/en/exhibitions/monet/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

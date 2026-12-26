@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-9g7vyu-20261014@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20270322
 SUMMARY:The Other Side of the Mountain
 LOCATION:Amos Rex\, Helsinki
-DESCRIPTION:Kunst · Amos Rex\, Helsinki\nhttps://amosrex.fi/
-URL:https://amosrex.fi/
+DESCRIPTION:Kunst · Amos Rex\, Helsinki\nhttps://amosrex.fi/en/exhibitions
+ /the-other-side-of-the-mountain/
+URL:https://amosrex.fi/en/exhibitions/the-other-side-of-the-mountain/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

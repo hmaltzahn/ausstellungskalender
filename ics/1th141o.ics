@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1th141o-20270130@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270809
+SUMMARY:EVA & ADELE. Belles Rebelles
+LOCATION:Saarlandmuseum – Moderne Galerie\, Saarbrücken
+DESCRIPTION:Kunst · Saarlandmuseum – Moderne Galerie\, Saarbrücken\nhtt
+ ps://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfro
+ ntend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D
+ =367&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=
+ c290614784f31cfaf00941eaf77426c5
+URL:https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibit
+ ionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstell
+ ung%5D=367&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&
+ cHash=c290614784f31cfaf00941eaf77426c5
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-bri2v0-20260226@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20260226
+UID:ak-bri2v0-20260227@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20270111
 SUMMARY:Améfrica. Conexiones diaspóricas en la Jorge M. Pérez Collection
 LOCATION:CAAC Centro Andaluz de Arte Contemporáneo\, Sevilla
 DESCRIPTION:Kunst · CAAC Centro Andaluz de Arte Contemporáneo\, Sevilla\n
- https://www.caac.es/
-URL:https://www.caac.es/
+ https://www.caac.es/exposicion/amefrica/
+URL:https://www.caac.es/exposicion/amefrica/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rfer2s-20270619@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20271024
+SUMMARY:Bonnard – Monet. L'Obsession de voir
+LOCATION:Musée Bonnard\, Le Cannet
+DESCRIPTION:Kunst · Musée Bonnard\, Le Cannet\nhttps://www.museebonnard.f
+ r/expos-a-venir/
+URL:https://www.museebonnard.fr/expos-a-venir/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

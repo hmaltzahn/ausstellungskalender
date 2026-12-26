@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mwf3wn-20270227@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270830
+SUMMARY:The End of the Line. Architekturzeichnungen im digitalen Zeitalter 
+ (Architektur)
+LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
+ nhttps://dam-online.de/en/veranstaltung/the-end-of-the-line-architectural-
+ drawings-in-the-digital-age/
+URL:https://dam-online.de/en/veranstaltung/the-end-of-the-line-architectura
+ l-drawings-in-the-digital-age/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

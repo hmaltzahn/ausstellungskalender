@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-kqakdg-20260925@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270111
 SUMMARY:Jörg Immendorff
 LOCATION:Kunstpalast\, Düsseldorf
 DESCRIPTION:Kunst · Kunstpalast\, Düsseldorf\nhttps://www.kunstpalast.de/
- en/event/jorg-immendorff/
-URL:https://www.kunstpalast.de/en/event/jorg-immendorff/
+ en/event/immendorff/
+URL:https://www.kunstpalast.de/en/event/immendorff/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

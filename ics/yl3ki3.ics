@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-yl3ki3-20270701@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20271011
 SUMMARY:Ali Smith on Edvard Munch – The Door of the Story
 LOCATION:MUNCH\, Oslo
-DESCRIPTION:Kunst · MUNCH\, Oslo\nhttps://www.munch.no/
-URL:https://www.munch.no/
+DESCRIPTION:Kunst · MUNCH\, Oslo\nhttps://www.munch.no/en/exhibitions/ali-
+ smith-on-edvard-munch/
+URL:https://www.munch.no/en/exhibitions/ali-smith-on-edvard-munch/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

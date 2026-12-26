@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qwit0r-20270313@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270628
+SUMMARY:eat. play. love. Kindheit in der Kunst von Renoir bis Picasso
+LOCATION:Saarlandmuseum – Moderne Galerie\, Saarbrücken
+DESCRIPTION:Kunst · Saarlandmuseum – Moderne Galerie\, Saarbrücken\nhtt
+ ps://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibitionfro
+ ntend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellung%5D
+ =368&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&cHash=
+ 498df1dd9d81db70f985ecc8299ef856
+URL:https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibit
+ ionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstell
+ ung%5D=368&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&
+ cHash=498df1dd9d81db70f985ecc8299ef856
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

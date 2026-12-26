@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-ve8b2q-20261007@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270111
 SUMMARY:Melanie Smith. Solo una cosa era extraña\, seguir pensando como an
  tes
 LOCATION:IVAM\, Valencia
-DESCRIPTION:Kunst · IVAM\, Valencia\nhttps://www.ivam.es/
-URL:https://www.ivam.es/
+DESCRIPTION:Kunst · IVAM\, Valencia\nhttps://ivam.es/es/exposiciones/melan
+ ie-smith-solo-una-cosa-era-extrana-seguir-pensando-como-antes/
+URL:https://ivam.es/es/exposiciones/melanie-smith-solo-una-cosa-era-extrana
+ -seguir-pensando-como-antes/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

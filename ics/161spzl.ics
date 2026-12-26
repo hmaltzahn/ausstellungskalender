@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-161spzl-20270502@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20271108
 SUMMARY:Friedel Dzubas. Heimat finden in der Abstraktion
 LOCATION:Museum Reinhard Ernst\, Wiesbaden
 DESCRIPTION:Kunst · Museum Reinhard Ernst\, Wiesbaden\nhttps://www.museum-
- re.de/
-URL:https://www.museum-re.de/
+ re.de/de/kunst/ausstellungen/friedel-dzubas-heimat-finden-in-der-abstrakti
+ on/
+URL:https://www.museum-re.de/de/kunst/ausstellungen/friedel-dzubas-heimat-f
+ inden-in-der-abstraktion/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

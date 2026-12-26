@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1xyg3ks-20261223@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20270107
+UID:ak-1xyg3ks-20261012@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20270113
 SUMMARY:Louise Desnos. Acedia
 LOCATION:Centre de la photographie Genève (zu Gast im MEA Hospital)\, Genf
 DESCRIPTION:Fotografie · Centre de la photographie Genève (zu Gast im MEA
-  Hospital)\, Genf\nhttps://www.centrephotogeneve.ch/
-URL:https://www.centrephotogeneve.ch/
+  Hospital)\, Genf\nhttps://www.centrephotogeneve.ch/fr/exhibitions/louise-
+ desnos-acedia
+URL:https://www.centrephotogeneve.ch/fr/exhibitions/louise-desnos-acedia
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

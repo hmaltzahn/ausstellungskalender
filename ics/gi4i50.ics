@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-gi4i50-20261223@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20261223
+UID:ak-gi4i50-20261226@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261221
 SUMMARY:Lynsey Addario. Women in War
 LOCATION:Musée National de la Résistance et des Droits Humains\, Esch-sur

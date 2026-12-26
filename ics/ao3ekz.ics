@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-ao3ekz-20261223@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+UID:ak-ao3ekz-20261226@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:Anselm Kiefer: Die sieben Himmelspaläste (I Sette Palazzi Celesti)
 LOCATION:Pirelli HangarBicocca\, Mailand
 DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://pirellihangar

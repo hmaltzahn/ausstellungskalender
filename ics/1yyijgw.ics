@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yyijgw-20270515@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270913
+SUMMARY:From Church to Knesset. Das Vermächtnis von Ossip Klarwein (Archit
+ ektur)
+LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
+ nhttps://dam-online.de/en/program/exhibitions/
+URL:https://dam-online.de/en/program/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

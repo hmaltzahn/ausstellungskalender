@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-19nf91v-20261121@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270524
 SUMMARY:Bonnard. Les Collections – Les Couleurs de la mémoire
 LOCATION:Musée Bonnard\, Le Cannet
-DESCRIPTION:Kunst · Musée Bonnard\, Le Cannet\nhttps://museebonnard.fr/
-URL:https://museebonnard.fr/
+DESCRIPTION:Kunst · Musée Bonnard\, Le Cannet\nhttps://www.museebonnard.f
+ r/en-ce-moment/
+URL:https://www.museebonnard.fr/en-ce-moment/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

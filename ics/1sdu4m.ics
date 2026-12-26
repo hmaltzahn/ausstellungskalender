@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1sdu4m-20270424@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20271101
+SUMMARY:How to Save a Building. Erste Hilfe gegen Abriss (Architektur)
+LOCATION:Deutsches Architekturmuseum (DAM)\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Architekturmuseum (DAM)\, Frankfurt am Main\
+ nhttps://dam-online.de/en/veranstaltung/how-to-save-a-building-first-aid-a
+ gainst-demolition/
+URL:https://dam-online.de/en/veranstaltung/how-to-save-a-building-first-aid
+ -against-demolition/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

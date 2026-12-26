@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-mhlrok-20270117@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270329
+SUMMARY:Geträumte Wirklichkeiten. Blicke auf den Alltag der Jahre 1920–1
+ 940
+LOCATION:BLMK Packhof\, Frankfurt (Oder)
+DESCRIPTION:Kunst · BLMK Packhof\, Frankfurt (Oder)\nhttps://www.blmk.de/p
+ rogramm/getraeumte-wirklichkeiten-ffo/
+URL:https://www.blmk.de/programm/getraeumte-wirklichkeiten-ffo/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

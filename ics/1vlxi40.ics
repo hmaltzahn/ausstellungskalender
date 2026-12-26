@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vlxi40-20261029@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20270221
+SUMMARY:Edmund Clark und Crofton Black. Cosmopolemos
+LOCATION:Centre de la photographie Genève (zu Gast in der Bibliothèque de
+  Genève)\, Genf
+DESCRIPTION:Fotografie · Centre de la photographie Genève (zu Gast in der
+  Bibliothèque de Genève)\, Genf\nhttps://www.centrephotogeneve.ch/exhibi
+ tions/edmund-clark-et-crofton-black-cosmopolemos
+URL:https://www.centrephotogeneve.ch/exhibitions/edmund-clark-et-crofton-bl
+ ack-cosmopolemos
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

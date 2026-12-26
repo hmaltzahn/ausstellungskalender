@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-scusre-20261205@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+UID:ak-my4l2f-20261205@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270614
-SUMMARY:Emmanuel Régent – Par n'importe quel ciel
+SUMMARY:Emmanuel Régent – What-ever the sky may be
 LOCATION:Fondation Maeght\, Saint-Paul-de-Vence
 DESCRIPTION:Kunst · Fondation Maeght\, Saint-Paul-de-Vence\nhttps://www.fo
- ndation-maeght.com/
-URL:https://www.fondation-maeght.com/
+ ndation-maeght.com/emmanuel-regent-what-ever-the-sky-may-be/
+URL:https://www.fondation-maeght.com/emmanuel-regent-what-ever-the-sky-may-
+ be/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

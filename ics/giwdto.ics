@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-giwdto-20270424@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270809
+SUMMARY:Jean-Michel André. Chambre 207
+LOCATION:Saarlandmuseum – Moderne Galerie\, Saarbrücken
+DESCRIPTION:Fotografie · Saarlandmuseum – Moderne Galerie\, Saarbrücken
+ \nhttps://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibiti
+ onfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstellu
+ ng%5D=374&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&c
+ Hash=918bca7f416a3554c4f747c5bbc61f6d
+URL:https://www.modernegalerie.org/de/ausstellungen?tx_mmexhibition_exhibit
+ ionfrontend%5Baction%5D=show&tx_mmexhibition_exhibitionfrontend%5Bausstell
+ ung%5D=374&tx_mmexhibition_exhibitionfrontend%5Bcontroller%5D=Ausstellung&
+ cHash=918bca7f416a3554c4f747c5bbc61f6d
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

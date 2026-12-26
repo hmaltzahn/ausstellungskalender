@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-op9hsg-20270219@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Simply the Best! Klassische Moderne der Staatsgalerie im Kunstgebä
  ude
 LOCATION:Kunstgebäude am Schlossplatz\, Stuttgart
 DESCRIPTION:Kunst · Kunstgebäude am Schlossplatz\, Stuttgart\nhttps://www
- .staatsgalerie.de/
-URL:https://www.staatsgalerie.de/
+ .staatsgalerie.de/de/ausstellungen/vorschau/simply-the-best
+URL:https://www.staatsgalerie.de/de/ausstellungen/vorschau/simply-the-best
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

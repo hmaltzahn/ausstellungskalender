@@ -4,11 +4,11 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1gzr0gf-20270224@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+UID:ak-1m4dou1-20270224@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270628
-SUMMARY:Im Paradiesgarten. Kunst und Naturwahrnehmung um 1400
+SUMMARY:Welcome to Paradise. Kunst und Naturwahrnehmung um 1400
 LOCATION:Städel Museum\, Frankfurt am Main
 DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://www.staede
  lmuseum.de/en/welcome-to-paradise

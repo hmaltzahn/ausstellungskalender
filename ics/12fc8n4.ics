@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-12fc8n4-20261205@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
-DTSTART;VALUE=DATE:20261205
+UID:ak-12fc8n4-20261204@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270614
 SUMMARY:La Nouvelle École de Paris – Une collection suisse
 LOCATION:Fondation Pierre Gianadda\, Martigny
 DESCRIPTION:Kunst · Fondation Pierre Gianadda\, Martigny\nhttps://www.gian
- adda.ch/
-URL:https://www.gianadda.ch/
+ adda.ch/explorer/expositions/expositions-recentes?view=article&id=1093%3Al
+ a-nouvelle-ecole-de-paris&catid=79
+URL:https://www.gianadda.ch/explorer/expositions/expositions-recentes?view=
+ article&id=1093%3Ala-nouvelle-ecole-de-paris&catid=79
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

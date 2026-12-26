@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-dj9hci-20261205@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270614
 SUMMARY:André Malraux – L'art et l'amitié
 LOCATION:Fondation Maeght\, Saint-Paul-de-Vence
 DESCRIPTION:Kunst · Fondation Maeght\, Saint-Paul-de-Vence\nhttps://www.fo
- ndation-maeght.com/
-URL:https://www.fondation-maeght.com/
+ ndation-maeght.com/andre-malraux-lart-et-lamitie/?lang=fr
+URL:https://www.fondation-maeght.com/andre-malraux-lart-et-lamitie/?lang=fr
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

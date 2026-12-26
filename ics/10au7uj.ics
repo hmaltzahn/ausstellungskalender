@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-10au7uj-20261028@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20270412
+SUMMARY:Regina de Miguel. Un mundo turbiamente vivo
+LOCATION:IVAM\, Valencia
+DESCRIPTION:Kunst · IVAM\, Valencia\nhttps://ivam.es/es/exposiciones/regin
+ a-de-miguel-aguas-intoxicadas/
+URL:https://ivam.es/es/exposiciones/regina-de-miguel-aguas-intoxicadas/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

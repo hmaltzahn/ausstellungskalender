@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1t3vkpd-20261215@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270406
+SUMMARY:Joana Vasconcelos. Floración
+LOCATION:IVAM\, Valencia
+DESCRIPTION:Kunst · IVAM\, Valencia\nhttps://ivam.es/es/exposiciones/joana
+ -vasconcelos/
+URL:https://ivam.es/es/exposiciones/joana-vasconcelos/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

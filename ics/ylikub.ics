@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-yv88dh-20261122@hmaltzahn.github.io
-DTSTAMP:20261223T045657Z
+UID:ak-ylikub-20261122@hmaltzahn.github.io
+DTSTAMP:20261226T050711Z
 DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20270204
-SUMMARY:Meisterwerke des Expressionismus
+DTEND;VALUE=DATE:20270104
+SUMMARY:Begehren und Revolte. Meisterwerke des Expressionismus
 LOCATION:Lehmbruck Museum\, Duisburg
 DESCRIPTION:Kunst · Lehmbruck Museum\, Duisburg\nhttps://lehmbruckmuseum.d
- e/de/
-URL:https://lehmbruckmuseum.de/de/
+ e/ausstellungen/aktuelle-ausstellungen/begehren-und-revolte/
+URL:https://lehmbruckmuseum.de/ausstellungen/aktuelle-ausstellungen/begehre
+ n-und-revolte/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
