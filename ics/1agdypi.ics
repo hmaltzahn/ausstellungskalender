@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1agdypi-20270220@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270419
+SUMMARY:Petra Kasten. Geometrie der Lage
+LOCATION:BLMK Dieselkraftwerk\, Cottbus
+DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/pr
+ ogramm/petra-kasten-geometrie-der-lage/
+URL:https://www.blmk.de/programm/petra-kasten-geometrie-der-lage/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

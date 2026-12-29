@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6gnrml-20261119@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270110
+SUMMARY:Robert Mapplethorpe. Double Take / Troy Brauntuch. Rodeo Sleeping
+LOCATION:Mai 36 Galerie\, Zürich
+DESCRIPTION:Fotografie · Mai 36 Galerie\, Zürich\nhttps://mai36.com/exhib
+ itions/robert-mapplethorpe
+URL:https://mai36.com/exhibitions/robert-mapplethorpe
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

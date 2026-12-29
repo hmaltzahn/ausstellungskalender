@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1dnpaln-20260523@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20270510
+SUMMARY:Verner Panton. Form\, Farbe\, Raum (Design)
+LOCATION:Vitra Design Museum (Vitra Schaudepot)\, Weil am Rhein
+DESCRIPTION:Kunst · Vitra Design Museum (Vitra Schaudepot)\, Weil am Rhein
+ \nhttps://www.design-museum.de/de/ausstellungen/detailseiten/verner-panton
+ -form-colour-space.html
+URL:https://www.design-museum.de/de/ausstellungen/detailseiten/verner-panto
+ n-form-colour-space.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

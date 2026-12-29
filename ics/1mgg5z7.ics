@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-14ncapj-20270107@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
+UID:ak-1mgg5z7-20270107@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
 DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270228
-SUMMARY:Philippe Cognée
+DTEND;VALUE=DATE:20270307
+SUMMARY:Philippe Cognée. Hors-champ
 LOCATION:Galerie Templon (rue Beaubourg)\, Paris
 DESCRIPTION:Kunst · Galerie Templon (rue Beaubourg)\, Paris\nhttps://www.t
- emplon.com/
-URL:https://www.templon.com/
+ emplon.com/exhibitions/hors-champ/
+URL:https://www.templon.com/exhibitions/hors-champ/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

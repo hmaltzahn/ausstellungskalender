@@ -374,7 +374,7 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Leonor Fini",
+"titel": "Leonor Fini. Magisch Surreal",
 "ort": "Schirn Kunsthalle (Bockenheim)",
 "stadt": "Frankfurt am Main",
 "land": "DE",
@@ -382,7 +382,9 @@
 "ende": "2027-02-21",
 "art": "Kunst",
 "quelle": "https://www.schirn.de/en/exhibition/leonor-fini/",
-"erfasst": "2026-12-01"
+"erfasst": "2026-12-01",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim"
 },
 {
 "titel": "Welcome to Paradise. Kunst und Naturwahrnehmung um 1400",
@@ -671,7 +673,7 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Cézanne et nous",
+"titel": "Cezanne et nous",
 "ort": "Grand Palais",
 "stadt": "Paris",
 "land": "FR",
@@ -711,11 +713,11 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/fr/expositions/exposition-kerry-james-marshall",
+"quelle": "https://www.mam.paris.fr/index.html",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Andy Warhol: Line and Image",
+"titel": "Andy Warhol. La ligne et l'image",
 "ort": "Musée du Luxembourg",
 "stadt": "Paris",
 "land": "FR",
@@ -1054,7 +1056,7 @@
 "start": "2026-11-18",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://lagallerianazionale.com/",
+"quelle": "https://gnamc.cultura.gov.it/evento/marina-abramovic-historical-works-and-transforming-energy/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1496,7 +1498,7 @@
 "start": "2026-09-12",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.mmk.art/",
+"quelle": "https://www.mmk.art/de/whats-on/amel-bashier",
 "erfasst": "2026-12-01"
 },
 {
@@ -2112,7 +2114,7 @@
 "start": "2027-03-26",
 "ende": "2027-08-15",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/",
+"quelle": "https://parismusees.paris.fr/fr/exposition/leonor-fini",
 "erfasst": "2026-12-01"
 },
 {
@@ -2358,14 +2360,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Verner Panton. Form, Farbe, Raum",
-"ort": "Kunstmuseum Basel | Gegenwart",
-"stadt": "Basel",
-"land": "CH",
+"titel": "Verner Panton. Form, Farbe, Raum (Design)",
+"ort": "Vitra Design Museum (Vitra Schaudepot)",
+"stadt": "Weil am Rhein",
+"land": "DE",
 "start": "2026-05-23",
 "ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://kunstmuseumbasel.ch/",
+"quelle": "https://www.design-museum.de/de/ausstellungen/detailseiten/verner-panton-form-colour-space.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -2651,7 +2653,7 @@
 "start": "2027-04-21",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://amosrex.fi/",
+"quelle": "https://amosrex.fi/en/upcoming-exhibitions/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2710,14 +2712,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "The Cosmopolitans",
+"titel": "The Cosmopolitans: Echoes of a World in Coexistence (Teil I)",
 "ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
 "stadt": "Athen",
 "land": "GR",
-"start": "2027-03-01",
-"ende": null,
+"start": "2027-03-21",
+"ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://www.emst.gr/",
+"quelle": "https://www.emst.gr/en/category/exhibitions-en",
 "erfasst": "2026-12-01"
 },
 {
@@ -3630,7 +3632,7 @@
 "start": "2026-10-25",
 "ende": "2027-04-18",
 "art": "Kunst",
-"quelle": "https://www.museum-ritter.de/en/inhalt/ausstellungen/preview/between-order-and-life-constructive-art-today2510206-18042027.html",
+"quelle": "https://www.museum-ritter.de/de/inhalt/ausstellungen/vorschau/zwischen-ordnung-und-leben-konstruktive-kunst-heute25102026-18042027.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -4015,7 +4017,7 @@
 "start": "2026-04-25",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.mmk.art/en/whats-on/fritz-scholder",
+"quelle": "https://www.mmk.art/de/whats-on/fritz-scholder",
 "erfasst": "2026-12-01"
 },
 {
@@ -5477,10 +5479,10 @@
 "ort": "Deutsche Börse Photography Foundation (The Cube)",
 "stadt": "Eschborn",
 "land": "DE",
-"start": null,
+"start": "2026-09-03",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://www.deutscheboersephotographyfoundation.org/",
+"quelle": "https://www.deutscheboersephotographyfoundation.org/en/support/photography-prize/2026.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -5488,10 +5490,10 @@
 "ort": "Deutsche Börse Photography Foundation (The Cube)",
 "stadt": "Eschborn",
 "land": "DE",
-"start": null,
+"start": "2026-09-03",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://www.deutscheboersephotographyfoundation.org/",
+"quelle": "https://www.deutscheboersephotographyfoundation.org/de/ausstellen/ausstellungen/2026/Jamel-Shabazz.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -5783,14 +5785,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Modèle animal",
+"titel": "Modèle animal. 200 ans de photographie",
 "ort": "Photo Elysée",
 "stadt": "Lausanne",
 "land": "CH",
 "start": "2026-12-04",
 "ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://elysee.ch/",
+"quelle": "https://elysee.ch/expositions/modele-animal/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5867,7 +5869,7 @@
 "start": "2026-12-04",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrheiten",
+"quelle": "https://www.westlicht.com/westlicht/de/programm/ausstellungen/falschewahrheiten",
 "erfasst": "2026-12-01"
 },
 {
@@ -5977,10 +5979,10 @@
 "ort": "Camera Work",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-11-21",
 "ende": "2027-01-16",
 "art": "Fotografie",
-"quelle": "https://www.camerawork.de/",
+"quelle": "https://camerawork.de/en/exhibitions/david-yarrow-3/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6081,14 +6083,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Robert Mapplethorpe & Troy Brauntuch",
+"titel": "Robert Mapplethorpe. Double Take / Troy Brauntuch. Rodeo Sleeping",
 "ort": "Mai 36 Galerie",
 "stadt": "Zürich",
 "land": "CH",
-"start": null,
+"start": "2026-11-19",
 "ende": "2027-01-09",
 "art": "Fotografie",
-"quelle": "https://www.mai36.com/",
+"quelle": "https://mai36.com/exhibitions/robert-mapplethorpe",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6100,7 +6102,7 @@
 "start": null,
 "ende": "2027-01-08",
 "art": "Fotografie",
-"quelle": "https://www.ruzicska.com/",
+"quelle": "https://www.ruzicska.com/exhibitions",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6413,7 +6415,7 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Altmeisterzeichnungen aus der Königlichen Bibliothek (KBR)",
+"titel": "Zeichnungen aus der Sammlung der Königlichen Bibliothek Belgiens",
 "ort": "KMSKA",
 "stadt": "Antwerpen",
 "land": "BE",
@@ -6585,7 +6587,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/fr/expositions/exposition-simone-fattal",
+"quelle": "https://www.mam.paris.fr/index.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -6882,7 +6884,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/?p=61131",
+"quelle": "https://www.whitechapelgallery.org/exhibitions/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7862,26 +7864,26 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Philippe Cognée",
+"titel": "Philippe Cognée. Hors-champ",
 "ort": "Galerie Templon (rue Beaubourg)",
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-01-07",
-"ende": "2027-02-27",
+"ende": "2027-03-06",
 "art": "Kunst",
-"quelle": "https://www.templon.com/",
+"quelle": "https://www.templon.com/exhibitions/hors-champ/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Chiharu Shiota",
+"titel": "Chiharu Shiota. A Place Between Places",
 "ort": "Galerie Templon (rue du Grenier Saint-Lazare)",
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-01-09",
-"ende": "2027-02-27",
+"ende": "2027-03-06",
 "art": "Kunst",
-"quelle": "https://www.templon.com/",
+"quelle": "https://www.templon.com/exhibitions/a-place-between-places/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7964,7 +7966,7 @@
 "start": "2026-10-16",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://museephotographie.nice.fr/",
+"quelle": "https://museephotographie.nice.fr/expositions/sabine-weiss-une-vie-de-photographe/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8627,7 +8629,7 @@
 "start": "2026-11-23",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://neon.org.gr/",
+"quelle": "https://neon.org.gr/en/exhibition/what-you-leave-behind-is-not-what-is-engraved/",
 "erfasst": "2026-12-01"
 },
 {
@@ -9357,7 +9359,7 @@
 "erfasst": "2026-12-15"
 },
 {
-"titel": "Carlos Bunga",
+"titel": "Carlos Bunga. Shelter Alive",
 "ort": "Pirelli HangarBicocca",
 "stadt": "Mailand",
 "land": "IT",
@@ -10491,5 +10493,93 @@
 "art": "Kunst",
 "quelle": "https://www.opelvillen.de/",
 "erfasst": "2026-12-28"
+},
+{
+"titel": "Kunst für die Stadt",
+"ort": "BLMK (Innenstadt Cottbus)",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2026-10-16",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/kunst-fuer-die-stadt/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Dirk Hiekel. Kintsugi",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2026-12-05",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/dirk-hiekel-kintsugi/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "(T)RÄUME. 100 Jahre GEDOK. Künstlerinnen in Brandenburg",
+"ort": "BLMK (Rathaushalle)",
+"stadt": "Frankfurt (Oder)",
+"land": "DE",
+"start": "2026-12-06",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/100-jahre-gedok/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Matthias Körner. Innerer Himmel",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2026-12-12",
+"ende": "2027-02-14",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/matthias-koerner/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Jonas Ludwig Walter. Kraftwerk",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2027-01-30",
+"ende": "2027-04-04",
+"art": "Fotografie",
+"quelle": "https://www.blmk.de/programm/jonas-ludwig-walter-kraftwerk/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Petra Kasten. Geometrie der Lage",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2027-02-20",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/petra-kasten-geometrie-der-lage/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Hereinspaziert – hinausgeschaut. Bilder von Fenstern und Türen aus der Sammlung des BLMK",
+"ort": "BLMK (Rathaushalle)",
+"stadt": "Frankfurt (Oder)",
+"land": "DE",
+"start": "2027-02-21",
+"ende": "2027-05-09",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/hereinspaziert-hinausgeschaut/",
+"erfasst": "2026-12-29"
+},
+{
+"titel": "Enge Bande. Plakate fürs Theater",
+"ort": "BLMK Dieselkraftwerk",
+"stadt": "Cottbus",
+"land": "DE",
+"start": "2027-03-13",
+"ende": "2027-06-06",
+"art": "Kunst",
+"quelle": "https://www.blmk.de/programm/enge-bande/",
+"erfasst": "2026-12-29"
 }
 ]

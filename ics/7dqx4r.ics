@@ -4,11 +4,11 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1778vq5-20270218@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
+UID:ak-7dqx4r-20270218@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270719
-SUMMARY:Carlos Bunga
+SUMMARY:Carlos Bunga. Shelter Alive
 LOCATION:Pirelli HangarBicocca\, Mailand
 DESCRIPTION:Kunst · Pirelli HangarBicocca\, Mailand\nhttps://pirellihangar
  bicocca.org/en/exhibition/carlos-bunga/

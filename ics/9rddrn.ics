@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1q54891-20270109@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
+UID:ak-9rddrn-20270109@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
 DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270228
-SUMMARY:Chiharu Shiota
+DTEND;VALUE=DATE:20270307
+SUMMARY:Chiharu Shiota. A Place Between Places
 LOCATION:Galerie Templon (rue du Grenier Saint-Lazare)\, Paris
 DESCRIPTION:Kunst · Galerie Templon (rue du Grenier Saint-Lazare)\, Paris\
- nhttps://www.templon.com/
-URL:https://www.templon.com/
+ nhttps://www.templon.com/exhibitions/a-place-between-places/
+URL:https://www.templon.com/exhibitions/a-place-between-places/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

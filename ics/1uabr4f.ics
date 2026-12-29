@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1uabr4f-20261226@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:ak-1uabr4f-20261229@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:Claude Monet: Les Nymphéas (Seerosen-Säle)
 LOCATION:Musée de l'Orangerie\, Paris
 DESCRIPTION:Kunst · Musée de l'Orangerie\, Paris\nhttps://www.musee-orang

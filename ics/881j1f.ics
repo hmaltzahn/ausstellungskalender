@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-881j1f-20270221@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270510
+SUMMARY:Hereinspaziert – hinausgeschaut. Bilder von Fenstern und Türen a
+ us der Sammlung des BLMK
+LOCATION:BLMK (Rathaushalle)\, Frankfurt (Oder)
+DESCRIPTION:Kunst · BLMK (Rathaushalle)\, Frankfurt (Oder)\nhttps://www.bl
+ mk.de/programm/hereinspaziert-hinausgeschaut/
+URL:https://www.blmk.de/programm/hereinspaziert-hinausgeschaut/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-yzo9zj-20261205@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270330
+SUMMARY:Dirk Hiekel. Kintsugi
+LOCATION:BLMK Dieselkraftwerk\, Cottbus
+DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/pr
+ ogramm/dirk-hiekel-kintsugi/
+URL:https://www.blmk.de/programm/dirk-hiekel-kintsugi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

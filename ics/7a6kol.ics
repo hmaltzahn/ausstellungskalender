@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7a6kol-20261212@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270215
+SUMMARY:Matthias Körner. Innerer Himmel
+LOCATION:BLMK Dieselkraftwerk\, Cottbus
+DESCRIPTION:Kunst · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.de/pr
+ ogramm/matthias-koerner/
+URL:https://www.blmk.de/programm/matthias-koerner/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

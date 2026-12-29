@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-mni2ae-20261226@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
-DTSTART;VALUE=DATE:20261226
+UID:ak-mni2ae-20261229@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ola Kolehmainen
 LOCATION:Galerie Nikolaus Ruzicska\, Salzburg
 DESCRIPTION:Fotografie · Galerie Nikolaus Ruzicska\, Salzburg\nhttps://www
- .ruzicska.com/
-URL:https://www.ruzicska.com/
+ .ruzicska.com/exhibitions
+URL:https://www.ruzicska.com/exhibitions
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

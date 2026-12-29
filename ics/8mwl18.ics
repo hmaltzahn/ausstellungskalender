@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8mwl18-20261016@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270111
+SUMMARY:Kunst für die Stadt
+LOCATION:BLMK (Innenstadt Cottbus)\, Cottbus
+DESCRIPTION:Kunst · BLMK (Innenstadt Cottbus)\, Cottbus\nhttps://www.blmk.
+ de/programm/kunst-fuer-die-stadt/
+URL:https://www.blmk.de/programm/kunst-fuer-die-stadt/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

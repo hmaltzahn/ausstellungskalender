@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1svfqax-20261023@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270222
+SUMMARY:Leonor Fini. Magisch Surreal
+LOCATION:Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frankfur
+ t am Main
+DESCRIPTION:Kunst · Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main\nAu
+ sweichort: Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frank
+ furt am Main (Interimsstandort der Schirn in Bockenheim)\nhttps://www.schi
+ rn.de/en/exhibition/leonor-fini/
+URL:https://www.schirn.de/en/exhibition/leonor-fini/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

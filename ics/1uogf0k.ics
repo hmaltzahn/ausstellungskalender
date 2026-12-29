@@ -4,16 +4,18 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1uogf0k-20261226@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
-DTSTART;VALUE=DATE:20261226
+UID:ak-1uogf0k-20260903@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20270118
 SUMMARY:Deutsche Börse Photography Foundation Prize 2026 (Atwood\, Gęsick
  a\, Mahmoodian\, Matić)
 LOCATION:Deutsche Börse Photography Foundation (The Cube)\, Eschborn
 DESCRIPTION:Fotografie · Deutsche Börse Photography Foundation (The Cube)
- \, Eschborn\nhttps://www.deutscheboersephotographyfoundation.org/
-URL:https://www.deutscheboersephotographyfoundation.org/
+ \, Eschborn\nhttps://www.deutscheboersephotographyfoundation.org/en/suppor
+ t/photography-prize/2026.php
+URL:https://www.deutscheboersephotographyfoundation.org/en/support/photogra
+ phy-prize/2026.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

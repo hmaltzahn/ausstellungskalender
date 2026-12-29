@@ -4,11 +4,11 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-7a9ojc-20260923@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
+UID:ak-12yzjec-20260923@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270118
-SUMMARY:Cézanne et nous
+SUMMARY:Cezanne et nous
 LOCATION:Grand Palais\, Paris
 DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/fr/pr
  ogramme/cezanne-et-nous

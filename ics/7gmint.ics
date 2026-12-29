@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-b2thsf-20270301@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:The Cosmopolitans
+UID:ak-7gmint-20270321@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20280131
+SUMMARY:The Cosmopolitans: Echoes of a World in Coexistence (Teil I)
 LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
 DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
- Athen\nhttps://www.emst.gr/
-URL:https://www.emst.gr/
+ Athen\nhttps://www.emst.gr/en/category/exhibitions-en
+URL:https://www.emst.gr/en/category/exhibitions-en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

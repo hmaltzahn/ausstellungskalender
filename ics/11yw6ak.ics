@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11yw6ak-20270130@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270405
+SUMMARY:Jonas Ludwig Walter. Kraftwerk
+LOCATION:BLMK Dieselkraftwerk\, Cottbus
+DESCRIPTION:Fotografie · BLMK Dieselkraftwerk\, Cottbus\nhttps://www.blmk.
+ de/programm/jonas-ludwig-walter-kraftwerk/
+URL:https://www.blmk.de/programm/jonas-ludwig-walter-kraftwerk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

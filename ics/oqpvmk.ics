@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-oqpvmk-20261226@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:ak-oqpvmk-20261229@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:Kay Walkowiak. All is but temporary & Kim Lang. Jardin Bellevue
 LOCATION:Clervaux – Cité de l'image\, Clervaux
 DESCRIPTION:Fotografie · Clervaux – Cité de l'image\, Clervaux\nhttps:/

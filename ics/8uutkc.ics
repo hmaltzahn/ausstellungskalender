@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8uutkc-20261206@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270208
+SUMMARY:(T)RÄUME. 100 Jahre GEDOK. Künstlerinnen in Brandenburg
+LOCATION:BLMK (Rathaushalle)\, Frankfurt (Oder)
+DESCRIPTION:Kunst · BLMK (Rathaushalle)\, Frankfurt (Oder)\nhttps://www.bl
+ mk.de/programm/100-jahre-gedok/
+URL:https://www.blmk.de/programm/100-jahre-gedok/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

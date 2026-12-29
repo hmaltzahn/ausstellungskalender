@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gusxaa-20261018@hmaltzahn.github.io
+DTSTAMP:20261229T045932Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20270405
+SUMMARY:Armin Mueller-Stahl. Nacht und Tag auf der Erde
+LOCATION:Opelvillen\, Rüsselsheim am Main
+DESCRIPTION:Kunst · Opelvillen\, Rüsselsheim am Main\nhttps://www.opelvil
+ len.de/
+URL:https://www.opelvillen.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-x3it7y-20261204@hmaltzahn.github.io
-DTSTAMP:20261226T050711Z
+DTSTAMP:20261229T045932Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270301
 SUMMARY:Falsche Wahrheiten
 LOCATION:WestLicht\, Wien
 DESCRIPTION:Fotografie · WestLicht\, Wien\nhttps://www.westlicht.com/westl
- icht/en/program/exhibitions/falschewahrheiten
-URL:https://www.westlicht.com/westlicht/en/program/exhibitions/falschewahrh
- eiten
+ icht/de/programm/ausstellungen/falschewahrheiten
+URL:https://www.westlicht.com/westlicht/de/programm/ausstellungen/falschewa
+ hrheiten
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
