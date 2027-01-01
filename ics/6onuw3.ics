@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6onuw3-20270126@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270524
+SUMMARY:William Klein. Revoir New York
+LOCATION:Jeu de Paume\, Paris
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/w
+ hatson/
+URL:https://jeudepaume.org/en/whatson/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

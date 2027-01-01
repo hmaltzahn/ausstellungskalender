@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1uy7rxs-20261028@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20270201
+SUMMARY:Frederick Ebenezer Okai. Butterfly I
+LOCATION:Pinakothek der Moderne (Die Neue Sammlung)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Die Neue Sammlung)\, München\
+ nhttps://www.pinakothek-der-moderne.de/en/exhibitions/frederick-ebenezer-o
+ kai/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/frederick-ebenezer
+ -okai/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

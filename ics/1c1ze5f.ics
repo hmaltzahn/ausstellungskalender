@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1c1ze5f-20271215@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20280502
+SUMMARY:Donald Judd. Charlotte Posenenske
+LOCATION:MAK – Museum für angewandte Kunst\, Wien
+DESCRIPTION:Kunst · MAK – Museum für angewandte Kunst\, Wien\nhttps://w
+ ww.mak.at/en/program/exhibitions/donald_judd_charlotte_posenenske
+URL:https://www.mak.at/en/program/exhibitions/donald_judd_charlotte_posenen
+ ske
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-7r3p5x-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+UID:ak-7r3p5x-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:Joseph Beuys: Block Beuys
 LOCATION:Hessisches Landesmuseum Darmstadt\, Darmstadt
 DESCRIPTION:Kunst · Hessisches Landesmuseum Darmstadt\, Darmstadt\nhttps:/

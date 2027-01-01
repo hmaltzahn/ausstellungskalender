@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-122jslh-20261009@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270111
 SUMMARY:Mauritshuis ♥ Thyssen-Bornemisza
 LOCATION:Museo Nacional Thyssen-Bornemisza\, Madrid
 DESCRIPTION:Kunst · Museo Nacional Thyssen-Bornemisza\, Madrid\nhttps://ww
- w.museothyssen.org/en/exhibitions
-URL:https://www.museothyssen.org/en/exhibitions
+ w.museothyssen.org/en/exhibitions/thyssen-bornemisza-mauritshuis
+URL:https://www.museothyssen.org/en/exhibitions/thyssen-bornemisza-mauritsh
+ uis
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

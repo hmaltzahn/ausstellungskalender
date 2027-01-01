@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-rhvmmm-20270313@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270802
+SUMMARY:Lynda Benglis
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2027/lynda-benglis
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2027/lynda-benglis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

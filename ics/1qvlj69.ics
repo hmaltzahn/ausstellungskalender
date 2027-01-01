@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1qvlj69-20261019@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270131
 SUMMARY:Lee Krasner. Works from the 1960s
 LOCATION:Gagosian (rue de Ponthieu)\, Paris
 DESCRIPTION:Kunst · Gagosian (rue de Ponthieu)\, Paris\nhttps://gagosian.c
- om/exhibitions/
-URL:https://gagosian.com/exhibitions/
+ om/exhibitions/2026/lee-krasner/
+URL:https://gagosian.com/exhibitions/2026/lee-krasner/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

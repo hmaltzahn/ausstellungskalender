@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17w0w0g-20270124@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270419
+SUMMARY:Color is for birds. Andreas Feiningers Welt in Schwarzweiß
+LOCATION:Situation Kunst (für Max Imdahl)\, Bochum
+DESCRIPTION:Fotografie · Situation Kunst (für Max Imdahl)\, Bochum\nhttps
+ ://situation-kunst.de/ausstellungen-sammlungen/color-for-birds-andreas-fei
+ ninger/
+URL:https://situation-kunst.de/ausstellungen-sammlungen/color-for-birds-and
+ reas-feininger/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

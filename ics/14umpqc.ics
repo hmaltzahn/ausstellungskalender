@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-14umpqc-20261107@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270405
 SUMMARY:Emma Kunz
 LOCATION:Hauser & Wirth Somerset\, Bruton
 DESCRIPTION:Kunst · Hauser & Wirth Somerset\, Bruton\nhttps://www.hauserwi
- rth.com/hauser-wirth-exhibitions
-URL:https://www.hauserwirth.com/hauser-wirth-exhibitions
+ rth.com/hauser-wirth-exhibitions/emma-kunz/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/emma-kunz/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

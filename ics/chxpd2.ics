@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-chxpd2-20261115@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20270412
+SUMMARY:Judit Reigl. Couleur vivante
+LOCATION:Museum Reinhard Ernst\, Wiesbaden
+DESCRIPTION:Kunst · Museum Reinhard Ernst\, Wiesbaden\nhttps://www.museum-
+ re.de/de/kunst/ausstellungen/judit-reigl-couleur-vivante/
+URL:https://www.museum-re.de/de/kunst/ausstellungen/judit-reigl-couleur-viv
+ ante/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

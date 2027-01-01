@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1qg7y9p-20261218@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270517
+SUMMARY:Anime blu. I linguaggi dell'arte 1970–2020
+LOCATION:Mart\, Rovereto
+DESCRIPTION:Kunst · Mart\, Rovereto\nhttps://www.mart.tn.it/mostre/anime-b
+ lu-i-linguaggi-dell-arte-1970-2020-162761
+URL:https://www.mart.tn.it/mostre/anime-blu-i-linguaggi-dell-arte-1970-2020
+ -162761
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

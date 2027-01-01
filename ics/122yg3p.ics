@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-122yg3p-20261022@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20270110
 SUMMARY:Rudolf Stingel
 LOCATION:Gagosian (rue de Castiglione)\, Paris
 DESCRIPTION:Kunst · Gagosian (rue de Castiglione)\, Paris\nhttps://gagosia
- n.com/exhibitions/
-URL:https://gagosian.com/exhibitions/
+ n.com/exhibitions/2026/rudolf-stingel/
+URL:https://gagosian.com/exhibitions/2026/rudolf-stingel/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-md00k9-20261019@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261220
 SUMMARY:Calder. François Premier
 LOCATION:Hauser & Wirth Paris\, Paris
 DESCRIPTION:Kunst · Hauser & Wirth Paris\, Paris\nhttps://www.hauserwirth.
- com/hauser-wirth-exhibitions
-URL:https://www.hauserwirth.com/hauser-wirth-exhibitions
+ com/hauser-wirth-exhibitions/alexander-calder-francois-premier/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/alexander-calder-f
+ rancois-premier/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

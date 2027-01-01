@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-2892vb-20270129@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270404
+SUMMARY:Jon Rafman. You're Not Crazy
+LOCATION:Sprüth Magers\, Berlin
+DESCRIPTION:Kunst · Sprüth Magers\, Berlin\nhttps://spruethmagers.com/exh
+ ibitions/jon-rafman-youre-not-crazy-berlin/
+URL:https://spruethmagers.com/exhibitions/jon-rafman-youre-not-crazy-berlin
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

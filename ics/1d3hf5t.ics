@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1d3hf5t-20260909@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270208
 SUMMARY:Ana Maria Caballero\, Claudia Larcher & 3 Blockchains\, one Collect
  ion
 LOCATION:Francisco Carolinum\, Linz
-DESCRIPTION:Fotografie · Francisco Carolinum\, Linz\nhttps://www.ooekultur
- .at/ausstellungen?location%5B%5D=1
+DESCRIPTION:Kunst · Francisco Carolinum\, Linz\nhttps://www.ooekultur.at/a
+ usstellungen?location%5B%5D=1
 URL:https://www.ooekultur.at/ausstellungen?location%5B%5D=1
 TRANSP:TRANSPARENT
 END:VEVENT

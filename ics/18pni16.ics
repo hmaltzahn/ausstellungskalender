@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-18pni16-20261106@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hals – Rembrandt
 LOCATION:Frans Hals Museum\, Haarlem
-DESCRIPTION:Kunst · Frans Hals Museum\, Haarlem\nhttps://www.franshalsmuse
- um.nl/
-URL:https://www.franshalsmuseum.nl/
+DESCRIPTION:Kunst · Frans Hals Museum\, Haarlem\nhttps://franshalsmuseum.n
+ l/en/see-and-do/hals-rembrandt
+URL:https://franshalsmuseum.nl/en/see-and-do/hals-rembrandt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wj2zv2-20271006@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20280104
+SUMMARY:Antonio Canova (1757–1822)
+LOCATION:Musée du Louvre\, Paris
+DESCRIPTION:Kunst · Musée du Louvre\, Paris\nhttps://www.louvre.fr/agenda
+ /expositions
+URL:https://www.louvre.fr/agenda/expositions
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

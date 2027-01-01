@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-wjvgg8-20270226@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270531
 SUMMARY:Goya | Rego. Die dunkle Seite
 LOCATION:Kupferstichkabinett\, Berlin
-DESCRIPTION:Kunst · Kupferstichkabinett\, Berlin\nhttps://www.smb.museum/a
- usstellungen/vorschau/
-URL:https://www.smb.museum/ausstellungen/vorschau/
+DESCRIPTION:Kunst · Kupferstichkabinett\, Berlin\nhttps://www.smb.museum/m
+ useen-einrichtungen/kulturforum/ausstellungen/detail/goya-rego/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/goya-rego/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

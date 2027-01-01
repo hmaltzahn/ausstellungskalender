@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-80thk5-20250508@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20270126
+SUMMARY:Dimanche sans fin. Maurizio Cattelan und die Sammlung des Centre Po
+ mpidou
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/exposition/endless-sunday
+URL:https://www.centrepompidou-metz.fr/en/programme/exposition/endless-sund
+ ay
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

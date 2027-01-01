@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-or1pag-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-or1pag-20260715@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ana Mendieta
 LOCATION:Tate Modern\, London
 DESCRIPTION:Kunst · Tate Modern\, London\nhttps://www.tate.org.uk/whats-on
- ?source=nav
-URL:https://www.tate.org.uk/whats-on?source=nav
+ /tate-modern/ana-mendieta
+URL:https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

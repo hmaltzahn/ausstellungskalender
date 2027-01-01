@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-p2gjyx-20261114@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270330
 SUMMARY:Fucina degli Angeli. Peggy Guggenheim e il vetro artistico
 LOCATION:Peggy Guggenheim Collection\, Venedig
 DESCRIPTION:Kunst · Peggy Guggenheim Collection\, Venedig\nhttps://www.gug
- genheim-venice.it/it/mostre-eventi/mostre/lygia-clark/
-URL:https://www.guggenheim-venice.it/it/mostre-eventi/mostre/lygia-clark/
+ genheim-venice.it/en/whats-on/exhibitions/fucina-degli-angeli-peggy-guggen
+ heim-and-20th-century-artistic-glass/
+URL:https://www.guggenheim-venice.it/en/whats-on/exhibitions/fucina-degli-a
+ ngeli-peggy-guggenheim-and-20th-century-artistic-glass/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

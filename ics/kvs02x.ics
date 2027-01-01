@@ -4,16 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-kvs02x-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-kvs02x-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270105
 SUMMARY:Gwen John: Strange Beauties
 LOCATION:National Galleries Scotland: Modern Two\, Edinburgh
 DESCRIPTION:Kunst · National Galleries Scotland: Modern Two\, Edinburgh\nh
- ttps://www.nationalgalleries.org/exhibition/artist-rooms-phyllida-barlow-0
-URL:https://www.nationalgalleries.org/exhibition/artist-rooms-phyllida-barl
- ow-0
+ ttps://www.nationalgalleries.org/exhibition/gwen-john-strange-beauties
+URL:https://www.nationalgalleries.org/exhibition/gwen-john-strange-beauties
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1cscx8s-20270114@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270307
+SUMMARY:Y.Z. Kami. Visiting Georgiana Houghton
+LOCATION:Gagosian (Davies Street)\, London
+DESCRIPTION:Kunst · Gagosian (Davies Street)\, London\nhttps://gagosian.co
+ m/exhibitions/2027/yz-kami-visiting-georgiana-houghton/
+URL:https://gagosian.com/exhibitions/2027/yz-kami-visiting-georgiana-hought
+ on/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

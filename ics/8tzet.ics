@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-8tzet-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-8tzet-20261010@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270201
 SUMMARY:Berit Schneidereit. Entangled Lines × Sigmar Polke
 LOCATION:Kunsthaus NRW Kornelimünster\, Aachen
-DESCRIPTION:Fotografie · Kunsthaus NRW Kornelimünster\, Aachen\nhttps://w
- ww.kunsthaus.nrw/
-URL:https://www.kunsthaus.nrw/
+DESCRIPTION:Fotografie · Kunsthaus NRW Kornelimünster\, Aachen\nhttps://k
+ unsthaus.nrw/ausstellung/berit-schneidereit-entangled-lines-x-sigmar-polke
+ -athanor-now/
+URL:https://kunsthaus.nrw/ausstellung/berit-schneidereit-entangled-lines-x-
+ sigmar-polke-athanor-now/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

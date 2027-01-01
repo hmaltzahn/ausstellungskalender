@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ipudct-20270623@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20280705
+SUMMARY:„Die Baustelle“. The Art of Skateboarding (Design)
+LOCATION:Kunstgewerbemuseum\, Berlin
+DESCRIPTION:Kunst · Kunstgewerbemuseum\, Berlin\nhttps://www.smb.museum/mu
+ seen-einrichtungen/kulturforum/ausstellungen/detail/die-baustelle-the-art-
+ of-skateboarding/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/die-baustelle-the-art-of-skateboarding/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

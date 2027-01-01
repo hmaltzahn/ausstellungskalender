@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1s7h8k2-20270123@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270621
+SUMMARY:Kirchner bis Picasso. Figurative Meisterwerke der Sammlung Frieder 
+ Burda
+LOCATION:Museum Frieder Burda\, Baden-Baden
+DESCRIPTION:Kunst · Museum Frieder Burda\, Baden-Baden\nhttps://www.museum
+ -frieder-burda.de/ausstellung/kirchner-bis-picasso/
+URL:https://www.museum-frieder-burda.de/ausstellung/kirchner-bis-picasso/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

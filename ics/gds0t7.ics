@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-gds0t7-20261023@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20270118
+SUMMARY:Il Gruppo 7 e la nascita del Razionalismo italiano (Architektur)
+LOCATION:Mart\, Rovereto
+DESCRIPTION:Kunst · Mart\, Rovereto\nhttps://www.mart.tn.it/mostre/il-grup
+ po-7-e-la-nascita-del-razionalismo-italiano-160143
+URL:https://www.mart.tn.it/mostre/il-gruppo-7-e-la-nascita-del-razionalismo
+ -italiano-160143
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

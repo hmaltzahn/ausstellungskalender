@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-mcpy08-20270227@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ana Torfs. tongvlees (la chair de la langue)
+LOCATION:S.M.A.K.\, Gent
+DESCRIPTION:Kunst · S.M.A.K.\, Gent\nhttps://smak.be/en/exhibitions/
+URL:https://smak.be/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

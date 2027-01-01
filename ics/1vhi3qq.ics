@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vhi3qq-20270112@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270228
+SUMMARY:Zineb Sedira. When Cinema Speaks
+LOCATION:Mennour (rue du Pont de Lodi)\, Paris
+DESCRIPTION:Kunst · Mennour (rue du Pont de Lodi)\, Paris\nhttps://mennour
+ .com/exhibitions/when-words-fall-silent-cinema-speaks
+URL:https://mennour.com/exhibitions/when-words-fall-silent-cinema-speaks
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

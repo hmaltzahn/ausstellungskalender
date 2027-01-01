@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11svhlq-20270925@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20280228
+SUMMARY:I Will Be Your Mirror. Paare in der Kunst
+LOCATION:Kunsthalle Tübingen\, Tübingen
+DESCRIPTION:Kunst · Kunsthalle Tübingen\, Tübingen\nhttps://kunsthalle-t
+ uebingen.de/en/exhibitions/alex-katz-2/
+URL:https://kunsthalle-tuebingen.de/en/exhibitions/alex-katz-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

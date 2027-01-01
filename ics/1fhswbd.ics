@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fhswbd-20261210@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270314
+SUMMARY:Kader Attia\, Anish Kapoor\, Michelangelo Pistoletto\, Hiroshi Sugi
+ moto\, Ai Weiwei u. a.
+LOCATION:Galleria Continua (Matignon)\, Paris
+DESCRIPTION:Kunst · Galleria Continua (Matignon)\, Paris\nhttps://www.gall
+ eriacontinua.com/exhibitions/kader-attia-anish-kapoor-michelangelo-pistole
+ tto-manuela-sedmach-hiroshi-sugimoto-pascale-marthine-tayou-ai-weiwei-yoan
+ -capote-laura-carralero-551
+URL:https://www.galleriacontinua.com/exhibitions/kader-attia-anish-kapoor-m
+ ichelangelo-pistoletto-manuela-sedmach-hiroshi-sugimoto-pascale-marthine-t
+ ayou-ai-weiwei-yoan-capote-laura-carralero-551
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

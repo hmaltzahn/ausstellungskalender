@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-j6fnp9-20261024@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270315
+SUMMARY:Maria Pinińska-Bereś. Under the Pink Flag
+LOCATION:Kunstmuseum Bochum\, Bochum
+DESCRIPTION:Kunst · Kunstmuseum Bochum\, Bochum\nhttps://www.kunstmuseumbo
+ chum.de/app/uploads/PM_Kunstmuseum-Bochum_Under-the-Pink-Flag_2026.pdf
+URL:https://www.kunstmuseumbochum.de/app/uploads/PM_Kunstmuseum-Bochum_Unde
+ r-the-Pink-Flag_2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1oucaim-20260918@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270201
 SUMMARY:Nadav Kander: The Edge of Things
 LOCATION:Foam\, Amsterdam
-DESCRIPTION:Fotografie · Foam\, Amsterdam\nhttps://www.foam.org/
-URL:https://www.foam.org/
+DESCRIPTION:Fotografie · Foam\, Amsterdam\nhttps://www.foam.org/events/nad
+ av-kander
+URL:https://www.foam.org/events/nadav-kander
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1li4wig-20270501@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271102
+SUMMARY:Interactions 2027
+LOCATION:Bundeskunsthalle\, Bonn
+DESCRIPTION:Kunst · Bundeskunsthalle\, Bonn\nhttps://www.bundeskunsthalle.
+ de/ausstellungen
+URL:https://www.bundeskunsthalle.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

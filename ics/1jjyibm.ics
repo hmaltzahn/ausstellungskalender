@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1jjyibm-20270404@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270614
+SUMMARY:Dimitris Papaioannou. Ausstellung
+LOCATION:Onassis Ready\, Athen
+DESCRIPTION:Kunst · Onassis Ready\, Athen\nhttps://www.onassis.org/whats-o
+ n/exhibition-by-dimitris-papaioannou
+URL:https://www.onassis.org/whats-on/exhibition-by-dimitris-papaioannou
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

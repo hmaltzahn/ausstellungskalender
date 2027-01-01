@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1n2dlz0-20270130@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270816
 SUMMARY:Future Fashion
 LOCATION:Kunstmuseum Den Haag\, Den Haag
-DESCRIPTION:Kunst · Kunstmuseum Den Haag\, Den Haag\nhttps://denhaag.com/n
- l/agenda/future-fashion
-URL:https://denhaag.com/nl/agenda/future-fashion
+DESCRIPTION:Kunst · Kunstmuseum Den Haag\, Den Haag\nhttps://www.kunstmuse
+ um.nl/en/exhibitions/future-fashion
+URL:https://www.kunstmuseum.nl/en/exhibitions/future-fashion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

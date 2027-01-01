@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1opn8no-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1opn8no-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270405
 SUMMARY:Das Fotoarchiv Mittelmann
 LOCATION:Stadtgeschichtliches Museum Leipzig\, Leipzig
 DESCRIPTION:Fotografie · Stadtgeschichtliches Museum Leipzig\, Leipzig\nht
- tps://www.stadtgeschichtliches-museum-leipzig.de/
-URL:https://www.stadtgeschichtliches-museum-leipzig.de/
+ tps://www.stadtgeschichtliches-museum-leipzig.de/ausstellungen/fotoarchiv-
+ mittelmann/
+URL:https://www.stadtgeschichtliches-museum-leipzig.de/ausstellungen/fotoar
+ chiv-mittelmann/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

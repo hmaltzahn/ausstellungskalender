@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1q0drdx-20260704@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20270111
 SUMMARY:Saodat Ismailova: Amanat\, The Sacred Forest
 LOCATION:LUMA Arles\, Arles
-DESCRIPTION:Kunst · LUMA Arles\, Arles\nhttps://www.luma.org/en/
-URL:https://www.luma.org/en/
+DESCRIPTION:Kunst · LUMA Arles\, Arles\nhttps://luma.org/en/arles/whats-on
+ /amanat
+URL:https://luma.org/en/arles/whats-on/amanat
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

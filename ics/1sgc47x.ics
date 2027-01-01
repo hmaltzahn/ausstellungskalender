@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1sgc47x-20260516@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:Georg Baselitz: Zeit für neue Helden
 LOCATION:Kunstmuseum Schloss Derneburg (Hall Art Foundation)\, Holle-Derneb
  urg
 DESCRIPTION:Kunst · Kunstmuseum Schloss Derneburg (Hall Art Foundation)\, 
- Holle-Derneburg\nhttps://hallartfoundation.org/kunstmuseum-schloss-dernebu
- rg/exhibitions
-URL:https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions
+ Holle-Derneburg\nhttps://hallartfoundation.org/exhibitions/465-georg-basel
+ itz-time-for-new-heroes/
+URL:https://hallartfoundation.org/exhibitions/465-georg-baselitz-time-for-n
+ ew-heroes/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-16kxag5-20260905@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20270208
 SUMMARY:Annemirl Bauer. Bruch ist in der Welt
 LOCATION:DAS MINSK Kunsthaus\, Potsdam
-DESCRIPTION:Kunst · DAS MINSK Kunsthaus\, Potsdam\nhttps://dasminsk.de/
-URL:https://dasminsk.de/
+DESCRIPTION:Kunst · DAS MINSK Kunsthaus\, Potsdam\nhttps://dasminsk.de/aus
+ stellungen/8058/annemirl_bauer
+URL:https://dasminsk.de/ausstellungen/8058/annemirl_bauer
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

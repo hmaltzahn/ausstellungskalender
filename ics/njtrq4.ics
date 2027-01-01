@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-njtrq4-20260717@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20261109
+SUMMARY:Ich\, Gustave Courbet. Maler und Rebell
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/en/exhibition/i-gustave-courbet
+URL:https://www.museum-folkwang.de/en/exhibition/i-gustave-courbet
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

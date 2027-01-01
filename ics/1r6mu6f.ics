@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1r6mu6f-20261212@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270222
 SUMMARY:Seiichi Furuya. Mémoires
 LOCATION:Camera Austria\, Graz
 DESCRIPTION:Fotografie · Camera Austria\, Graz\nhttps://camera-austria.at/
-URL:https://camera-austria.at/
+ en/ausstellungen/seiichi-furuya-memoires/
+URL:https://camera-austria.at/en/ausstellungen/seiichi-furuya-memoires/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

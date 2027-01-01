@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ptfyfq-20270130@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270628
+SUMMARY:©TOM. Touchés\, Comics und Cartoons
+LOCATION:Caricatura Museum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Kunst · Caricatura Museum Frankfurt\, Frankfurt am Main\nhttps
+ ://caricatura-museum.de/ausstellungen/sonderausstellung/
+URL:https://caricatura-museum.de/ausstellungen/sonderausstellung/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

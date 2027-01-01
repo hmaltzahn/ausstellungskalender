@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-12i38w8-20261008@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20270419
 SUMMARY:Tracey Emin: A Second Life
 LOCATION:Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen
 DESCRIPTION:Kunst · Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen\
- nhttps://louisiana.dk/
-URL:https://louisiana.dk/
+ nhttps://louisiana.dk/en/exhibition/tracey-emin/
+URL:https://louisiana.dk/en/exhibition/tracey-emin/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

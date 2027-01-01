@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wfu6cd-20271009@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20280417
+SUMMARY:Sex\, Soup and Cigarettes. What's So Great About 'Great American Nu
+ de'?
+LOCATION:S.M.A.K.\, Gent
+DESCRIPTION:Kunst · S.M.A.K.\, Gent\nhttps://smak.be/en/exhibitions/
+URL:https://smak.be/en/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1h4d1zu-20270605@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20280215
+SUMMARY:18:48\, vert bouteille et bleu pétrole. Julien Creuzet und die Sam
+ mlung des Centre Pompidou
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/categorie/18-48-bottle-green-and-petroleum-blue
+URL:https://www.centrepompidou-metz.fr/en/programme/categorie/18-48-bottle-
+ green-and-petroleum-blue
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

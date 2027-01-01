@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11gma2v-20270129@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270405
+SUMMARY:Clemens von Wedemeyer. Social Geometry
+LOCATION:Kunstmuseum Marburg\, Marburg
+DESCRIPTION:Kunst · Kunstmuseum Marburg\, Marburg\nhttps://www.uni-marburg
+ .de/de/museum/ausstellungen/copy_of_fuehrungen/2026-q4-mkk-quartalsprogram
+ m.pdf
+URL:https://www.uni-marburg.de/de/museum/ausstellungen/copy_of_fuehrungen/2
+ 026-q4-mkk-quartalsprogramm.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

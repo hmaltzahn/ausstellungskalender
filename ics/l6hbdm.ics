@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-l6hbdm-20270423@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20280212
+SUMMARY:Michael Michalsky. 20 Jahre Fashion und Glamour in Berlin (Design)
+LOCATION:Kunstgewerbemuseum\, Berlin
+DESCRIPTION:Kunst · Kunstgewerbemuseum\, Berlin\nhttps://www.smb.museum/mu
+ seen-einrichtungen/kulturforum/ausstellungen/detail/michael-michalsky/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/michael-michalsky/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

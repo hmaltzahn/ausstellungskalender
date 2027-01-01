@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1egtdwc-20270522@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270816
+SUMMARY:Trisha Donnelly
+LOCATION:WIELS\, Brüssel
+DESCRIPTION:Kunst · WIELS\, Brüssel\nhttps://wiels.org/en/blog/wiels-turn
+ s-20-what-to-expect-in-2027
+URL:https://wiels.org/en/blog/wiels-turns-20-what-to-expect-in-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

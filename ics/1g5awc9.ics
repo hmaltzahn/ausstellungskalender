@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1g5awc9-20261127@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270308
+SUMMARY:Jürgen Klauke. Schlachtfelder
+LOCATION:Kunsthalle Gießen\, Gießen
+DESCRIPTION:Kunst · Kunsthalle Gießen\, Gießen\nhttps://kunsthalle-giess
+ en.de/wp-content/uploads/2026/01/DEU_Jahresprogramm-2026.pdf
+URL:https://kunsthalle-giessen.de/wp-content/uploads/2026/01/DEU_Jahresprog
+ ramm-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1gxf5vj-20260703@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20270104
 SUMMARY:Victor Brauner. L'Aventure magique
 LOCATION:Nouveau Musée National de Monaco (Villa Paloma)\, Monaco
 DESCRIPTION:Kunst · Nouveau Musée National de Monaco (Villa Paloma)\, Mon
- aco\nhttps://www.nmnm.mc/en/exhibitions/
-URL:https://www.nmnm.mc/en/exhibitions/
+ aco\nhttps://www.nmnm.mc/expositions/victor-brauner-laventure-magique/
+URL:https://www.nmnm.mc/expositions/victor-brauner-laventure-magique/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

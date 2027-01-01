@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1mx8o19-20261006@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270222
+SUMMARY:Weak Works. Die Architektur von Christos Papoulias und seinen Freun
+ den (Architektur)
+LOCATION:B. & M. Theocharakis Foundation\, Athen
+DESCRIPTION:Kunst · B. & M. Theocharakis Foundation\, Athen\nhttps://thf.g
+ r/en/exhibition/weak-works-the-architecture-of-christos-papoulias-and-his-
+ friends/
+URL:https://thf.gr/en/exhibition/weak-works-the-architecture-of-christos-pa
+ poulias-and-his-friends/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

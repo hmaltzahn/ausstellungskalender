@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bhd0f5-20261106@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270809
+SUMMARY:The Nue Black Aesthetic (Design)
+LOCATION:Design Museum\, London
+DESCRIPTION:Kunst · Design Museum\, London\nhttps://designmuseum.org/exhib
+ itions/the-nue-black-aesthetic
+URL:https://designmuseum.org/exhibitions/the-nue-black-aesthetic
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

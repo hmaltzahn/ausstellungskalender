@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-156h1p2-20270418@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270830
+SUMMARY:Verena Loewensberg
+LOCATION:Josef Albers Museum Quadrat\, Bottrop
+DESCRIPTION:Kunst · Josef Albers Museum Quadrat\, Bottrop\nhttps://quadrat
+ .bottrop.de/ausstellungen/sonderausstellungen.php
+URL:https://quadrat.bottrop.de/ausstellungen/sonderausstellungen.php
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-d0q06d-20260924@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270110
 SUMMARY:Rachel Feinstein – Fates
 LOCATION:Gagosian Athen\, Athen
 DESCRIPTION:Kunst · Gagosian Athen\, Athen\nhttps://gagosian.com/exhibitio
- ns/
-URL:https://gagosian.com/exhibitions/
+ ns/2026/rachel-feinstein/
+URL:https://gagosian.com/exhibitions/2026/rachel-feinstein/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

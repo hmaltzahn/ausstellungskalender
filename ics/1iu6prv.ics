@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1iu6prv-20260717@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20271011
+SUMMARY:Klarenbeek & Dros. Design of the Unusual (Design)
+LOCATION:Pinakothek der Moderne (Die Neue Sammlung)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Die Neue Sammlung)\, München\
+ nhttps://www.pinakothek-der-moderne.de/en/exhibitions/klarenbeek-dros-desi
+ gn-of-the-unusual/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/klarenbeek-dros-de
+ sign-of-the-unusual/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,16 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1v94vbm-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1v94vbm-20261003@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270111
 SUMMARY:Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre
   Welt
 LOCATION:Stadthaus Ulm\, Ulm
-DESCRIPTION:Fotografie · Stadthaus Ulm\, Ulm\nhttps://www.stadthaus.ulm.de
- /
-URL:https://www.stadthaus.ulm.de/
+DESCRIPTION:Fotografie · Stadthaus Ulm\, Ulm\nhttps://stadthaus.ulm.de/en/
+ exhibitions/between-berlin-and-tbilisi
+URL:https://stadthaus.ulm.de/en/exhibitions/between-berlin-and-tbilisi
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

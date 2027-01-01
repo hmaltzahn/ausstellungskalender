@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ohph0d-20261106@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20270405
+SUMMARY:Wem gehör(t)en die Werke? Provenienzforschung im Kunstmuseum Marbu
+ rg
+LOCATION:Kunstmuseum Marburg\, Marburg
+DESCRIPTION:Kunst · Kunstmuseum Marburg\, Marburg\nhttps://www.uni-marburg
+ .de/de/museum/aktuelles/nachrichten/aktuelle-sonderausstellung-wem-gehoer-
+ t-en-die-werke
+URL:https://www.uni-marburg.de/de/museum/aktuelles/nachrichten/aktuelle-son
+ derausstellung-wem-gehoer-t-en-die-werke
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lef0ur-20261205@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270222
+SUMMARY:ars viva 2026: Ryan Cullen\, Nazanin Noori\, Prateek Vijan
+LOCATION:Kunstverein Braunschweig\, Braunschweig
+DESCRIPTION:Kunst · Kunstverein Braunschweig\, Braunschweig\nhttps://kunst
+ vereinbraunschweig.de/en/exhibitions/ars-viva-2026/
+URL:https://kunstvereinbraunschweig.de/en/exhibitions/ars-viva-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

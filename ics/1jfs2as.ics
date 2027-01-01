@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1jfs2as-20261107@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270906
 SUMMARY:Anne et Patrick Poirier. Mémoires des ruines
 LOCATION:Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs)\, Nizza
 DESCRIPTION:Kunst · Musée d'Archéologie Nice-Cimiez (MAMAC hors les murs
- )\, Nizza\nhttps://www.mamac-nice.org/
-URL:https://www.mamac-nice.org/
+ )\, Nizza\nhttps://www.mamac-nice.org/exposition/anne-et-patrick-poirier-m
+ emoires-des-ruines/
+URL:https://www.mamac-nice.org/exposition/anne-et-patrick-poirier-memoires-
+ des-ruines/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1iaen49-20270917@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20280117
+SUMMARY:Moritz von Schwind. Macht der Mythen
+LOCATION:Unteres Belvedere\, Wien
+DESCRIPTION:Kunst · Unteres Belvedere\, Wien\nhttps://www.belvedere.at/mor
+ itz-von-schwind
+URL:https://www.belvedere.at/moritz-von-schwind
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

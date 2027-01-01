@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-x3o495-20270305@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20280110
 SUMMARY:In the Stream of Images: Video\, Film und Fotografie von 1980 bis h
  eute
 LOCATION:Museum Ludwig\, Köln
-DESCRIPTION:Fotografie · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.
- de/en/home/exhibitions/2027
+DESCRIPTION:Kunst · Museum Ludwig\, Köln\nhttps://www.museum-ludwig.de/en
+ /home/exhibitions/2027
 URL:https://www.museum-ludwig.de/en/home/exhibitions/2027
 TRANSP:TRANSPARENT
 END:VEVENT

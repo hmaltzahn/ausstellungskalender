@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-s0u9yj-20261118@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270309
+SUMMARY:La Menesunda según Marta Minujín
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://museoreinasofia.e
+ s/en/exhibition/la-menesunda-according-marta-minujin
+URL:https://museoreinasofia.es/en/exhibition/la-menesunda-according-marta-m
+ inujin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

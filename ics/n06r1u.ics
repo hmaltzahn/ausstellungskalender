@@ -4,15 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-n06r1u-20271020@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20271020
-DTEND;VALUE=DATE:20271021
+UID:ak-n06r1u-20270623@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
 SUMMARY:À l'envers. Sens dessus dessous avec la collection du Centre Pompi
  dou
 LOCATION:Mucem\, Marseille
-DESCRIPTION:Kunst · Mucem\, Marseille\nhttps://mucem.org/en/exhibitions/
-URL:https://mucem.org/en/exhibitions/
+DESCRIPTION:Kunst · Mucem\, Marseille\nhttps://mucem.org/en/expositions/a-
+ lenvers/
+URL:https://mucem.org/en/expositions/a-lenvers/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

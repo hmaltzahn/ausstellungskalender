@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1h8vad7-20261114@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270412
 SUMMARY:Thomas Schütte
 LOCATION:K21 Kunstsammlung NRW\, Düsseldorf
 DESCRIPTION:Kunst · K21 Kunstsammlung NRW\, Düsseldorf\nhttps://www.kunst
- sammlung.de/en/press/
-URL:https://www.kunstsammlung.de/en/press/
+ sammlung.de/en/exhibitions/thomas-schuette
+URL:https://www.kunstsammlung.de/en/exhibitions/thomas-schuette
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

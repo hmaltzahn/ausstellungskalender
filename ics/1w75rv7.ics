@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w75rv7-20270317@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270906
+SUMMARY:Through Holes in the Clouds. Artists and the Postcolonial Imaginati
+ on
+LOCATION:Whitechapel Gallery\, London
+DESCRIPTION:Kunst · Whitechapel Gallery\, London\nhttps://www.whitechapelg
+ allery.org/exhibitions/through-holes-in-the-clouds/
+URL:https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clo
+ uds/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

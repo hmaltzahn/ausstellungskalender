@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ttdhrw-20270219@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270614
+SUMMARY:Abstraction-Création. Der Pariser Kreis 1931–1937
+LOCATION:Unteres Belvedere\, Wien
+DESCRIPTION:Kunst · Unteres Belvedere\, Wien\nhttps://www.belvedere.at/abs
+ traction-creation
+URL:https://www.belvedere.at/abstraction-creation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

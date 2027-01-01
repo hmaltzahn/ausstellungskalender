@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-98bka1-20270317@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270809
+SUMMARY:M.C. Escher and the Fascination of Seeing
+LOCATION:Kunstpalast\, Düsseldorf
+DESCRIPTION:Kunst · Kunstpalast\, Düsseldorf\nhttps://www.kunstpalast.de/
+ en/programme/exhibitions/
+URL:https://www.kunstpalast.de/en/programme/exhibitions/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

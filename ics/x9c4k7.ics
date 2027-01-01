@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-x9c4k7-20261016@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270111
 SUMMARY:Herbert W. Franke / Gottfried Jäger: Kunst und Konstruktion
 LOCATION:Museum Folkwang\, Essen
 DESCRIPTION:Fotografie · Museum Folkwang\, Essen\nhttps://www.museum-folkw
- ang.de/de/ausstellungen
-URL:https://www.museum-folkwang.de/de/ausstellungen
+ ang.de/en/exhibition/herbert-w-franke-gottfried-jager
+URL:https://www.museum-folkwang.de/en/exhibition/herbert-w-franke-gottfried
+ -jager
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ej6j5b-20270409@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270802
+SUMMARY:House of Nisaba. New Stories in Painting
+LOCATION:Kunsthaus Zürich\, Zürich
+DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://www.kunsthaus.ch/
+ en/besuch-planen/ausstellungen/house-of-nisaba/
+URL:https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/house-of-nisaba
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

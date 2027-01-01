@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kn7sgq-20270220@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270614
+SUMMARY:Urs Lüthi. I Had a Dream…
+LOCATION:Kunstmuseum Luzern\, Luzern
+DESCRIPTION:Kunst · Kunstmuseum Luzern\, Luzern\nhttps://www.kunstmuseumlu
+ zern.ch/ausstellungen/urs-luethi/
+URL:https://www.kunstmuseumluzern.ch/ausstellungen/urs-luethi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

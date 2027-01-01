@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ybd8kr-20261120@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sean Scully. Block
 LOCATION:Galerie Max Hetzler (Potsdamer Straße)\, Berlin
 DESCRIPTION:Kunst · Galerie Max Hetzler (Potsdamer Straße)\, Berlin\nhttp
- s://www.maxhetzler.com/exhibitions
-URL:https://www.maxhetzler.com/exhibitions
+ s://maxhetzler.com/exhibitions/sean-scully-block-2026
+URL:https://maxhetzler.com/exhibitions/sean-scully-block-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

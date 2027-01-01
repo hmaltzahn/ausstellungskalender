@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-120j9u1-20260618@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20270201
+SUMMARY:Schichten und Schnitte. Chinesische Lackkunst aus einer Kölner Pri
+ vatsammlung
+LOCATION:Museum für Ostasiatische Kunst\, Köln
+DESCRIPTION:Kunst · Museum für Ostasiatische Kunst\, Köln\nhttps://museu
+ m-fuer-ostasiatische-kunst.de/Layers-and-Cuts
+URL:https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

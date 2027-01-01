@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-flbobe-20271106@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20280328
+SUMMARY:Livres d'artistes. Topographie d'une collection (Bibliothèque Kand
+ insky)
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/categorie/artists-books
+URL:https://www.centrepompidou-metz.fr/en/programme/categorie/artists-books
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

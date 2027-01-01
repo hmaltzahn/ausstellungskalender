@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19nkl4z-20261127@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270405
+SUMMARY:Schneezauber. Friedrich Iwan (1889–1967) und das Riesengebirge
+LOCATION:Schlesisches Museum zu Görlitz\, Görlitz
+DESCRIPTION:Kunst · Schlesisches Museum zu Görlitz\, Görlitz\nhttps://ww
+ w.schlesisches-museum.de/en/exhibitions/exhibition-archive/translate-to-en
+ glish-schneezauber
+URL:https://www.schlesisches-museum.de/en/exhibitions/exhibition-archive/tr
+ anslate-to-english-schneezauber
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

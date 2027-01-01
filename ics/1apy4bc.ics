@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1apy4bc-20260911@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20270330
 SUMMARY:Von Monet bis Picasso. Jüdische Kunstsammler:innen in Deutschland
 LOCATION:Bucerius Kunst Forum\, Hamburg
-DESCRIPTION:Kunst · Bucerius Kunst Forum\, Hamburg\nhttps://markk-hamburg.
- de/wp-content/uploads/2026/06/Ausstellungsempfehlungen_Zuschreibung-Juedis
- ch_MARKK.pdf
-URL:https://markk-hamburg.de/wp-content/uploads/2026/06/Ausstellungsempfehl
- ungen_Zuschreibung-Juedisch_MARKK.pdf
+DESCRIPTION:Kunst · Bucerius Kunst Forum\, Hamburg\nhttps://www.buceriusku
+ nstforum.de/en/exhibitions
+URL:https://www.buceriuskunstforum.de/en/exhibitions
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

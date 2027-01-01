@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5z94kj-20270526@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270913
+SUMMARY:Rubens: The Master and his Circle
+LOCATION:The Courtauld Gallery\, London
+DESCRIPTION:Kunst · The Courtauld Gallery\, London\nhttps://courtauld.ac.u
+ k/whats-on/exh-rubens-the-master-and-his-circle/
+URL:https://courtauld.ac.uk/whats-on/exh-rubens-the-master-and-his-circle/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

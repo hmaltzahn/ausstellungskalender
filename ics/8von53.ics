@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8von53-20261114@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270131
+SUMMARY:Louis Soutter. Fingermalerei 1937–1942
+LOCATION:Galerie Karsten Greve\, Paris
+DESCRIPTION:Kunst · Galerie Karsten Greve\, Paris\nhttps://galerie-karsten
+ -greve.com/en/exhibitions/detail/12246-fingermalerei-1937-1942
+URL:https://galerie-karsten-greve.com/en/exhibitions/detail/12246-fingermal
+ erei-1937-1942
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

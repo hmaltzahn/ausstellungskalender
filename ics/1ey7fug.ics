@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ey7fug-20261111@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270115
 SUMMARY:David Bailey: Time After Time
 LOCATION:Leica Gallery London\, London
 DESCRIPTION:Fotografie · Leica Gallery London\, London\nhttps://leica-came
- ra.com/en-US/leica-galleries-program?page=0
-URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+ ra.com/en-GB/event/gallery-london-david-bailey-time-after-time
+URL:https://leica-camera.com/en-GB/event/gallery-london-david-bailey-time-a
+ fter-time
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

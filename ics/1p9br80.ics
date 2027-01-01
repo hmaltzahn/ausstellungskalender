@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1p9br80-20261121@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270913
+SUMMARY:Günther Förg. Im Fluss
+LOCATION:Neues Museum Nürnberg\, Nürnberg
+DESCRIPTION:Kunst · Neues Museum Nürnberg\, Nürnberg\nhttps://www.nmn.de
+ /en/program/ausstellungen/guenther-foerg.htm
+URL:https://www.nmn.de/en/program/ausstellungen/guenther-foerg.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

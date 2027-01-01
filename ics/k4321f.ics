@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-k4321f-20261004@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kunst Hand Werk Brücke. Das Kunsthandwerk der Brücke-Künstler (K
+ irchner\, Pechstein\, Heckel)
+LOCATION:Haus Lange (Kunstmuseen Krefeld)\, Krefeld
+DESCRIPTION:Kunst · Haus Lange (Kunstmuseen Krefeld)\, Krefeld\nhttps://ku
+ nstmuseenkrefeld.de/en/Exhibitions/2026/Kunst-X-Handwerk-HLHE-DIALOG
+URL:https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Kunst-X-Handwerk-HLHE
+ -DIALOG
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-erfrq0-20270130@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270510
+SUMMARY:Königliches Dresden – Meisterwerke der höfischen Architektur (A
+ rchitektur)
+LOCATION:Tchoban Foundation – Museum für Architekturzeichnung\, Berlin
+DESCRIPTION:Kunst · Tchoban Foundation – Museum für Architekturzeichnun
+ g\, Berlin\nhttps://tchoban-foundation.de/de/ausstellungen/?list=upcoming
+URL:https://tchoban-foundation.de/de/ausstellungen/?list=upcoming
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

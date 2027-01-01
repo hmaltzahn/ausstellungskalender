@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1h03jel-20270515@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20271109
+SUMMARY:William Klein / Fernand Léger. Mêmes combats
+LOCATION:Musée national Fernand Léger\, Biot
+DESCRIPTION:Kunst · Musée national Fernand Léger\, Biot\nhttps://musees-
+ nationaux-alpesmaritimes.fr/fleger/
+URL:https://musees-nationaux-alpesmaritimes.fr/fleger/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

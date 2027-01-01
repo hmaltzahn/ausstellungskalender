@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wsz74k-20260517@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20270107
+SUMMARY:21. Internationale Silbertriennale (Design)
+LOCATION:Schmuckmuseum Pforzheim\, Pforzheim
+DESCRIPTION:Kunst · Schmuckmuseum Pforzheim\, Pforzheim\nhttps://www.schmu
+ ckmuseum.de/en/exhibitions/upcoming-exhibitions/translate-to-english-21-si
+ lbertriennale-international.html
+URL:https://www.schmuckmuseum.de/en/exhibitions/upcoming-exhibitions/transl
+ ate-to-english-21-silbertriennale-international.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

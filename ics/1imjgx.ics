@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1imjgx-20260531@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20270621
+SUMMARY:Daniel Buren. Comme un jeu d'enfant\, travail in situ\, 2014/2026
+LOCATION:Galleria Continua (Les Moulins)\, Boissy-le-Châtel
+DESCRIPTION:Kunst · Galleria Continua (Les Moulins)\, Boissy-le-Châtel\nh
+ ttps://www.galleriacontinua.com/exhibitions/comme-un-jeu-d39enfant-travail
+ -iin-situ-i-2014-2026-540
+URL:https://www.galleriacontinua.com/exhibitions/comme-un-jeu-d39enfant-tra
+ vail-iin-situ-i-2014-2026-540
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

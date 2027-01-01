@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-dar3we-20261211@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270315
 SUMMARY:Peter Rathmann. Going up the Country
 LOCATION:Stadtmuseum Schleswig\, Schleswig
 DESCRIPTION:Fotografie · Stadtmuseum Schleswig\, Schleswig\nhttps://www.st
- adtmuseum-schleswig.de/
-URL:https://www.stadtmuseum-schleswig.de/
+ adtmuseum-schleswig.de/CMS_2015/aktuell/jahresprogramm/452-going-up-the-co
+ untry
+URL:https://www.stadtmuseum-schleswig.de/CMS_2015/aktuell/jahresprogramm/45
+ 2-going-up-the-country
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

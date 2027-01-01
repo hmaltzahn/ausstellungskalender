@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7alezi-20261107@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270222
+SUMMARY:Andrea Pichl. The Dream Before
+LOCATION:Kunsthalle Osnabrück\, Osnabrück
+DESCRIPTION:Kunst · Kunsthalle Osnabrück\, Osnabrück\nhttps://kunsthalle
+ .osnabrueck.de/en/programm/ausstellungen/the-dream-before
+URL:https://kunsthalle.osnabrueck.de/en/programm/ausstellungen/the-dream-be
+ fore
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

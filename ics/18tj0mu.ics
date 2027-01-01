@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18tj0mu-20270611@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270705
+SUMMARY:100 beste Plakate 26. Deutschland Österreich Schweiz (Design)
+LOCATION:Kulturforum\, Berlin
+DESCRIPTION:Kunst · Kulturforum\, Berlin\nhttps://www.smb.museum/museen-ei
+ nrichtungen/kulturforum/ausstellungen/detail/100-beste-plakate-26-deutschl
+ and-oesterreich-schweiz/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/100-beste-plakate-26-deutschland-oesterreich-schweiz/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

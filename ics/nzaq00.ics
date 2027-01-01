@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-nzaq00-20260424@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20280101
 SUMMARY:Intermezzo. Revisiting Helmut Newton
 LOCATION:Museum für Fotografie / Helmut Newton Stiftung\, Berlin
 DESCRIPTION:Fotografie · Museum für Fotografie / Helmut Newton Stiftung\,
-  Berlin\nhttps://www.smb.museum/ausstellungen/aktuell/
-URL:https://www.smb.museum/ausstellungen/aktuell/
+  Berlin\nhttps://www.smb.museum/ausstellungen/detail/intermezzo-revisiting
+ -helmut-newton/
+URL:https://www.smb.museum/ausstellungen/detail/intermezzo-revisiting-helmu
+ t-newton/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

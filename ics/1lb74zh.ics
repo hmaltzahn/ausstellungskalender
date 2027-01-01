@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lb74zh-20260926@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270201
+SUMMARY:Hank Willis Thomas & Man Ray. Tomorrow I shall contradict myself
+LOCATION:Galleria Continua\, San Gimignano
+DESCRIPTION:Kunst · Galleria Continua\, San Gimignano\nhttps://www.galleri
+ acontinua.com/exhibitions/tomorrow-i-shall-contradict-myself-hank-willis-t
+ homas-man-ray-545
+URL:https://www.galleriacontinua.com/exhibitions/tomorrow-i-shall-contradic
+ t-myself-hank-willis-thomas-man-ray-545
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

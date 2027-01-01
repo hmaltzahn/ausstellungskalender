@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1f3fqoe-20270423@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270816
+SUMMARY:Liz Johnson Artur. Die Welt von Heute
+LOCATION:PHOXXI – Haus der Photographie (Deichtorhallen)\, Hamburg
+DESCRIPTION:Fotografie · PHOXXI – Haus der Photographie (Deichtorhallen)
+ \, Hamburg\nhttps://www.deichtorhallen.de/de/ausstellungen/liz-johnson-art
+ ur/
+URL:https://www.deichtorhallen.de/de/ausstellungen/liz-johnson-artur/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

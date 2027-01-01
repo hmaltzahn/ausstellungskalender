@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-bqjmiu-20270116@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270906
+SUMMARY:No Time for Melancholy. Griechische Kunst der 90er Jahre aus der EM
+ ST-Sammlung
+LOCATION:EMST – Nationalmuseum für zeitgenössische Kunst\, Athen
+DESCRIPTION:Kunst · EMST – Nationalmuseum für zeitgenössische Kunst\, 
+ Athen\nhttps://www.emst.gr/en/exhibitions-en/no-time-for-melancholy
+URL:https://www.emst.gr/en/exhibitions-en/no-time-for-melancholy
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-f40u5g-20260918@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20270118
+SUMMARY:Graciela Iturbide
+LOCATION:FOMU – Fotomuseum Antwerpen\, Antwerpen
+DESCRIPTION:Fotografie · FOMU – Fotomuseum Antwerpen\, Antwerpen\nhttps:
+ //fomu.be/expos/graciela-iturbide
+URL:https://fomu.be/expos/graciela-iturbide
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

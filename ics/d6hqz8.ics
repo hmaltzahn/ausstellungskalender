@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-d6hqz8-20260508@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20270405
+SUMMARY:Antony Micallef. The Future Is Stupid
+LOCATION:Museum of Urban and Contemporary Art (MUCA)\, München
+DESCRIPTION:Kunst · Museum of Urban and Contemporary Art (MUCA)\, München
+ \nhttps://www.muca.eu/en/exhibition/antony-micallef/
+URL:https://www.muca.eu/en/exhibition/antony-micallef/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

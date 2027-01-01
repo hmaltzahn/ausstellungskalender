@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rb47kn-20260621@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20270111
+SUMMARY:Moderne trifft Küste. Künstlerische Aufbrüche im Norden
+LOCATION:Museum Kunst der Westküste\, Alkersum/Föhr
+DESCRIPTION:Kunst · Museum Kunst der Westküste\, Alkersum/Föhr\nhttps://
+ www.mkdw.de/de/ausstellung/moderne-trifft-kueste
+URL:https://www.mkdw.de/de/ausstellung/moderne-trifft-kueste
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

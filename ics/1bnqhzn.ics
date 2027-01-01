@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1bnqhzn-20260930@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20270126
 SUMMARY:Monet. Peindre le temps
 LOCATION:Musée de l'Orangerie\, Paris
 DESCRIPTION:Kunst · Musée de l'Orangerie\, Paris\nhttps://www.musee-orang
- erie.fr/
-URL:https://www.musee-orangerie.fr/
+ erie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps
+URL:https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-pe
+ indre-le-temps
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

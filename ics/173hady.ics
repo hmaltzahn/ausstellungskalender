@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-173hady-20260920@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20270118
+SUMMARY:Astrid Lindgren. Unsinn\, Unfug und Plutimikation. Astrid Lindgrens
+  Welt in Bildern (Illustration)
+LOCATION:Ludwiggalerie Schloss Oberhausen\, Oberhausen
+DESCRIPTION:Kunst · Ludwiggalerie Schloss Oberhausen\, Oberhausen\nhttps:/
+ /www.ludwiggalerie.de/en/astridlindgren/
+URL:https://www.ludwiggalerie.de/en/astridlindgren/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

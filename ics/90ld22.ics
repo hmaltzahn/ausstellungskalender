@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-90ld22-20270120@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270515
+SUMMARY:Augusto Giacometti & Richard Paul Lohse. Color Chords
+LOCATION:Hauser & Wirth (Bahnhofstrasse)\, Zürich
+DESCRIPTION:Kunst · Hauser & Wirth (Bahnhofstrasse)\, Zürich\nhttps://www
+ .hauserwirth.com/hauser-wirth-exhibitions/color-chords-less-than-br-greate
+ r-than-augusto-giacometti-and-richard-paul-lohse/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/color-chords-less-
+ than-br-greater-than-augusto-giacometti-and-richard-paul-lohse/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6t0os2-20270122@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270503
+SUMMARY:Annette Frick. Feiern wir den kleinen Unterschied! Fotografien von 
+ den 1980ern bis heute
+LOCATION:Stadthaus Ulm\, Ulm
+DESCRIPTION:Fotografie · Stadthaus Ulm\, Ulm\nhttps://stadthaus.ulm.de/en/
+ exhibitions/annette-frick-feiern-wir-den-kleinen-unterschied
+URL:https://stadthaus.ulm.de/en/exhibitions/annette-frick-feiern-wir-den-kl
+ einen-unterschied
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

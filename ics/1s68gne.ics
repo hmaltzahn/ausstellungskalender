@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1s68gne-20261017@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270222
+SUMMARY:Shared/Divided Views. Kunsthalle Bielefeld x KiCo Collection – Te
+ il II: Wanna go out with me?
+LOCATION:Kunsthalle Bielefeld\, Bielefeld
+DESCRIPTION:Kunst · Kunsthalle Bielefeld\, Bielefeld\nhttps://kunsthalle-b
+ ielefeld.de/en/exhibitions/divided-views-kunsthalle-bielefeld-x-kico-colle
+ ction-2/
+URL:https://kunsthalle-bielefeld.de/en/exhibitions/divided-views-kunsthalle
+ -bielefeld-x-kico-collection-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

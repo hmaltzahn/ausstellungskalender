@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-gusxaa-20261018@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20270405
 SUMMARY:Armin Mueller-Stahl. Nacht und Tag auf der Erde
 LOCATION:Opelvillen\, Rüsselsheim am Main
 DESCRIPTION:Kunst · Opelvillen\, Rüsselsheim am Main\nhttps://www.opelvil
- len.de/
-URL:https://www.opelvillen.de/
+ len.de/de/ausstellungen/armin-mueller-stahl-nacht-und-tag-auf-der-erde-2/
+URL:https://www.opelvillen.de/de/ausstellungen/armin-mueller-stahl-nacht-un
+ d-tag-auf-der-erde-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

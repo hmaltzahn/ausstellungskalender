@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-p97tx3-20270116@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270411
 SUMMARY:Jasper Doest: MEET BOB
 LOCATION:Leica Galerie Konstanz\, Konstanz
 DESCRIPTION:Fotografie · Leica Galerie Konstanz\, Konstanz\nhttps://leica-
- camera.com/en-US/leica-galleries-program?page=0
-URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+ camera.com/de-AT/event/meet-bob-jasper-doest
+URL:https://leica-camera.com/de-AT/event/meet-bob-jasper-doest
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

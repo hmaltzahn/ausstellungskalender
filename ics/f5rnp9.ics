@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-f5rnp9-20270406@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270725
+SUMMARY:Gilles Caron. J'ai voulu voir
+LOCATION:Grand Palais\, Paris
+DESCRIPTION:Fotografie · Grand Palais\, Paris\nhttps://www.grandpalais.fr/
+ fr/programme?typeEvent=exposition
+URL:https://www.grandpalais.fr/fr/programme?typeEvent=exposition
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

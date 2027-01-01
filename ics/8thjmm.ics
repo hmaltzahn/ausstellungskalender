@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-8thjmm-20261203@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20270517
 SUMMARY:Helmut Newton's Early Books
 LOCATION:Museum für Fotografie / Helmut Newton Stiftung\, Berlin
 DESCRIPTION:Fotografie · Museum für Fotografie / Helmut Newton Stiftung\,
-  Berlin\nhttps://www.smb.museum/ausstellungen/aktuell/
-URL:https://www.smb.museum/ausstellungen/aktuell/
+  Berlin\nhttps://www.smb.museum/ausstellungen/detail/helmut-newtons-early-
+ books/
+URL:https://www.smb.museum/ausstellungen/detail/helmut-newtons-early-books/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

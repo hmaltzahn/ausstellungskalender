@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-t39ulq-20261107@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270222
+SUMMARY:Simone C Niquille. The Wonderful World of Chair
+LOCATION:Kunsthalle Osnabrück\, Osnabrück
+DESCRIPTION:Kunst · Kunsthalle Osnabrück\, Osnabrück\nhttps://kunsthalle
+ .osnabrueck.de/en/programm/ausstellungen/the-wonderful-world-of-chair
+URL:https://kunsthalle.osnabrueck.de/en/programm/ausstellungen/the-wonderfu
+ l-world-of-chair
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

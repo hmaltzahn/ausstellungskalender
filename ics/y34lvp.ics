@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-y34lvp-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270426
+SUMMARY:Wu Tsang. La montaña invertida
+LOCATION:Kunsthaus Zürich\, Zürich
+DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://www.kunsthaus.ch/
+ en/besuch-planen/ausstellungen/wu-tsang/
+URL:https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wu-tsang/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

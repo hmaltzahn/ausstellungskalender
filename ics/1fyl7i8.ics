@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fyl7i8-20271006@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20280306
+SUMMARY:Kaihō: Japanese Women Artists after 1945
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/kaiho-japanese-women-artists-after-1945
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/kaiho-japanese-women-a
+ rtists-after-1945
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

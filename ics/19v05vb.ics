@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19v05vb-20261111@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20270316
+SUMMARY:Miguel Ángel Rojas. La noche
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://museoreinasofia.e
+ s/en/exhibition/miguel-angel-rojas
+URL:https://museoreinasofia.es/en/exhibition/miguel-angel-rojas
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

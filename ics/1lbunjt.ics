@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1lbunjt-20271111@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20280306
+SUMMARY:Moderne trifft Antike. Der Architekt O. M. Ungers (Architektur)
+LOCATION:Stadtmuseum Simeonstift\, Trier
+DESCRIPTION:Kunst · Stadtmuseum Simeonstift\, Trier\nhttps://museum-trier.
+ de/startseite-english/2027-modernity-meets-antiquity/
+URL:https://museum-trier.de/startseite-english/2027-modernity-meets-antiqui
+ ty/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

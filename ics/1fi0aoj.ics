@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1fi0aoj-20270424@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270921
+SUMMARY:Fissare e guardare. Arte italiana negli anni Sessanta
+LOCATION:Peggy Guggenheim Collection\, Venedig
+DESCRIPTION:Kunst · Peggy Guggenheim Collection\, Venedig\nhttps://www.gug
+ genheim-venice.it/it/mostre-eventi/mostre/
+URL:https://www.guggenheim-venice.it/it/mostre-eventi/mostre/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

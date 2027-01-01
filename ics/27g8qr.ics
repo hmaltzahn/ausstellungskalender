@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-27g8qr-20271016@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20280229
+SUMMARY:Painting as a Necessity. Art Across the Atlantic\, 1940–1990
+LOCATION:Peggy Guggenheim Collection\, Venedig
+DESCRIPTION:Kunst · Peggy Guggenheim Collection\, Venedig\nhttps://www.gug
+ genheim-venice.it/it/mostre-eventi/mostre/
+URL:https://www.guggenheim-venice.it/it/mostre-eventi/mostre/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-iud5kk-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Giovanni Anselmo
+LOCATION:Palazzo Reale\, Mailand
+DESCRIPTION:Kunst · Palazzo Reale\, Mailand\nhttps://www.palazzorealemilan
+ o.it/w/giovanni-anselmo
+URL:https://www.palazzorealemilano.it/w/giovanni-anselmo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

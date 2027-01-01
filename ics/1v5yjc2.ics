@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1v5yjc2-20261009@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270222
 SUMMARY:Die Nacht berührt die Erde. Fritz Winters Kosmos der 1930er und 40
  er Jahre
 LOCATION:Pinakothek der Moderne (Sammlung Moderne Kunst)\, München
 DESCRIPTION:Kunst · Pinakothek der Moderne (Sammlung Moderne Kunst)\, Mün
- chen\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/
-URL:https://www.pinakothek-der-moderne.de/en/exhibitions/
+ chen\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/die-nacht-berue
+ hrt-die-erde/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/die-nacht-beruehrt
+ -die-erde/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

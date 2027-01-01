@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jtw1tx-20270409@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20290116
+SUMMARY:Tout sauf mon secret. Hélène Delprat und die Sammlung des Centre 
+ Pompidou
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/categorie/anything-but-my-secret
+URL:https://www.centrepompidou-metz.fr/en/programme/categorie/anything-but-
+ my-secret
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

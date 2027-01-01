@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-131l7ac-20261017@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20270405
+SUMMARY:Tanz ins Zwanzigste. Kunst der Seitenbühne aus dem Fundus der LETT
+ ER Stiftung Köln
+LOCATION:Städtische Wessenberg-Galerie\, Konstanz
+DESCRIPTION:Kunst · Städtische Wessenberg-Galerie\, Konstanz\nhttps://www
+ .rosgartenmuseum.de/wp-content/uploads/2026/02/02_Presseunterlagen_Staedti
+ sche-Wessenberg-Galerie-2026.pdf
+URL:https://www.rosgartenmuseum.de/wp-content/uploads/2026/02/02_Presseunte
+ rlagen_Staedtische-Wessenberg-Galerie-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

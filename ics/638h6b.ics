@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-638h6b-20270605@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20271115
+SUMMARY:Zeichnung\, neu verhandelt. Sechs aktuelle Positionen
+LOCATION:Kunstmuseum Basel\, Basel
+DESCRIPTION:Kunst · Kunstmuseum Basel\, Basel\nhttps://kunstmuseumbasel.ch
+ /de/ausstellungen/2027/zeichnung-neu-verhandelt
+URL:https://kunstmuseumbasel.ch/de/ausstellungen/2027/zeichnung-neu-verhand
+ elt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

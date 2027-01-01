@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-e0jon3-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-e0jon3-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270301
 SUMMARY:Lichtakkord. Andreas Herzau fotografiert die Bamberger Symphoniker
 LOCATION:Villa Dessauer\, Bamberg
 DESCRIPTION:Fotografie · Villa Dessauer\, Bamberg\nhttps://museum.bamberg.
- de/
-URL:https://museum.bamberg.de/
+ de/ausstellungen/ausstellungsdetail/news/lichtakkord-andreas-herzau-fotogr
+ afiert-die-bamberger-symphoniker/
+URL:https://museum.bamberg.de/ausstellungen/ausstellungsdetail/news/lichtak
+ kord-andreas-herzau-fotografiert-die-bamberger-symphoniker/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

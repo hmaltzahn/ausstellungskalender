@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-7zwu4a-20270618@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20271018
+SUMMARY:Geister der Freiheit. Die polnische Romantik und ihre Folgen
+LOCATION:Deutsches Romantik-Museum\, Frankfurt am Main
+DESCRIPTION:Kunst · Deutsches Romantik-Museum\, Frankfurt am Main\nhttps:/
+ /freies-deutsches-hochstift.de/besuch/ausstellungen/-/geister-der-freiheit
+ -spirits-of-freedom-duchy-wolnosci-die-polnische-romantik-und-ihre-folgen/
+ 2192/
+URL:https://freies-deutsches-hochstift.de/besuch/ausstellungen/-/geister-de
+ r-freiheit-spirits-of-freedom-duchy-wolnosci-die-polnische-romantik-und-ih
+ re-folgen/2192/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

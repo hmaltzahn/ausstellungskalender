@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18ejfz9-20271019@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20280926
+SUMMARY:Masterpieces from the Guggenheim Collections
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/masterpieces-from-the-guggenheim-collections
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/masterpieces-from-the-
+ guggenheim-collections
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

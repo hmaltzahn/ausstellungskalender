@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-e5ut9h-20270409@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20271116
+SUMMARY:Calder on Stage
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/exposition/calder-on-stage
+URL:https://www.centrepompidou-metz.fr/en/programme/exposition/calder-on-st
+ age
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

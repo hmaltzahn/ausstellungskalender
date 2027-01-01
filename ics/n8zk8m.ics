@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-n8zk8m-20261104@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261231
+SUMMARY:Gérard Garouste. Brisure
+LOCATION:Galerie Templon (rue du Grenier Saint-Lazare)\, Paris
+DESCRIPTION:Kunst · Galerie Templon (rue du Grenier Saint-Lazare)\, Paris\
+ nhttps://www.templon.com/exhibitions/brisure/
+URL:https://www.templon.com/exhibitions/brisure/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

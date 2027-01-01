@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-12gjupl-20261030@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270124
 SUMMARY:Donata Wenders: Reading Time – Photographs and Moving Images
 LOCATION:Leica Galerie München\, München
 DESCRIPTION:Fotografie · Leica Galerie München\, München\nhttps://leica-
- camera.com/en-US/leica-galleries-program?page=0
-URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+ camera.com/de-DE/event/reading-time-fotografien-und-bewegtbilder-von-donat
+ a-wenders
+URL:https://leica-camera.com/de-DE/event/reading-time-fotografien-und-beweg
+ tbilder-von-donata-wenders
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-c6h7r0-20241218@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20241218
-DTEND;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
 SUMMARY:Von Turner bis van Gogh. Meisterwerke der Neuen Pinakothek
 LOCATION:Alte Pinakothek (Neue Pinakothek zu Gast)\, München
 DESCRIPTION:Kunst · Alte Pinakothek (Neue Pinakothek zu Gast)\, München\n

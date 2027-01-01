@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-103e5ka-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Shara Hughes
+LOCATION:White Cube (Mason's Yard)\, London
+DESCRIPTION:Kunst · White Cube (Mason's Yard)\, London\nhttps://www.whitec
+ ube.com/gallery-exhibitions/shara-hughes-masons-yard-2027
+URL:https://www.whitecube.com/gallery-exhibitions/shara-hughes-masons-yard-
+ 2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

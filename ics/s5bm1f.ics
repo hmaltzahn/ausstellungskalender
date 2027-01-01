@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-s5bm1f-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-s5bm1f-20261001@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270201
 SUMMARY:Thomas Meyer. Mauer Land
 LOCATION:Gedenkstätte Berliner Mauer (Besucherzentrum)\, Berlin
 DESCRIPTION:Fotografie · Gedenkstätte Berliner Mauer (Besucherzentrum)\, 
- Berlin\nhttps://www.stiftung-berliner-mauer.de/
-URL:https://www.stiftung-berliner-mauer.de/
+ Berlin\nhttps://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-m
+ auer/besuch/ausstellungen/thomas-meyer-mauer-land
+URL:https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/
+ besuch/ausstellungen/thomas-meyer-mauer-land
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

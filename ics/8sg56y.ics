@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-8sg56y-20260912@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20260912
+UID:ak-8sg56y-20260911@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20270118
 SUMMARY:Yayoi Kusama
 LOCATION:Stedelijk Museum\, Amsterdam
 DESCRIPTION:Kunst · Stedelijk Museum\, Amsterdam\nhttps://www.stedelijk.nl
- /
-URL:https://www.stedelijk.nl/
+ /en/exhibitions/yayoi-kusama-en
+URL:https://www.stedelijk.nl/en/exhibitions/yayoi-kusama-en
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

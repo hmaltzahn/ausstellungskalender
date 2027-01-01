@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1focayn-20270205@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270524
+SUMMARY:Paula Rego: Pendle Witches
+LOCATION:The Courtauld Gallery\, London
+DESCRIPTION:Kunst · The Courtauld Gallery\, London\nhttps://courtauld.ac.u
+ k/whats-on/exh-paula-rego-pendle-witches/
+URL:https://courtauld.ac.uk/whats-on/exh-paula-rego-pendle-witches/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

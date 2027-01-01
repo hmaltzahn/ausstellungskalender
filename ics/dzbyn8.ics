@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-dzbyn8-20261016@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270117
+SUMMARY:Michelangelo Pistoletto. Avant et après l'Arte Povera
+LOCATION:Galleria Continua (Marais)\, Paris
+DESCRIPTION:Kunst · Galleria Continua (Marais)\, Paris\nhttps://www.galler
+ iacontinua.com/exhibitions/avant-et-apres-larte-povera-548
+URL:https://www.galleriacontinua.com/exhibitions/avant-et-apres-larte-pover
+ a-548
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

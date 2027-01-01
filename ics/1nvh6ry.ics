@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nvh6ry-20271105@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Moderne Zeiten. Industriefotografie aus der Sammlung der Albertina
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Fotografie · Albertina Modern\, Wien\nhttps://www.albertina.at
+ /albertina-modern/ausstellungen/industriefotografie/
+URL:https://www.albertina.at/albertina-modern/ausstellungen/industriefotogr
+ afie/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

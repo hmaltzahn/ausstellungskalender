@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-se0vc0-20270224@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270517
+SUMMARY:Andrea Zittel
+LOCATION:MAK – Museum für angewandte Kunst\, Wien
+DESCRIPTION:Kunst · MAK – Museum für angewandte Kunst\, Wien\nhttps://w
+ ww.mak.at/en/exhibitions/exhibition?ausstellung_id=1798181379436
+URL:https://www.mak.at/en/exhibitions/exhibition?ausstellung_id=17981813794
+ 36
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

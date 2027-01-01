@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-7xzucm-20270129@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270503
 SUMMARY:Schatten Reich. Die andere deutsche Kunst 1933–1945
 LOCATION:Neue Nationalgalerie\, Berlin
 DESCRIPTION:Kunst · Neue Nationalgalerie\, Berlin\nhttps://www.smb.museum/
- museen-einrichtungen/neue-nationalgalerie/ausstellungen/vorschau/
-URL:https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausste
- llungen/vorschau/
+ museen-einrichtungen/kulturforum/ausstellungen/detail/schatten-reich/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/schatten-reich/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

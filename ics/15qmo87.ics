@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15qmo87-20270217@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270705
+SUMMARY:Marie Laurencin
+LOCATION:Musée du Luxembourg\, Paris
+DESCRIPTION:Kunst · Musée du Luxembourg\, Paris\nhttps://museeduluxembour
+ g.fr/fr/agenda
+URL:https://museeduluxembourg.fr/fr/agenda
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

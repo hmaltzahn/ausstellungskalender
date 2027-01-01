@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zlfpcm-20270514@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20271025
+SUMMARY:in situ: Do Ho Suh
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/in-situ-do-ho-suh
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-do-ho-suh
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

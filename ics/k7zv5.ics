@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-k7zv5-20260916@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20261130
+SUMMARY:Zwischen Sammlung und Sanierung. Die Kunsthalle zu Kiel zu Gast im 
+ Landeshaus
+LOCATION:Landeshaus\, Düsternbrooker Weg 70\, 24105 Kiel
+DESCRIPTION:Kunst · Landeshaus (Kunsthalle zu Kiel zu Gast)\, Kiel\nAuswei
+ chort: Landeshaus\, Düsternbrooker Weg 70\, 24105 Kiel (Kunsthalle zu Kie
+ l seit Herbst 2023 wegen Sanierung geschlossen)\nhttps://www.landtag.ltsh.
+ de/export/sites/ltsh/aktuelles/veranstaltungen/zwischen-sammlung-und-sanie
+ rung/LTSH_Einladung_Ausstellung_Kunsthalle_BF.pdf
+URL:https://www.landtag.ltsh.de/export/sites/ltsh/aktuelles/veranstaltungen
+ /zwischen-sammlung-und-sanierung/LTSH_Einladung_Ausstellung_Kunsthalle_BF.
+ pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-g74nli-20270423@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270823
 SUMMARY:Wael Shawky
 LOCATION:Kunsthaus Zürich\, Zürich
-DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://kunsthaus.ch/en/b
- esuch-planen/ausstellungen/
-URL:https://kunsthaus.ch/en/besuch-planen/ausstellungen/
+DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://www.kunsthaus.ch/
+ en/besuch-planen/ausstellungen/wael-shawky/
+URL:https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wael-shawky/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-v1h0g8-20261124@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270114
+SUMMARY:McArthur Binion. Circles and Squares
+LOCATION:Massimo De Carlo\, Mailand
+DESCRIPTION:Kunst · Massimo De Carlo\, Mailand\nhttps://massimodecarlo.com
+ /exhibitions/circles-and-squares
+URL:https://massimodecarlo.com/exhibitions/circles-and-squares
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4vq42i-20260501@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270405
 SUMMARY:Camille Henrot: In the Veins
 LOCATION:LUMA Arles\, The Tower\, Arles
-DESCRIPTION:Kunst · LUMA Arles\, The Tower\, Arles\nhttps://luma.org/hubfs
- /LUMA%20Arles%202026%20program%20announcement_260325_EM.pdf
-URL:https://luma.org/hubfs/LUMA%20Arles%202026%20program%20announcement_260
- 325_EM.pdf
+DESCRIPTION:Kunst · LUMA Arles\, The Tower\, Arles\nhttps://luma.org/en/ar
+ les/whats-on/in-the-veins-camille-henrot
+URL:https://luma.org/en/arles/whats-on/in-the-veins-camille-henrot
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

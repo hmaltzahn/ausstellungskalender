@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1c4ulge-20260630@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20270531
+SUMMARY:Kim Lang. Whispers of the Sunlit Coast
+LOCATION:Clervaux – Cité de l'image\, Clervaux
+DESCRIPTION:Fotografie · Clervaux – Cité de l'image\, Clervaux\nhttps:/
+ /www.clervauximage.lu/en/exhibitions/24047/kim-lang-whispers-of-the-sunlit
+ -coast
+URL:https://www.clervauximage.lu/en/exhibitions/24047/kim-lang-whispers-of-
+ the-sunlit-coast
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

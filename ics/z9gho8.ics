@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-z9gho8-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20270201
+UID:ak-z9gho8-20261126@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270314
 SUMMARY:Walter Niedermayr
 LOCATION:Flatz Museum – Zentrum für Photographie\, Dornbirn
 DESCRIPTION:Fotografie · Flatz Museum – Zentrum für Photographie\, Dorn
- birn\nhttps://www.flatzmuseum.at/
-URL:https://www.flatzmuseum.at/
+ birn\nhttps://www.flatzmuseum.at/aktuelle-ausstellung
+URL:https://www.flatzmuseum.at/aktuelle-ausstellung
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

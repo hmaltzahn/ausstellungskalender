@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-19a4fol-20270202@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270425
+SUMMARY:Thomas J Price. Inner Field
+LOCATION:Hauser & Wirth London\, London
+DESCRIPTION:Kunst · Hauser & Wirth London\, London\nhttps://www.hauserwirt
+ h.com/hauser-wirth-exhibitions/thomas-j-price-inner-field/
+URL:https://www.hauserwirth.com/hauser-wirth-exhibitions/thomas-j-price-inn
+ er-field/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1sird0u-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1sird0u-20260531@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20270111
 SUMMARY:Jürgen Beck im Meisterhaus Gropius
 LOCATION:Stiftung Bauhaus Dessau\, Dessau
-DESCRIPTION:Fotografie · Stiftung Bauhaus Dessau\, Dessau\nhttps://www.bau
- haus-dessau.de/
-URL:https://www.bauhaus-dessau.de/
+DESCRIPTION:Fotografie · Stiftung Bauhaus Dessau\, Dessau\nhttps://bauhaus
+ -dessau.de/ausstellungen/juergen-beck/
+URL:https://bauhaus-dessau.de/ausstellungen/juergen-beck/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

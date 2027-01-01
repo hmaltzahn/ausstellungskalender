@@ -4,14 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-klx26-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-klx26-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270405
 SUMMARY:Brigitte Kraemer. Wie man lebt – wo man lebt
 LOCATION:Ruhr Museum\, Essen
-DESCRIPTION:Fotografie · Ruhr Museum\, Essen\nhttps://www.ruhrmuseum.de/
-URL:https://www.ruhrmuseum.de/
+DESCRIPTION:Fotografie · Ruhr Museum\, Essen\nhttps://ruhrmuseum.de/ausste
+ llungen/aktuell/wie-man-lebt-wo-man-lebt-dokumentarfotografien-von-brigitt
+ e-kraemer
+URL:https://ruhrmuseum.de/ausstellungen/aktuell/wie-man-lebt-wo-man-lebt-do
+ kumentarfotografien-von-brigitte-kraemer
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

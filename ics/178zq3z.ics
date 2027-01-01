@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-178zq3z-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20270101
+UID:ak-178zq3z-20211020@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20211020
+DTEND;VALUE=DATE:20290101
 SUMMARY:Spitzentreffen. Werke der Neuen Pinakothek in der Sammlung Schack
 LOCATION:Sammlung Schack (Neue Pinakothek zu Gast)\, München
 DESCRIPTION:Kunst · Sammlung Schack (Neue Pinakothek zu Gast)\, München\n
- https://www.pinakothek.de/en/neue-pinakothek
-URL:https://www.pinakothek.de/en/neue-pinakothek
+ https://www.pinakothek.de/de/ausstellung/spitzentreffen
+URL:https://www.pinakothek.de/de/ausstellung/spitzentreffen
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

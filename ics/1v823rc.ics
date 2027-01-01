@@ -4,15 +4,17 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1v823rc-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1v823rc-20260529@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ostgebiete. Eine deutsch-polnische Spurensuche
 LOCATION:Dokumentationszentrum Flucht\, Vertreibung\, Versöhnung\, Berlin
 DESCRIPTION:Fotografie · Dokumentationszentrum Flucht\, Vertreibung\, Vers
- öhnung\, Berlin\nhttps://www.flucht-vertreibung-versoehnung.de/
-URL:https://www.flucht-vertreibung-versoehnung.de/
+ öhnung\, Berlin\nhttps://www.flucht-vertreibung-versoehnung.de/de/news/os
+ tgebiete-ziemie-zachodnie-eine-deutsch-polnische-spurensuche
+URL:https://www.flucht-vertreibung-versoehnung.de/de/news/ostgebiete-ziemie
+ -zachodnie-eine-deutsch-polnische-spurensuche
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-14uz1aa-20270415@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270830
 SUMMARY:Characters of Fashion
 LOCATION:Barbican Art Gallery\, London
 DESCRIPTION:Kunst · Barbican Art Gallery\, London\nhttps://www.barbican.or
- g.uk/whats-on/art-design
-URL:https://www.barbican.org.uk/whats-on/art-design
+ g.uk/whats-on/2027/event/characters-of-fashion
+URL:https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

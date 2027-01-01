@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-180kxem-20270212@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270621
+SUMMARY:Enrico David
+LOCATION:Kunsthaus Zürich\, Zürich
+DESCRIPTION:Kunst · Kunsthaus Zürich\, Zürich\nhttps://www.kunsthaus.ch/
+ en/besuch-planen/ausstellungen/enrico-david/
+URL:https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/enrico-david/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

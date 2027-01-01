@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-x9gc65-20271023@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20280214
+SUMMARY:Rolf Winnewisser. Vorraum der Nachzeit
+LOCATION:Kunstmuseum Luzern\, Luzern
+DESCRIPTION:Kunst · Kunstmuseum Luzern\, Luzern\nhttps://www.kunstmuseumlu
+ zern.ch/en/exhibitions/rolf-winnewisser/
+URL:https://www.kunstmuseumluzern.ch/en/exhibitions/rolf-winnewisser/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

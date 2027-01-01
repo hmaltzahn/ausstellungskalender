@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1drugjc-20270226@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270628
 SUMMARY:Modern Fashion. Wiener Werkstätte & Paris
 LOCATION:Leopold Museum\, Wien
-DESCRIPTION:Kunst · Leopold Museum\, Wien\nhttps://www.leopoldmuseum.org/e
- n/press/press-materials/1434/EXHIBITIONS-2026
-URL:https://www.leopoldmuseum.org/en/press/press-materials/1434/EXHIBITIONS
- -2026
+DESCRIPTION:Kunst · Leopold Museum\, Wien\nhttps://www.leopoldmuseum.org/d
+ e/ausstellungen/154/modern-fashion
+URL:https://www.leopoldmuseum.org/de/ausstellungen/154/modern-fashion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

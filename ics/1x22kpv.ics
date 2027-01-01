@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1x22kpv-20270605@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:FLASHBACK
+LOCATION:Kunstsammlung NRW\, Düsseldorf
+DESCRIPTION:Kunst · Kunstsammlung NRW\, Düsseldorf\nhttps://www.kunstsamm
+ lung.de/en/exhibitions/flashback-en-2027
+URL:https://www.kunstsammlung.de/en/exhibitions/flashback-en-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

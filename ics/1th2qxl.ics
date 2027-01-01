@@ -4,17 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1th2qxl-20260925@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20261207
+UID:ak-1th2qxl-20260926@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270104
 SUMMARY:Céleste Boursier-Mougenot: clinamen
 LOCATION:Onassis Mandra\, Athen
-DESCRIPTION:Kunst · Onassis Mandra\, Athen\nhttps://www.onassis.org/news/o
- nassis-stegi-new-season-starts-with-world-premieres-music-theater-and-new-
- venues
-URL:https://www.onassis.org/news/onassis-stegi-new-season-starts-with-world
- -premieres-music-theater-and-new-venues
+DESCRIPTION:Kunst · Onassis Mandra\, Athen\nhttps://www.onassis.org/whats-
+ on/clinamen-celeste-boursier-mougenot
+URL:https://www.onassis.org/whats-on/clinamen-celeste-boursier-mougenot
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

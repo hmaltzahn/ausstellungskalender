@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-12bg5mg-20270907@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20270907
+UID:ak-12bg5mg-20270908@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20280110
 SUMMARY:Chris Ofili
 LOCATION:Hayward Gallery\, London
 DESCRIPTION:Kunst · Hayward Gallery\, London\nhttps://www.southbankcentre.
- co.uk/
-URL:https://www.southbankcentre.co.uk/
+ co.uk/whats-on/chris-ofili/
+URL:https://www.southbankcentre.co.uk/whats-on/chris-ofili/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

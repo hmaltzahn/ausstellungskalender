@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-5igfhb-20261030@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20270211
 SUMMARY:Echoes of the Past. Gisèle Freund im Spiegel heutiger Fotografie
 LOCATION:Leica Galerie Frankfurt\, Frankfurt am Main
 DESCRIPTION:Fotografie · Leica Galerie Frankfurt\, Frankfurt am Main\nhttp
- s://leica-camera.com/en-US/leica-galleries-program?page=0
-URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+ s://leica-camera.com/de-DE/event/echoes-past-gisele-freund-im-spiegel-heut
+ iger-fotografie
+URL:https://leica-camera.com/de-DE/event/echoes-past-gisele-freund-im-spieg
+ el-heutiger-fotografie
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

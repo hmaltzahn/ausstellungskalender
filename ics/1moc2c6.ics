@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1moc2c6-20270321@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20271122
+SUMMARY:Tadao Ando & Mono-ha. The Five Elements
+LOCATION:Punta della Dogana\, Venedig
+DESCRIPTION:Kunst · Punta della Dogana\, Venedig\nhttps://www.pinaultcolle
+ ction.com/palazzograssi/en/tadao-ando-mono-ha
+URL:https://www.pinaultcollection.com/palazzograssi/en/tadao-ando-mono-ha
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

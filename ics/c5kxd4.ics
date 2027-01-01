@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-c5kxd4-20260925@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270301
+SUMMARY:Continuo infinito presente. Omaggio a Remo Salvadori
+LOCATION:Castello di Rivoli\, Turin
+DESCRIPTION:Kunst · Castello di Rivoli\, Turin\nhttps://www.castellodirivo
+ li.org/mostra/continuo-infinito-presente-omaggio-a-remo-salvadori/
+URL:https://www.castellodirivoli.org/mostra/continuo-infinito-presente-omag
+ gio-a-remo-salvadori/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

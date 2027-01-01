@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1yl8dc8-20271001@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Neuer Phantastischer Realismus
+LOCATION:Albertina Modern\, Wien
+DESCRIPTION:Kunst · Albertina Modern\, Wien\nhttps://www.albertina.at/albe
+ rtina-modern/ausstellungen/neuer-phantastischer-realismus/
+URL:https://www.albertina.at/albertina-modern/ausstellungen/neuer-phantasti
+ scher-realismus/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

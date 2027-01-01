@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1581fpo-20261204@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20281127
+SUMMARY:Design für alle (Design)
+LOCATION:Pinakothek der Moderne (Die Neue Sammlung)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Die Neue Sammlung)\, München\
+ nhttps://www.pinakothek-der-moderne.de/en/exhibitions/design-fuer-alle/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/design-fuer-alle/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

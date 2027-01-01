@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-hexrvd-20270312@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270920
+SUMMARY:Blooming Voices
+LOCATION:Nouveau Musée National de Monaco (Villa Paloma)\, Monaco
+DESCRIPTION:Kunst · Nouveau Musée National de Monaco (Villa Paloma)\, Mon
+ aco\nhttps://www.nmnm.mc/en/exhibitions/blooming-voices/
+URL:https://www.nmnm.mc/en/exhibitions/blooming-voices/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

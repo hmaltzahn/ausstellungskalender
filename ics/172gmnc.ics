@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-172gmnc-20261003@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270222
 SUMMARY:Mythos. Von Göttern zu Superheldinnen
 LOCATION:Kunstsammlungen am Theaterplatz\, Chemnitz
 DESCRIPTION:Kunst · Kunstsammlungen am Theaterplatz\, Chemnitz\nhttps://ww
- w.kunstsammlungen-chemnitz.de/en/ausstellungen/
-URL:https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/
+ w.kunstsammlungen-chemnitz.de/en/ausstellungen/mythos/
+URL:https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/mythos/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

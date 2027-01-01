@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-bkn93z-20261120@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270301
 SUMMARY:Violette Cornelius Rediscovered
 LOCATION:Nederlands Fotomuseum\, Rotterdam
 DESCRIPTION:Fotografie · Nederlands Fotomuseum\, Rotterdam\nhttps://nederl
- andsfotomuseum.nl/en/nu-te-zien/
-URL:https://nederlandsfotomuseum.nl/en/nu-te-zien/
+ andsfotomuseum.nl/en/nu-te-zien/violette-cornelius-rediscovered/
+URL:https://nederlandsfotomuseum.nl/en/nu-te-zien/violette-cornelius-redisc
+ overed/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

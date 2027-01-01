@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1wjaibg-20261001@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270405
+SUMMARY:Margit Palme. New Arrivals
+LOCATION:Ludwig Forum für Internationale Kunst\, Aachen
+DESCRIPTION:Kunst · Ludwig Forum für Internationale Kunst\, Aachen\nhttps
+ ://ludwigforum.de/en/event/new-arrivals-01-margit-palme/
+URL:https://ludwigforum.de/en/event/new-arrivals-01-margit-palme/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

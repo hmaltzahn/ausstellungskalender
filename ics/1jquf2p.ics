@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1jquf2p-20261014@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20270125
 SUMMARY:Cahiers d'Art. 100 Jahre
 LOCATION:Benaki Museum (Koumbari)\, Athen
-DESCRIPTION:Kunst · Benaki Museum (Koumbari)\, Athen\nhttps://www.benaki.o
- rg/
-URL:https://www.benaki.org/
+DESCRIPTION:Kunst · Benaki Museum (Koumbari)\, Athen\nhttps://benaki.org/i
+ ndex.php?Itemid=888&lang=en&option=com_events&type=1&view=events
+URL:https://benaki.org/index.php?Itemid=888&lang=en&option=com_events&type=
+ 1&view=events
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

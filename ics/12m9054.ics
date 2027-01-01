@@ -4,14 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-12m9054-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-12m9054-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270315
 SUMMARY:Katharina Kemme. Von Fremden und Freunden
 LOCATION:Zollverein\, Essen
-DESCRIPTION:Fotografie · Zollverein\, Essen\nhttps://www.zollverein.de/
-URL:https://www.zollverein.de/
+DESCRIPTION:Fotografie · Zollverein\, Essen\nhttps://www.zollverein.de/kal
+ ender/von-fremden-und-freunden-fotografien-von-katharina-kemme
+URL:https://www.zollverein.de/kalender/von-fremden-und-freunden-fotografien
+ -von-katharina-kemme
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

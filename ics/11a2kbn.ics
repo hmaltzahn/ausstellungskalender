@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-11a2kbn-20261020@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270222
+SUMMARY:Louise Bourgeois. Extrême tension. Dessins et gravures (mit dem Ce
+ ntre Pompidou)
+LOCATION:BnF Richelieu\, Galerie Mansart – galerie Pigott\, 5 rue Vivienn
+ e\, 75002 Paris
+DESCRIPTION:Kunst · Bibliothèque nationale de France (Richelieu)\, Paris\
+ nAusweichort: BnF Richelieu\, Galerie Mansart – galerie Pigott\, 5 rue V
+ ivienne\, 75002 Paris\nhttps://www.bnf.fr/fr/agenda/louise-bourgeois-extre
+ me-tension
+URL:https://www.bnf.fr/fr/agenda/louise-bourgeois-extreme-tension
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

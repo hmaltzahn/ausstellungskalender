@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-136p93s-20270224@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270615
+SUMMARY:Anne Truitt. Pionera del arte mínimal
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://museoreinasofia.e
+ s/en/exhibition/anne-truitt
+URL:https://museoreinasofia.es/en/exhibition/anne-truitt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

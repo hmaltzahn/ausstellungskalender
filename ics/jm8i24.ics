@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-jm8i24-20270401@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270712
 SUMMARY:West: Art from the Edge of Ireland
 LOCATION:National Gallery of Ireland\, Dublin
 DESCRIPTION:Kunst · National Gallery of Ireland\, Dublin\nhttps://www.nati
- onalgallery.ie/
-URL:https://www.nationalgallery.ie/
+ onalgallery.ie/art-and-artists/exhibitions/upcoming-exhibitions/west-art-e
+ dge-ireland
+URL:https://www.nationalgallery.ie/art-and-artists/exhibitions/upcoming-exh
+ ibitions/west-art-edge-ireland
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

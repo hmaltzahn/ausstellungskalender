@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1fh4v4i-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1fh4v4i-20261018@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20270419
 SUMMARY:Ágnes Lukács\, Burkhard Schittny. Dignity
 LOCATION:Jüdisches Museum Westfalen\, Dorsten
 DESCRIPTION:Fotografie · Jüdisches Museum Westfalen\, Dorsten\nhttps://ww
- w.jmw-dorsten.de/
-URL:https://www.jmw-dorsten.de/
+ w.jmw-dorsten.de/dignity-agnes-lukacs-und-burkhard-schittny/
+URL:https://www.jmw-dorsten.de/dignity-agnes-lukacs-und-burkhard-schittny/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

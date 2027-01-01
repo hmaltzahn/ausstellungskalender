@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pndesu-20260905@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20270222
+SUMMARY:Krieg und Konfitüre. George Grosz x Daniel Richter
+LOCATION:Gustav-Lübcke-Museum\, Hamm
+DESCRIPTION:Kunst · Gustav-Lübcke-Museum\, Hamm\nhttps://museum-hamm.de/a
+ usstellungen/aktuell/krieg-und-konfiture/
+URL:https://museum-hamm.de/ausstellungen/aktuell/krieg-und-konfiture/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

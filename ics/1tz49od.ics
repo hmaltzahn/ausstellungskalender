@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1tz49od-20270123@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270314
+SUMMARY:Arnulf Rainer. Early Drawings
+LOCATION:Thaddaeus Ropac (Villa Kast)\, Salzburg
+DESCRIPTION:Kunst · Thaddaeus Ropac (Villa Kast)\, Salzburg\nhttps://ropac
+ .net/exhibitions/825-arnulf-rainer-early-drawings/
+URL:https://ropac.net/exhibitions/825-arnulf-rainer-early-drawings/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1l4v29r-20260926@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270125
+SUMMARY:Mechanik des Lebens. Ella Bergmann-Michel & Robert Michel
+LOCATION:Kunstmuseum im Marstall\, Paderborn
+DESCRIPTION:Kunst · Kunstmuseum im Marstall\, Paderborn\nhttps://www.pader
+ born.de/microsite/stadtmuseum/news/halbjahresprogramm-der-staedtischen-mus
+ een-und-galerien.php.media/321260/staedtische_museen_halbjahresprogramm_20
+ 26_02_web.pdf
+URL:https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-
+ der-staedtischen-museen-und-galerien.php.media/321260/staedtische_museen_h
+ albjahresprogramm_2026_02_web.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

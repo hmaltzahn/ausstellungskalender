@@ -96,6 +96,18 @@
   "ausstellung": "Hokusai, British Museum, London"
  },
  {
+  "sparte": "Kunst",
+  "datei": "bilder/boecklin-toteninsel.jpg",
+  "quelle": "https://www.metmuseum.org/art/collection/search/435683",
+  "titel": "Die Toteninsel",
+  "kuenstler": "Arnold Böcklin",
+  "jahr": "1880",
+  "sammlung": "The Metropolitan Museum of Art, New York",
+  "alt": "Dunkle Felseninsel mit Zypressen, auf die ein Boot mit einer weiß verhüllten Gestalt über stilles Wasser zufährt",
+  "pos": "50% 55%",
+  "ausstellung": "Böcklin. Jenseits des Mythos, Berlin"
+ },
+ {
   "sparte": "Fotografie",
   "datei": "bilder/naya-canal-grande-bei-nacht.jpg",
   "quelle": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/270389/1674950/main-image",
@@ -118,18 +130,6 @@
   "alt": "Gustave Le Gray, Die große Welle, Sète: Welle bricht an einer Mole unter dramatischem Himmel",
   "pos": "50% 50%",
   "ausstellung": "Light & Magic, London"
- },
- {
-  "sparte": "Fotografie",
-  "datei": "bilder/watkins-lower-yosemite-falls.jpg",
-  "quelle": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/286511/2021476/main-image",
-  "titel": "Untere Yosemite-Fälle",
-  "kuenstler": "Carleton Watkins",
-  "jahr": "1860er-Jahre",
-  "sammlung": "The Met, New York",
-  "alt": "Carleton Watkins, Untere Yosemite-Fälle: Wasserfall im Yosemite-Tal",
-  "pos": "50% 25%",
-  "ausstellung": ""
  },
  {
   "sparte": "Fotografie",
@@ -213,6 +213,18 @@
   "sammlung": "The Metropolitan Museum of Art",
   "alt": "Julia Margaret Cameron, Bildnis Julia Jackson: junge Frau im Profil vor dunklem Grund",
   "pos": "50% 25%",
+  "ausstellung": "Light & Magic, London"
+ },
+ {
+  "sparte": "Fotografie",
+  "datei": "bilder/hill-adamson-newhaven-fischerfrauen.jpg",
+  "quelle": "https://www.metmuseum.org/art/collection/search/282022",
+  "titel": "Fischerfrauen aus Newhaven",
+  "kuenstler": "David Octavius Hill und Robert Adamson",
+  "jahr": "um 1845",
+  "sammlung": "The Metropolitan Museum of Art, New York",
+  "alt": "Zwei Fischerfrauen in gestreiften Röcken und Schürzen stehen nebeneinander, bräunlicher Salzpapierabzug",
+  "pos": "50% 30%",
   "ausstellung": "Light & Magic, London"
  }
 ]

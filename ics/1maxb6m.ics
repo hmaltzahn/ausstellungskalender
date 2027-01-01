@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1maxb6m-20270430@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20271025
+SUMMARY:Carmen Herrera. Retrospective
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/carmen-herrera-retrospective
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/carmen-herrera-retrosp
+ ective
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-40qahp-20270212@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270531
+SUMMARY:Tess Jaray: All is Flux
+LOCATION:The Whitworth\, Manchester
+DESCRIPTION:Kunst · The Whitworth\, Manchester\nhttps://www.whitworth.manc
+ hester.ac.uk/whats-on/exhibitions/tess-jaray-all-is-flux/
+URL:https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/tess-jaray-
+ all-is-flux/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1bqklry-20261124@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270913
+SUMMARY:Arthur Jafa. The White Album
+LOCATION:Museum Brandhorst\, München
+DESCRIPTION:Kunst · Museum Brandhorst\, München\nhttps://www.museum-brand
+ horst.de/en/cosmos/arthur-jafa-the-white-album/
+URL:https://www.museum-brandhorst.de/en/cosmos/arthur-jafa-the-white-album/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-mwaro9-20270123@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270621
 SUMMARY:Europa im Pop-Fieber. Von Erró bis Sigmar Polke
 LOCATION:Museum Frieder Burda\, Baden-Baden
 DESCRIPTION:Kunst · Museum Frieder Burda\, Baden-Baden\nhttps://www.museum
- -frieder-burda.de/en/exhibitions/
-URL:https://www.museum-frieder-burda.de/en/exhibitions/
+ -frieder-burda.de/ausstellung/europa-im-pop-fieber/
+URL:https://www.museum-frieder-burda.de/ausstellung/europa-im-pop-fieber/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

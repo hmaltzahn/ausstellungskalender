@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ztsrsb-20261212@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270115
+SUMMARY:Mountains (Hodler\, Frankenthaler\, Murakami\, Whiteread u. a.)
+LOCATION:Gagosian Gstaad\, Gstaad
+DESCRIPTION:Kunst · Gagosian Gstaad\, Gstaad\nhttps://gagosian.com/exhibit
+ ions/2026/mountains/
+URL:https://gagosian.com/exhibitions/2026/mountains/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-cxqz7v-20261106@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270329
 SUMMARY:Oliver Beer – Resonance Project: The Cave
 LOCATION:Kiasma\, Helsinki
-DESCRIPTION:Kunst · Kiasma\, Helsinki\nhttps://kiasma.fi/
-URL:https://kiasma.fi/
+DESCRIPTION:Kunst · Kiasma\, Helsinki\nhttps://kiasma.fi/en/exhibitions/ol
+ iver-beer-resonance-project-the-cave/
+URL:https://kiasma.fi/en/exhibitions/oliver-beer-resonance-project-the-cave
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

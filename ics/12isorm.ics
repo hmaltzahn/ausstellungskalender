@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-12isorm-20270618@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270906
+SUMMARY:Turner and the Landscape Generation: Journeys in Watercolour
+LOCATION:The Courtauld Gallery\, London
+DESCRIPTION:Kunst · The Courtauld Gallery\, London\nhttps://courtauld.ac.u
+ k/whats-on/exh-turner-and-the-landscape-generation-journeys-in-watercolour
+ /
+URL:https://courtauld.ac.uk/whats-on/exh-turner-and-the-landscape-generatio
+ n-journeys-in-watercolour/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

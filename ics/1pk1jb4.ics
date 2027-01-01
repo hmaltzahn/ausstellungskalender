@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pk1jb4-20270916@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20280110
+SUMMARY:Samuel van Hoogstraten
+LOCATION:Mauritshuis\, Den Haag
+DESCRIPTION:Kunst · Mauritshuis\, Den Haag\nhttps://www.mauritshuis.nl/en/
+ what-s-on/exhibitions/samuel-van-hoogstraten
+URL:https://www.mauritshuis.nl/en/what-s-on/exhibitions/samuel-van-hoogstra
+ ten
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

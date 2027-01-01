@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-199jwwi-20270508@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20271101
+SUMMARY:Jakob Lena Knebl
+LOCATION:MAK – Museum für angewandte Kunst\, Wien
+DESCRIPTION:Kunst · MAK – Museum für angewandte Kunst\, Wien\nhttps://w
+ ww.mak.at/en/program/exhibitions/jakob_lena_knebl
+URL:https://www.mak.at/en/program/exhibitions/jakob_lena_knebl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

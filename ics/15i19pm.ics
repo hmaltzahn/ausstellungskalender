@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-15i19pm-20270303@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270713
+SUMMARY:Fernanda Laguna. Mi corazón es un imán (1992–2026)
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://museoreinasofia.e
+ s/en/exhibition/fernanda-laguna
+URL:https://museoreinasofia.es/en/exhibition/fernanda-laguna
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

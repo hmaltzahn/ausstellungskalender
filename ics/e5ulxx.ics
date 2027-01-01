@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-e5ulxx-20261003@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270110
+SUMMARY:Harry Gruyaert. Théâtre de la couleur
+LOCATION:Leica Gallery Paris\, Paris
+DESCRIPTION:Fotografie · Leica Gallery Paris\, Paris\nhttps://leica-camera
+ .com/fr-FR/event/galerie-paris-harry-gruyaert-theatre-de-la-couleur
+URL:https://leica-camera.com/fr-FR/event/galerie-paris-harry-gruyaert-theat
+ re-de-la-couleur
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

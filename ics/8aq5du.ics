@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-8aq5du-20270127@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270413
+SUMMARY:William Forsythe. Nowhere and Everywhere at the Same Time\, Nr. 2
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/exposition/william-forsythe-nowhereandeverywhereatt
+ hesametime
+URL:https://www.centrepompidou-metz.fr/en/programme/exposition/william-fors
+ ythe-nowhereandeverywhereatthesametime
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

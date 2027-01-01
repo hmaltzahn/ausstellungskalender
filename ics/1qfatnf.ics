@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1qfatnf-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1qfatnf-20261023@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vera Mercer. still life – life still
 LOCATION:Leica Galerie Wien\, Wien
 DESCRIPTION:Fotografie · Leica Galerie Wien\, Wien\nhttps://leica-camera.c
- om/de-DE/leica-galleries-program
-URL:https://leica-camera.com/de-DE/leica-galleries-program
+ om/de-AT/event/vera-mercer-still-life-life-still
+URL:https://leica-camera.com/de-AT/event/vera-mercer-still-life-life-still
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

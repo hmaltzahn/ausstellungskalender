@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5nn3xj-20261009@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270830
+SUMMARY:Julia Phillips. Gewinnerin des K21 Global Art Award 2026
+LOCATION:K21 Kunstsammlung NRW\, Düsseldorf
+DESCRIPTION:Kunst · K21 Kunstsammlung NRW\, Düsseldorf\nhttps://www.kunst
+ sammlung.de/en/exhibitions/winner-k21-global-art-award-2026-julia-phillips
+URL:https://www.kunstsammlung.de/en/exhibitions/winner-k21-global-art-award
+ -2026-julia-phillips
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

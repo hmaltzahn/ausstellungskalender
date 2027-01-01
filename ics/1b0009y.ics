@@ -5,15 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1b0009y-20270528@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
 SUMMARY:Jonathan Meese: GESAMTKUNSTWERK „ERZBUCH“
 LOCATION:Kulturforum\, Berlin
 DESCRIPTION:Kunst · Kulturforum\, Berlin\nhttps://www.smb.museum/museen-ei
- nrichtungen/kulturforum/ausstellungen/vorschau/
-URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/v
- orschau/
+ nrichtungen/kulturforum/ausstellungen/detail/jonathan-meese-gesamtkunstwer
+ k-erzbuch-buch-der-buecher-der-buch-olymp-der-liebe-ruft-liebevollst-die-k
+ unst/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/jonathan-meese-gesamtkunstwerk-erzbuch-buch-der-buecher-der-buch-oly
+ mp-der-liebe-ruft-liebevollst-die-kunst/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

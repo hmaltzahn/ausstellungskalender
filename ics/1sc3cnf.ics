@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1sc3cnf-20261028@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20270413
 SUMMARY:Manger les images
 LOCATION:Mucem\, Marseille
-DESCRIPTION:Kunst · Mucem\, Marseille\nhttps://mucem.org/en/exhibitions/
-URL:https://mucem.org/en/exhibitions/
+DESCRIPTION:Kunst · Mucem\, Marseille\nhttps://mucem.org/en/expositions/th
+ e-taste-of-images/
+URL:https://mucem.org/en/expositions/the-taste-of-images/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

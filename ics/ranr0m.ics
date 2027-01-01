@@ -4,16 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-ranr0m-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-ranr0m-20260927@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20270913
 SUMMARY:Neue Blicke (Nicole Ahland\, Joakim Eskildsen\, Karoline Hjorth\, T
  rine Søndergaard u. a.)
 LOCATION:Museum Kunst der Westküste\, Alkersum/Föhr
 DESCRIPTION:Fotografie · Museum Kunst der Westküste\, Alkersum/Föhr\nhtt
- ps://www.mkdw.de/
-URL:https://www.mkdw.de/
+ ps://www.mkdw.de/en/exhibition/new-perspectives
+URL:https://www.mkdw.de/en/exhibition/new-perspectives
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

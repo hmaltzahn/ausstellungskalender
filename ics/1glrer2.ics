@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1glrer2-20270130@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270830
+SUMMARY:Hiroyuki Shindo: Shindigo Space 07
+LOCATION:The Whitworth\, Manchester
+DESCRIPTION:Kunst · The Whitworth\, Manchester\nhttps://www.whitworth.manc
+ hester.ac.uk/whats-on/exhibitions/hiroyuki-shindo-shindigo-space-07/
+URL:https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/hiroyuki-sh
+ indo-shindigo-space-07/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

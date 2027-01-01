@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-188jt6z-20270523@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20280214
+SUMMARY:Materia prima. Historische Lehrmaterialien der Hochschule Pforzheim
+  als Impuls für das Design der Zukunft (Design)
+LOCATION:Schmuckmuseum Pforzheim\, Pforzheim
+DESCRIPTION:Kunst · Schmuckmuseum Pforzheim\, Pforzheim\nhttps://www.schmu
+ ckmuseum.de/en/exhibitions/upcoming-exhibitions/translate-to-english-mater
+ ia-prima.html
+URL:https://www.schmuckmuseum.de/en/exhibitions/upcoming-exhibitions/transl
+ ate-to-english-materia-prima.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

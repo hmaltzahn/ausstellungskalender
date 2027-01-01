@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-sln9ce-20260618@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20270118
+SUMMARY:InterNationalgalerie 1. Nationalmuseum in Warschau
+LOCATION:Alte Nationalgalerie\, Berlin
+DESCRIPTION:Kunst · Alte Nationalgalerie\, Berlin\nhttps://www.smb.museum/
+ museen-einrichtungen/alte-nationalgalerie/ausstellungen/detail/internation
+ algalerie-1/
+URL:https://www.smb.museum/museen-einrichtungen/alte-nationalgalerie/ausste
+ llungen/detail/internationalgalerie-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

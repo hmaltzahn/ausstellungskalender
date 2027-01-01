@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1x8a9s-20270414@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270831
+SUMMARY:Monir Shahroudy Farmanfarmaian. Teherán / Nueva York
+LOCATION:Museo Reina Sofía\, Madrid
+DESCRIPTION:Kunst · Museo Reina Sofía\, Madrid\nhttps://museoreinasofia.e
+ s/en/exhibition/monir-shahroudy-farmanfarmaian
+URL:https://museoreinasofia.es/en/exhibition/monir-shahroudy-farmanfarmaian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

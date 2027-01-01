@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1it9nx7-20270918@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Chintz (Design)
+LOCATION:V&A South Kensington\, London
+DESCRIPTION:Kunst · V&A South Kensington\, London\nhttps://www.vam.ac.uk/e
+ xhibitions/chintz
+URL:https://www.vam.ac.uk/exhibitions/chintz
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

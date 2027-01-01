@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1wsetde-20260908@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20280101
 SUMMARY:Beneath the Same Blue (Sammlung)
 LOCATION:Istanbul Modern\, Istanbul
 DESCRIPTION:Kunst · Istanbul Modern\, Istanbul\nhttps://www.istanbulmodern
- .org/
-URL:https://www.istanbulmodern.org/
+ .org/en/exhibitions/beneath-the-same-blue
+URL:https://www.istanbulmodern.org/en/exhibitions/beneath-the-same-blue
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

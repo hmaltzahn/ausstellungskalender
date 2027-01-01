@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-3zmao9-20270611@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20271011
+SUMMARY:Mohamed Bourouissa
+LOCATION:FOMU – Fotomuseum Antwerpen\, Antwerpen
+DESCRIPTION:Fotografie · FOMU – Fotomuseum Antwerpen\, Antwerpen\nhttps:
+ //fomu.be/expos/mohamed-bourouissa
+URL:https://fomu.be/expos/mohamed-bourouissa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

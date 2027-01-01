@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1c1fk9w-20261127@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270330
+SUMMARY:Bizarr
+LOCATION:Kulturforum\, Berlin
+DESCRIPTION:Kunst · Kulturforum\, Berlin\nhttps://www.smb.museum/ausstellu
+ ngen/aktuell/
+URL:https://www.smb.museum/ausstellungen/aktuell/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

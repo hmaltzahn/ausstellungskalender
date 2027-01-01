@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-yadlyf-20270917@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20280228
+SUMMARY:DISCO. I Feel Love
+LOCATION:Kunsthalle München\, München
+DESCRIPTION:Kunst · Kunsthalle München\, München\nhttps://www.kunsthalle
+ -muc.de/en/vorschau/
+URL:https://www.kunsthalle-muc.de/en/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

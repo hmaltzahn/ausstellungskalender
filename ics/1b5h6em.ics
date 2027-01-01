@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1b5h6em-20261219@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270321
+SUMMARY:Cy Twombly. IN AND OUT
+LOCATION:Galerie Karsten Greve\, St. Moritz
+DESCRIPTION:Kunst · Galerie Karsten Greve\, St. Moritz\nhttps://galerie-ka
+ rsten-greve.com/en/exhibitions/detail/new6b13daaec534c168770493-in-and-out
+URL:https://galerie-karsten-greve.com/en/exhibitions/detail/new6b13daaec534
+ c168770493-in-and-out
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

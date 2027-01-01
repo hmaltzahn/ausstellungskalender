@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1o4k7bj-20260930@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20270117
+SUMMARY:Vivian Suter. Panchito & Maxsi
+LOCATION:Melas Martinos\, Athen
+DESCRIPTION:Kunst · Melas Martinos\, Athen\nhttps://melasmartinos.com/
+URL:https://melasmartinos.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

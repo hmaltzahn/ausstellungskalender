@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ul5jhm-20270314@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270927
+SUMMARY:Gabriele Stötzer. Dabei sein und nicht schweigen
+LOCATION:Museum Abteiberg\, Mönchengladbach
+DESCRIPTION:Kunst · Museum Abteiberg\, Mönchengladbach\nhttps://museum-ab
+ teiberg.de/?lang=en
+URL:https://museum-abteiberg.de/?lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1nqfapx-20261105@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20270201
 SUMMARY:People Power. Platon
 LOCATION:Benaki Museum (Pireos 138)\, Athen
-DESCRIPTION:Fotografie · Benaki Museum (Pireos 138)\, Athen\nhttps://www.b
- enaki.org/
-URL:https://www.benaki.org/
+DESCRIPTION:Fotografie · Benaki Museum (Pireos 138)\, Athen\nhttps://benak
+ i.org/index.php?id=1051528&lang=en&option=com_events&view=event
+URL:https://benaki.org/index.php?id=1051528&lang=en&option=com_events&view=
+ event
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

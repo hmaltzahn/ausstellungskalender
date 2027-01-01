@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1pxpvau-20261108@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20270208
+SUMMARY:Madeleine Dietz. Erde\, Stahl und Licht
+LOCATION:mpk Museum Pfalzgalerie Kaiserslautern\, Kaiserslautern
+DESCRIPTION:Kunst · mpk Museum Pfalzgalerie Kaiserslautern\, Kaiserslauter
+ n\nhttps://mpk.de/en/sonderausstellungen/madeleine-dietz-erde-stahl-und-li
+ cht/
+URL:https://mpk.de/en/sonderausstellungen/madeleine-dietz-erde-stahl-und-li
+ cht/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

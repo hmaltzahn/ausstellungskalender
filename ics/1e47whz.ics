@@ -4,16 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1e47whz-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-1e47whz-20261108@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20270228
 SUMMARY:Nothing Quite Happens (Zofia Kulik\, KwieKulik\, Katarzyna Kozyra\,
   Janne Lehtinen\, Paweł Książek)
 LOCATION:Persons Projects\, Berlin
 DESCRIPTION:Fotografie · Persons Projects\, Berlin\nhttps://www.personspro
- jects.com/
-URL:https://www.personsprojects.com/
+ jects.com/exhibitions/nothing-quite-happens
+URL:https://www.personsprojects.com/exhibitions/nothing-quite-happens
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-196dzeu-20261031@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270413
+SUMMARY:Séraphine Louis. De Senlis\, sans rival
+LOCATION:Centre Pompidou-Metz\, Metz
+DESCRIPTION:Kunst · Centre Pompidou-Metz\, Metz\nhttps://www.centrepompido
+ u-metz.fr/en/programme/expositions/seraphine-louis
+URL:https://www.centrepompidou-metz.fr/en/programme/expositions/seraphine-l
+ ouis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

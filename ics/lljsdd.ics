@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-lljsdd-20261015@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20270208
+SUMMARY:Yinka Shonibare and Thomas Gainsborough: A Conversation
+LOCATION:The National Gallery\, London
+DESCRIPTION:Kunst · The National Gallery\, London\nhttps://www.nationalgal
+ lery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversa
+ tion
+URL:https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thom
+ as-gainsborough-a-conversation
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

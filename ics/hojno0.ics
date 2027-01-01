@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-hojno0-20271002@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271129
+SUMMARY:Chloe Azzopardi und Massao Mascaro
+LOCATION:Museum für Photographie Braunschweig\, Braunschweig
+DESCRIPTION:Fotografie · Museum für Photographie Braunschweig\, Braunschw
+ eig\nhttps://www.photomuseum.de/en/index.php/vorschau/
+URL:https://www.photomuseum.de/en/index.php/vorschau/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

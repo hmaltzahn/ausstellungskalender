@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-92af0l-20261218@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20280103
+SUMMARY:Chawruta. Kunst im Dialog über jüdische Existenz
+LOCATION:Jüdisches Museum Frankfurt\, Frankfurt am Main
+DESCRIPTION:Kunst · Jüdisches Museum Frankfurt\, Frankfurt am Main\nhttps
+ ://www.juedischesmuseum.de/en/visit/detail/chavruta-art-in-dialogue-on-jew
+ ish-existence
+URL:https://www.juedischesmuseum.de/en/visit/detail/chavruta-art-in-dialogu
+ e-on-jewish-existence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

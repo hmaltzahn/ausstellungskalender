@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-6x9ebn-20261119@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270214
+SUMMARY:Dana Awartani. Give and be generous with all your hand possesses
+LOCATION:Lisson Gallery (Lisson Street)\, London
+DESCRIPTION:Kunst · Lisson Gallery (Lisson Street)\, London\nhttps://www.l
+ issongallery.com/exhibitions/dana-awartani
+URL:https://www.lissongallery.com/exhibitions/dana-awartani
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

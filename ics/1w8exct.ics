@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1w8exct-20260418@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20261005
+SUMMARY:Das kalte Herz (Sammlung LBBW)
+LOCATION:Kunstgebäude am Schlossplatz\, Schlossplatz 2\, 70173 Stuttgart
+DESCRIPTION:Kunst · Kunstgebäude am Schlossplatz (Kunstmuseum Stuttgart)\
+ , Stuttgart\nAusweichort: Kunstgebäude am Schlossplatz\, Schlossplatz 2\,
+  70173 Stuttgart (Kunstmuseum Stuttgart wegen Sanierung geschlossen)\nhttp
+ s://www.kunstmuseum-stuttgart.de/sites/default/files/2026-04/260429_presse
+ meldung_das_kalte_herz.pdf
+URL:https://www.kunstmuseum-stuttgart.de/sites/default/files/2026-04/260429
+ _pressemeldung_das_kalte_herz.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

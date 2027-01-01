@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-glyx8u-20260314@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20270111
 SUMMARY:Inge Dick
 LOCATION:Landesgalerie Niederösterreich\, Krems
-DESCRIPTION:Fotografie · Landesgalerie Niederösterreich\, Krems\nhttps://
- www.kunstmeile.at/en/exhibitions/inge-dick
+DESCRIPTION:Kunst · Landesgalerie Niederösterreich\, Krems\nhttps://www.k
+ unstmeile.at/en/exhibitions/inge-dick
 URL:https://www.kunstmeile.at/en/exhibitions/inge-dick
 TRANSP:TRANSPARENT
 END:VEVENT

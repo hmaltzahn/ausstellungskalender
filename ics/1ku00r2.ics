@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ku00r2-20260926@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270201
+SUMMARY:Johanna Reich. Ëlthyris – Der Klang des Ungesagten
+LOCATION:Städtische Galerie in der Reithalle\, Paderborn
+DESCRIPTION:Kunst · Städtische Galerie in der Reithalle\, Paderborn\nhttp
+ s://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-der-sta
+ edtischen-museen-und-galerien.php.media/321260/staedtische_museen_halbjahr
+ esprogramm_2026_02_web.pdf
+URL:https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-
+ der-staedtischen-museen-und-galerien.php.media/321260/staedtische_museen_h
+ albjahresprogramm_2026_02_web.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

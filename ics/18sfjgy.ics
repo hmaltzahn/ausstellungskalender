@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-18sfjgy-20261018@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20270404
+SUMMARY:Dan Flavin: European Couples
+LOCATION:Gagosian (Le Bourget)\, Paris
+DESCRIPTION:Kunst · Gagosian (Le Bourget)\, Paris\nhttps://gagosian.com/ex
+ hibitions/2026/dan-flavin-european-couples/
+URL:https://gagosian.com/exhibitions/2026/dan-flavin-european-couples/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

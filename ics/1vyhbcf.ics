@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1vyhbcf-20270903@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20280703
 SUMMARY:James Turrell
 LOCATION:Hamburger Bahnhof\, Berlin
-DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.preussischer-k
- ulturbesitz.de/meldung/artikel/2026/09/02/highlights-der-spk-museen-2027-v
- orgestellt.html
-URL:https://www.preussischer-kulturbesitz.de/meldung/artikel/2026/09/02/hig
- hlights-der-spk-museen-2027-vorgestellt.html
+DESCRIPTION:Kunst · Hamburger Bahnhof\, Berlin\nhttps://www.smb.museum/en/
+ museums-institutions/hamburger-bahnhof/exhibitions/preview/
+URL:https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibi
+ tions/preview/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zjm03e-20271008@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20280207
+SUMMARY:Lisa Brice
+LOCATION:Serpentine South Gallery\, London
+DESCRIPTION:Kunst · Serpentine South Gallery\, London\nhttps://www.serpent
+ inegalleries.org/whats-on/lisa-brice/
+URL:https://www.serpentinegalleries.org/whats-on/lisa-brice/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-zuybp7-20270206@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270712
+SUMMARY:Alexandra Bircken. SomaSemaSoma
+LOCATION:Marta Herford\, Herford
+DESCRIPTION:Kunst · Marta Herford\, Herford\nhttps://marta-herford.de/en/a
+ usstellungen/alexandra-bircken/
+URL:https://marta-herford.de/en/ausstellungen/alexandra-bircken/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

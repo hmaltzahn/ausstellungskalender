@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-qc3yfy-20270115@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270228
+SUMMARY:Peter Piller. Wait for it
+LOCATION:Capitain Petzel\, Berlin
+DESCRIPTION:Fotografie · Capitain Petzel\, Berlin\nhttps://www.capitainpet
+ zel.de/exhibitions/157-peter-piller-wait-for-it/
+URL:https://www.capitainpetzel.de/exhibitions/157-peter-piller-wait-for-it/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

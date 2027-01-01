@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1v0j4um-20270430@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20280110
 SUMMARY:Monster Chetwynd
 LOCATION:Kiasma\, Helsinki
-DESCRIPTION:Kunst · Kiasma\, Helsinki\nhttps://kiasma.fi/
-URL:https://kiasma.fi/
+DESCRIPTION:Kunst · Kiasma\, Helsinki\nhttps://kiasma.fi/en/exhibitions/mo
+ nster-chetwynd/
+URL:https://kiasma.fi/en/exhibitions/monster-chetwynd/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

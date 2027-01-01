@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-3jtk5j-20260918@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270111
 SUMMARY:Remedios Varo: Painting Magic
 LOCATION:Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen
 DESCRIPTION:Kunst · Louisiana Museum of Modern Art\, Humlebæk/Kopenhagen\
- nhttps://louisiana.dk/
-URL:https://louisiana.dk/
+ nhttps://louisiana.dk/en/exhibition/remedios-varo/
+URL:https://louisiana.dk/en/exhibition/remedios-varo/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vbkb0u-20270319@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270614
+SUMMARY:Angèle Etoundi Essamba: Blikwisseling
+LOCATION:Nederlands Fotomuseum\, Rotterdam
+DESCRIPTION:Fotografie · Nederlands Fotomuseum\, Rotterdam\nhttps://nederl
+ andsfotomuseum.nl/en/nu-te-zien/angele-etoundi-essamba-blikwisseling/
+URL:https://nederlandsfotomuseum.nl/en/nu-te-zien/angele-etoundi-essamba-bl
+ ikwisseling/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

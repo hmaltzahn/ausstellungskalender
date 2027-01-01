@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1kf76xd-20270116@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270228
+SUMMARY:Walter Schels. Portrait
+LOCATION:Galerie Peter Sillem\, Frankfurt am Main
+DESCRIPTION:Fotografie · Galerie Peter Sillem\, Frankfurt am Main\nhttps:/
+ /galerie-peter-sillem.com/en/exhibitions/walter-schels-portrait
+URL:https://galerie-peter-sillem.com/en/exhibitions/walter-schels-portrait
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

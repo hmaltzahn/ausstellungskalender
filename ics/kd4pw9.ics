@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-kd4pw9-20261009@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270118
 SUMMARY:Christoph Schlingensief: Es ist nicht mehr mein Problem
 LOCATION:Gropius Bau\, Berlin
 DESCRIPTION:Kunst · Gropius Bau\, Berlin\nhttps://www.berlinerfestspiele.d
- e/en/gropius-bau/ueber-uns/presse
-URL:https://www.berlinerfestspiele.de/en/gropius-bau/ueber-uns/presse
+ e/gropius-bau/programm/2026/ausstellungen/christoph-schlingensief
+URL:https://www.berlinerfestspiele.de/gropius-bau/programm/2026/ausstellung
+ en/christoph-schlingensief
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1qlx3ir-20261123@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Michael Rakowitz: What You Leave Behind Is Not What Is Engraved
 LOCATION:Altes Akropolismuseum (NEON)\, Athen
 DESCRIPTION:Kunst · Altes Akropolismuseum (NEON)\, Athen\nhttps://neon.org
- .gr/en/exhibition/what-you-leave-behind-is-not-what-is-engraved/
-URL:https://neon.org.gr/en/exhibition/what-you-leave-behind-is-not-what-is-
- engraved/
+ .gr/en/what-you-leave-behind-is-not-what-is-engraved/
+URL:https://neon.org.gr/en/what-you-leave-behind-is-not-what-is-engraved/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

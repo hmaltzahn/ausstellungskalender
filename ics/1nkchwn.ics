@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1nkchwn-20270116@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270218
+SUMMARY:1977–2027–2077 Consortium Museum. Berlin Nocturne (Angela Bullo
+ ch\, Liam Gillick\, Dominique Gonzalez-Foerster\, Pierre Huyghe\, Philippe
+  Parreno\, Ugo Rondinone u. a.)
+LOCATION:Esther Schipper\, Berlin
+DESCRIPTION:Kunst · Esther Schipper\, Berlin\nhttps://www.estherschipper.c
+ om/exhibitions/1629-197720272077-consortium-museum.-berlin-nocturne-martin
+ -boyce-angela-bulloch-liam-gillick-dominique-gonzalez-foerster/
+URL:https://www.estherschipper.com/exhibitions/1629-197720272077-consortium
+ -museum.-berlin-nocturne-martin-boyce-angela-bulloch-liam-gillick-dominiqu
+ e-gonzalez-foerster/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

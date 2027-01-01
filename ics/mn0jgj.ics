@@ -4,16 +4,16 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-mn0jgj-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-mn0jgj-20260612@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20261221
 SUMMARY:Im Rhythmus der Großstadt. 100 Jahre Fotografie und Presse in Berl
  in
 LOCATION:Staatsbibliothek zu Berlin\, Berlin
-DESCRIPTION:Fotografie · Staatsbibliothek zu Berlin\, Berlin\nhttps://staa
- tsbibliothek-berlin.de/
-URL:https://staatsbibliothek-berlin.de/
+DESCRIPTION:Fotografie · Staatsbibliothek zu Berlin\, Berlin\nhttps://stab
+ i-kulturwerk.de/portfolio-item/im-rhythmus-der-grossstadt/
+URL:https://stabi-kulturwerk.de/portfolio-item/im-rhythmus-der-grossstadt/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

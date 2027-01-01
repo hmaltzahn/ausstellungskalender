@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-q93w61-20261001@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270125
+SUMMARY:Yuko Mohri: In Concert
+LOCATION:Barbican Art Gallery\, London
+DESCRIPTION:Kunst · Barbican Art Gallery\, London\nhttps://www.barbican.or
+ g.uk/whats-on/2026/event/yuko-mohri-in-concert
+URL:https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

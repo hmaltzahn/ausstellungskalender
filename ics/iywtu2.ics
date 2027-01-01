@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-iywtu2-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-iywtu2-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
 SUMMARY:Peter Doig: Morning\, Paramin
 LOCATION:National Galleries Scotland: Modern One\, Edinburgh
 DESCRIPTION:Kunst · National Galleries Scotland: Modern One\, Edinburgh\nh
- ttps://www.nationalgalleries.org/exhibition/artist-rooms-jenny-holzer
-URL:https://www.nationalgalleries.org/exhibition/artist-rooms-jenny-holzer
+ ttps://www.nationalgalleries.org/exhibition/peter-doig-morning-paramin
+URL:https://www.nationalgalleries.org/exhibition/peter-doig-morning-paramin
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

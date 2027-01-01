@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-m7pbgz-20261213@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270118
 SUMMARY:Peter Brune & Friends. Hiddensee 1987–1989
 LOCATION:Kunsthalle Rostock\, Rostock
-DESCRIPTION:Fotografie · Kunsthalle Rostock\, Rostock\nhttps://kunsthaller
- ostock.de/
-URL:https://kunsthallerostock.de/
+DESCRIPTION:Fotografie · Kunsthalle Rostock\, Rostock\nhttps://www.kunstha
+ llerostock.de/de/ausstellungen/ausstellung/2026/peter-brune
+URL:https://www.kunsthallerostock.de/de/ausstellungen/ausstellung/2026/pete
+ r-brune
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

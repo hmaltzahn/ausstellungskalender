@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4ebe0j-20270912@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20271108
 SUMMARY:Heiner Meyer – Pop-Art meets Ludwig
 LOCATION:Ludwig Museum\, Koblenz
-DESCRIPTION:Kunst · Ludwig Museum\, Koblenz\nhttps://ludwigmuseum.org/en/e
- xhibitions
-URL:https://ludwigmuseum.org/en/exhibitions
+DESCRIPTION:Kunst · Ludwig Museum\, Koblenz\nhttps://ludwigmuseum.org/en/a
+ usstellungen/heiner-meyer-pop-art-meets-ludwig-2/
+URL:https://ludwigmuseum.org/en/ausstellungen/heiner-meyer-pop-art-meets-lu
+ dwig-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

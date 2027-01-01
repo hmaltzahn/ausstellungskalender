@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-hp3shc-20261107@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261225
+SUMMARY:Pierre et Gilles. rose pour toi\, rose pour moi
+LOCATION:Galerie Templon (rue Beaubourg)\, Paris
+DESCRIPTION:Fotografie · Galerie Templon (rue Beaubourg)\, Paris\nhttps://
+ www.templon.com/exhibitions/rose-pour-toi-rose-pour-moi/
+URL:https://www.templon.com/exhibitions/rose-pour-toi-rose-pour-moi/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ra69ol-20261024@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270215
+SUMMARY:Gianni Berengo Gardin. Mondi da abitare
+LOCATION:Mart\, Rovereto
+DESCRIPTION:Fotografie · Mart\, Rovereto\nhttps://www.mart.tn.it/mostre/gi
+ anni-berengo-gardin-mondi-da-abitare-162260
+URL:https://www.mart.tn.it/mostre/gianni-berengo-gardin-mondi-da-abitare-16
+ 2260
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

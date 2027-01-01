@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1402pt3-20270318@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270802
+SUMMARY:German Expressionism: Modern Painting 1900–1918
+LOCATION:The National Gallery\, London
+DESCRIPTION:Kunst · The National Gallery\, London\nhttps://www.nationalgal
+ lery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918
+URL:https://www.nationalgallery.org.uk/exhibitions/german-expressionism-mod
+ ern-painting-1900-1918
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

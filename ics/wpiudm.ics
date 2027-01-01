@@ -5,13 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-wpiudm-20261002@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270223
 SUMMARY:VENUS – Valentino Garavani durch die Augen von Joana Vasconcelos
 LOCATION:MAAT\, Lissabon
-DESCRIPTION:Kunst · MAAT\, Lissabon\nhttps://www.maat.pt/
-URL:https://www.maat.pt/
+DESCRIPTION:Kunst · MAAT\, Lissabon\nhttps://www.maat.pt/en/news/venus-val
+ entino-garavani-through-eyes-joana-vasconcelos-maat-october
+URL:https://www.maat.pt/en/news/venus-valentino-garavani-through-eyes-joana
+ -vasconcelos-maat-october
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

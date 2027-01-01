@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17m8fvl-20260924@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dalí e la moda
+LOCATION:Palazzo Reale\, Mailand
+DESCRIPTION:Kunst · Palazzo Reale\, Mailand\nhttps://www.palazzorealemilan
+ o.it/w/dali-e-la-moda
+URL:https://www.palazzorealemilano.it/w/dali-e-la-moda
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

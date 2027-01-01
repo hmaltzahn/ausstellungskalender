@@ -4,16 +4,18 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-58wu2k-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
+UID:ak-58wu2k-20260905@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20261220
 SUMMARY:August Sander. Facetten eines Werkes – Landschaft. Architektur. P
  ortrait.
 LOCATION:Galerie Julian Sander\, Köln
-DESCRIPTION:Fotografie · Galerie Julian Sander\, Köln\nhttps://www.galeri
- ejuliansander.de/
-URL:https://www.galeriejuliansander.de/
+DESCRIPTION:Fotografie · Galerie Julian Sander\, Köln\nhttps://galeriejul
+ iansander.de/exhibition/august-sander-facetten-eines-werkes-landschaft-arc
+ hitektur-portrait/
+URL:https://galeriejuliansander.de/exhibition/august-sander-facetten-eines-
+ werkes-landschaft-architektur-portrait/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

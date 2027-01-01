@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-eh5pjw-20261009@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20270118
+SUMMARY:Adam Pendleton. Some Wild Kind of Language
+LOCATION:Stedelijk Museum\, Amsterdam
+DESCRIPTION:Kunst · Stedelijk Museum\, Amsterdam\nhttps://stedelijk.nl/en/
+ exhibitions/adam-pendleton-en
+URL:https://stedelijk.nl/en/exhibitions/adam-pendleton-en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-jb232q-20261120@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270405
 SUMMARY:Expanded Horizons / Tomorrow's Ghosts. Neue fotografische Perspekti
  ven
 LOCATION:PHOXXI – Haus der Photographie (Deichtorhallen)\, Hamburg
 DESCRIPTION:Fotografie · PHOXXI – Haus der Photographie (Deichtorhallen)
- \, Hamburg\nhttps://www.deichtorhallen.de/en/ausstellungen/
-URL:https://www.deichtorhallen.de/en/ausstellungen/
+ \, Hamburg\nhttps://www.deichtorhallen.de/en/ausstellungen/expanded-horizo
+ ns/
+URL:https://www.deichtorhallen.de/en/ausstellungen/expanded-horizons/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

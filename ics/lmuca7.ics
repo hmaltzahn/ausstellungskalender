@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-lmuca7-20261120@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270111
+SUMMARY:6 ½ Wochen. Bahia Shehab. A Thousand Times No (Essen)
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/en/exhibition/6-12-weeks-bahia-shehab
+URL:https://www.museum-folkwang.de/en/exhibition/6-12-weeks-bahia-shehab
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

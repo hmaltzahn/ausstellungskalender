@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-yetoqx-20270319@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270906
+SUMMARY:Philippe Parreno. Silent Transformations
+LOCATION:Museo Guggenheim Bilbao\, Bilbao
+DESCRIPTION:Kunst · Museo Guggenheim Bilbao\, Bilbao\nhttps://www.guggenhe
+ im-bilbao.eus/en/exhibitions/philippe-parreno-silent-transformations
+URL:https://www.guggenheim-bilbao.eus/en/exhibitions/philippe-parreno-silen
+ t-transformations
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

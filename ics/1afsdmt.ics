@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-1afsdmt-20261229@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20270201
+UID:ak-1afsdmt-20270101@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270308
 SUMMARY:Amar Kanwar
 LOCATION:Serpentine North Gallery\, London
 DESCRIPTION:Kunst · Serpentine North Gallery\, London\nhttps://www.serpent
- inegalleries.org/whats-on/
-URL:https://www.serpentinegalleries.org/whats-on/
+ inegalleries.org/whats-on/amar-kanwar-exhibition/
+URL:https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

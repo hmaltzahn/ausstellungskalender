@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-r4j0av-20260620@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20270111
+SUMMARY:Behind the Doors. Costakis meets Rubinstein
+LOCATION:MOMus – Museum of Modern Art (Sammlung Costakis)\, Thessaloniki
+DESCRIPTION:Kunst · MOMus – Museum of Modern Art (Sammlung Costakis)\, T
+ hessaloniki\nhttps://backend.momus.gr/en/exhibitions/behind-doors-costakis
+ -meets-rubinstein
+URL:https://backend.momus.gr/en/exhibitions/behind-doors-costakis-meets-rub
+ instein
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

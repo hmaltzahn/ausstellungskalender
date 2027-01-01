@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-ocrx7w-20261211@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20281127
+SUMMARY:Marcel Odenbach. when false tongues sting me
+LOCATION:Pinakothek der Moderne (Sammlung Moderne Kunst)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Sammlung Moderne Kunst)\, Mün
+ chen\nhttps://www.pinakothek-der-moderne.de/en/exhibitions/can-you-imagine
+ -marcel-odenbach/
+URL:https://www.pinakothek-der-moderne.de/en/exhibitions/can-you-imagine-ma
+ rcel-odenbach/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

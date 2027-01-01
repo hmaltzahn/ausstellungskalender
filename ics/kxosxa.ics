@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-kxosxa-20270617@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270906
+SUMMARY:Frankenthaler and Bassano
+LOCATION:The National Gallery\, London
+DESCRIPTION:Kunst · The National Gallery\, London\nhttps://www.nationalgal
+ lery.org.uk/exhibitions/frankenthaler-and-bassano
+URL:https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassan
+ o
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

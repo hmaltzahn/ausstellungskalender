@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1blowwl-20260910@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20270208
 SUMMARY:Niki de Saint Phalle. Dream Machine
 LOCATION:Kunstpalast\, Düsseldorf
 DESCRIPTION:Kunst · Kunstpalast\, Düsseldorf\nhttps://www.kunstpalast.de/
- en/programme/exhibitions/
-URL:https://www.kunstpalast.de/en/programme/exhibitions/
+ de/event/nikidesaintphalle/
+URL:https://www.kunstpalast.de/de/event/nikidesaintphalle/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

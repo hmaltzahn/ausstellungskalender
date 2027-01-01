@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jbja30-20270409@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270523
+SUMMARY:Chantal Joffe: Romantic Love
+LOCATION:Victoria Miro\, London
+DESCRIPTION:Kunst · Victoria Miro\, London\nhttps://www.victoria-miro.com/
+ exhibitions/690/
+URL:https://www.victoria-miro.com/exhibitions/690/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

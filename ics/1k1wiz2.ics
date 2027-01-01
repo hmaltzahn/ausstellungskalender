@@ -5,13 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1k1wiz2-20261001@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270111
 SUMMARY:Anna Hulačová. Abundantia
-LOCATION:Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main
-DESCRIPTION:Kunst · Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main\nht
- tps://www.schirn.de/en/exhibition/anna-hulacova/
+LOCATION:Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frankfur
+ t am Main
+DESCRIPTION:Kunst · Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main\nAu
+ sweichort: Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frank
+ furt am Main (Interimsstandort der Schirn in Bockenheim)\nhttps://www.schi
+ rn.de/en/exhibition/anna-hulacova/
 URL:https://www.schirn.de/en/exhibition/anna-hulacova/
 TRANSP:TRANSPARENT
 END:VEVENT

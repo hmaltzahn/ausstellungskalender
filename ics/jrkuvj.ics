@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-jrkuvj-20270622@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20271101
+SUMMARY:Chris Ofili
+LOCATION:DESTE Foundation Project Space (Slaughterhouse)\, Hydra
+DESCRIPTION:Kunst · DESTE Foundation Project Space (Slaughterhouse)\, Hydr
+ a\nhttps://deste.gr/hydra/chris-ofili/
+URL:https://deste.gr/hydra/chris-ofili/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

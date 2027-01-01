@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1psabv9-20270226@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270830
+SUMMARY:Beauty is Power. Helena Rubinstein – Pionierin der modernen Kosme
+ tik
+LOCATION:Bundeskunsthalle\, Bonn
+DESCRIPTION:Kunst · Bundeskunsthalle\, Bonn\nhttps://www.bundeskunsthalle.
+ de/ausstellungen
+URL:https://www.bundeskunsthalle.de/ausstellungen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

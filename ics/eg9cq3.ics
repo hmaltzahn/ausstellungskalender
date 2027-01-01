@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-eg9cq3-20271201@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280306
+SUMMARY:Johann David Passavant. A Collection Comes into Its Own
+LOCATION:Städel Museum\, Frankfurt am Main
+DESCRIPTION:Kunst · Städel Museum\, Frankfurt am Main\nhttps://www.staede
+ lmuseum.de/en/johann-david-passavant
+URL:https://www.staedelmuseum.de/en/johann-david-passavant
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

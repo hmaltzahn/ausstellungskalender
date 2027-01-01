@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-14opfdo-20270107@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270214
+SUMMARY:Markus Lüpertz
+LOCATION:Almine Rech\, Brüssel
+DESCRIPTION:Kunst · Almine Rech\, Brüssel\nhttps://www.alminerech.com/exh
+ ibitions/12835-markus-lupertz
+URL:https://www.alminerech.com/exhibitions/12835-markus-lupertz
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

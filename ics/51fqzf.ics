@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-51fqzf-20270220@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270412
+SUMMARY:It's never love\, it's always work. Tobias Zielony und Studierende 
+ der HFBK Hamburg
+LOCATION:Museum für Photographie Braunschweig\, Braunschweig
+DESCRIPTION:Kunst · Museum für Photographie Braunschweig\, Braunschweig\n
+ https://www.photomuseum.de/en/index.php/project/its-never-love-its-always-
+ work/
+URL:https://www.photomuseum.de/en/index.php/project/its-never-love-its-alwa
+ ys-work/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

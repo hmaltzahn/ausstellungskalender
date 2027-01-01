@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1vqmgzk-20270430@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20271001
+SUMMARY:Clemens Mitscher. Retrospektive
+LOCATION:Kunstmuseum Marburg\, Marburg
+DESCRIPTION:Fotografie · Kunstmuseum Marburg\, Marburg\nhttps://www.uni-ma
+ rburg.de/de/museum/ausstellungen/copy_of_fuehrungen/2026-q4-mkk-quartalspr
+ ogramm.pdf
+URL:https://www.uni-marburg.de/de/museum/ausstellungen/copy_of_fuehrungen/2
+ 026-q4-mkk-quartalsprogramm.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

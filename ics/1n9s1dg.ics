@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1n9s1dg-20260918@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270125
 SUMMARY:Simone Fattal. Des villes au fond d'un lac
 LOCATION:Musée d'Art Moderne de Paris\, Paris
 DESCRIPTION:Kunst · Musée d'Art Moderne de Paris\, Paris\nhttps://www.mam
- .paris.fr/index.html
-URL:https://www.mam.paris.fr/index.html
+ .paris.fr/en/node/2262
+URL:https://www.mam.paris.fr/en/node/2262
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

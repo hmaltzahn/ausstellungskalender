@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-17s6ji1-20260925@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270301
+SUMMARY:Inserzioni: Haris Epaminonda\, Christelle Oyiri\, Sung Tieu
+LOCATION:Castello di Rivoli\, Turin
+DESCRIPTION:Kunst · Castello di Rivoli\, Turin\nhttps://www.castellodirivo
+ li.org/mostra/inserzioni-haris-epaminonda-christelle-oyiri-sung-tieu/
+URL:https://www.castellodirivoli.org/mostra/inserzioni-haris-epaminonda-chr
+ istelle-oyiri-sung-tieu/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

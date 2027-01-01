@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-18dvga7-20261031@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270207
 SUMMARY:Alex Webb: Selections
 LOCATION:Leica Gallery Porto\, Porto
 DESCRIPTION:Fotografie · Leica Gallery Porto\, Porto\nhttps://leica-camera
- .com/en-US/leica-galleries-program?page=0
-URL:https://leica-camera.com/en-US/leica-galleries-program?page=0
+ .com/en-GB/event/selections-alex-webb
+URL:https://leica-camera.com/en-GB/event/selections-alex-webb
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

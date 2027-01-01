@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-was335-20270318@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270628
+SUMMARY:Hasen. Geliebt\, gejagt\, gebraten
+LOCATION:Bayerisches Nationalmuseum\, München
+DESCRIPTION:Kunst · Bayerisches Nationalmuseum\, München\nhttps://www.bay
+ erisches-nationalmuseum.de/besuch/ausstellungen/hasen
+URL:https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen/hasen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

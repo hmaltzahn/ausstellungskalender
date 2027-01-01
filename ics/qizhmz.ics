@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-qizhmz-20261215@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270419
 SUMMARY:Rodin selon Rilke
 LOCATION:Musée Rodin\, Paris
-DESCRIPTION:Kunst · Musée Rodin\, Paris\nhttps://www.paris.fr/evenements/
- rodin-selon-rilke-un-regard-sur-l-oeuvre-du-sculpteur-a-travers-les-mots-d
- u-poete-127367
-URL:https://www.paris.fr/evenements/rodin-selon-rilke-un-regard-sur-l-oeuvr
- e-du-sculpteur-a-travers-les-mots-du-poete-127367
+DESCRIPTION:Kunst · Musée Rodin\, Paris\nhttps://www.musee-rodin.fr/en/mu
+ see/expositions/rodin-according-rilke
+URL:https://www.musee-rodin.fr/en/musee/expositions/rodin-according-rilke
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

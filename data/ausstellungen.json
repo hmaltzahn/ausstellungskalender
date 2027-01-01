@@ -40,7 +40,7 @@
 "start": "2026-10-09",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.berlinerfestspiele.de/en/gropius-bau/ueber-uns/presse",
+"quelle": "https://www.berlinerfestspiele.de/gropius-bau/programm/2026/ausstellungen/christoph-schlingensief",
 "erfasst": "2026-12-01"
 },
 {
@@ -84,7 +84,7 @@
 "start": "2027-01-29",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/schatten-reich/",
 "erfasst": "2026-12-01"
 },
 {
@@ -205,7 +205,7 @@
 "start": "2027-05-14",
 "ende": "2027-09-12",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/thomas-gainsborough/",
 "erfasst": "2026-12-01"
 },
 {
@@ -225,9 +225,9 @@
 "stadt": "Berlin",
 "land": "DE",
 "start": "2027-05-28",
-"ende": "2027-09-12",
+"ende": "2027-09-19",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/jonathan-meese-gesamtkunstwerk-erzbuch-buch-der-buecher-der-buch-olymp-der-liebe-ruft-liebevollst-die-kunst/",
 "erfasst": "2026-12-01"
 },
 {
@@ -260,7 +260,7 @@
 "start": "2027-09-03",
 "ende": "2028-07-02",
 "art": "Kunst",
-"quelle": "https://www.preussischer-kulturbesitz.de/meldung/artikel/2026/09/02/highlights-der-spk-museen-2027-vorgestellt.html",
+"quelle": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/preview/",
 "erfasst": "2026-12-01"
 },
 {
@@ -315,7 +315,7 @@
 "start": "2027-10-31",
 "ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/cranach-menschen-bilder/",
 "erfasst": "2026-12-01"
 },
 {
@@ -337,7 +337,7 @@
 "start": "2027-11-26",
 "ende": "2028-04-23",
 "art": "Fotografie",
-"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/die-kunst-zu-sehen/",
 "erfasst": "2026-12-01"
 },
 {
@@ -387,14 +387,14 @@
 "hinweis": "Interimsstandort der Schirn in Bockenheim"
 },
 {
-"titel": "Welcome to Paradise. Kunst und Naturwahrnehmung um 1400",
+"titel": "Willkommen im Paradies. Kunst und Naturwahrnehmung um 1400",
 "ort": "Städel Museum",
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2027-02-24",
 "ende": "2027-06-27",
 "art": "Kunst",
-"quelle": "https://www.staedelmuseum.de/en/welcome-to-paradise",
+"quelle": "https://www.staedelmuseum.de/de/willkommen-im-paradies",
 "erfasst": "2026-12-01"
 },
 {
@@ -405,7 +405,7 @@
 "start": "2026-09-11",
 "ende": "2027-03-29",
 "art": "Kunst",
-"quelle": "https://markk-hamburg.de/wp-content/uploads/2026/06/Ausstellungsempfehlungen_Zuschreibung-Juedisch_MARKK.pdf",
+"quelle": "https://www.buceriuskunstforum.de/en/exhibitions",
 "erfasst": "2026-12-01"
 },
 {
@@ -420,25 +420,25 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Joyce Pensato",
+"titel": "Joyce Pensato. Eyes For You",
 "ort": "Sammlung Falckenberg (Deichtorhallen)",
 "stadt": "Hamburg",
 "land": "DE",
 "start": "2026-10-10",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.deichtorhallen.de/en/ausstellungen/",
+"quelle": "https://www.deichtorhallen.de/en/ausstellungen/joyce-pensato/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Hito Steyerl",
+"titel": "Hito Steyerl. Deine Mudda macht Show",
 "ort": "Deichtorhallen, Halle für aktuelle Kunst",
 "stadt": "Hamburg",
 "land": "DE",
 "start": "2026-10-30",
 "ende": "2027-03-29",
 "art": "Kunst",
-"quelle": "https://www.deichtorhallen.de/en/ausstellungen/",
+"quelle": "https://www.deichtorhallen.de/en/ausstellungen/hito-steyerl/",
 "erfasst": "2026-12-01"
 },
 {
@@ -525,7 +525,7 @@
 "land": "DE",
 "start": "2027-03-05",
 "ende": "2028-01-09",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://www.museum-ludwig.de/en/home/exhibitions/2027",
 "erfasst": "2026-12-01"
 },
@@ -581,7 +581,7 @@
 "start": "2026-09-10",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"quelle": "https://www.kunstpalast.de/de/event/nikidesaintphalle/",
 "erfasst": "2026-12-01"
 },
 {
@@ -614,7 +614,7 @@
 "start": "2027-02-19",
 "ende": "2027-06-06",
 "art": "Fotografie",
-"quelle": "https://www.museum-folkwang.de/de/ausstellungen",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/die-analuese",
 "erfasst": "2026-12-01"
 },
 {
@@ -659,7 +659,9 @@
 "ende": null,
 "art": "Kunst",
 "quelle": "https://www.staatsgalerie.de/de/ausstellungen/vorschau/simply-the-best",
-"erfasst": "2026-12-01"
+"erfasst": "2026-12-01",
+"ausweichort": "Kunstgebäude am Schlossplatz, Schlossplatz 2, 70173 Stuttgart",
+"hinweis": "Stirlingbau der Staatsgalerie wegen Sanierung bis voraussichtlich 2034 geschlossen"
 },
 {
 "titel": "La Collection : Revoir Picasso",
@@ -691,7 +693,7 @@
 "start": "2026-09-30",
 "ende": "2027-01-25",
 "art": "Kunst",
-"quelle": "https://www.musee-orangerie.fr/",
+"quelle": "https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps",
 "erfasst": "2026-12-01"
 },
 {
@@ -713,7 +715,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/index.html",
+"quelle": "https://www.mam.paris.fr/fr/expositions/exposition-kerry-james-marshall",
 "erfasst": "2026-12-01"
 },
 {
@@ -746,7 +748,7 @@
 "start": "2026-10-09",
 "ende": "2027-03-08",
 "art": "Kunst",
-"quelle": "https://www.fondationlouisvuitton.fr/",
+"quelle": "https://www.fondationlouisvuitton.fr/fr/evenements/gustave-fayet-collectionneur-createur",
 "erfasst": "2026-12-01"
 },
 {
@@ -757,7 +759,7 @@
 "start": "2027-04-21",
 "ende": "2027-08-30",
 "art": "Kunst",
-"quelle": "https://www.fondationlouisvuitton.fr/",
+"quelle": "https://presse.fondationlouisvuitton.fr/la-collection-broad-los-angeles-a-paris/",
 "erfasst": "2026-12-01"
 },
 {
@@ -820,10 +822,10 @@
 "ort": "Hayward Gallery",
 "stadt": "London",
 "land": "UK",
-"start": "2027-09-07",
+"start": "2027-09-08",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://www.southbankcentre.co.uk/",
+"quelle": "https://www.southbankcentre.co.uk/whats-on/chris-ofili/",
 "erfasst": "2026-12-01"
 },
 {
@@ -897,10 +899,10 @@
 "ort": "Stedelijk Museum",
 "stadt": "Amsterdam",
 "land": "NL",
-"start": "2026-09-12",
+"start": "2026-09-11",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.stedelijk.nl/",
+"quelle": "https://www.stedelijk.nl/en/exhibitions/yayoi-kusama-en",
 "erfasst": "2026-12-01"
 },
 {
@@ -933,7 +935,7 @@
 "start": "2026-11-06",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://www.franshalsmuseum.nl/",
+"quelle": "https://franshalsmuseum.nl/en/see-and-do/hals-rembrandt",
 "erfasst": "2026-12-01"
 },
 {
@@ -979,7 +981,7 @@
 "start": "2026-10-09",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.museothyssen.org/en/exhibitions",
+"quelle": "https://www.museothyssen.org/en/exhibitions/thyssen-bornemisza-mauritshuis",
 "erfasst": "2026-12-01"
 },
 {
@@ -1133,7 +1135,7 @@
 "start": "2027-04-23",
 "ende": "2027-08-22",
 "art": "Kunst",
-"quelle": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wael-shawky/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1155,7 +1157,7 @@
 "start": "2027-10-22",
 "ende": "2028-01-16",
 "art": "Kunst",
-"quelle": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/rembrandt-und-sein-kreis/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1166,7 +1168,7 @@
 "start": "2026-10-08",
 "ende": "2027-04-18",
 "art": "Kunst",
-"quelle": "https://louisiana.dk/",
+"quelle": "https://louisiana.dk/en/exhibition/tracey-emin/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1265,7 +1267,7 @@
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-11-20",
-"ende": "2027-04-25",
+"ende": "2027-04-18",
 "art": "Fotografie",
 "quelle": "https://www.juedischesmuseum.de/besuch/detail/out-of-the-box",
 "erfasst": "2026-12-01"
@@ -1278,7 +1280,7 @@
 "start": "2026-10-30",
 "ende": "2027-02-10",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/de-DE/event/echoes-past-gisele-freund-im-spiegel-heutiger-fotografie",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1290,7 +1292,7 @@
 "start": "2026-10-30",
 "ende": "2027-01-23",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/de-DE/event/reading-time-fotografien-und-bewegtbilder-von-donata-wenders",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1326,7 +1328,7 @@
 "start": "2027-01-16",
 "ende": "2027-04-10",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/de-AT/event/meet-bob-jasper-doest",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1338,7 +1340,7 @@
 "start": "2026-10-10",
 "ende": "2027-01-16",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"quelle": "https://leica-camera.com/de-DE/event/personal-perspectives-50-jahre-leica-galerien",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1350,7 +1352,7 @@
 "start": "2026-11-20",
 "ende": "2027-02-06",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/de-AT/event/observer-nomi-baumgartl",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1362,7 +1364,7 @@
 "start": "2026-11-11",
 "ende": "2027-01-14",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/en-GB/event/gallery-london-david-bailey-time-after-time",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1386,7 +1388,7 @@
 "start": "2026-10-30",
 "ende": "2027-02-04",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/en-GB/event/life-reimagined",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -1398,13 +1400,13 @@
 "start": "2026-10-31",
 "ende": "2027-02-06",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/en-US/leica-galleries-program?page=0",
+"quelle": "https://leica-camera.com/en-GB/event/selections-alex-webb",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
 {
 "titel": "RAY Triennale 2027: THIS IS WHEN …",
-"ort": "TU Kunstforum Darmstadt",
+"ort": "Kunstforum der TU Darmstadt",
 "stadt": "Darmstadt",
 "land": "DE",
 "start": "2027-06-03",
@@ -1421,7 +1423,7 @@
 "start": "2026-11-15",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://ludwigmuseum.org/en/exhibitions",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/jean-marc-bustamante-a-wall-with-a-view-2/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1443,7 +1445,7 @@
 "start": "2027-09-12",
 "ende": "2027-11-07",
 "art": "Kunst",
-"quelle": "https://ludwigmuseum.org/en/exhibitions",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/heiner-meyer-pop-art-meets-ludwig-2/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1477,7 +1479,9 @@
 "ende": "2027-01-10",
 "art": "Kunst",
 "quelle": "https://www.schirn.de/en/exhibition/anna-hulacova/",
-"erfasst": "2026-12-01"
+"erfasst": "2026-12-01",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim"
 },
 {
 "titel": "SurFace. Über Haut",
@@ -1531,7 +1535,7 @@
 "start": "2026-11-18",
 "ende": "2027-07-25",
 "art": "Kunst",
-"quelle": "https://liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena",
+"quelle": "https://www.liebieghaus.de/en/exhibitions/athena-stage-yours",
 "erfasst": "2026-12-01"
 },
 {
@@ -1568,14 +1572,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Über Zeiten",
+"titel": "Über Zeiten. Gursky, Lucas, Miró, Warhol und die Kunst des langen 19. Jahrhunderts",
 "ort": "Alte Nationalgalerie",
 "stadt": "Berlin",
 "land": "DE",
 "start": "2026-10-22",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/ausstellungen/aktuell/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/alte-nationalgalerie/ausstellungen/detail/ueber-zeiten/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1652,7 +1656,7 @@
 "start": "2026-12-03",
 "ende": "2027-05-16",
 "art": "Fotografie",
-"quelle": "https://www.smb.museum/ausstellungen/aktuell/",
+"quelle": "https://www.smb.museum/ausstellungen/detail/helmut-newtons-early-books/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1663,18 +1667,18 @@
 "start": "2026-04-24",
 "ende": "2027-12-31",
 "art": "Fotografie",
-"quelle": "https://www.smb.museum/ausstellungen/aktuell/",
+"quelle": "https://www.smb.museum/ausstellungen/detail/intermezzo-revisiting-helmut-newton/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Im Schatten des Surrealismus (Giger, Beksiński, Lynch)",
+"titel": "Im Schatten des Surrealismus. HR Giger, Beksiński, Ruppert, Lynch",
 "ort": "Sammlung Scharf-Gerstenberg",
 "stadt": "Berlin",
 "land": "DE",
 "start": "2026-12-18",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/en/exhibitions/detail/in-the-shadow-of-surrealism/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1685,7 +1689,7 @@
 "start": "2027-02-26",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/goya-rego/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1707,7 +1711,7 @@
 "start": "2027-05-27",
 "ende": "2027-09-19",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/rubens-im-fokus/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1740,7 +1744,7 @@
 "start": "2027-06-25",
 "ende": "2027-10-30",
 "art": "Kunst",
-"quelle": "https://www.smb.museum/ausstellungen/vorschau/",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/frauen-der-moderne/",
 "erfasst": "2026-12-01"
 },
 {
@@ -1872,7 +1876,7 @@
 "start": "2026-11-14",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.kunstsammlung.de/en/press/",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/thomas-schuette",
 "erfasst": "2026-12-01"
 },
 {
@@ -1916,7 +1920,7 @@
 "start": "2026-10-16",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.museum-folkwang.de/de/ausstellungen",
+"quelle": "https://www.museum-folkwang.de/en/exhibition/herbert-w-franke-gottfried-jager",
 "erfasst": "2026-12-01"
 },
 {
@@ -1927,7 +1931,7 @@
 "start": "2026-11-06",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.museum-folkwang.de/de/ausstellungen",
+"quelle": "https://www.museum-folkwang.de/en/exhibition/following-damascus",
 "erfasst": "2026-12-01"
 },
 {
@@ -2004,18 +2008,18 @@
 "start": "2027-01-23",
 "ende": "2027-06-20",
 "art": "Kunst",
-"quelle": "https://www.museum-frieder-burda.de/en/exhibitions/",
+"quelle": "https://www.museum-frieder-burda.de/ausstellung/europa-im-pop-fieber/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Von Kirchner bis Picasso. Meisterwerke der Sammlung Frieder Burda",
+"titel": "Kirchner bis Picasso. Figurative Meisterwerke der Sammlung Frieder Burda",
 "ort": "Museum Frieder Burda",
 "stadt": "Baden-Baden",
 "land": "DE",
 "start": "2027-01-23",
 "ende": "2027-06-20",
 "art": "Kunst",
-"quelle": "https://www.museum-frieder-burda.de/en/exhibitions/",
+"quelle": "https://www.museum-frieder-burda.de/ausstellung/kirchner-bis-picasso/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2048,7 +2052,7 @@
 "start": "2026-11-13",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://www.kuma.art/",
+"quelle": "https://www.kuma.art/de/ausstellungen/tanz",
 "erfasst": "2026-12-01"
 },
 {
@@ -2081,7 +2085,7 @@
 "start": "2026-10-20",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.musee-orsay.fr/fr/programme/agenda/expositions",
+"quelle": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/jenny-holzer-jai-vu",
 "erfasst": "2026-12-01"
 },
 {
@@ -2092,7 +2096,7 @@
 "start": "2026-09-15",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.musee-orsay.fr/fr/programme/agenda/expositions",
+"quelle": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/auguste-bartholdi-liberty-enlightening-world",
 "erfasst": "2026-12-01"
 },
 {
@@ -2158,7 +2162,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.org.uk/exhibitions?promo=203599",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
 "erfasst": "2026-12-01"
 },
 {
@@ -2169,7 +2173,7 @@
 "start": "2026-11-21",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.org.uk/exhibitions?promo=203599",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
 "erfasst": "2026-12-01"
 },
 {
@@ -2199,10 +2203,10 @@
 "ort": "Barbican Art Gallery",
 "stadt": "London",
 "land": "UK",
-"start": "2026-10-08",
+"start": "2026-10-09",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://www.barbican.org.uk/whats-on/art-design",
+"quelle": "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing",
 "erfasst": "2026-12-01"
 },
 {
@@ -2213,7 +2217,7 @@
 "start": "2027-04-15",
 "ende": "2027-08-29",
 "art": "Kunst",
-"quelle": "https://www.barbican.org.uk/whats-on/art-design",
+"quelle": "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -2222,9 +2226,9 @@
 "stadt": "London",
 "land": "UK",
 "start": null,
-"ende": "2027-01-31",
+"ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://www.serpentinegalleries.org/whats-on/",
+"quelle": "https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2287,10 +2291,10 @@
 "ort": "Rijksmuseum",
 "stadt": "Amsterdam",
 "land": "NL",
-"start": null,
+"start": "2026-10-09",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/now-on-view",
+"quelle": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/document-netherlands-new-energy",
 "erfasst": "2026-12-01"
 },
 {
@@ -2310,9 +2314,9 @@
 "stadt": "Amsterdam",
 "land": "NL",
 "start": "2026-09-18",
-"ende": "2027-01-20",
+"ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.foam.org/",
+"quelle": "https://www.foam.org/events/nadav-kander",
 "erfasst": "2026-12-01"
 },
 {
@@ -2389,7 +2393,7 @@
 "start": "2026-11-14",
 "ende": "2027-03-29",
 "art": "Kunst",
-"quelle": "https://www.guggenheim-venice.it/it/mostre-eventi/mostre/lygia-clark/",
+"quelle": "https://www.guggenheim-venice.it/en/whats-on/exhibitions/fucina-degli-angeli-peggy-guggenheim-and-20th-century-artistic-glass/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2400,7 +2404,7 @@
 "start": "2026-03-29",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.pinaultcollection.com/palazzograssi/en",
+"quelle": "https://www.pinaultcollection.com/palazzograssi/en/michael-armitage-promise-change",
 "erfasst": "2026-12-01"
 },
 {
@@ -2411,18 +2415,18 @@
 "start": "2026-03-29",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.pinaultcollection.com/palazzograssi/en",
+"quelle": "https://www.pinaultcollection.com/palazzograssi/en/amar-kanwar-co-travellers",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Tadao Ando und Mono-ha",
+"titel": "Tadao Ando & Mono-ha. The Five Elements",
 "ort": "Punta della Dogana",
 "stadt": "Venedig",
 "land": "IT",
 "start": "2027-03-21",
 "ende": "2027-11-21",
 "art": "Kunst",
-"quelle": "https://www.pinaultcollection.com/palazzograssi/en",
+"quelle": "https://www.pinaultcollection.com/palazzograssi/en/tadao-ando-mono-ha",
 "erfasst": "2026-12-01"
 },
 {
@@ -2433,7 +2437,7 @@
 "start": "2026-09-29",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.museothyssen.org/en/exhibitions",
+"quelle": "https://www.museothyssen.org/en/exhibitions/kenny-scharf",
 "erfasst": "2026-12-01"
 },
 {
@@ -2444,7 +2448,7 @@
 "start": "2026-10-06",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.museothyssen.org/en/exhibitions",
+"quelle": "https://www.museothyssen.org/en/exhibitions/seba-calfuqueo-cautin",
 "erfasst": "2026-12-01"
 },
 {
@@ -2466,7 +2470,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://louisiana.dk/",
+"quelle": "https://louisiana.dk/en/exhibition/remedios-varo/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2499,7 +2503,7 @@
 "start": "2026-11-05",
 "ende": "2027-03-01",
 "art": "Kunst",
-"quelle": "https://www.fondazioneprada.org/",
+"quelle": "https://www.fondazioneprada.org/project/global-antiquity/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2547,14 +2551,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Jan Håfström",
+"titel": "Jan Håfström. The Lost World",
 "ort": "Moderna Museet",
 "stadt": "Stockholm",
 "land": "SE",
 "start": "2026-10-17",
 "ende": "2027-03-14",
 "art": "Kunst",
-"quelle": "https://www.modernamuseet.se/en/stockholm/?p=172335",
+"quelle": "https://www.modernamuseet.se/en/stockholm/exhibitions/jan-hafstrom-2026/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2609,7 +2613,7 @@
 "start": "2027-02-12",
 "ende": "2027-11-21",
 "art": "Kunst",
-"quelle": "https://kiasma.fi/",
+"quelle": "https://kiasma.fi/en/exhibitions/antony-gormley-hold/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2620,7 +2624,7 @@
 "start": "2027-04-30",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://kiasma.fi/",
+"quelle": "https://kiasma.fi/en/exhibitions/monster-chetwynd/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2631,7 +2635,7 @@
 "start": "2026-11-06",
 "ende": "2027-03-28",
 "art": "Kunst",
-"quelle": "https://kiasma.fi/",
+"quelle": "https://kiasma.fi/en/exhibitions/oliver-beer-resonance-project-the-cave/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2664,7 +2668,7 @@
 "start": "2026-09-16",
 "ende": "2027-02-15",
 "art": "Kunst",
-"quelle": "https://www.maat.pt/",
+"quelle": "https://www.maat.pt/en/event/pedro-cabrita-reis-without-sorrow-heart",
 "erfasst": "2026-12-01"
 },
 {
@@ -2675,7 +2679,7 @@
 "start": "2026-10-02",
 "ende": "2027-02-22",
 "art": "Kunst",
-"quelle": "https://www.maat.pt/",
+"quelle": "https://www.maat.pt/en/news/venus-valentino-garavani-through-eyes-joana-vasconcelos-maat-october",
 "erfasst": "2026-12-01"
 },
 {
@@ -2694,10 +2698,10 @@
 "ort": "Prague City Gallery (Stadtbibliothek)",
 "stadt": "Prag",
 "land": "CZ",
-"start": null,
+"start": "2026-11-04",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://www.ghmp.cz/",
+"quelle": "https://www.ghmp.cz/en/exhibitions/jaroslav-cermak/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2730,7 +2734,7 @@
 "start": "2026-09-08",
 "ende": "2027-12-31",
 "art": "Kunst",
-"quelle": "https://www.istanbulmodern.org/",
+"quelle": "https://www.istanbulmodern.org/en/exhibitions/beneath-the-same-blue",
 "erfasst": "2026-12-01"
 },
 {
@@ -2741,7 +2745,7 @@
 "start": "2026-10-15",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.ie/",
+"quelle": "https://www.nationalgallery.ie/art-and-artists/exhibitions/hilma-af-klint",
 "erfasst": "2026-12-01"
 },
 {
@@ -2752,7 +2756,7 @@
 "start": "2027-04-01",
 "ende": "2027-07-11",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.ie/",
+"quelle": "https://www.nationalgallery.ie/art-and-artists/exhibitions/upcoming-exhibitions/west-art-edge-ireland",
 "erfasst": "2026-12-01"
 },
 {
@@ -2763,11 +2767,11 @@
 "start": "2027-09-09",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.ie/",
+"quelle": "https://www.nationalgallery.ie/art-and-artists/exhibitions/upcoming-exhibitions/german-expressionism",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "William Kentridge",
+"titel": "William Kentridge. I am not me, the horse is not mine",
 "ort": "Bozar",
 "stadt": "Brüssel",
 "land": "BE",
@@ -2980,10 +2984,10 @@
 "ort": "Palazzo Ducale",
 "stadt": "Genua",
 "land": "IT",
-"start": "2026-10-16",
+"start": "2026-10-15",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://palazzoducale.genova.it/",
+"quelle": "https://palazzoducale.genova.it/en/mostra/renoir-monet-toulouse-lautrec-cezanne/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3038,7 +3042,7 @@
 "start": null,
 "ende": "2027-01-04",
 "art": "Kunst",
-"quelle": "https://www.nationalgalleries.org/exhibition/artist-rooms-phyllida-barlow-0",
+"quelle": "https://www.nationalgalleries.org/exhibition/gwen-john-strange-beauties",
 "erfasst": "2026-12-01"
 },
 {
@@ -3049,7 +3053,7 @@
 "start": null,
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.nationalgalleries.org/exhibition/artist-rooms-jenny-holzer",
+"quelle": "https://www.nationalgalleries.org/exhibition/peter-doig-morning-paramin",
 "erfasst": "2026-12-01"
 },
 {
@@ -3058,7 +3062,7 @@
 "stadt": "Manchester",
 "land": "UK",
 "start": "2026-12-05",
-"ende": "2027-09-19",
+"ende": "2027-10-31",
 "art": "Kunst",
 "quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/williammorriscommonparadise/",
 "erfasst": "2026-12-01"
@@ -3086,14 +3090,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Collected: Picasso, Freud, Peter Doig",
-"ort": "National Gallery",
+"titel": "Collected: Centuries of art, saved and shared",
+"ort": "The National Gallery",
 "stadt": "London",
 "land": "UK",
 "start": "2027-05-22",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/collected",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/collected",
 "erfasst": "2026-12-01"
 },
 {
@@ -3115,7 +3119,7 @@
 "start": "2026-10-28",
 "ende": "2027-04-12",
 "art": "Kunst",
-"quelle": "https://mucem.org/en/exhibitions/",
+"quelle": "https://mucem.org/en/expositions/the-taste-of-images/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3123,10 +3127,10 @@
 "ort": "Mucem",
 "stadt": "Marseille",
 "land": "FR",
-"start": "2027-10-20",
+"start": "2027-06-23",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://mucem.org/en/exhibitions/",
+"quelle": "https://mucem.org/en/expositions/a-lenvers/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3137,7 +3141,7 @@
 "start": "2026-10-03",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://www.lesabattoirs.org/",
+"quelle": "https://www.lesabattoirs.org/Expositions/joan-miro/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3169,7 +3173,7 @@
 "land": "IT",
 "start": "2026-10-16",
 "ende": "2027-02-07",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://www.maxxi.art/events/sophie-calle-matrimoni-rotture-e-funerali-inclusi/",
 "erfasst": "2026-12-01"
 },
@@ -3333,9 +3337,9 @@
 "stadt": "Göteborg",
 "land": "SE",
 "start": "2027-03-20",
-"ende": null,
+"ende": "2027-08-15",
 "art": "Kunst",
-"quelle": "https://goteborgskonsthall.se/",
+"quelle": "https://goteborgskonsthall.se/en/exhibition/portal/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3346,7 +3350,7 @@
 "start": "2026-11-27",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://mnar.ro/",
+"quelle": "https://elgreco.mnar.ro/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3434,7 +3438,7 @@
 "start": "2027-06-05",
 "ende": "2027-09-19",
 "art": "Kunst",
-"quelle": "https://www.biennial.com/",
+"quelle": "https://www.biennial.com/2027-artists/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3477,8 +3481,8 @@
 "land": "FR",
 "start": "2026-05-01",
 "ende": "2027-01-10",
-"art": "Fotografie",
-"quelle": "https://luma.org/hubfs/LUMA%20Arles%202026%20program%20announcement_260325_EM.pdf",
+"art": "Kunst",
+"quelle": "https://luma.org/en/arles/whats-on/overpainted-photographs-gerhard-richter",
 "erfasst": "2026-12-01"
 },
 {
@@ -3487,9 +3491,9 @@
 "stadt": "Arles",
 "land": "FR",
 "start": "2026-05-01",
-"ende": "2027-01-10",
+"ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://luma.org/hubfs/LUMA%20Arles%202026%20program%20announcement_260325_EM.pdf",
+"quelle": "https://luma.org/en/arles/whats-on/in-the-veins-camille-henrot",
 "erfasst": "2026-12-01"
 },
 {
@@ -3500,7 +3504,7 @@
 "start": "2026-07-04",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.luma.org/en/",
+"quelle": "https://luma.org/en/arles/whats-on/amanat",
 "erfasst": "2026-12-01"
 },
 {
@@ -3511,7 +3515,7 @@
 "start": "2026-09-30",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://www.mep-fr.org/",
+"quelle": "https://www.mep-fr.org/event/penn-fashion/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3555,7 +3559,7 @@
 "start": "2026-05-16",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions",
+"quelle": "https://hallartfoundation.org/exhibitions/465-georg-baselitz-time-for-new-heroes/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3566,7 +3570,7 @@
 "start": "2026-05-16",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://hallartfoundation.org/kunstmuseum-schloss-derneburg/exhibitions",
+"quelle": "https://hallartfoundation.org/exhibitions/464-konferenz-baselitz-immendorff-lupertz-penck/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3577,7 +3581,7 @@
 "start": "2026-10-11",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.langenfoundation.de/",
+"quelle": "https://langenfoundation.de/ausstellungen/alexandra-bircken",
 "erfasst": "2026-12-01"
 },
 {
@@ -3621,7 +3625,7 @@
 "start": "2026-11-28",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://marta-herford.de/en/exhibitions/",
+"quelle": "https://marta-herford.de/en/ausstellungen/kerstin-braetsch-marta-award/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3641,9 +3645,9 @@
 "stadt": "Sindelfingen",
 "land": "DE",
 "start": "2026-09-27",
-"ende": null,
+"ende": "2027-07-18",
 "art": "Kunst",
-"quelle": "https://www.schauwerk-sindelfingen.de/",
+"quelle": "https://www.schauwerk-sindelfingen.de/en/exhibitions/preview/detail_36608.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -3697,7 +3701,7 @@
 "land": "CH",
 "start": "2026-08-29",
 "ende": "2027-01-10",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://www.zpk.org/de/ausstellung/florence-henri-de",
 "erfasst": "2026-12-01"
 },
@@ -3709,7 +3713,7 @@
 "start": "2026-09-19",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/correggio-in-dresden.php",
+"quelle": "https://gemaeldegalerie.skd.museum/en/exhibitions/correggio/",
 "erfasst": "2026-12-01"
 },
 {
@@ -3775,7 +3779,7 @@
 "start": "2026-06-26",
 "ende": "2027-06-27",
 "art": "Kunst",
-"quelle": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/Im-Zoo-K%C3%BCnstlerische-Perspektiven-des-20.-Jahrhunderts",
+"quelle": "https://landesmuseum-hannover.de/ausstellungen/wechselwelten/#zoo",
 "erfasst": "2026-12-01"
 },
 {
@@ -3885,7 +3889,7 @@
 "start": "2026-09-05",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://dasminsk.de/",
+"quelle": "https://dasminsk.de/ausstellungen/8058/annemirl_bauer",
 "erfasst": "2026-12-01"
 },
 {
@@ -3894,9 +3898,9 @@
 "stadt": "Hamburg",
 "land": "DE",
 "start": "2026-11-20",
-"ende": "2027-04-27",
+"ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://www.deichtorhallen.de/en/ausstellungen/",
+"quelle": "https://www.deichtorhallen.de/en/ausstellungen/expanded-horizons/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4006,7 +4010,7 @@
 "start": "2026-12-09",
 "ende": "2027-08-08",
 "art": "Kunst",
-"quelle": "https://www.dff.film/",
+"quelle": "https://www.dff.film/ausstellung/schatten/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4183,7 +4187,9 @@
 "ende": "2027-05-09",
 "art": "Kunst",
 "quelle": "https://www.schirn.de/en/program/",
-"erfasst": "2026-12-01"
+"erfasst": "2026-12-01",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim"
 },
 {
 "titel": "71. Internationale Kinderbuchausstellung. Die Nacht (Illustration)",
@@ -4278,7 +4284,7 @@
 "ort": "Hamburger Kunsthalle",
 "stadt": "Hamburg",
 "land": "DE",
-"start": null,
+"start": "2021-10-29",
 "ende": "2027-11-14",
 "art": "Kunst",
 "quelle": "https://www.hamburger-kunsthalle.de/de/ausstellungen/impressionismus",
@@ -4289,7 +4295,7 @@
 "ort": "Hamburger Kunsthalle",
 "stadt": "Hamburg",
 "land": "DE",
-"start": null,
+"start": "2020-10-01",
 "ende": "2028-01-02",
 "art": "Kunst",
 "quelle": "https://www.hamburger-kunsthalle.de/de/ausstellungen/making-history",
@@ -4391,7 +4397,7 @@
 "start": "2026-10-10",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://kunsthalle-tuebingen.de/en/current-exhibition/",
+"quelle": "https://kunsthalle-tuebingen.de/en/exhibitions/lars-eidinger/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4424,7 +4430,7 @@
 "start": "2026-10-03",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/mythos/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4446,7 +4452,7 @@
 "start": "2026-10-31",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.kunstsammlungen-chemnitz.de/en/haeuser/kunstsammlungen-am-theaterplatz/",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/schichtwechsel/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4501,7 +4507,7 @@
 "start": "2026-11-28",
 "ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://ludwigforum.de/en/exhibitions",
+"quelle": "https://ludwigforum.de/en/event/ivan-argote-hier-zusammen/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4686,7 +4692,7 @@
 "stadt": "München",
 "land": "DE",
 "start": "2024-12-18",
-"ende": "2026-12-31",
+"ende": "2027-12-31",
 "art": "Kunst",
 "quelle": "https://www.pinakothek.de/en/exhibition/from-turner-to-van-gogh",
 "erfasst": "2026-12-01"
@@ -4730,7 +4736,7 @@
 "stadt": "München",
 "land": "DE",
 "start": "2025-10-23",
-"ende": "2027-01-31",
+"ende": "2027-09-12",
 "art": "Kunst",
 "quelle": "https://www.museum-brandhorst.de/ausstellungen/long-story-short/",
 "erfasst": "2026-12-01"
@@ -4743,7 +4749,7 @@
 "start": "2026-10-30",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.museum-brandhorst.de/en/press-releases/in-my-head/",
+"quelle": "https://www.museum-brandhorst.de/en/exhibitions/in-my-head/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4763,9 +4769,9 @@
 "stadt": "München",
 "land": "DE",
 "start": "2026-10-09",
-"ende": "2027-01-31",
+"ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/die-nacht-beruehrt-die-erde/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4798,18 +4804,18 @@
 "start": "2026-10-21",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://pinakothek-der-moderne.de/en/press",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/conny-maier/",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Klarenbeek & Dros. Designers of the Unusual (Design)",
+"titel": "Klarenbeek & Dros. Design of the Unusual (Design)",
 "ort": "Pinakothek der Moderne (Die Neue Sammlung)",
 "stadt": "München",
 "land": "DE",
 "start": "2026-07-17",
-"ende": "2027-10-03",
+"ende": "2027-10-10",
 "art": "Kunst",
-"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/klarenbeek-dros-design-of-the-unusual/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4820,7 +4826,7 @@
 "start": "2025-11-28",
 "ende": "2027-11-28",
 "art": "Kunst",
-"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/robotic-worlds/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4831,7 +4837,7 @@
 "start": "2025-05-22",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/100-yearse-100-objects/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4842,7 +4848,7 @@
 "start": "2026-11-19",
 "ende": "2027-05-23",
 "art": "Kunst",
-"quelle": "https://www.architekturmuseum.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/air-conditioned/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4853,7 +4859,7 @@
 "start": "2026-11-28",
 "ende": "2027-05-30",
 "art": "Fotografie",
-"quelle": "https://www.versicherungskammer-kulturstiftung.de/en/kunstfoyer/",
+"quelle": "https://versicherungskammer-kulturstiftung.de/en/kunstfoyer/exhibitions/fashion-br-bruce-gilden-br-martin-parr/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4861,10 +4867,10 @@
 "ort": "Sammlung Schack (Neue Pinakothek zu Gast)",
 "stadt": "München",
 "land": "DE",
-"start": null,
-"ende": "2026-12-31",
+"start": "2021-10-20",
+"ende": "2028-12-31",
 "art": "Kunst",
-"quelle": "https://www.pinakothek.de/en/neue-pinakothek",
+"quelle": "https://www.pinakothek.de/de/ausstellung/spitzentreffen",
 "erfasst": "2026-12-01"
 },
 {
@@ -4873,7 +4879,7 @@
 "stadt": "München",
 "land": "DE",
 "start": "2026-09-24",
-"ende": "2027-01-17",
+"ende": "2027-02-21",
 "art": "Kunst",
 "quelle": "https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen/liminal-spaces",
 "erfasst": "2026-12-01"
@@ -4886,7 +4892,7 @@
 "start": "2026-11-26",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.museum-fuenf-kontinente.de/",
+"quelle": "https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/vorschau/out-of-place-kunst-geschichten-fluechtlingslager-welt",
 "erfasst": "2026-12-01"
 },
 {
@@ -4941,7 +4947,7 @@
 "start": null,
 "ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://www.stadtgeschichtliches-museum-leipzig.de/",
+"quelle": "https://www.stadtgeschichtliches-museum-leipzig.de/ausstellungen/fotoarchiv-mittelmann/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4949,10 +4955,10 @@
 "ort": "Stiftung Bauhaus Dessau",
 "stadt": "Dessau",
 "land": "DE",
-"start": null,
+"start": "2026-05-31",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.bauhaus-dessau.de/",
+"quelle": "https://bauhaus-dessau.de/ausstellungen/juergen-beck/",
 "erfasst": "2026-12-01"
 },
 {
@@ -4993,10 +4999,10 @@
 "ort": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-05-29",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://www.flucht-vertreibung-versoehnung.de/",
+"quelle": "https://www.flucht-vertreibung-versoehnung.de/de/news/ostgebiete-ziemie-zachodnie-eine-deutsch-polnische-spurensuche",
 "erfasst": "2026-12-01"
 },
 {
@@ -5040,7 +5046,7 @@
 "start": "2027-01-15",
 "ende": "2027-03-29",
 "art": "Fotografie",
-"quelle": "https://www.hausamkleistpark.de/",
+"quelle": "https://www.hausamkleistpark.de/exhibitions/travelogue-ursula-boehmer/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5055,14 +5061,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
+"titel": "Michael Wesely. Doubleday Prenzlauer Berg 1887–2026",
 "ort": "Museum Pankow",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-09-11",
 "ende": "2027-03-28",
 "art": "Fotografie",
-"quelle": "https://www.berlin.de/museum-pankow/",
+"quelle": "https://www.berlin.de/museum-pankow/aktuelles/ausstellungen/sonderausstellungen/artikel.1686553.php",
 "erfasst": "2026-12-01"
 },
 {
@@ -5070,10 +5076,10 @@
 "ort": "Staatsbibliothek zu Berlin",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-06-12",
 "ende": "2026-12-20",
 "art": "Fotografie",
-"quelle": "https://staatsbibliothek-berlin.de/",
+"quelle": "https://stabi-kulturwerk.de/portfolio-item/im-rhythmus-der-grossstadt/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5081,10 +5087,10 @@
 "ort": "Willy-Brandt-Haus",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-10-09",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://www.willy-brandt-haus.de/",
+"quelle": "https://www.willy-brandt-haus.de/aktuelles-detail/sony-world-photography-awards-2026-89/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5092,10 +5098,10 @@
 "ort": "Gedenkstätte Berliner Mauer (Besucherzentrum)",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-10-01",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.stiftung-berliner-mauer.de/",
+"quelle": "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer/besuch/ausstellungen/thomas-meyer-mauer-land",
 "erfasst": "2026-12-01"
 },
 {
@@ -5117,7 +5123,7 @@
 "start": "2026-12-13",
 "ende": "2027-01-17",
 "art": "Fotografie",
-"quelle": "https://kunsthallerostock.de/",
+"quelle": "https://www.kunsthallerostock.de/de/ausstellungen/ausstellung/2026/peter-brune",
 "erfasst": "2026-12-01"
 },
 {
@@ -5136,10 +5142,10 @@
 "ort": "Museum Kunst der Westküste",
 "stadt": "Alkersum/Föhr",
 "land": "DE",
-"start": null,
+"start": "2026-05-24",
 "ende": "2027-01-10",
-"art": "Fotografie",
-"quelle": "https://www.mkdw.de/",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/en/exhibition/art-science-fiction",
 "erfasst": "2026-12-01"
 },
 {
@@ -5147,10 +5153,10 @@
 "ort": "Museum Kunst der Westküste",
 "stadt": "Alkersum/Föhr",
 "land": "DE",
-"start": null,
+"start": "2026-09-27",
 "ende": "2027-09-12",
 "art": "Fotografie",
-"quelle": "https://www.mkdw.de/",
+"quelle": "https://www.mkdw.de/en/exhibition/new-perspectives",
 "erfasst": "2026-12-01"
 },
 {
@@ -5161,7 +5167,7 @@
 "start": null,
 "ende": "2027-03-07",
 "art": "Fotografie",
-"quelle": "https://www.worpswede-museen.de/",
+"quelle": "https://www.worpswede-museen.de/terra-incognita",
 "erfasst": "2026-12-01"
 },
 {
@@ -5172,7 +5178,7 @@
 "start": "2026-12-11",
 "ende": "2027-03-14",
 "art": "Fotografie",
-"quelle": "https://www.stadtmuseum-schleswig.de/",
+"quelle": "https://www.stadtmuseum-schleswig.de/CMS_2015/aktuell/jahresprogramm/452-going-up-the-country",
 "erfasst": "2026-12-01"
 },
 {
@@ -5191,10 +5197,10 @@
 "ort": "Leica Galerie Wetzlar",
 "stadt": "Wetzlar",
 "land": "DE",
-"start": null,
-"ende": null,
+"start": "2026-10-09",
+"ende": "2027-01-03",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"quelle": "https://leica-camera.com/de-DE/event/leica-hall-fame-graciela-iturbide",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -5203,10 +5209,10 @@
 "ort": "Historisches Museum Bielefeld",
 "stadt": "Bielefeld",
 "land": "DE",
-"start": null,
+"start": "2026-11-22",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.historisches-museum-bielefeld.de/",
+"quelle": "https://www.historisches-museum-bielefeld.de/2026/10/21/das-ganze-leben/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5214,10 +5220,10 @@
 "ort": "Mönchehaus Museum",
 "stadt": "Goslar",
 "land": "DE",
-"start": null,
+"start": "2026-10-10",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.moenchehaus.de/",
+"quelle": "https://www.moenchehaus.de/exhibitions/kaiserring2026",
 "erfasst": "2026-12-01"
 },
 {
@@ -5247,10 +5253,10 @@
 "ort": "Jüdisches Museum Westfalen",
 "stadt": "Dorsten",
 "land": "DE",
-"start": null,
+"start": "2026-10-18",
 "ende": "2027-04-18",
 "art": "Fotografie",
-"quelle": "https://www.jmw-dorsten.de/",
+"quelle": "https://www.jmw-dorsten.de/dignity-agnes-lukacs-und-burkhard-schittny/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5283,7 +5289,7 @@
 "start": null,
 "ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://www.ruhrmuseum.de/",
+"quelle": "https://ruhrmuseum.de/ausstellungen/aktuell/wie-man-lebt-wo-man-lebt-dokumentarfotografien-von-brigitte-kraemer",
 "erfasst": "2026-12-01"
 },
 {
@@ -5294,7 +5300,7 @@
 "start": null,
 "ende": "2027-03-14",
 "art": "Fotografie",
-"quelle": "https://www.zollverein.de/",
+"quelle": "https://www.zollverein.de/kalender/von-fremden-und-freunden-fotografien-von-katharina-kemme",
 "erfasst": "2026-12-01"
 },
 {
@@ -5305,7 +5311,7 @@
 "start": null,
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.zollverein.de/",
+"quelle": "https://www.zollverein.de/kalender/begegnet-vertraut-fotografiert",
 "erfasst": "2026-12-01"
 },
 {
@@ -5313,10 +5319,10 @@
 "ort": "Draiflessen Collection",
 "stadt": "Mettingen",
 "land": "DE",
-"start": null,
+"start": "2026-10-18",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://www.draiflessen.com/",
+"quelle": "https://www.draiflessen.com/articles/1889?locale=de",
 "erfasst": "2026-12-01"
 },
 {
@@ -5324,10 +5330,10 @@
 "ort": "Galerie Thomas Zander",
 "stadt": "Köln",
 "land": "DE",
-"start": null,
+"start": "2026-11-07",
 "ende": "2027-02-19",
 "art": "Fotografie",
-"quelle": "https://www.galeriezander.com/",
+"quelle": "https://zandergalerie.com/exhibitions/between-238e989f/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -5369,10 +5375,10 @@
 "ort": "Museum Kurhaus Kleve",
 "stadt": "Kleve",
 "land": "DE",
-"start": null,
+"start": "2026-11-15",
 "ende": "2027-04-18",
-"art": "Fotografie",
-"quelle": "https://www.mkk.art/",
+"art": "Kunst",
+"quelle": "https://www.mkk.art/programm/ausstellungen/16843-all-at-once-an-interplay-with-li-tavor",
 "erfasst": "2026-12-01"
 },
 {
@@ -5382,7 +5388,7 @@
 "land": "DE",
 "start": "2026-10-11",
 "ende": "2027-02-08",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://moyland.de/ausstellungen/katharina-sieverding-im-dialog-mit-joseph-beuys/",
 "erfasst": "2026-12-01"
 },
@@ -5391,10 +5397,10 @@
 "ort": "Kunsthaus NRW Kornelimünster",
 "stadt": "Aachen",
 "land": "DE",
-"start": null,
+"start": "2026-10-10",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.kunsthaus.nrw/",
+"quelle": "https://kunsthaus.nrw/ausstellung/berit-schneidereit-entangled-lines-x-sigmar-polke-athanor-now/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5427,7 +5433,7 @@
 "start": null,
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.kunstmuseum-ahlen.de/",
+"quelle": "https://kunstmuseum-ahlen.de/ausstellungen/aktuell-anna-bernhard-blume/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5442,14 +5448,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Katja Ruge. To See a Beat. To Hear a Moment",
+"titel": "Katja Ruge. To See the Beat. To Hear a Moment",
 "ort": "MOMEM – Museum of Modern Electronic Music",
 "stadt": "Frankfurt am Main",
 "land": "DE",
-"start": null,
+"start": "2026-10-23",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://momem.org/",
+"quelle": "https://momem.org/en/ausstellung-kalender/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5457,10 +5463,10 @@
 "ort": "Hessisches Landesmuseum Darmstadt",
 "stadt": "Darmstadt",
 "land": "DE",
-"start": "2026-12-04",
+"start": "2026-12-03",
 "ende": "2027-04-04",
 "art": "Fotografie",
-"quelle": "https://www.hlmd.de/",
+"quelle": "https://www.hlmd.de/de/entdecken/sonderausstellungen/2026/wildlife-photographer-of-the-year",
 "erfasst": "2026-12-01"
 },
 {
@@ -5534,10 +5540,10 @@
 "ort": "Kunsthalle Vogelmann",
 "stadt": "Heilbronn",
 "land": "DE",
-"start": null,
+"start": "2026-09-26",
 "ende": "2027-01-24",
 "art": "Fotografie",
-"quelle": "https://museen.heilbronn.de/",
+"quelle": "https://museen.heilbronn.de/kunsthalle-vogelmann/ausstellungen/aktuell.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -5570,7 +5576,7 @@
 "start": "2026-11-29",
 "ende": "2027-01-24",
 "art": "Fotografie",
-"quelle": "https://www.gfjk.de/",
+"quelle": "https://www.gfjk.de/seite/411714/aktuelle-ausstellungen.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -5616,7 +5622,7 @@
 "start": "2026-12-11",
 "ende": "2027-04-25",
 "art": "Fotografie",
-"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/can-you-imagine-zu-gast-am-bauhaus/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5646,18 +5652,18 @@
 "ort": "Stadthaus Ulm",
 "stadt": "Ulm",
 "land": "DE",
-"start": null,
+"start": "2026-10-03",
 "ende": "2027-01-10",
 "art": "Fotografie",
-"quelle": "https://www.stadthaus.ulm.de/",
+"quelle": "https://stadthaus.ulm.de/en/exhibitions/between-berlin-and-tbilisi",
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Jamel Shabazz. New York Moves",
+"titel": "Jamel Shabazz. New York Moves and Black Communities",
 "ort": "Kunsthaus Nürnberg",
 "stadt": "Nürnberg",
 "land": "DE",
-"start": null,
+"start": "2026-10-24",
 "ende": "2027-01-17",
 "art": "Fotografie",
 "quelle": "https://www.kunstkulturquartier.de/kunsthaus",
@@ -5671,7 +5677,7 @@
 "start": "2026-11-28",
 "ende": "2027-02-28",
 "art": "Kunst",
-"quelle": "https://www.kunstpalais.de/",
+"quelle": "https://www.kunstpalais.de/de/117/Ausstellung-Detailseite.html/CIRCUS:113.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -5693,7 +5699,7 @@
 "start": null,
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://museum.bamberg.de/",
+"quelle": "https://museum.bamberg.de/ausstellungen/ausstellungsdetail/news/lichtakkord-andreas-herzau-fotografiert-die-bamberger-symphoniker/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5701,10 +5707,10 @@
 "ort": "Fotomuseum Winterthur",
 "stadt": "Winterthur",
 "land": "CH",
-"start": null,
+"start": "2026-10-24",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.fotomuseum.ch/",
+"quelle": "https://www.fotomuseum.ch/de/exhibitions-post/helen-levitt-die-strasse-als-buehne/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5726,7 +5732,7 @@
 "start": null,
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.textilmuseum.ch/",
+"quelle": "https://www.textilmuseum.ch/category/ausstellungen/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5748,7 +5754,7 @@
 "start": "2026-12-13",
 "ende": "2027-02-02",
 "art": "Fotografie",
-"quelle": "https://www.photoforumpasquart.ch/",
+"quelle": "https://photoforumpasquart.ch/en/programm",
 "erfasst": "2026-12-01"
 },
 {
@@ -5756,10 +5762,10 @@
 "ort": "Musée des Beaux-Arts Le Locle",
 "stadt": "Le Locle",
 "land": "CH",
-"start": null,
+"start": "2026-10-03",
 "ende": "2027-02-21",
 "art": "Fotografie",
-"quelle": "https://www.mbal.ch/",
+"quelle": "https://www.mbal.ch/en/expo/the-first-photos-until-proven-otherwise/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5803,7 +5809,7 @@
 "start": null,
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://www.kornhausforum.ch/",
+"quelle": "https://kornhausforum.ch/de/ausstellung/beat-jost-schoene-neue-welt/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5811,10 +5817,10 @@
 "ort": "Kulturstiftung Basel H. Geiger",
 "stadt": "Basel",
 "land": "CH",
-"start": null,
+"start": "2026-11-20",
 "ende": "2027-02-14",
 "art": "Fotografie",
-"quelle": "https://www.kbhg.ch/",
+"quelle": "https://www.kbhg.ch/de/1684d/Ausstellungen-OUT-OF-PLACE-OUT-OF-TIME",
 "erfasst": "2026-12-01"
 },
 {
@@ -5877,10 +5883,10 @@
 "ort": "Leica Galerie Wien",
 "stadt": "Wien",
 "land": "AT",
-"start": null,
+"start": "2026-10-23",
 "ende": "2027-01-09",
 "art": "Fotografie",
-"quelle": "https://leica-camera.com/de-DE/leica-galleries-program",
+"quelle": "https://leica-camera.com/de-AT/event/vera-mercer-still-life-life-still",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -5891,7 +5897,7 @@
 "land": "AT",
 "start": "2026-03-14",
 "ende": "2027-01-10",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://www.kunstmeile.at/en/exhibitions/inge-dick",
 "erfasst": "2026-12-01"
 },
@@ -5902,7 +5908,7 @@
 "land": "AT",
 "start": "2026-09-09",
 "ende": "2027-02-07",
-"art": "Fotografie",
+"art": "Kunst",
 "quelle": "https://www.ooekultur.at/ausstellungen?location%5B%5D=1",
 "erfasst": "2026-12-01"
 },
@@ -5914,7 +5920,7 @@
 "start": "2026-12-12",
 "ende": "2027-02-21",
 "art": "Fotografie",
-"quelle": "https://camera-austria.at/",
+"quelle": "https://camera-austria.at/en/ausstellungen/seiichi-furuya-memoires/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5922,10 +5928,10 @@
 "ort": "Flatz Museum – Zentrum für Photographie",
 "stadt": "Dornbirn",
 "land": "AT",
-"start": null,
-"ende": "2027-01-31",
+"start": "2026-11-26",
+"ende": "2027-03-13",
 "art": "Fotografie",
-"quelle": "https://www.flatzmuseum.at/",
+"quelle": "https://www.flatzmuseum.at/aktuelle-ausstellung",
 "erfasst": "2026-12-01"
 },
 {
@@ -5964,14 +5970,14 @@
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Kay Walkowiak. All is but temporary & Kim Lang. Jardin Bellevue",
+"titel": "Kay Walkowiak. All is but temporary",
 "ort": "Clervaux – Cité de l'image",
 "stadt": "Clervaux",
 "land": "LU",
-"start": null,
-"ende": null,
+"start": "2026-06-02",
+"ende": "2027-05-30",
 "art": "Fotografie",
-"quelle": "https://www.clervauximage.lu/",
+"quelle": "https://www.clervauximage.lu/en/exhibitions/all-is-but-temporary",
 "erfasst": "2026-12-01"
 },
 {
@@ -5994,7 +6000,7 @@
 "start": null,
 "ende": "2027-01-12",
 "art": "Fotografie",
-"quelle": "https://berinson.de/",
+"quelle": "https://berinson.de/exhibitions/brassai-1899-1984-retrospektive/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6003,22 +6009,22 @@
 "ort": "Persons Projects",
 "stadt": "Berlin",
 "land": "DE",
-"start": null,
+"start": "2026-11-08",
 "ende": "2027-02-27",
 "art": "Fotografie",
-"quelle": "https://www.personsprojects.com/",
+"quelle": "https://www.personsprojects.com/exhibitions/nothing-quite-happens",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
 {
-"titel": "Peter Piller",
+"titel": "Peter Piller. Wait for it",
 "ort": "Capitain Petzel",
 "stadt": "Berlin",
 "land": "DE",
 "start": "2027-01-15",
 "ende": "2027-02-27",
 "art": "Fotografie",
-"quelle": "https://www.capitainpetzel.de/",
+"quelle": "https://www.capitainpetzel.de/exhibitions/157-peter-piller-wait-for-it/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6027,10 +6033,10 @@
 "ort": "Galerie Julian Sander",
 "stadt": "Köln",
 "land": "DE",
-"start": null,
+"start": "2026-09-05",
 "ende": "2026-12-19",
 "art": "Fotografie",
-"quelle": "https://www.galeriejuliansander.de/",
+"quelle": "https://galeriejuliansander.de/exhibition/august-sander-facetten-eines-werkes-landschaft-architektur-portrait/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6063,10 +6069,10 @@
 "ort": "Galerie Peter Sillem",
 "stadt": "Frankfurt am Main",
 "land": "DE",
-"start": null,
+"start": "2026-11-07",
 "ende": "2026-12-18",
 "art": "Fotografie",
-"quelle": "https://ocula.com/art-galleries/galerie-peter-sillem/exhibitions/barbara-klemm-china-1985/",
+"quelle": "https://galerie-peter-sillem.com/en/exhibitions/barbara-klemm-china-1985",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -6099,7 +6105,7 @@
 "ort": "Galerie Nikolaus Ruzicska",
 "stadt": "Salzburg",
 "land": "AT",
-"start": null,
+"start": "2026-11-13",
 "ende": "2027-01-08",
 "art": "Fotografie",
 "quelle": "https://www.ruzicska.com/exhibitions",
@@ -6224,7 +6230,7 @@
 "start": "2026-07-04",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://denhaag.com/nl/node/35072",
+"quelle": "https://www.kunstmuseum.nl/en/exhibitions/reflections-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -6244,9 +6250,9 @@
 "stadt": "Den Haag",
 "land": "NL",
 "start": "2027-01-30",
-"ende": null,
+"ende": "2027-08-15",
 "art": "Kunst",
-"quelle": "https://denhaag.com/nl/agenda/future-fashion",
+"quelle": "https://www.kunstmuseum.nl/en/exhibitions/future-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -6257,7 +6263,7 @@
 "start": "2027-09-10",
 "ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://denhaag.com/nl/agenda/mondriaan-boogie-woogie-zijn-laatste-jaren-in-new-york",
+"quelle": "https://www.kunstmuseum.nl/nl/node/44941",
 "erfasst": "2026-12-01"
 },
 {
@@ -6268,7 +6274,7 @@
 "start": "2026-11-03",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/",
+"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/manual-labour/",
 "erfasst": "2026-12-01"
 },
 {
@@ -6279,7 +6285,7 @@
 "start": "2026-11-20",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/",
+"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/violette-cornelius-rediscovered/",
 "erfasst": "2026-12-01"
 },
 {
@@ -6290,7 +6296,7 @@
 "start": "2026-12-11",
 "ende": "2027-04-11",
 "art": "Fotografie",
-"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/",
+"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/dag-nederland/",
 "erfasst": "2026-12-01"
 },
 {
@@ -6298,10 +6304,10 @@
 "ort": "Nederlands Fotomuseum",
 "stadt": "Rotterdam",
 "land": "NL",
-"start": "2027-01-22",
+"start": "2027-01-30",
 "ende": "2027-04-11",
 "art": "Fotografie",
-"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/",
+"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/li-yi-fan-screen-melancholy/",
 "erfasst": "2026-12-01"
 },
 {
@@ -6565,7 +6571,7 @@
 "start": "2026-12-15",
 "ende": "2027-04-18",
 "art": "Kunst",
-"quelle": "https://www.paris.fr/evenements/rodin-selon-rilke-un-regard-sur-l-oeuvre-du-sculpteur-a-travers-les-mots-du-poete-127367",
+"quelle": "https://www.musee-rodin.fr/en/musee/expositions/rodin-according-rilke",
 "erfasst": "2026-12-01"
 },
 {
@@ -6587,7 +6593,7 @@
 "start": "2026-09-18",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.mam.paris.fr/index.html",
+"quelle": "https://www.mam.paris.fr/en/node/2262",
 "erfasst": "2026-12-01"
 },
 {
@@ -6595,7 +6601,7 @@
 "ort": "Tate Modern",
 "stadt": "London",
 "land": "UK",
-"start": null,
+"start": "2026-06-25",
 "ende": "2027-01-03",
 "art": "Kunst",
 "quelle": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
@@ -6606,10 +6612,10 @@
 "ort": "Tate Modern",
 "stadt": "London",
 "land": "UK",
-"start": null,
+"start": "2026-06-11",
 "ende": "2027-05-03",
 "art": "Kunst",
-"quelle": "https://www.tate.org.uk/whats-on?gallery=tate-modern",
+"quelle": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
 "erfasst": "2026-12-01"
 },
 {
@@ -6617,10 +6623,10 @@
 "ort": "Tate Modern",
 "stadt": "London",
 "land": "UK",
-"start": null,
+"start": "2026-07-15",
 "ende": "2027-01-17",
 "art": "Kunst",
-"quelle": "https://www.tate.org.uk/whats-on?source=nav",
+"quelle": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
 "erfasst": "2026-12-01"
 },
 {
@@ -6708,7 +6714,7 @@
 "start": "2026-11-07",
 "ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.vam.ac.uk/whatson/2027/09/24/day",
+"quelle": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
 "erfasst": "2026-12-01"
 },
 {
@@ -6719,7 +6725,7 @@
 "start": null,
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.vam.ac.uk/whatson/2027/09/24/day",
+"quelle": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
 "erfasst": "2026-12-01"
 },
 {
@@ -6873,7 +6879,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/about/press/cecilia-vicuna/",
+"quelle": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/",
 "erfasst": "2026-12-01"
 },
 {
@@ -6884,7 +6890,7 @@
 "start": "2026-10-07",
 "ende": "2027-02-14",
 "art": "Kunst",
-"quelle": "https://www.whitechapelgallery.org/exhibitions/",
+"quelle": "https://www.whitechapelgallery.org/?p=61131",
 "erfasst": "2026-12-01"
 },
 {
@@ -7060,7 +7066,7 @@
 "start": "2026-07-24",
 "ende": "2027-01-10",
 "art": "Kunst",
-"quelle": "https://www.leopoldmuseum.org/en/press/press-materials/1434/EXHIBITIONS-2026",
+"quelle": "https://www.leopoldmuseum.org/de/ausstellungen/155/herbert-boeckl-hans-josephsohn",
 "erfasst": "2026-12-01"
 },
 {
@@ -7071,7 +7077,7 @@
 "start": "2027-02-26",
 "ende": "2027-06-27",
 "art": "Kunst",
-"quelle": "https://www.leopoldmuseum.org/en/press/press-materials/1434/EXHIBITIONS-2026",
+"quelle": "https://www.leopoldmuseum.org/de/ausstellungen/154/modern-fashion",
 "erfasst": "2026-12-01"
 },
 {
@@ -7267,9 +7273,9 @@
 "stadt": "Ishøj/Kopenhagen",
 "land": "DK",
 "start": "2026-09-24",
-"ende": null,
+"ende": "2027-03-29",
 "art": "Kunst",
-"quelle": "https://via.ritzau.dk/pressemeddelelse/15134730/arken-abner-den-forste-store-udstilling-med-ann-lislegaard?publisherId=13560756",
+"quelle": "https://www.arken.dk/en/exhibitions/ann-lislegaard",
 "erfasst": "2026-12-01"
 },
 {
@@ -7313,7 +7319,7 @@
 "start": "2027-06-29",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/museumstickets.php",
+"quelle": "https://gemaeldegalerie.skd.museum/ausstellungen/rubens-ein-weltstar-in-dresden/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7599,7 +7605,7 @@
 "start": "2026-04-03",
 "ende": "2027-02-07",
 "art": "Kunst",
-"quelle": "https://www.museumdermoderne.at/en/exhibitions/",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/stano-filko/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7665,7 +7671,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-31",
 "art": "Kunst",
-"quelle": "https://www.martinvonwagner-museum.com/",
+"quelle": "https://www.martinvonwagner-museum.com/ursulajuengst",
 "erfasst": "2026-12-01"
 },
 {
@@ -7753,7 +7759,7 @@
 "start": "2026-11-19",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://www.landesmuseum-mainz.de/veranstaltungen",
+"quelle": "https://www.landesmuseum-mainz.de/ausstellungen/work-in-progress",
 "erfasst": "2026-12-01"
 },
 {
@@ -7811,7 +7817,7 @@
 "start": "2026-10-22",
 "ende": "2027-01-09",
 "art": "Kunst",
-"quelle": "https://gagosian.com/exhibitions/",
+"quelle": "https://gagosian.com/exhibitions/2026/rudolf-stingel/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7821,9 +7827,9 @@
 "stadt": "Paris",
 "land": "FR",
 "start": "2026-10-19",
-"ende": "2026-12-18",
+"ende": "2027-01-30",
 "art": "Kunst",
-"quelle": "https://gagosian.com/exhibitions/",
+"quelle": "https://gagosian.com/exhibitions/2026/lee-krasner/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7835,7 +7841,7 @@
 "start": "2026-11-07",
 "ende": "2027-01-30",
 "art": "Fotografie",
-"quelle": "https://ropac.net/exhibitions/804-irving-penn/",
+"quelle": "https://ropac.net/exhibitions/804-irving-penn-l-essence-du-portrait/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7859,7 +7865,7 @@
 "start": "2026-10-19",
 "ende": "2026-12-19",
 "art": "Kunst",
-"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions/alexander-calder-francois-premier/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7931,7 +7937,7 @@
 "start": "2026-11-07",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions/emma-kunz/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -7955,7 +7961,7 @@
 "start": "2026-11-07",
 "ende": "2027-09-05",
 "art": "Kunst",
-"quelle": "https://www.mamac-nice.org/",
+"quelle": "https://www.mamac-nice.org/exposition/anne-et-patrick-poirier-memoires-des-ruines/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7975,9 +7981,9 @@
 "stadt": "Nizza",
 "land": "FR",
 "start": "2026-06-19",
-"ende": "2027-04-04",
+"ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.musee-beaux-arts-nice.org/",
+"quelle": "https://www.musee-beaux-arts-nice.org/agenda/de-la-scene-a-la-toile-artistes-et-mondaines-de-la-belle-epoque/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8032,7 +8038,7 @@
 "start": "2026-07-03",
 "ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.nmnm.mc/en/exhibitions/",
+"quelle": "https://www.nmnm.mc/expositions/victor-brauner-laventure-magique/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8043,7 +8049,7 @@
 "start": "2027-07-03",
 "ende": "2027-09-12",
 "art": "Kunst",
-"quelle": "https://www.grimaldiforum.com/en/cultural-service-expositions",
+"quelle": "https://www.grimaldiforum.com/fr/agenda-manifestations-monaco/exposition-magritte",
 "erfasst": "2026-12-01"
 },
 {
@@ -8118,9 +8124,9 @@
 "stadt": "Menton",
 "land": "FR",
 "start": "2026-12-12",
-"ende": "2027-04-11",
+"ende": "2027-06-14",
 "art": "Kunst",
-"quelle": "https://www.museecocteaumenton.fr/",
+"quelle": "https://www.museecocteaumenton.fr/Nouvelle-exposition-du-12-12-26-au-14-06-2027-277.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -8131,7 +8137,7 @@
 "start": "2026-03-28",
 "ende": "2027-01-30",
 "art": "Kunst",
-"quelle": "https://www.museecocteaumenton.fr/",
+"quelle": "https://www.museecocteaumenton.fr/Les-jardins-enchantes-de-Jean-Cocteau.html",
 "erfasst": "2026-12-01"
 },
 {
@@ -8307,7 +8313,7 @@
 "start": "2026-10-14",
 "ende": "2027-01-24",
 "art": "Kunst",
-"quelle": "https://www.benaki.org/",
+"quelle": "https://benaki.org/index.php?Itemid=888&lang=en&option=com_events&type=1&view=events",
 "erfasst": "2026-12-01"
 },
 {
@@ -8318,7 +8324,7 @@
 "start": "2026-11-05",
 "ende": "2027-01-31",
 "art": "Fotografie",
-"quelle": "https://www.benaki.org/",
+"quelle": "https://benaki.org/index.php?id=1051528&lang=en&option=com_events&view=event",
 "erfasst": "2026-12-01"
 },
 {
@@ -8384,7 +8390,7 @@
 "start": "2026-10-06",
 "ende": "2027-02-21",
 "art": "Kunst",
-"quelle": "https://thf.gr/en/",
+"quelle": "https://thf.gr/en/exhibition/kylie-manning-in-an-overcast-sky/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8425,10 +8431,10 @@
 "ort": "Onassis Mandra",
 "stadt": "Athen",
 "land": "GR",
-"start": "2026-09-25",
-"ende": "2026-12-06",
+"start": "2026-09-26",
+"ende": "2027-01-03",
 "art": "Kunst",
-"quelle": "https://www.onassis.org/news/onassis-stegi-new-season-starts-with-world-premieres-music-theater-and-new-venues",
+"quelle": "https://www.onassis.org/whats-on/clinamen-celeste-boursier-mougenot",
 "erfasst": "2026-12-01"
 },
 {
@@ -8549,7 +8555,7 @@
 "start": "2026-09-24",
 "ende": "2027-01-09",
 "art": "Kunst",
-"quelle": "https://gagosian.com/exhibitions/",
+"quelle": "https://gagosian.com/exhibitions/2026/rachel-feinstein/",
 "galerie": true,
 "erfasst": "2026-12-01"
 },
@@ -8629,7 +8635,7 @@
 "start": "2026-11-23",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://neon.org.gr/en/exhibition/what-you-leave-behind-is-not-what-is-engraved/",
+"quelle": "https://neon.org.gr/en/what-you-leave-behind-is-not-what-is-engraved/",
 "erfasst": "2026-12-01"
 },
 {
@@ -8651,7 +8657,7 @@
 "start": "2026-06-18",
 "ende": "2026-11-26",
 "art": "Kunst",
-"quelle": "https://deste.gr/",
+"quelle": "https://deste.gr/exhibition/gen-x-tales-from-the-forgotten-generation/",
 "erfasst": "2026-12-01"
 },
 {
@@ -9410,7 +9416,7 @@
 "start": "2027-04-24",
 "ende": "2027-10-03",
 "art": "Fotografie",
-"quelle": "https://www.sammlung-goetz.de/en/exhibitions/",
+"quelle": "https://www.sammlung-goetz.de/en/exhibitions/face-to-face-cindy-sherman-meets-masi/",
 "erfasst": "2026-12-15"
 },
 {
@@ -9467,7 +9473,7 @@
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-01-12",
-"ende": null,
+"ende": "2027-03-13",
 "art": "Fotografie",
 "quelle": "https://www.davidzwirner.com/exhibitions/2027/roy-decarava",
 "galerie": true,
@@ -9517,7 +9523,7 @@
 "start": "2026-11-24",
 "ende": "2027-01-22",
 "art": "Kunst",
-"quelle": "https://ropac.net/online-exhibitions/264-martha-jungwirth-minnas-bedroom/",
+"quelle": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9539,9 +9545,9 @@
 "stadt": "Paris",
 "land": "FR",
 "start": "2026-10-21",
-"ende": "2026-12-23",
+"ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/online-exhibitions/265-david-salle-the-venice-paintings/",
+"quelle": "https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9565,7 +9571,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/online-exhibitions/260-valie-export-ketty-la-rocca-body-sign/",
+"quelle": "https://ropac.net/exhibitions/805-valie-export-ketty-la-rocca-body-sign/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9577,7 +9583,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/online-exhibitions/259-marc-brandenburg-all-hail-the-berlinian/",
+"quelle": "https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9613,7 +9619,7 @@
 "start": "2026-11-20",
 "ende": "2027-02-13",
 "art": "Kunst",
-"quelle": "https://www.maxhetzler.com/exhibitions",
+"quelle": "https://maxhetzler.com/exhibitions/sean-scully-block-2026",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9625,7 +9631,7 @@
 "start": "2027-01-15",
 "ende": "2027-02-27",
 "art": "Kunst",
-"quelle": "https://www.maxhetzler.com/exhibitions",
+"quelle": "https://maxhetzler.com/exhibitions/karel-appel-landscapes-cityscapes-and-trees-2027",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9682,7 +9688,7 @@
 "stadt": "Mailand",
 "land": "IT",
 "start": "2026-10-30",
-"ende": "2027-01-10",
+"ende": "2027-03-07",
 "art": "Kunst",
 "quelle": "https://palazzocitterio.org/en/news/mostra/i-maestri-di-brera-insegnare-larte/",
 "erfasst": "2026-12-17"
@@ -9935,7 +9941,7 @@
 "stadt": "Frankfurt am Main",
 "land": "DE",
 "start": "2026-03-26",
-"ende": "2027-01-10",
+"ende": "2027-01-03",
 "art": "Kunst",
 "quelle": "https://www.juedischesmuseum.de/besuch/detail/armin-stern-maler-und-zionist",
 "erfasst": "2026-12-17"
@@ -10227,14 +10233,14 @@
 "erfasst": "2026-12-17"
 },
 {
-"titel": "Herlinde Koelbl. Points of View",
+"titel": "Herlinde Koelbl. Blickwechsel",
 "ort": "Kunsthalle München",
 "stadt": "München",
 "land": "DE",
 "start": "2027-03-12",
-"ende": null,
+"ende": "2027-08-29",
 "art": "Fotografie",
-"quelle": "https://www.kunsthalle-muc.de/en/vorschau/",
+"quelle": "https://www.kunsthalle-muc.de/vorschau/",
 "erfasst": "2026-12-17"
 },
 {
@@ -10491,7 +10497,7 @@
 "start": "2026-10-18",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.opelvillen.de/",
+"quelle": "https://www.opelvillen.de/de/ausstellungen/armin-mueller-stahl-nacht-und-tag-auf-der-erde-2/",
 "erfasst": "2026-12-28"
 },
 {
@@ -10581,5 +10587,3678 @@
 "art": "Kunst",
 "quelle": "https://www.blmk.de/programm/enge-bande/",
 "erfasst": "2026-12-29"
+},
+{
+"titel": "No Time for Melancholy. Griechische Kunst der 90er Jahre aus der EMST-Sammlung",
+"ort": "EMST – Nationalmuseum für zeitgenössische Kunst",
+"stadt": "Athen",
+"land": "GR",
+"start": "2027-01-16",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.emst.gr/en/exhibitions-en/no-time-for-melancholy",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Weak Works. Die Architektur von Christos Papoulias und seinen Freunden (Architektur)",
+"ort": "B. & M. Theocharakis Foundation",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-10-06",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://thf.gr/en/exhibition/weak-works-the-architecture-of-christos-papoulias-and-his-friends/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "In Kalervo Palsa's World (Sammlung)",
+"ort": "Kiasma",
+"stadt": "Helsinki",
+"land": "FI",
+"start": "2027-03-19",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://kiasma.fi/en/exhibitions/in-kalervo-palsas-world/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Liz Johnson Artur. Die Welt von Heute",
+"ort": "PHOXXI – Haus der Photographie (Deichtorhallen)",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2027-04-23",
+"ende": "2027-08-15",
+"art": "Fotografie",
+"quelle": "https://www.deichtorhallen.de/de/ausstellungen/liz-johnson-artur/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alexandra Bircken. SomaSemaSoma",
+"ort": "Marta Herford",
+"stadt": "Herford",
+"land": "DE",
+"start": "2027-02-06",
+"ende": "2027-07-11",
+"art": "Kunst",
+"quelle": "https://marta-herford.de/en/ausstellungen/alexandra-bircken/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kunst Hand Werk Brücke. Das Kunsthandwerk der Brücke-Künstler (Kirchner, Pechstein, Heckel)",
+"ort": "Haus Lange (Kunstmuseen Krefeld)",
+"stadt": "Krefeld",
+"land": "DE",
+"start": "2026-10-04",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://kunstmuseenkrefeld.de/en/Exhibitions/2026/Kunst-X-Handwerk-HLHE-DIALOG",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Lubomír Typlt. Young Gods",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-02-14",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/lubomir-typlt-young-gods/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Patrick Saytour",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-05-02",
+"ende": "2027-08-15",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/patrick-saytour/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Innovation. Meisterwerke aus dem NAMOC (National Art Museum of China)",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-08-29",
+"ende": "2027-10-31",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/innovation-masterpieces-from-namoc/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Good News. Die Sammlung des Ludwig Museums und Schenkungen",
+"ort": "Ludwig Museum",
+"stadt": "Koblenz",
+"land": "DE",
+"start": "2027-11-14",
+"ende": "2028-02-13",
+"art": "Kunst",
+"quelle": "https://ludwigmuseum.org/en/ausstellungen/good-news-the-ludwig-museum-collection-and-donations/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "GYM. Fit mit Kunst",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2026-11-05",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/event/gym/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Spot on. 100 Jahre GeSoLei",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2026-05-08",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/event/spot-on-gesolei/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Gabriele Stötzer. Dabei sein und nicht schweigen",
+"ort": "Museum Abteiberg",
+"stadt": "Mönchengladbach",
+"land": "DE",
+"start": "2027-03-14",
+"ende": "2027-09-26",
+"art": "Kunst",
+"quelle": "https://museum-abteiberg.de/?lang=en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sammlung/Archiv Andersch. Fluxus-Raum",
+"ort": "Museum Abteiberg",
+"stadt": "Mönchengladbach",
+"land": "DE",
+"start": "2026-12-23",
+"ende": "2027-12-19",
+"art": "Kunst",
+"quelle": "https://www.museum-abteiberg.de/ausstellungen/sammlung-archiv-andersch-fluxus-raum",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mahlzeit! Zu Tisch",
+"ort": "Museum Gunzenhauser",
+"stadt": "Chemnitz",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/mahlzeit-zu-tisch/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ich, Gustave Courbet. Maler und Rebell",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2026-07-17",
+"ende": "2026-11-08",
+"art": "Kunst",
+"quelle": "https://www.museum-folkwang.de/en/exhibition/i-gustave-courbet",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "6 ½ Wochen. Bahia Shehab. A Thousand Times No (Essen)",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2026-11-20",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.museum-folkwang.de/en/exhibition/6-12-weeks-bahia-shehab",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Screen Shots",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-04-09",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "100 beste Plakate 26. Deutschland Österreich Schweiz (Design)",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-07-17",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "We Only Live Once. Plakatgenuss (Design)",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-08-21",
+"ende": "2028-01-09",
+"art": "Kunst",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Va Wölfl. Neuer Tanz",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-10-22",
+"ende": "2028-02-20",
+"art": "Kunst",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dokumentarfotografie Förderpreise 16 der Wüstenrot Stiftung",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-10-22",
+"ende": "2028-02-20",
+"art": "Fotografie",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Norbert Thomas",
+"ort": "Museum Folkwang",
+"stadt": "Essen",
+"land": "DE",
+"start": "2027-10-29",
+"ende": "2028-04-23",
+"art": "Kunst",
+"quelle": "https://museum-folkwang.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Günther Förg. Im Fluss",
+"ort": "Neues Museum Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://www.nmn.de/en/program/ausstellungen/guenther-foerg.htm",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mein Balkan. Schenkung René Block",
+"ort": "Neues Museum Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-05-17",
+"art": "Kunst",
+"quelle": "https://www.nmn.de/en/program/ausstellungen/mein-balkan.htm",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Elke Haarer. Le Rouge et le Noir",
+"ort": "Neues Museum Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-09-25",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.nmn.de/en/program/ausstellungen/elke-haarer.htm",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "design connects. Was Design kann (Design)",
+"ort": "Neues Museum Nürnberg",
+"stadt": "Nürnberg",
+"land": "DE",
+"start": "2026-10-24",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.nmn.de/en/program/ausstellungen/design-connects.htm",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Raku X Wols. Les choses concrètes sont secondaires",
+"ort": "Pinakothek der Moderne (Staatliche Graphische Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2027-01-29",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Skandal! Hermione von Preuschen und der „Mors Imperator“",
+"ort": "Alte Nationalgalerie",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-03-22",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/ausstellungen/detail/skandal",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sofie Dawo. Textile Experimente",
+"ort": "Kunstgewerbemuseum",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-07-17",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/ausstellungen/detail/sofie-dawo-textile-experimente/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Annette Frick. Feiern wir den kleinen Unterschied! Fotografien von den 1980ern bis heute",
+"ort": "Stadthaus Ulm",
+"stadt": "Ulm",
+"land": "DE",
+"start": "2027-01-22",
+"ende": "2027-05-02",
+"art": "Fotografie",
+"quelle": "https://stadthaus.ulm.de/en/exhibitions/annette-frick-feiern-wir-den-kleinen-unterschied",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Albtraum und Vision. Zwischen Schatten und Erleuchtung",
+"ort": "Staatsgalerie",
+"stadt": "Stuttgart",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.staatsgalerie.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "F.C. Gundlach. You'll Never Watch Alone",
+"ort": "Staatsgalerie",
+"stadt": "Stuttgart",
+"land": "DE",
+"start": "2027-09-24",
+"ende": "2028-01-23",
+"art": "Fotografie",
+"quelle": "https://www.staatsgalerie.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Die Odyssee. Ein Mythos in Bildern",
+"ort": "Gemäldegalerie",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-12",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/die-odyssee-ein-mythos-in-bildern/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Michael Michalsky. 20 Jahre Fashion und Glamour in Berlin (Design)",
+"ort": "Kunstgewerbemuseum",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-04-23",
+"ende": "2028-02-11",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/michael-michalsky/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "„Die Baustelle“. The Art of Skateboarding (Design)",
+"ort": "Kunstgewerbemuseum",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-06-23",
+"ende": "2028-07-04",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/die-baustelle-the-art-of-skateboarding/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "100 beste Plakate 26. Deutschland Österreich Schweiz (Design)",
+"ort": "Kulturforum",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-06-11",
+"ende": "2027-07-04",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/detail/100-beste-plakate-26-deutschland-oesterreich-schweiz/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "InterNationalgalerie 1. Nationalmuseum in Warschau",
+"ort": "Alte Nationalgalerie",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-06-18",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/museen-einrichtungen/alte-nationalgalerie/ausstellungen/detail/internationalgalerie-1/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Julia Phillips. Gewinnerin des K21 Global Art Award 2026",
+"ort": "K21 Kunstsammlung NRW",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2026-10-09",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/winner-k21-global-art-award-2026-julia-phillips",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "FLASHBACK",
+"ort": "Kunstsammlung NRW",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-06-05",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/flashback-en-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mire Lee",
+"ort": "Kunstsammlung NRW",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-09-04",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/mire-lee-en-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fernand Léger",
+"ort": "Kunstsammlung NRW",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-10-23",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/fernand-leger-2027-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Andreas Gursky",
+"ort": "Kunstsammlung NRW",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-11-20",
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://www.kunstsammlung.de/en/exhibitions/andreas-gursky-en-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "DISCO. I Feel Love",
+"ort": "Kunsthalle München",
+"stadt": "München",
+"land": "DE",
+"start": "2027-09-17",
+"ende": "2028-02-27",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-muc.de/en/vorschau/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sensual Bodies. Körper-Selbstbilder",
+"ort": "Kunsthalle Tübingen",
+"stadt": "Tübingen",
+"land": "DE",
+"start": "2027-03-20",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://kunsthalle-tuebingen.de/en/exhibitions/lars-eidinger-2/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "I Will Be Your Mirror. Paare in der Kunst",
+"ort": "Kunsthalle Tübingen",
+"stadt": "Tübingen",
+"land": "DE",
+"start": "2027-09-25",
+"ende": "2028-02-27",
+"art": "Kunst",
+"quelle": "https://kunsthalle-tuebingen.de/en/exhibitions/alex-katz-2/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Verwobene Linien. Johanna Schütz-Wolff",
+"ort": "Franz Marc Museum",
+"stadt": "Kochel am See",
+"land": "DE",
+"start": "2027-03-14",
+"ende": "2027-06-20",
+"art": "Kunst",
+"quelle": "https://franz-marc-museum.de/en/preview/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kabuki. Schauspiel, Drucke, Fankultur (Sharaku, Kunisada u. a.)",
+"ort": "Museum Fünf Kontinente",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-23",
+"ende": "2027-05-02",
+"art": "Kunst",
+"quelle": "https://www.museum-fuenf-kontinente.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Schichten und Schnitte. Chinesische Lackkunst aus einer Kölner Privatsammlung",
+"ort": "Museum für Ostasiatische Kunst",
+"stadt": "Köln",
+"land": "DE",
+"start": "2026-06-18",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://museum-fuer-ostasiatische-kunst.de/Layers-and-Cuts",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Astrid Lindgren. Unsinn, Unfug und Plutimikation. Astrid Lindgrens Welt in Bildern (Illustration)",
+"ort": "Ludwiggalerie Schloss Oberhausen",
+"stadt": "Oberhausen",
+"land": "DE",
+"start": "2026-09-20",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.ludwiggalerie.de/en/astridlindgren/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Arnold Böcklin. Fantastische Welten",
+"ort": "Hessisches Landesmuseum Darmstadt",
+"stadt": "Darmstadt",
+"land": "DE",
+"start": "2027-03-05",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.hlmd.de/de/entdecken/sonderausstellungen/2027/boecklin",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Moderne trifft Küste. Künstlerische Aufbrüche im Norden",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": "2026-06-21",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/de/ausstellung/moderne-trifft-kueste",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ans Licht. Neues und Neuerzähltes aus dem Depot",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": "2027-02-21",
+"ende": "2027-06-06",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/de/ausstellung/ans-licht",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fertig, Abfahrt! Fähr- und Fahrgastschifffahrt in Nordfriesland",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": "2027-02-21",
+"ende": "2028-01-16",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/de/ausstellung/fertig-abfahrt",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Im Wandel der Jahreszeiten. Skandinavische Landschaftsmalerei um 1900",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": "2027-06-20",
+"ende": "2028-01-16",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/de/ausstellung/im-wandel-der-jahreszeiten",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Infinite Anne Nissen",
+"ort": "Museum Kunst der Westküste",
+"stadt": "Alkersum/Föhr",
+"land": "DE",
+"start": "2027-09-26",
+"ende": "2028-06-05",
+"art": "Kunst",
+"quelle": "https://www.mkdw.de/de/ausstellung/infinite-anne-nissen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hasen. Geliebt, gejagt, gebraten",
+"ort": "Bayerisches Nationalmuseum",
+"stadt": "München",
+"land": "DE",
+"start": "2027-03-18",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://www.bayerisches-nationalmuseum.de/besuch/ausstellungen/hasen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Color is for birds. Andreas Feiningers Welt in Schwarzweiß",
+"ort": "Situation Kunst (für Max Imdahl)",
+"stadt": "Bochum",
+"land": "DE",
+"start": "2027-01-24",
+"ende": "2027-04-18",
+"art": "Fotografie",
+"quelle": "https://situation-kunst.de/ausstellungen-sammlungen/color-for-birds-andreas-feininger/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Geister der Freiheit. Die polnische Romantik und ihre Folgen",
+"ort": "Deutsches Romantik-Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-06-18",
+"ende": "2027-10-17",
+"art": "Kunst",
+"quelle": "https://freies-deutsches-hochstift.de/besuch/ausstellungen/-/geister-der-freiheit-spirits-of-freedom-duchy-wolnosci-die-polnische-romantik-und-ihre-folgen/2192/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Larger than Life",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-02-19",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/en/larger-than-life",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Our Goethe. And Frankfurt Painting of His Time",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-05-05",
+"ende": "2027-09-26",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/en/our-goethe",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "The 1990s. Art in Transition",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-09-15",
+"ende": "2028-01-23",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/en/the-1990s",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Johann David Passavant. A Collection Comes into Its Own",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-12-01",
+"ende": "2028-03-05",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/en/johann-david-passavant",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Edgar Degas. The Portraits",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2028-02-23",
+"ende": "2028-06-18",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/en/edgar-degas",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Beauty is Power. Helena Rubinstein – Pionierin der modernen Kosmetik",
+"ort": "Bundeskunsthalle",
+"stadt": "Bonn",
+"land": "DE",
+"start": "2027-02-26",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.bundeskunsthalle.de/ausstellungen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Interactions 2027",
+"ort": "Bundeskunsthalle",
+"stadt": "Bonn",
+"land": "DE",
+"start": "2027-05-01",
+"ende": "2027-11-01",
+"art": "Kunst",
+"quelle": "https://www.bundeskunsthalle.de/ausstellungen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Aïcha Khorchid. Das Meer ist nicht blau",
+"ort": "Kunstmuseum Wolfsburg",
+"stadt": "Wolfsburg",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseum.de/en/exhibition/aicha-khorchid-the-sea-is-not-blue/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chawruta. Kunst im Dialog über jüdische Existenz",
+"ort": "Jüdisches Museum Frankfurt",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2026-12-18",
+"ende": "2028-01-02",
+"art": "Kunst",
+"quelle": "https://www.juedischesmuseum.de/en/visit/detail/chavruta-art-in-dialogue-on-jewish-existence",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Klaus Ensikat zum 90. Geburtstag. Weltliteratur in Bildern",
+"ort": "Struwwelpeter Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-01-22",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.struwwelpeter-museum.de/sonderausstellungen/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Céline Vahsen. Deep Blue, Sharp Steel",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-05-02",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/event/celine-vahsen-deep-blue-sharp-steel/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "public/public. Zum Verhältnis von Kunst und Öffentlichkeit",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2028-01-30",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/event/public-public-zum-verhaeltnis-von-kunst-und-oeffentlichkeit/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "As My Hands Became the Leaves. Landschaft und Umwelt in der Sammlung Ludwig",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-10-10",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/event/as-my-hands-became-the-leaves-landschaft-und-umwelt-in-der-sammlung-ludwig/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Margit Palme. New Arrivals",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-10-01",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/event/new-arrivals-01-margit-palme/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Nam June Paik. Earth, Moon, Sun",
+"ort": "Ludwig Forum für Internationale Kunst",
+"stadt": "Aachen",
+"land": "DE",
+"start": "2026-04-01",
+"ende": "2026-12-31",
+"art": "Kunst",
+"quelle": "https://ludwigforum.de/en/event/nam-june-paik-earth-moon-sun/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Bernd und Hilla Becher Preis 2027",
+"ort": "Kunsthalle Düsseldorf",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-05-01",
+"ende": "2027-06-13",
+"art": "Fotografie",
+"quelle": "https://www.kunsthalle-duesseldorf.de/en/exhibitions/bhbp-2027/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Happy Birthday! 60 Jahre Kunsthalle Düsseldorf & 20 Jahre KIT",
+"ort": "Kunsthalle Düsseldorf",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-07-03",
+"ende": "2027-10-10",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-duesseldorf.de/en/exhibitions/happy_birthday/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "(Un)Human Being",
+"ort": "Kunsthalle Düsseldorf",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-11-13",
+"ende": "2028-02-20",
+"art": "Kunst",
+"quelle": "https://www.kunsthalle-duesseldorf.de/en/exhibitions/un-human-being/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Judit Reigl. Couleur vivante",
+"ort": "Museum Reinhard Ernst",
+"stadt": "Wiesbaden",
+"land": "DE",
+"start": "2026-11-15",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.museum-re.de/de/kunst/ausstellungen/judit-reigl-couleur-vivante/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Herbert List. Stairway to Heaven",
+"ort": "Galerie Karsten Greve",
+"stadt": "Köln",
+"land": "DE",
+"start": "2027-01-15",
+"ende": "2027-02-27",
+"art": "Fotografie",
+"quelle": "https://galerie-karsten-greve.com/en/exhibitions/detail/new6b13dfcd0d0e4605796969-stairway-to-heaven",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sculpter la couleur. Sculpture baroque espagnole",
+"ort": "Musée du Louvre",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-07",
+"ende": "2027-01-25",
+"art": "Kunst",
+"quelle": "https://www.louvre.fr/agenda/expositions/sculpter-la-couleur",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Louvre Photo",
+"ort": "Musée du Louvre",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-11-04",
+"ende": "2027-05-03",
+"art": "Fotografie",
+"quelle": "https://www.louvre.fr/agenda/expositions/louvre-photo",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "L'Objet. Louvre x Centre Pompidou",
+"ort": "Musée du Louvre",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-02-17",
+"ende": "2027-08-30",
+"art": "Kunst",
+"quelle": "https://www.louvre.fr/agenda/expositions/l-objet",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Amazones. Mythes et batailles",
+"ort": "Musée du Louvre",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-04-14",
+"ende": "2027-07-12",
+"art": "Kunst",
+"quelle": "https://www.louvre.fr/agenda/expositions",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Antonio Canova (1757–1822)",
+"ort": "Musée du Louvre",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-10-06",
+"ende": "2028-01-03",
+"art": "Kunst",
+"quelle": "https://www.louvre.fr/agenda/expositions",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Marcel Duchamp. Portrait possible",
+"ort": "Grand Palais",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-03-23",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/exPuQvP",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Gilles Caron. J'ai voulu voir",
+"ort": "Grand Palais",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-04-06",
+"ende": "2027-07-24",
+"art": "Fotografie",
+"quelle": "https://www.grandpalais.fr/fr/programme?typeEvent=exposition",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Collection Bemberg. Chefs-d’œuvre de Véronèse à Bonnard",
+"ort": "Grand Palais",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-05-12",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://www.grandpalais.fr/fr/programme?typeEvent=exposition",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Salman Toor: Someone Like You",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2026-10-02",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Paula Rego: Dog Woman",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-05",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-paula-rego-dog-woman/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "New Discoveries: Drawing in the Age of Bruegel",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-05",
+"ende": "2027-05-16",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-new-discoveries-drawing-in-the-age-of-bruegel/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Rubens: The Master and his Circle",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-05-26",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-rubens-the-master-and-his-circle/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Turner and the Landscape Generation: Journeys in Watercolour",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-06-18",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-turner-and-the-landscape-generation-journeys-in-watercolour/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Yuko Mohri: In Concert",
+"ort": "Barbican Art Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2026-10-01",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alechinsky: In Paperland",
+"ort": "Serpentine South Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-11",
+"ende": "2027-04-18",
+"art": "Kunst",
+"quelle": "https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Adrian Piper. I'm This Space: Selected Works 1967–2027",
+"ort": "Serpentine South Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-05-26",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Lisa Brice",
+"ort": "Serpentine South Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-10-08",
+"ende": "2028-02-06",
+"art": "Kunst",
+"quelle": "https://www.serpentinegalleries.org/whats-on/lisa-brice/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Through Holes in the Clouds. Artists and the Postcolonial Imagination",
+"ort": "Whitechapel Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-03-17",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chintz (Design)",
+"ort": "V&A South Kensington",
+"stadt": "London",
+"land": "UK",
+"start": "2027-09-18",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.vam.ac.uk/exhibitions/chintz",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "William Klein. Revoir New York",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-26",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://jeudepaume.org/en/whatson/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jonathas de Andrade. Gueule de bois tropicale et autres histoires",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-26",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://jeudepaume.org/en/whatson/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Stanley Greene. Le parti de la révolte",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-06-08",
+"ende": "2027-09-19",
+"art": "Fotografie",
+"quelle": "https://jeudepaume.org/en/evenement/stanley-greene/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Pictures Generation et No Wave, New York, 1977–1981",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-10-12",
+"ende": "2028-01-23",
+"art": "Kunst",
+"quelle": "https://jeudepaume.org/en/whatson/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alexandra Catiere. Prix Niépce Gens d’images",
+"ort": "Jeu de Paume – Tours",
+"stadt": "Tours",
+"land": "FR",
+"start": "2027-06-18",
+"ende": "2027-11-14",
+"art": "Fotografie",
+"quelle": "https://jeudepaume.org/en/whatson/?lieu=57",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Wu Tsang. La montaña invertida",
+"ort": "Kunsthaus Zürich",
+"stadt": "Zürich",
+"land": "CH",
+"start": null,
+"ende": "2027-04-25",
+"art": "Kunst",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/wu-tsang/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Judith Bernstein. MINE'S BIGGER THAN YOURS",
+"ort": "Kunsthaus Zürich",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2027-02-12",
+"ende": "2027-06-20",
+"art": "Kunst",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/judith-bernstein/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Enrico David",
+"ort": "Kunsthaus Zürich",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2027-02-12",
+"ende": "2027-06-20",
+"art": "Kunst",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/enrico-david/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "House of Nisaba. New Stories in Painting",
+"ort": "Kunsthaus Zürich",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2027-04-09",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://www.kunsthaus.ch/en/besuch-planen/ausstellungen/house-of-nisaba/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "La Menesunda según Marta Minujín",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2026-11-18",
+"ende": "2027-03-08",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/la-menesunda-according-marta-minujin",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Miguel Ángel Rojas. La noche",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2026-11-11",
+"ende": "2027-03-15",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/miguel-angel-rojas",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Manolo Millares. Personaje caído I",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2026-09-09",
+"ende": "2027-02-16",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/manolo-millares",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fernando Sánchez Castillo. La perla peregrina",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2026-06-24",
+"ende": "2027-03-08",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/fernando-sanchez-castillo",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Anne Truitt. Pionera del arte mínimal",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-02-24",
+"ende": "2027-06-14",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/anne-truitt",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fernanda Laguna. Mi corazón es un imán (1992–2026)",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-03-03",
+"ende": "2027-07-12",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/fernanda-laguna",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hannah Ryggen. La historia no se repite, pero rima",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-03-17",
+"ende": "2027-09-13",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/history-doesnt-repeat-itself-it-does-rhyme-hannah-ryggen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Monir Shahroudy Farmanfarmaian. Teherán / Nueva York",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-04-14",
+"ende": "2027-08-30",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/monir-shahroudy-farmanfarmaian",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Pacita Abad. Urdir solidaridades",
+"ort": "Museo Reina Sofía",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-07-08",
+"ende": "2028-01-10",
+"art": "Kunst",
+"quelle": "https://museoreinasofia.es/en/exhibition/pacita-abad",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Monir Shahroudy Farmanfarmaian. Tehran/New York",
+"ort": "Moderna Museet",
+"stadt": "Stockholm",
+"land": "SE",
+"start": "2026-10-03",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.modernamuseet.se/en/stockholm/exhibitions/monir-shahroudy-farmanfarmaian/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Anu Põder",
+"ort": "Moderna Museet",
+"stadt": "Stockholm",
+"land": "SE",
+"start": "2027-04-10",
+"ende": "2027-06-06",
+"art": "Kunst",
+"quelle": "https://www.modernamuseet.se/en/stockholm/exhibitions/anu-poder/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fissare e guardare. Arte italiana negli anni Sessanta",
+"ort": "Peggy Guggenheim Collection",
+"stadt": "Venedig",
+"land": "IT",
+"start": "2027-04-24",
+"ende": "2027-09-20",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-venice.it/it/mostre-eventi/mostre/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Painting as a Necessity. Art Across the Atlantic, 1940–1990",
+"ort": "Peggy Guggenheim Collection",
+"stadt": "Venedig",
+"land": "IT",
+"start": "2027-10-16",
+"ende": "2028-02-28",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-venice.it/it/mostre-eventi/mostre/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Infini",
+"ort": "Bourse de Commerce – Pinault Collection",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-03-03",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.pinaultcollection.com/en/press/bdc",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Eine andere Schönheit. Japanische Keramik-Meisterwerke",
+"ort": "Kunsthistorisches Museum",
+"stadt": "Wien",
+"land": "AT",
+"start": "2026-11-17",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.khm.at/en/museum/press/exhibtions-2026-kunsthistorisches-museum",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ana Torfs. tongvlees (la chair de la langue)",
+"ort": "S.M.A.K.",
+"stadt": "Gent",
+"land": "BE",
+"start": "2027-02-27",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://smak.be/en/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kasper Bosmans. Direct Lines, Queer Spirals",
+"ort": "S.M.A.K.",
+"stadt": "Gent",
+"land": "BE",
+"start": "2027-02-27",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://smak.be/en/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mohammed Sami. Hostless",
+"ort": "S.M.A.K.",
+"stadt": "Gent",
+"land": "BE",
+"start": "2027-03-20",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://smak.be/en/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sex, Soup and Cigarettes. What's So Great About 'Great American Nude'?",
+"ort": "S.M.A.K.",
+"stadt": "Gent",
+"land": "BE",
+"start": "2027-10-09",
+"ende": "2028-04-16",
+"art": "Kunst",
+"quelle": "https://smak.be/en/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Erika Verzutti",
+"ort": "S.M.A.K.",
+"stadt": "Gent",
+"land": "BE",
+"start": "2027-10-09",
+"ende": "2028-03-05",
+"art": "Kunst",
+"quelle": "https://smak.be/en/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Yuko Mohri. In Concert",
+"ort": "WIELS",
+"stadt": "Brüssel",
+"land": "BE",
+"start": "2027-04-02",
+"ende": "2027-08-15",
+"art": "Kunst",
+"quelle": "https://wiels.org/en/blog/wiels-turns-20-what-to-expect-in-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Trisha Donnelly",
+"ort": "WIELS",
+"stadt": "Brüssel",
+"land": "BE",
+"start": "2027-05-22",
+"ende": "2027-08-15",
+"art": "Kunst",
+"quelle": "https://wiels.org/en/blog/wiels-turns-20-what-to-expect-in-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Julie Mehretu",
+"ort": "WIELS",
+"stadt": "Brüssel",
+"land": "BE",
+"start": "2027-09-11",
+"ende": "2028-01-09",
+"art": "Kunst",
+"quelle": "https://wiels.org/en/blog/wiels-turns-20-what-to-expect-in-2027",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "The Bull. Paulus Potter",
+"ort": "Mauritshuis",
+"stadt": "Den Haag",
+"land": "NL",
+"start": "2027-03-04",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://www.mauritshuis.nl/en/what-s-on/exhibitions/the-bull",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Samuel van Hoogstraten",
+"ort": "Mauritshuis",
+"stadt": "Den Haag",
+"land": "NL",
+"start": "2027-09-16",
+"ende": "2028-01-09",
+"art": "Kunst",
+"quelle": "https://www.mauritshuis.nl/en/what-s-on/exhibitions/samuel-van-hoogstraten",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Andrea Zittel",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-02-24",
+"ende": "2027-05-16",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/exhibitions/exhibition?ausstellung_id=1798181379436",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Markus Schinwald",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-03-03",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/program/exhibitions/markus_schinwald",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Emmy Zweybrück (Design)",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-04-21",
+"ende": "2027-08-15",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/program/exhibitions/emmy_zweybrueck",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jakob Lena Knebl",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-05-08",
+"ende": "2027-10-31",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/program/exhibitions/jakob_lena_knebl",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Rirkrit Tiravanija",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-06-10",
+"ende": "2027-09-10",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/exhibitions/exhibition?ausstellung_id=1798181379468",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Donald Judd. Charlotte Posenenske",
+"ort": "MAK – Museum für angewandte Kunst",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-12-15",
+"ende": "2028-05-01",
+"art": "Kunst",
+"quelle": "https://www.mak.at/en/program/exhibitions/donald_judd_charlotte_posenenske",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Willy Ronis. Maestro della fotografia umanista",
+"ort": "Palazzo Ducale",
+"stadt": "Genua",
+"land": "IT",
+"start": "2026-12-18",
+"ende": "2027-03-28",
+"art": "Fotografie",
+"quelle": "https://palazzoducale.genova.it/en/mostre/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Tai Shani. The Spell or The Dream",
+"ort": "Amos Rex",
+"stadt": "Helsinki",
+"land": "FI",
+"start": "2027-06-04",
+"ende": "2027-10-24",
+"art": "Kunst",
+"quelle": "https://amosrex.fi/en/upcoming-exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Marie Laurencin",
+"ort": "Musée du Luxembourg",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-02-17",
+"ende": "2027-07-04",
+"art": "Kunst",
+"quelle": "https://museeduluxembourg.fr/fr/agenda",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Am Ende des Tages. 100 Jahre Neue Sachlichkeit",
+"ort": "Museum der Moderne Salzburg",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/am-ende-des-tages-100-jahre-neue-sachlichkeit/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kokoschkas Hintergründe",
+"ort": "Museum der Moderne Rupertinum",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/kokoschkas-hintergruende/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ernst Caramelle. Denkfiguren",
+"ort": "Museum der Moderne Rupertinum",
+"stadt": "Salzburg",
+"land": "AT",
+"start": null,
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.museumdermoderne.at/en/exhibitions/detail/ernst-caramelle-kuenstlerbuecher-video-landschaften-lese-und-medienlounge/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Angèle Etoundi Essamba: Blikwisseling",
+"ort": "Nederlands Fotomuseum",
+"stadt": "Rotterdam",
+"land": "NL",
+"start": "2027-03-19",
+"ende": "2027-06-13",
+"art": "Fotografie",
+"quelle": "https://nederlandsfotomuseum.nl/en/nu-te-zien/angele-etoundi-essamba-blikwisseling/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "William Klein / Fernand Léger. Mêmes combats",
+"ort": "Musée national Fernand Léger",
+"stadt": "Biot",
+"land": "FR",
+"start": "2027-05-15",
+"ende": "2027-11-08",
+"art": "Kunst",
+"quelle": "https://musees-nationaux-alpesmaritimes.fr/fleger/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "California Dreaming: From David Hockney to Lauren Halsey",
+"ort": "Palazzo Strozzi",
+"stadt": "Florenz",
+"land": "IT",
+"start": "2027-03-20",
+"ende": "2027-07-25",
+"art": "Kunst",
+"quelle": "https://www.palazzostrozzi.org/en/?p=23760",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "The Nue Black Aesthetic (Design)",
+"ort": "Design Museum",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-06",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "The LEGO Exhibition: Building Worlds (Design)",
+"ort": "Design Museum",
+"stadt": "London",
+"land": "UK",
+"start": "2027-05-31",
+"ende": "2028-04-23",
+"art": "Kunst",
+"quelle": "https://designmuseum.org/exhibitions-and-displays/the-lego-exhibition-building-worlds",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "New Figuration",
+"ort": "Albertina Modern",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-01-29",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/new-figuration/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Rita Ackermann",
+"ort": "Albertina Modern",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-06-11",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/rita-ackermann/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Neuer Phantastischer Realismus",
+"ort": "Albertina Modern",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-10-01",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/neuer-phantastischer-realismus/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Moderne Zeiten. Industriefotografie aus der Sammlung der Albertina",
+"ort": "Albertina Modern",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-11-05",
+"ende": null,
+"art": "Fotografie",
+"quelle": "https://www.albertina.at/albertina-modern/ausstellungen/industriefotografie/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Y.Z. Kami. Visiting Georgiana Houghton",
+"ort": "Gagosian (Davies Street)",
+"stadt": "London",
+"land": "UK",
+"start": "2027-01-14",
+"ende": "2027-03-06",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/2027/yz-kami-visiting-georgiana-houghton/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Arnulf Rainer. Early Drawings",
+"ort": "Thaddaeus Ropac (Villa Kast)",
+"stadt": "Salzburg",
+"land": "AT",
+"start": "2027-01-23",
+"ende": "2027-03-13",
+"art": "Kunst",
+"quelle": "https://ropac.net/exhibitions/825-arnulf-rainer-early-drawings/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Gérard Garouste. Brisure",
+"ort": "Galerie Templon (rue du Grenier Saint-Lazare)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-11-04",
+"ende": "2026-12-30",
+"art": "Kunst",
+"quelle": "https://www.templon.com/exhibitions/brisure/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Pierre et Gilles. rose pour toi, rose pour moi",
+"ort": "Galerie Templon (rue Beaubourg)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-11-07",
+"ende": "2026-12-24",
+"art": "Fotografie",
+"quelle": "https://www.templon.com/exhibitions/rose-pour-toi-rose-pour-moi/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Sonia Celma. Columna",
+"ort": "Centre de la photographie Genève (zu Gast im MEA Hospital)",
+"stadt": "Genf",
+"land": "CH",
+"start": "2027-02-03",
+"ende": "2027-04-08",
+"art": "Fotografie",
+"quelle": "https://www.centrephotogeneve.ch/exhibitions/sonia-celma-columna",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jorge Panchoaga. Les voix de l'eau",
+"ort": "Centre de la photographie Genève (zu Gast in der Bibliothèque de Genève)",
+"stadt": "Genf",
+"land": "CH",
+"start": "2027-09-09",
+"ende": "2027-11-13",
+"art": "Fotografie",
+"quelle": "https://www.centrephotogeneve.ch/exhibitions/jorge-panchoaga-les-voix-de-leau",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Yinka Shonibare and Thomas Gainsborough: A Conversation",
+"ort": "The National Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2026-10-15",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Catharina van Hemessen: Signature Works",
+"ort": "The National Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-03-04",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "German Expressionism: Modern Painting 1900–1918",
+"ort": "The National Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-03-18",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Frankenthaler and Bassano",
+"ort": "The National Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-06-17",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassano",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Adam Pendleton. Some Wild Kind of Language",
+"ort": "Stedelijk Museum",
+"stadt": "Amsterdam",
+"land": "NL",
+"start": "2026-10-09",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://stedelijk.nl/en/exhibitions/adam-pendleton-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Lynda Benglis",
+"ort": "Kunstmuseum Basel",
+"stadt": "Basel",
+"land": "CH",
+"start": "2027-03-13",
+"ende": "2027-08-01",
+"art": "Kunst",
+"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/lynda-benglis",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Vanguardistas. 100 Jahre lateinamerikanische Künstlerinnen",
+"ort": "Kunstmuseum Basel | Gegenwart",
+"stadt": "Basel",
+"land": "CH",
+"start": "2027-05-01",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/vanguardistas",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Zeichnung, neu verhandelt. Sechs aktuelle Positionen",
+"ort": "Kunstmuseum Basel",
+"stadt": "Basel",
+"land": "CH",
+"start": "2027-06-05",
+"ende": "2027-11-14",
+"art": "Kunst",
+"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/zeichnung-neu-verhandelt",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mehr das, was nicht ist. Formen der Überschreitung",
+"ort": "Kunstmuseum Basel | Gegenwart",
+"stadt": "Basel",
+"land": "CH",
+"start": "2027-10-09",
+"ende": "2028-02-27",
+"art": "Kunst",
+"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/mehr-das,-was-nicht-ist-formen-der-überschreitung-2027-1798542309",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Philippe Parreno. Silent Transformations",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-03-19",
+"ende": "2027-09-05",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/philippe-parreno-silent-transformations",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Carmen Herrera. Retrospective",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-04-30",
+"ende": "2027-10-24",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/carmen-herrera-retrospective",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "in situ: Do Ho Suh",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-05-14",
+"ende": "2027-10-24",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/in-situ-do-ho-suh",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kaihō: Japanese Women Artists after 1945",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-10-06",
+"ende": "2028-03-05",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/kaiho-japanese-women-artists-after-1945",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Masterpieces from the Guggenheim Collections",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-10-19",
+"ende": "2028-09-25",
+"art": "Kunst",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/masterpieces-from-the-guggenheim-collections",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Cindy Sherman",
+"ort": "Museo Guggenheim Bilbao",
+"stadt": "Bilbao",
+"land": "ES",
+"start": "2027-11-23",
+"ende": "2028-04-23",
+"art": "Fotografie",
+"quelle": "https://www.guggenheim-bilbao.eus/en/exhibitions/cindy-sherman",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dalí e la moda",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-09-24",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/dali-e-la-moda",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Carla Cerati. Plurale femminile. Fotografia e scrittura, 1926–2026",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-09-26",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://www.palazzorealemilano.it/w/carla-cerati.-plurale-femminile-fotografia-e-scrittura-1926-2026",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "I Brueghel. Le origini dei generi pittorici in Europa",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-09-29",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/brueghel",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Fabrizio Ferri. RAW",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2027-01-27",
+"ende": "2027-03-29",
+"art": "Fotografie",
+"quelle": "https://www.palazzorealemilano.it/w/fabrizio-ferri-raw",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alberto Giacometti e l'Italia",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2027-02-25",
+"ende": "2027-06-20",
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/alberto-giacometti-e-l-italia",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Bruno Munari",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2027-03-04",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/bruno-munari",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Giovanni Anselmo",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": null,
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/giovanni-anselmo",
+"hinweis": "laut Haus Juni bis September 2027, genaue Daten noch offen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chaïm Soutine",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": null,
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/cha%C3%AFm-soutine",
+"hinweis": "laut Haus September 2027 bis Januar 2028, genaue Daten noch offen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Leonardo e il Nord. L'eredità di Leonardo da Caravaggio a Rubens e Rembrandt",
+"ort": "Palazzo Reale",
+"stadt": "Mailand",
+"land": "IT",
+"start": null,
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.palazzorealemilano.it/w/leonardo-e-il-nord",
+"hinweis": "laut Haus Oktober 2027 bis Februar 2028, genaue Daten noch offen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Form finden. Skizzen und Modelle des Barock",
+"ort": "Unteres Belvedere",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-01-29",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/form-finden",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Abstraction-Création. Der Pariser Kreis 1931–1937",
+"ort": "Unteres Belvedere",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-02-19",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/abstraction-creation",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Reality Check. Malerei in Europa vom Realismus zur Moderne",
+"ort": "Unteres Belvedere",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-07-02",
+"ende": "2027-11-14",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/reality-check",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Moritz von Schwind. Macht der Mythen",
+"ort": "Unteres Belvedere",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-09-17",
+"ende": "2028-01-16",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/moritz-von-schwind",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ceija Stojka",
+"ort": "Unteres Belvedere",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-12-02",
+"ende": "2028-03-19",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/ceija-stojka",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alfons Schilling. Anatomie des Sehens",
+"ort": "Belvedere 21",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-10-21",
+"ende": "2028-03-05",
+"art": "Kunst",
+"quelle": "https://www.belvedere.at/alfons-schilling",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Giorgio Griffa. 90",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-03-26",
+"ende": "2027-08-23",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/giorgio-griffa-90/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Giulio Paolini. In due atti",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-07-01",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/giulio-paolini-in-due-atti/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Arte Povera. Capolavori dalla Collezione",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-07-01",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/arte-povera-capolavori-dalla-collezione/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Inserzioni: Haris Epaminonda, Christelle Oyiri, Sung Tieu",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-09-25",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/inserzioni-haris-epaminonda-christelle-oyiri-sung-tieu/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Continuo infinito presente. Omaggio a Remo Salvadori",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-09-25",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/continuo-infinito-presente-omaggio-a-remo-salvadori/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Carol Rama. Capitolo 1 – Dorina e gli altri",
+"ort": "Castello di Rivoli",
+"stadt": "Turin",
+"land": "IT",
+"start": "2026-10-29",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.castellodirivoli.org/mostra/carol-rama-capitolo-1/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Anime blu. I linguaggi dell'arte 1970–2020",
+"ort": "Mart",
+"stadt": "Rovereto",
+"land": "IT",
+"start": "2026-12-18",
+"ende": "2027-05-16",
+"art": "Kunst",
+"quelle": "https://www.mart.tn.it/mostre/anime-blu-i-linguaggi-dell-arte-1970-2020-162761",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Gianni Berengo Gardin. Mondi da abitare",
+"ort": "Mart",
+"stadt": "Rovereto",
+"land": "IT",
+"start": "2026-10-24",
+"ende": "2027-02-14",
+"art": "Fotografie",
+"quelle": "https://www.mart.tn.it/mostre/gianni-berengo-gardin-mondi-da-abitare-162260",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Il Gruppo 7 e la nascita del Razionalismo italiano (Architektur)",
+"ort": "Mart",
+"stadt": "Rovereto",
+"land": "IT",
+"start": "2026-10-23",
+"ende": "2027-01-17",
+"art": "Kunst",
+"quelle": "https://www.mart.tn.it/mostre/il-gruppo-7-e-la-nascita-del-razionalismo-italiano-160143",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Stan Douglas. Bodies Never Lie",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-07-04",
+"ende": "2027-01-10",
+"art": "Fotografie",
+"quelle": "https://luma.org/en/arles/whats-on/bodies-never-lie",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "100 Jahre Cahiers d'Art und LUMA Arles",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-05-01",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://luma.org/en/arles/whats-on/100-years-of-cahiers-d-art",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hans Ulrich Obrist Archives, Chapter 6: Zaha Hadid (Architektur)",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-05-01",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://luma.org/en/arles/whats-on/archives-zaha-hadid",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Verena Paravel. Delta",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-05-01",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://luma.org/en/arles/whats-on/delta-verena-paravel",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Patti Smith & Soundwalk Collective. CORRESPONDENCES",
+"ort": "LUMA Arles",
+"stadt": "Arles",
+"land": "FR",
+"start": "2026-07-04",
+"ende": "2026-11-08",
+"art": "Kunst",
+"quelle": "https://luma.org/en/arles/whats-on/CORRESPONDENCES",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Yves Saint Laurent and Photography",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-01-23",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://www.fotoarsenalwien.at/en/exhibition/yves-saint-laurent-and-photography-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jojo Gronostay. Models",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-01-23",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://www.fotoarsenalwien.at/en/exhibition/jojo-gronostay-models-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Martin Parr. Life's a Beach",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-06-05",
+"ende": "2027-09-19",
+"art": "Fotografie",
+"quelle": "https://www.fotoarsenalwien.at/en/exhibition/martin-parr-lifes-a-beach-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "L is for Look. The Children's Photo Book",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-06-05",
+"ende": "2027-09-19",
+"art": "Fotografie",
+"quelle": "https://www.fotoarsenalwien.at/en/exhibition/l-is-for-look-the-childrens-photo-book-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Liz Johnson Artur",
+"ort": "Foto Arsenal Wien",
+"stadt": "Wien",
+"land": "AT",
+"start": "2027-10-02",
+"ende": "2028-01-16",
+"art": "Fotografie",
+"quelle": "https://www.fotoarsenalwien.at/en/exhibition/liz-johnson-artur-en",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Urs Lüthi. I Had a Dream…",
+"ort": "Kunstmuseum Luzern",
+"stadt": "Luzern",
+"land": "CH",
+"start": "2027-02-20",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseumluzern.ch/ausstellungen/urs-luethi/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hilma af Klint. Ich bin die Phantasie",
+"ort": "Kunstmuseum Luzern",
+"stadt": "Luzern",
+"land": "CH",
+"start": "2027-07-03",
+"ende": "2027-11-14",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseumluzern.ch/en/exhibitions/hilma-af-klint/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Rolf Winnewisser. Vorraum der Nachzeit",
+"ort": "Kunstmuseum Luzern",
+"stadt": "Luzern",
+"land": "CH",
+"start": "2027-10-23",
+"ende": "2028-02-13",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseumluzern.ch/en/exhibitions/rolf-winnewisser/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Tess Jaray: All is Flux",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2027-02-12",
+"ende": "2027-05-30",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/tess-jaray-all-is-flux/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hiroyuki Shindo: Shindigo Space 07",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2027-01-30",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/hiroyuki-shindo-shindigo-space-07/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "William Blake and the Cosmic Imagination",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2027-09-24",
+"ende": "2028-03-12",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/william-blake-and-the-cosmic-imagination/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Madge Gill: Flaming Tongues",
+"ort": "The Whitworth",
+"stadt": "Manchester",
+"land": "UK",
+"start": "2027-11-27",
+"ende": "2028-11-12",
+"art": "Kunst",
+"quelle": "https://www.whitworth.manchester.ac.uk/whats-on/exhibitions/madge-gill-flaming-tongues/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Blooming Voices",
+"ort": "Nouveau Musée National de Monaco (Villa Paloma)",
+"stadt": "Monaco",
+"land": "MC",
+"start": "2027-03-12",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://www.nmnm.mc/en/exhibitions/blooming-voices/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chris Ofili",
+"ort": "DESTE Foundation Project Space (Slaughterhouse)",
+"stadt": "Hydra",
+"land": "GR",
+"start": "2027-06-22",
+"ende": "2027-10-31",
+"art": "Kunst",
+"quelle": "https://deste.gr/hydra/chris-ofili/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jon Rafman. You're Not Crazy",
+"ort": "Sprüth Magers",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-29",
+"ende": "2027-04-03",
+"art": "Kunst",
+"quelle": "https://spruethmagers.com/exhibitions/jon-rafman-youre-not-crazy-berlin/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kaari Upson. The Grotto",
+"ort": "Sprüth Magers",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-29",
+"ende": "2027-04-03",
+"art": "Kunst",
+"quelle": "https://spruethmagers.com/exhibitions/kaari-upson-the-grotto-berlin/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Norbert Bisky. Feindwärts",
+"ort": "Esther Schipper",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-16",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://www.estherschipper.com/exhibitions/1630-feindwarts-norbert-bisky/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "1977–2027–2077 Consortium Museum. Berlin Nocturne (Angela Bulloch, Liam Gillick, Dominique Gonzalez-Foerster, Pierre Huyghe, Philippe Parreno, Ugo Rondinone u. a.)",
+"ort": "Esther Schipper",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-16",
+"ende": "2027-02-17",
+"art": "Kunst",
+"quelle": "https://www.estherschipper.com/exhibitions/1629-197720272077-consortium-museum.-berlin-nocturne-martin-boyce-angela-bulloch-liam-gillick-dominique-gonzalez-foerster/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Richard Hawkins",
+"ort": "Galerie Buchholz",
+"stadt": "Köln",
+"land": "DE",
+"start": "2027-02-19",
+"ende": "2027-04-10",
+"art": "Kunst",
+"quelle": "https://www.galeriebuchholz.de/exhibitions/richard-hawkins-galerie-buchholz-koln-2026",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Angela de la Cruz. Shelter",
+"ort": "Galerie Thomas Schulte",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-11-21",
+"ende": "2027-02-13",
+"art": "Kunst",
+"quelle": "https://www.galeriethomasschulte.com/exhibitions/209-shelter-angela-de-la-cruz/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Walter Schels. Portrait",
+"ort": "Galerie Peter Sillem",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-01-16",
+"ende": "2027-02-27",
+"art": "Fotografie",
+"quelle": "https://galerie-peter-sillem.com/en/exhibitions/walter-schels-portrait",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Magdalene Odundo. Vessels of Clay, Ports in Air",
+"ort": "Jahn und Jahn",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-13",
+"ende": "2027-01-23",
+"art": "Kunst",
+"quelle": "https://www.jahnundjahn.com/exhibitions/detail/magdalene-odundo",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Face to Face (Beuys, Boltanski, Cragg, Giacometti, Haring, Katz, Kounellis, Munch, Picabia, Warhol u. a.)",
+"ort": "Galerie Klüser",
+"stadt": "München",
+"land": "DE",
+"start": "2026-12-01",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://www.galerieklueser.com/en/program/face-to-face/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Different Realities. Two Ways of Seeing",
+"ort": "Leica Galerie Wetzlar",
+"stadt": "Wetzlar",
+"land": "DE",
+"start": "2027-01-22",
+"ende": "2027-05-31",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/de-AT/event/different-realities-two-ways-seeing",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Phil Penman: Street Scenes",
+"ort": "Leica Gallery Madrid",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2027-01-12",
+"ende": "2027-04-01",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/en-GB/event/street-scenes-phil-penmans-exhibition",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "El Legado que Seremos: Origen",
+"ort": "Leica Gallery Madrid",
+"stadt": "Madrid",
+"land": "ES",
+"start": "2026-09-24",
+"ende": "2027-01-07",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/en-BE/event/el-legado-que-seremos-origen",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Harry Gruyaert. Théâtre de la couleur",
+"ort": "Leica Gallery Paris",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-03",
+"ende": "2027-01-09",
+"art": "Fotografie",
+"quelle": "https://leica-camera.com/fr-FR/event/galerie-paris-harry-gruyaert-theatre-de-la-couleur",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dan Flavin: European Couples",
+"ort": "Gagosian (Le Bourget)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-18",
+"ende": "2027-04-03",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/2026/dan-flavin-european-couples/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hao Liang: Italian Journey",
+"ort": "Gagosian Rom",
+"stadt": "Rom",
+"land": "IT",
+"start": "2026-12-10",
+"ende": "2027-03-13",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/2026/hao-liang-italian-journey/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mountains (Hodler, Frankenthaler, Murakami, Whiteread u. a.)",
+"ort": "Gagosian Gstaad",
+"stadt": "Gstaad",
+"land": "CH",
+"start": "2026-12-12",
+"ende": "2027-01-14",
+"art": "Kunst",
+"quelle": "https://gagosian.com/exhibitions/2026/mountains/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Richard Hunt. Winged Forms",
+"ort": "White Cube Paris",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-22",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://www.whitecube.com/gallery-exhibitions/richard-hunt-paris-2027",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Noguchi | Brâncuși",
+"ort": "White Cube Paris",
+"stadt": "Paris",
+"land": "FR",
+"start": null,
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.whitecube.com/gallery-exhibitions/isamu-noguchi-brancusi-2027",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Shara Hughes",
+"ort": "White Cube (Mason's Yard)",
+"stadt": "London",
+"land": "UK",
+"start": null,
+"ende": null,
+"art": "Kunst",
+"quelle": "https://www.whitecube.com/gallery-exhibitions/shara-hughes-masons-yard-2027",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dana Awartani. Give and be generous with all your hand possesses",
+"ort": "Lisson Gallery (Lisson Street)",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-19",
+"ende": "2027-02-13",
+"art": "Kunst",
+"quelle": "https://www.lissongallery.com/exhibitions/dana-awartani",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Constantin Brancusi: Matrix Muse",
+"ort": "Pace London",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-25",
+"ende": "2027-01-30",
+"art": "Kunst",
+"quelle": "https://www.pacegallery.com/exhibitions/constantin-brancusi/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Thomas Demand",
+"ort": "Sprüth Magers",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-12",
+"ende": "2027-03-25",
+"art": "Fotografie",
+"quelle": "https://spruethmagers.com/exhibitions/thomas-demand-london-2027/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Conrad Shawcross: Shadows of the Mechanism",
+"ort": "Victoria Miro",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-26",
+"ende": "2027-01-23",
+"art": "Kunst",
+"quelle": "https://www.victoria-miro.com/exhibitions/682/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chantal Joffe: Romantic Love",
+"ort": "Victoria Miro",
+"stadt": "London",
+"land": "UK",
+"start": "2027-04-09",
+"ende": "2027-05-22",
+"art": "Kunst",
+"quelle": "https://www.victoria-miro.com/exhibitions/690/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "McArthur Binion. Circles and Squares",
+"ort": "Massimo De Carlo",
+"stadt": "Mailand",
+"land": "IT",
+"start": "2026-11-24",
+"ende": "2027-01-13",
+"art": "Kunst",
+"quelle": "https://massimodecarlo.com/exhibitions/circles-and-squares",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jim Lambie",
+"ort": "Sadie Coles HQ (Bury Street)",
+"stadt": "London",
+"land": "UK",
+"start": "2026-11-18",
+"ende": "2027-01-30",
+"art": "Kunst",
+"quelle": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Anish Kapoor",
+"ort": "Mennour (rue du Pont de Lodi)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-13",
+"ende": "2027-01-23",
+"art": "Kunst",
+"quelle": "https://mennour.com/exhibitions/anish-kapoor",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Zineb Sedira. When Cinema Speaks",
+"ort": "Mennour (rue du Pont de Lodi)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-01-12",
+"ende": "2027-02-27",
+"art": "Kunst",
+"quelle": "https://mennour.com/exhibitions/when-words-fall-silent-cinema-speaks",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Robert Indiana. Alchemy",
+"ort": "Almine Rech",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-17",
+"ende": "2027-01-23",
+"art": "Kunst",
+"quelle": "https://www.alminerech.com/exhibitions/12594-robert-indiana-alchemy",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Markus Lüpertz",
+"ort": "Almine Rech",
+"stadt": "Brüssel",
+"land": "BE",
+"start": "2027-01-07",
+"ende": "2027-02-13",
+"art": "Kunst",
+"quelle": "https://www.alminerech.com/exhibitions/12835-markus-lupertz",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Louis Soutter. Fingermalerei 1937–1942",
+"ort": "Galerie Karsten Greve",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-11-14",
+"ende": "2027-01-30",
+"art": "Kunst",
+"quelle": "https://galerie-karsten-greve.com/en/exhibitions/detail/12246-fingermalerei-1937-1942",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Cy Twombly. IN AND OUT",
+"ort": "Galerie Karsten Greve",
+"stadt": "St. Moritz",
+"land": "CH",
+"start": "2026-12-19",
+"ende": "2027-03-20",
+"art": "Kunst",
+"quelle": "https://galerie-karsten-greve.com/en/exhibitions/detail/new6b13daaec534c168770493-in-and-out",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jenny Holzer",
+"ort": "Hauser & Wirth (Limmatstrasse)",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2027-01-21",
+"ende": "2027-05-14",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions/jenny-holzer/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Augusto Giacometti & Richard Paul Lohse. Color Chords",
+"ort": "Hauser & Wirth (Bahnhofstrasse)",
+"stadt": "Zürich",
+"land": "CH",
+"start": "2027-01-20",
+"ende": "2027-05-14",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions/color-chords-less-than-br-greater-than-augusto-giacometti-and-richard-paul-lohse/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Thomas J Price. Inner Field",
+"ort": "Hauser & Wirth London",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-02",
+"ende": "2027-04-24",
+"art": "Kunst",
+"quelle": "https://www.hauserwirth.com/hauser-wirth-exhibitions/thomas-j-price-inner-field/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Vivian Suter. Panchito & Maxsi",
+"ort": "Melas Martinos",
+"stadt": "Athen",
+"land": "GR",
+"start": "2026-09-30",
+"ende": "2027-01-16",
+"art": "Kunst",
+"quelle": "https://melasmartinos.com/",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hank Willis Thomas & Man Ray. Tomorrow I shall contradict myself",
+"ort": "Galleria Continua",
+"stadt": "San Gimignano",
+"land": "IT",
+"start": "2026-09-26",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.galleriacontinua.com/exhibitions/tomorrow-i-shall-contradict-myself-hank-willis-thomas-man-ray-545",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Michelangelo Pistoletto. Avant et après l'Arte Povera",
+"ort": "Galleria Continua (Marais)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-16",
+"ende": "2027-01-16",
+"art": "Kunst",
+"quelle": "https://www.galleriacontinua.com/exhibitions/avant-et-apres-larte-povera-548",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kader Attia, Anish Kapoor, Michelangelo Pistoletto, Hiroshi Sugimoto, Ai Weiwei u. a.",
+"ort": "Galleria Continua (Matignon)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-12-10",
+"ende": "2027-03-13",
+"art": "Kunst",
+"quelle": "https://www.galleriacontinua.com/exhibitions/kader-attia-anish-kapoor-michelangelo-pistoletto-manuela-sedmach-hiroshi-sugimoto-pascale-marthine-tayou-ai-weiwei-yoan-capote-laura-carralero-551",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Daniel Buren. Comme un jeu d'enfant, travail in situ, 2014/2026",
+"ort": "Galleria Continua (Les Moulins)",
+"stadt": "Boissy-le-Châtel",
+"land": "FR",
+"start": "2026-05-31",
+"ende": "2027-06-20",
+"art": "Kunst",
+"quelle": "https://www.galleriacontinua.com/exhibitions/comme-un-jeu-d39enfant-travail-iin-situ-i-2014-2026-540",
+"galerie": true,
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Marcel Odenbach. when false tongues sting me",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-12-11",
+"ende": "2028-11-26",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/can-you-imagine-marcel-odenbach/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Design für alle (Design)",
+"ort": "Pinakothek der Moderne (Die Neue Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-12-04",
+"ende": "2028-11-26",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/design-fuer-alle/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Frederick Ebenezer Okai. Butterfly I",
+"ort": "Pinakothek der Moderne (Die Neue Sammlung)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-10-28",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/en/exhibitions/frederick-ebenezer-okai/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Arthur Jafa. The White Album",
+"ort": "Museum Brandhorst",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-24",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://www.museum-brandhorst.de/en/cosmos/arthur-jafa-the-white-album/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Antony Micallef. The Future Is Stupid",
+"ort": "Museum of Urban and Contemporary Art (MUCA)",
+"stadt": "München",
+"land": "DE",
+"start": "2026-05-08",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.muca.eu/en/exhibition/antony-micallef/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Was nicht in euren Kinderbüchern war. Walter Trier als Pressezeichner",
+"ort": "Valentin-Karlstadt-Musäum",
+"stadt": "München",
+"land": "DE",
+"start": "2026-11-26",
+"ende": "2027-04-06",
+"art": "Kunst",
+"quelle": "https://www.valentin-karlstadt-musaeum.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Yalla. Arabisch-jüdische Berührungen",
+"ort": "Jüdisches Museum München",
+"stadt": "München",
+"land": "DE",
+"start": "2026-04-29",
+"ende": "2027-02-28",
+"art": "Kunst",
+"quelle": "https://www.juedisches-museum-muenchen.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Finally Famous. Künstlerinnen und ihre späte Anerkennung",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-03-18",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/program/",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Zohra Opoku. Give Me Back My Black Dolls",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-06-03",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/program/",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "whatsnews",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-07-08",
+"ende": "2027-10-03",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/program/",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Wael Shawky",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-09-23",
+"ende": "2028-01-09",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/program/",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Roberto Matta. Painter, Surrealist, Cosmopolitan",
+"ort": "Schirn Kunsthalle (Bockenheim)",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-10-28",
+"ende": "2028-02-27",
+"art": "Kunst",
+"quelle": "https://www.schirn.de/en/program/",
+"ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
+"hinweis": "Interimsstandort der Schirn in Bockenheim",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "©TOM. Touchés, Comics und Cartoons",
+"ort": "Caricatura Museum Frankfurt",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-01-30",
+"ende": "2027-06-27",
+"art": "Kunst",
+"quelle": "https://caricatura-museum.de/ausstellungen/sonderausstellung/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Alexej von Jawlensky. Privat",
+"ort": "Museum Wiesbaden",
+"stadt": "Wiesbaden",
+"land": "DE",
+"start": "2027-09-09",
+"ende": null,
+"art": "Kunst",
+"quelle": "https://museum-wiesbaden.de/ausstellungen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Die 90er. Das Bild im Aufbruch",
+"ort": "Städel Museum",
+"stadt": "Frankfurt am Main",
+"land": "DE",
+"start": "2027-09-15",
+"ende": "2028-01-23",
+"art": "Kunst",
+"quelle": "https://www.staedelmuseum.de/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Bizarr",
+"ort": "Kulturforum",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-03-29",
+"art": "Kunst",
+"quelle": "https://www.smb.museum/ausstellungen/aktuell/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "DANCE!",
+"ort": "Deichtorhallen, Halle für aktuelle Kunst",
+"stadt": "Hamburg",
+"land": "DE",
+"start": "2027-05-01",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://www.deichtorhallen.de/en/ausstellungen/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Vivian Maier. Close-up",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-02-17",
+"ende": "2027-05-30",
+"art": "Fotografie",
+"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "M.C. Escher and the Fascination of Seeing",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-03-17",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "GYM. Fit with Art",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2026-11-05",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Longing for the Sea",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-09-08",
+"ende": "2028-01-09",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Erwin Wurm",
+"ort": "Kunstpalast",
+"stadt": "Düsseldorf",
+"land": "DE",
+"start": "2027-09-15",
+"ende": "2028-02-06",
+"art": "Kunst",
+"quelle": "https://www.kunstpalast.de/en/programme/exhibitions/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Maria Pinińska-Bereś. Under the Pink Flag",
+"ort": "Kunstmuseum Bochum",
+"stadt": "Bochum",
+"land": "DE",
+"start": "2026-10-24",
+"ende": "2027-03-14",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseumbochum.de/app/uploads/PM_Kunstmuseum-Bochum_Under-the-Pink-Flag_2026.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Shared/Divided Views. Kunsthalle Bielefeld x KiCo Collection – Teil II: Wanna go out with me?",
+"ort": "Kunsthalle Bielefeld",
+"stadt": "Bielefeld",
+"land": "DE",
+"start": "2026-10-17",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://kunsthalle-bielefeld.de/en/exhibitions/divided-views-kunsthalle-bielefeld-x-kico-collection-2/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Königliches Dresden – Meisterwerke der höfischen Architektur (Architektur)",
+"ort": "Tchoban Foundation – Museum für Architekturzeichnung",
+"stadt": "Berlin",
+"land": "DE",
+"start": "2027-01-30",
+"ende": "2027-05-09",
+"art": "Kunst",
+"quelle": "https://tchoban-foundation.de/de/ausstellungen/?list=upcoming",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Kim Lang. Whispers of the Sunlit Coast",
+"ort": "Clervaux – Cité de l'image",
+"stadt": "Clervaux",
+"land": "LU",
+"start": "2026-06-30",
+"ende": "2027-05-30",
+"art": "Fotografie",
+"quelle": "https://www.clervauximage.lu/en/exhibitions/24047/kim-lang-whispers-of-the-sunlit-coast",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Ellsworth Kelly. Aux bords de l'eau",
+"ort": "Fondation Maeght",
+"stadt": "Saint-Paul-de-Vence",
+"land": "FR",
+"start": "2026-06-27",
+"ende": "2026-11-15",
+"art": "Kunst",
+"quelle": "https://www.fondation-maeght.com/ellsworth-kelly-at-the-edge-of-water/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dimitris Papaioannou. Ausstellung",
+"ort": "Onassis Ready",
+"stadt": "Athen",
+"land": "GR",
+"start": "2027-04-04",
+"ende": "2027-06-13",
+"art": "Kunst",
+"quelle": "https://www.onassis.org/whats-on/exhibition-by-dimitris-papaioannou",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Behind the Doors. Costakis meets Rubinstein",
+"ort": "MOMus – Museum of Modern Art (Sammlung Costakis)",
+"stadt": "Thessaloniki",
+"land": "GR",
+"start": "2026-06-20",
+"ende": "2027-01-10",
+"art": "Kunst",
+"quelle": "https://backend.momus.gr/en/exhibitions/behind-doors-costakis-meets-rubinstein",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Leonard Pongo",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2026-09-18",
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://fomu.be/expos/leonard-pongo",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Graciela Iturbide",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2026-09-18",
+"ende": "2027-01-17",
+"art": "Fotografie",
+"quelle": "https://fomu.be/expos/graciela-iturbide",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Families",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2026-03-20",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://fomu.be/en/exhibitions/families",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Deep Fake",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2027-02-05",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://fomu.be/expos/deep-fake",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Photo Kegham aus Gaza",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2027-02-05",
+"ende": "2027-05-23",
+"art": "Fotografie",
+"quelle": "https://fomu.be/expos/photo-kegham-uit-gaza",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mohamed Bourouissa",
+"ort": "FOMU – Fotomuseum Antwerpen",
+"stadt": "Antwerpen",
+"land": "BE",
+"start": "2027-06-11",
+"ende": "2027-10-10",
+"art": "Fotografie",
+"quelle": "https://fomu.be/expos/mohamed-bourouissa",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Louise Bourgeois. Extrême tension. Dessins et gravures (mit dem Centre Pompidou)",
+"ort": "Bibliothèque nationale de France (Richelieu)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-20",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://www.bnf.fr/fr/agenda/louise-bourgeois-extreme-tension",
+"ausweichort": "BnF Richelieu, Galerie Mansart – galerie Pigott, 5 rue Vivienne, 75002 Paris",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Prix Marcel Duchamp 2026 (mit dem Centre Pompidou)",
+"ort": "Musée d'Art Moderne de Paris",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-10-02",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://www.mam.paris.fr/sites/default/files/documents/cp_prix_marcel_duchamp_2026_-_30.06.2026.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Vies minuscules",
+"ort": "Panthéon (Centre Pompidou zu Gast)",
+"stadt": "Paris",
+"land": "FR",
+"start": "2026-09-24",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/vies-minuscules",
+"ausweichort": "Panthéon, Place du Panthéon, 75005 Paris",
+"hinweis": "Centre Pompidou wegen Sanierung geschlossen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Dimanche sans fin. Maurizio Cattelan und die Sammlung des Centre Pompidou",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2025-05-08",
+"ende": "2027-01-25",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/exposition/endless-sunday",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Séraphine Louis. De Senlis, sans rival",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2026-10-31",
+"ende": "2027-04-12",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/expositions/seraphine-louis",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Shigeru Ban. Bâtir un monde meilleur (Architektur)",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2026-12-05",
+"ende": "2027-08-30",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/expositions/shigeru-ban",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "William Forsythe. Nowhere and Everywhere at the Same Time, Nr. 2",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2027-01-27",
+"ende": "2027-04-12",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/exposition/william-forsythe-nowhereandeverywhereatthesametime",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Calder on Stage",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2027-04-09",
+"ende": "2027-11-15",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/exposition/calder-on-stage",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Tout sauf mon secret. Hélène Delprat und die Sammlung des Centre Pompidou",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2027-04-09",
+"ende": "2029-01-15",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/categorie/anything-but-my-secret",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "18:48, vert bouteille et bleu pétrole. Julien Creuzet und die Sammlung des Centre Pompidou",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2027-06-05",
+"ende": "2028-02-14",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/categorie/18-48-bottle-green-and-petroleum-blue",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Livres d'artistes. Topographie d'une collection (Bibliothèque Kandinsky)",
+"ort": "Centre Pompidou-Metz",
+"stadt": "Metz",
+"land": "FR",
+"start": "2027-11-06",
+"ende": "2028-03-27",
+"art": "Kunst",
+"quelle": "https://www.centrepompidou-metz.fr/en/programme/categorie/artists-books",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Das kalte Herz (Sammlung LBBW)",
+"ort": "Kunstgebäude am Schlossplatz (Kunstmuseum Stuttgart)",
+"stadt": "Stuttgart",
+"land": "DE",
+"start": "2026-04-18",
+"ende": "2026-10-04",
+"art": "Kunst",
+"quelle": "https://www.kunstmuseum-stuttgart.de/sites/default/files/2026-04/260429_pressemeldung_das_kalte_herz.pdf",
+"ausweichort": "Kunstgebäude am Schlossplatz, Schlossplatz 2, 70173 Stuttgart",
+"hinweis": "Kunstmuseum Stuttgart wegen Sanierung geschlossen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Zwischen Sammlung und Sanierung. Die Kunsthalle zu Kiel zu Gast im Landeshaus",
+"ort": "Landeshaus (Kunsthalle zu Kiel zu Gast)",
+"stadt": "Kiel",
+"land": "DE",
+"start": "2026-09-16",
+"ende": "2026-11-29",
+"art": "Kunst",
+"quelle": "https://www.landtag.ltsh.de/export/sites/ltsh/aktuelles/veranstaltungen/zwischen-sammlung-und-sanierung/LTSH_Einladung_Ausstellung_Kunsthalle_BF.pdf",
+"ausweichort": "Landeshaus, Düsternbrooker Weg 70, 24105 Kiel",
+"hinweis": "Kunsthalle zu Kiel seit Herbst 2023 wegen Sanierung geschlossen",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "ars viva 2026: Ryan Cullen, Nazanin Noori, Prateek Vijan",
+"ort": "Kunstverein Braunschweig",
+"stadt": "Braunschweig",
+"land": "DE",
+"start": "2026-12-05",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://kunstvereinbraunschweig.de/en/exhibitions/ars-viva-2026/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "It's never love, it's always work. Tobias Zielony und Studierende der HFBK Hamburg",
+"ort": "Museum für Photographie Braunschweig",
+"stadt": "Braunschweig",
+"land": "DE",
+"start": "2027-02-20",
+"ende": "2027-04-11",
+"art": "Kunst",
+"quelle": "https://www.photomuseum.de/en/index.php/project/its-never-love-its-always-work/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Chloe Azzopardi und Massao Mascaro",
+"ort": "Museum für Photographie Braunschweig",
+"stadt": "Braunschweig",
+"land": "DE",
+"start": "2027-10-02",
+"ende": "2027-11-28",
+"art": "Fotografie",
+"quelle": "https://www.photomuseum.de/en/index.php/vorschau/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Longing for Trust. Über das Vertrauen in der Kunst",
+"ort": "Josef Albers Museum Quadrat",
+"stadt": "Bottrop",
+"land": "DE",
+"start": "2026-11-08",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://quadrat.bottrop.de/ausstellungen/vertrauen.php",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Verena Loewensberg",
+"ort": "Josef Albers Museum Quadrat",
+"stadt": "Bottrop",
+"land": "DE",
+"start": "2027-04-18",
+"ende": "2027-08-29",
+"art": "Kunst",
+"quelle": "https://quadrat.bottrop.de/ausstellungen/sonderausstellungen.php",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Krieg und Konfitüre. George Grosz x Daniel Richter",
+"ort": "Gustav-Lübcke-Museum",
+"stadt": "Hamm",
+"land": "DE",
+"start": "2026-09-05",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://museum-hamm.de/ausstellungen/aktuell/krieg-und-konfiture/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Hans Purrmann als Sammler. Von Dürer bis Picasso",
+"ort": "mpk Museum Pfalzgalerie Kaiserslautern",
+"stadt": "Kaiserslautern",
+"land": "DE",
+"start": "2026-10-24",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://mpk.de/en/sonderausstellungen/purrmann-als-sammler/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Madeleine Dietz. Erde, Stahl und Licht",
+"ort": "mpk Museum Pfalzgalerie Kaiserslautern",
+"stadt": "Kaiserslautern",
+"land": "DE",
+"start": "2026-11-08",
+"ende": "2027-02-07",
+"art": "Kunst",
+"quelle": "https://mpk.de/en/sonderausstellungen/madeleine-dietz-erde-stahl-und-licht/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Mechanik des Lebens. Ella Bergmann-Michel & Robert Michel",
+"ort": "Kunstmuseum im Marstall",
+"stadt": "Paderborn",
+"land": "DE",
+"start": "2026-09-26",
+"ende": "2027-01-24",
+"art": "Kunst",
+"quelle": "https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-der-staedtischen-museen-und-galerien.php.media/321260/staedtische_museen_halbjahresprogramm_2026_02_web.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Johanna Reich. Ëlthyris – Der Klang des Ungesagten",
+"ort": "Städtische Galerie in der Reithalle",
+"stadt": "Paderborn",
+"land": "DE",
+"start": "2026-09-26",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-der-staedtischen-museen-und-galerien.php.media/321260/staedtische_museen_halbjahresprogramm_2026_02_web.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Moderne trifft Antike. Der Architekt O. M. Ungers (Architektur)",
+"ort": "Stadtmuseum Simeonstift",
+"stadt": "Trier",
+"land": "DE",
+"start": "2027-11-11",
+"ende": "2028-03-05",
+"art": "Kunst",
+"quelle": "https://museum-trier.de/startseite-english/2027-modernity-meets-antiquity/",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "21. Internationale Silbertriennale (Design)",
+"ort": "Schmuckmuseum Pforzheim",
+"stadt": "Pforzheim",
+"land": "DE",
+"start": "2026-05-17",
+"ende": "2027-01-06",
+"art": "Kunst",
+"quelle": "https://www.schmuckmuseum.de/en/exhibitions/upcoming-exhibitions/translate-to-english-21-silbertriennale-international.html",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Materia prima. Historische Lehrmaterialien der Hochschule Pforzheim als Impuls für das Design der Zukunft (Design)",
+"ort": "Schmuckmuseum Pforzheim",
+"stadt": "Pforzheim",
+"land": "DE",
+"start": "2027-05-23",
+"ende": "2028-02-13",
+"art": "Kunst",
+"quelle": "https://www.schmuckmuseum.de/en/exhibitions/upcoming-exhibitions/translate-to-english-materia-prima.html",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "After the Archipelago. Begegnungen mit Wilhelms Hafen (Ibrahim Mahama, Emeka Ogboh u. a.)",
+"ort": "Kunsthalle Wilhelmshaven",
+"stadt": "Wilhelmshaven",
+"land": "DE",
+"start": "2026-11-28",
+"ende": "2027-01-31",
+"art": "Kunst",
+"quelle": "https://kunsthalle-wilhelmshaven.de/en/exhibitions/after-the-archipelago",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Andrea Pichl. The Dream Before",
+"ort": "Kunsthalle Osnabrück",
+"stadt": "Osnabrück",
+"land": "DE",
+"start": "2026-11-07",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://kunsthalle.osnabrueck.de/en/programm/ausstellungen/the-dream-before",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Simone C Niquille. The Wonderful World of Chair",
+"ort": "Kunsthalle Osnabrück",
+"stadt": "Osnabrück",
+"land": "DE",
+"start": "2026-11-07",
+"ende": "2027-02-21",
+"art": "Kunst",
+"quelle": "https://kunsthalle.osnabrueck.de/en/programm/ausstellungen/the-wonderful-world-of-chair",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Wem gehör(t)en die Werke? Provenienzforschung im Kunstmuseum Marburg",
+"ort": "Kunstmuseum Marburg",
+"stadt": "Marburg",
+"land": "DE",
+"start": "2026-11-06",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.uni-marburg.de/de/museum/aktuelles/nachrichten/aktuelle-sonderausstellung-wem-gehoer-t-en-die-werke",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Clemens von Wedemeyer. Social Geometry",
+"ort": "Kunstmuseum Marburg",
+"stadt": "Marburg",
+"land": "DE",
+"start": "2027-01-29",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.uni-marburg.de/de/museum/ausstellungen/copy_of_fuehrungen/2026-q4-mkk-quartalsprogramm.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Clemens Mitscher. Retrospektive",
+"ort": "Kunstmuseum Marburg",
+"stadt": "Marburg",
+"land": "DE",
+"start": "2027-04-30",
+"ende": "2027-09-30",
+"art": "Fotografie",
+"quelle": "https://www.uni-marburg.de/de/museum/ausstellungen/copy_of_fuehrungen/2026-q4-mkk-quartalsprogramm.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Jürgen Klauke. Schlachtfelder",
+"ort": "Kunsthalle Gießen",
+"stadt": "Gießen",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-03-07",
+"art": "Kunst",
+"quelle": "https://kunsthalle-giessen.de/wp-content/uploads/2026/01/DEU_Jahresprogramm-2026.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Schneezauber. Friedrich Iwan (1889–1967) und das Riesengebirge",
+"ort": "Schlesisches Museum zu Görlitz",
+"stadt": "Görlitz",
+"land": "DE",
+"start": "2026-11-27",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.schlesisches-museum.de/en/exhibitions/exhibition-archive/translate-to-english-schneezauber",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Tanz ins Zwanzigste. Kunst der Seitenbühne aus dem Fundus der LETTER Stiftung Köln",
+"ort": "Städtische Wessenberg-Galerie",
+"stadt": "Konstanz",
+"land": "DE",
+"start": "2026-10-17",
+"ende": "2027-04-04",
+"art": "Kunst",
+"quelle": "https://www.rosgartenmuseum.de/wp-content/uploads/2026/02/02_Presseunterlagen_Staedtische-Wessenberg-Galerie-2026.pdf",
+"erfasst": "2027-01-01"
+},
+{
+"titel": "Paula Rego: Pendle Witches",
+"ort": "The Courtauld Gallery",
+"stadt": "London",
+"land": "UK",
+"start": "2027-02-05",
+"ende": "2027-05-23",
+"art": "Kunst",
+"quelle": "https://courtauld.ac.uk/whats-on/exh-paula-rego-pendle-witches/",
+"erfasst": "2027-01-01"
 }
 ]

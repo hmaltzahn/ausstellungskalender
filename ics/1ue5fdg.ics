@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ue5fdg-20261020@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20270222
 SUMMARY:Jenny Holzer. J'ai vu
 LOCATION:Musée d'Orsay\, Paris
 DESCRIPTION:Kunst · Musée d'Orsay\, Paris\nhttps://www.musee-orsay.fr/fr/
- programme/agenda/expositions
-URL:https://www.musee-orsay.fr/fr/programme/agenda/expositions
+ programme/agenda/expositions/jenny-holzer-jai-vu
+URL:https://www.musee-orsay.fr/fr/programme/agenda/expositions/jenny-holzer
+ -jai-vu
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

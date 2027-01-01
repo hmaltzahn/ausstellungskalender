@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-cl4sg2-20270625@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20271031
 SUMMARY:Frauen der Moderne. Von Kollwitz bis Sintenis
 LOCATION:Kupferstichkabinett\, Berlin
-DESCRIPTION:Kunst · Kupferstichkabinett\, Berlin\nhttps://www.smb.museum/a
- usstellungen/vorschau/
-URL:https://www.smb.museum/ausstellungen/vorschau/
+DESCRIPTION:Kunst · Kupferstichkabinett\, Berlin\nhttps://www.smb.museum/m
+ useen-einrichtungen/kulturforum/ausstellungen/detail/frauen-der-moderne/
+URL:https://www.smb.museum/museen-einrichtungen/kulturforum/ausstellungen/d
+ etail/frauen-der-moderne/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

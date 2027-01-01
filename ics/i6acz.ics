@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-i6acz-20270531@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20280424
+SUMMARY:The LEGO Exhibition: Building Worlds (Design)
+LOCATION:Design Museum\, London
+DESCRIPTION:Kunst · Design Museum\, London\nhttps://designmuseum.org/exhib
+ itions-and-displays/the-lego-exhibition-building-worlds
+URL:https://designmuseum.org/exhibitions-and-displays/the-lego-exhibition-b
+ uilding-worlds
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

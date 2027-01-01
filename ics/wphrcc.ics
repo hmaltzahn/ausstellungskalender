@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-wphrcc-20261029@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20270301
+SUMMARY:Carol Rama. Capitolo 1 – Dorina e gli altri
+LOCATION:Castello di Rivoli\, Turin
+DESCRIPTION:Kunst · Castello di Rivoli\, Turin\nhttps://www.castellodirivo
+ li.org/mostra/carol-rama-capitolo-1/
+URL:https://www.castellodirivoli.org/mostra/carol-rama-capitolo-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

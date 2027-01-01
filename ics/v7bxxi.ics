@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-v7bxxi-20270305@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270614
+SUMMARY:Arnold Böcklin. Fantastische Welten
+LOCATION:Hessisches Landesmuseum Darmstadt\, Darmstadt
+DESCRIPTION:Kunst · Hessisches Landesmuseum Darmstadt\, Darmstadt\nhttps:/
+ /www.hlmd.de/de/entdecken/sonderausstellungen/2027/boecklin
+URL:https://www.hlmd.de/de/entdecken/sonderausstellungen/2027/boecklin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

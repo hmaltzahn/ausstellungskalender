@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1ca0vvt-20261212@hmaltzahn.github.io
-DTSTAMP:20261229T045932Z
+DTSTAMP:20270101T121642Z
 DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270615
 SUMMARY:Jean Cocteau. Cinéma et poésie visuelle
 LOCATION:Musée Jean Cocteau – Le Bastion\, Menton
 DESCRIPTION:Kunst · Musée Jean Cocteau – Le Bastion\, Menton\nhttps://w
- ww.museecocteaumenton.fr/
-URL:https://www.museecocteaumenton.fr/
+ ww.museecocteaumenton.fr/Nouvelle-exposition-du-12-12-26-au-14-06-2027-277
+ .html
+URL:https://www.museecocteaumenton.fr/Nouvelle-exposition-du-12-12-26-au-14
+ -06-2027-277.html
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

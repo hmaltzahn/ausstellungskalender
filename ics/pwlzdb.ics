@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-pwlzdb-20261108@hmaltzahn.github.io
+DTSTAMP:20270101T121642Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20270308
+SUMMARY:Longing for Trust. Über das Vertrauen in der Kunst
+LOCATION:Josef Albers Museum Quadrat\, Bottrop
+DESCRIPTION:Kunst · Josef Albers Museum Quadrat\, Bottrop\nhttps://quadrat
+ .bottrop.de/ausstellungen/vertrauen.php
+URL:https://quadrat.bottrop.de/ausstellungen/vertrauen.php
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
