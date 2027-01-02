@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1x94i65-20261128@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20280111
 SUMMARY:A truly immense journey (Eröffnungsausstellung)
 LOCATION:Kanal – Centre Pompidou\, Brüssel
-DESCRIPTION:Kunst · Kanal – Centre Pompidou\, Brüssel\nhttps://www.cent
- repompidou.fr/en/lieu/kanal-centre-pompidou
-URL:https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou
+DESCRIPTION:Kunst · Kanal – Centre Pompidou\, Brüssel\nhttps://kanal.br
+ ussels/en/collection/truly-immense-journey
+URL:https://kanal.brussels/en/collection/truly-immense-journey
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

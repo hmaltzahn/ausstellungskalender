@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5lsw8d-20271001@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280131
+SUMMARY:BECOMING
+LOCATION:Pinakothek der Moderne (Sammlung Moderne Kunst)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Sammlung Moderne Kunst)\, Mün
+ chen\nhttps://www.pinakothek-der-moderne.de/ausstellungen/becoming/
+URL:https://www.pinakothek-der-moderne.de/ausstellungen/becoming/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

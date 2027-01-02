@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rn7957-20271012@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20280124
+SUMMARY:Cold Glamour. Art\, musique et cinéma dans le New York underground
+LOCATION:Jeu de Paume\, Paris
+DESCRIPTION:Kunst · Jeu de Paume\, Paris\nhttps://jeudepaume.org/evenement
+ /cold-glamour/
+URL:https://jeudepaume.org/evenement/cold-glamour/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

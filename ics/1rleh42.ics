@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1rleh42-20270514@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20271011
+SUMMARY:Suzan Frecon. Alexej von Jawlensky-Preis
+LOCATION:Museum Wiesbaden\, Wiesbaden
+DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
+ .de/suzan-frecon
+URL:https://museum-wiesbaden.de/suzan-frecon
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

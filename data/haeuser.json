@@ -401,8 +401,8 @@
   "website": "emst.gr"
  },
  "Ernst Barlach Haus|Hamburg": {
-  "uebersicht": "https://www.ernst-barlach.de/",
-  "website": "ernst-barlach.de"
+  "uebersicht": "https://www.barlach-haus.de/en/exhibitions/",
+  "website": "barlach-haus.de"
  },
  "Ernst Leitz Museum|Wetzlar": {
   "uebersicht": "https://www.leicawelt.com/en/exhibitions",
@@ -911,10 +911,8 @@
   "website_automatisch": true
  },
  "Jüdisches Museum München|München": {
-  "automatisch": true,
   "uebersicht": "https://www.juedisches-museum-muenchen.de/",
-  "website": "juedisches-museum-muenchen.de",
-  "website_automatisch": true
+  "website": "juedisches-museum-muenchen.de"
  },
  "Jüdisches Museum Westfalen|Dorsten": {
   "uebersicht": "https://www.jmw-dorsten.de/ausstellungen/wechselausstellungen/",
@@ -1139,10 +1137,8 @@
   "website": "kunsthaus.ch"
  },
  "Kunsthistorisches Museum|Wien": {
-  "automatisch": true,
-  "uebersicht": "https://www.khm.at/",
-  "website": "khm.at",
-  "website_automatisch": true
+  "uebersicht": "https://www.khm.at/ausstellungen",
+  "website": "khm.at"
  },
  "Kunstmuseum Ahlen|Ahlen": {
   "uebersicht": "https://kunstmuseum-ahlen.de/en/exhibitions/current/",
@@ -1547,7 +1543,7 @@
   "website_automatisch": true
  },
  "MOMEM – Museum of Modern Electronic Music|Frankfurt am Main": {
-  "uebersicht": "https://momem.org/en/",
+  "uebersicht": "https://momem.org/ausstellungen/",
   "website": "momem.org"
  },
  "MOMus – Experimental Center for the Arts|Thessaloniki": {
@@ -1617,10 +1613,8 @@
   "website_automatisch": true
  },
  "Melas Martinos|Athen": {
-  "automatisch": true,
   "uebersicht": "https://melasmartinos.com/",
-  "website": "melasmartinos.com",
-  "website_automatisch": true
+  "website": "melasmartinos.com"
  },
  "Mennour (rue du Pont de Lodi)|Paris": {
   "automatisch": true,
@@ -1704,9 +1698,8 @@
   "website_automatisch": true
  },
  "Museum Folkwang|Essen": {
-  "uebersicht": "https://museum-folkwang.de/",
-  "website": "museum-folkwang.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.museum-folkwang.de/de/ausblick",
+  "website": "museum-folkwang.de"
  },
  "Museum Franz Gertsch|Burgdorf": {
   "automatisch": true,
@@ -1808,7 +1801,7 @@
   "website": "voorlinden.nl"
  },
  "Museum Wiesbaden|Wiesbaden": {
-  "uebersicht": "https://museum-wiesbaden.de/ausstellungen",
+  "uebersicht": "https://museum-wiesbaden.de/vorschau-und-archiv",
   "website": "museum-wiesbaden.de"
  },
  "Museum der Moderne Rupertinum|Salzburg": {
@@ -2001,10 +1994,8 @@
   "website": "mba-lyon.fr"
  },
  "Musée du Louvre|Paris": {
-  "automatisch": true,
-  "uebersicht": "https://www.louvre.fr/",
-  "website": "louvre.fr",
-  "website_automatisch": true
+  "uebersicht": "https://www.louvre.fr/agenda/expositions",
+  "website": "louvre.fr"
  },
  "Musée du Luxembourg|Paris": {
   "uebersicht": "https://museeduluxembourg.fr/fr/agenda",
@@ -2230,9 +2221,8 @@
   "website": "palazzocitterio.org"
  },
  "Palazzo Ducale|Genua": {
-  "uebersicht": "https://palazzoducale.genova.it/tema/arte/",
-  "website": "palazzoducale.genova.it",
-  "website_automatisch": true
+  "uebersicht": "https://palazzoducale.genova.it/mostre/",
+  "website": "palazzoducale.genova.it"
  },
  "Palazzo Grassi|Venedig": {
   "uebersicht": "https://www.pinaultcollection.com/palazzograssi/en",
@@ -2303,22 +2293,16 @@
   "website_automatisch": true
  },
  "Pinakothek der Moderne (Die Neue Sammlung)|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.pinakothek-der-moderne.de/en/",
-  "website": "pinakothek-der-moderne.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.pinakothek-der-moderne.de/kommende-ausstellungen/",
+  "website": "pinakothek-der-moderne.de"
  },
  "Pinakothek der Moderne (Sammlung Moderne Kunst)|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.pinakothek-der-moderne.de/en/",
-  "website": "pinakothek-der-moderne.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.pinakothek-der-moderne.de/kommende-ausstellungen/",
+  "website": "pinakothek-der-moderne.de"
  },
  "Pinakothek der Moderne (Staatliche Graphische Sammlung)|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.pinakothek-der-moderne.de/en/",
-  "website": "pinakothek-der-moderne.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.pinakothek-der-moderne.de/kommende-ausstellungen/",
+  "website": "pinakothek-der-moderne.de"
  },
  "Pirelli HangarBicocca|Mailand": {
   "uebersicht": "https://pirellihangarbicocca.org/en/exhibitions/upcoming/",
@@ -2514,10 +2498,8 @@
   "website_automatisch": true
  },
  "Staatsgalerie|Stuttgart": {
-  "automatisch": true,
-  "uebersicht": "https://www.staatsgalerie.de/",
-  "website": "staatsgalerie.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.staatsgalerie.de/de/ausstellungen/aktuell",
+  "website": "staatsgalerie.de"
  },
  "Stadtgalerie Kiel|Kiel": {
   "uebersicht": "https://www.kiel.de/de/kultur_freizeit/stadtgalerie/ausstellungsprogramm.php",
@@ -2667,10 +2649,8 @@
   "website": "nationalgallery.org.uk"
  },
  "The Photo Book Museum|Köln": {
-  "automatisch": true,
-  "uebersicht": "https://www.thephotobookmuseum.com/",
-  "website": "thephotobookmuseum.com",
-  "website_automatisch": true
+  "uebersicht": "https://www.thephotobookmuseum.com/de/",
+  "website": "thephotobookmuseum.com"
  },
  "The Photographers' Gallery|London": {
   "uebersicht": "https://thephotographersgallery.org.uk",
@@ -2703,10 +2683,8 @@
   "website_automatisch": true
  },
  "Valentin-Karlstadt-Musäum|München": {
-  "automatisch": true,
-  "uebersicht": "https://www.valentin-karlstadt-musaeum.de/",
-  "website": "valentin-karlstadt-musaeum.de",
-  "website_automatisch": true
+  "uebersicht": "https://www.valentin-karlstadt-musaeum.de/ausstellung/sonderausstellungen",
+  "website": "valentin-karlstadt-musaeum.de"
  },
  "Vallisaari, Esplanadi, HAM|Helsinki": {
   "automatisch": true,
@@ -2772,8 +2750,8 @@
   "website": "weserburg.de"
  },
  "WestLicht|Wien": {
-  "uebersicht": "https://www.westlicht.com/westlicht/de/programm",
-  "website": "westlicht.com"
+  "uebersicht": "https://www.ostlicht.org/westlicht/en/program/exhibitions/falschewahrheiten",
+  "website": "ostlicht.org"
  },
  "White Cube (Bermondsey)|London": {
   "uebersicht": "https://whitecube.com/locations/white-cube-bermondsey",

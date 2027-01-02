@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-6onuw3-20270126@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270531
 SUMMARY:William Klein. Revoir New York
 LOCATION:Jeu de Paume\, Paris
-DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/w
- hatson/
-URL:https://jeudepaume.org/en/whatson/
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/even
+ ement/william-klein-revoir-new-york/
+URL:https://jeudepaume.org/evenement/william-klein-revoir-new-york/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

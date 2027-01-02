@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1t4zz1y-20270323@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270802
 SUMMARY:Marcel Duchamp. Portrait possible
 LOCATION:Grand Palais\, Paris
-DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.centrepompidou.fr/fr
- /programme/agenda/evenement/exPuQvP
-URL:https://www.centrepompidou.fr/fr/programme/agenda/evenement/exPuQvP
+DESCRIPTION:Kunst · Grand Palais\, Paris\nhttps://www.grandpalais.fr/fr/pr
+ ogramme/marcel-duchamp
+URL:https://www.grandpalais.fr/fr/programme/marcel-duchamp
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

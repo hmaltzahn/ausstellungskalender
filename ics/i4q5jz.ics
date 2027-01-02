@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-i4q5jz-20270312@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270913
+SUMMARY:Aus Ascona! Marianne von Werefkin zu Gast in Wiesbaden
+LOCATION:Museum Wiesbaden\, Wiesbaden
+DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
+ .de/werefkin
+URL:https://museum-wiesbaden.de/werefkin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

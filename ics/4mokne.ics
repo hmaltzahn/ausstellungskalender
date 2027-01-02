@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-4mokne-20261127@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270412
 SUMMARY:Albtraum und Vision. Zwischen Schatten und Erleuchtung
 LOCATION:Staatsgalerie\, Stuttgart
 DESCRIPTION:Kunst · Staatsgalerie\, Stuttgart\nhttps://www.staatsgalerie.d
- e/
-URL:https://www.staatsgalerie.de/
+ e/en/exhibitions/current/nightmare-and-vision
+URL:https://www.staatsgalerie.de/en/exhibitions/current/nightmare-and-visio
+ n
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

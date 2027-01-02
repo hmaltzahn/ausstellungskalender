@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-19070ls-20261218@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
 SUMMARY:Willy Ronis. Maestro della fotografia umanista
 LOCATION:Palazzo Ducale\, Genua
 DESCRIPTION:Fotografie · Palazzo Ducale\, Genua\nhttps://palazzoducale.gen
- ova.it/en/mostre/
-URL:https://palazzoducale.genova.it/en/mostre/
+ ova.it/mostra/willy-ronis/
+URL:https://palazzoducale.genova.it/mostra/willy-ronis/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

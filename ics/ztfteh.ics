@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-ztfteh-20260911@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20270315
 SUMMARY:Musée sentimental (mit dem Centre Pompidou)
 LOCATION:Musée des Beaux-Arts\, Lyon
-DESCRIPTION:Kunst · Musée des Beaux-Arts\, Lyon\nhttps://www.centrepompid
- ou.fr/en/offre-aux-professionnels/espace-presse/musee-sentimental
-URL:https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse
- /musee-sentimental
+DESCRIPTION:Kunst · Musée des Beaux-Arts\, Lyon\nhttps://www.mba-lyon.fr/
+ fr/fiche-programmation/musee-sentimental
+URL:https://www.mba-lyon.fr/fr/fiche-programmation/musee-sentimental
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

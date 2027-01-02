@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-af6dka-20271022@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20280221
 SUMMARY:Dokumentarfotografie Förderpreise 16 der Wüstenrot Stiftung
 LOCATION:Museum Folkwang\, Essen
-DESCRIPTION:Fotografie · Museum Folkwang\, Essen\nhttps://museum-folkwang.
- de/
-URL:https://museum-folkwang.de/
+DESCRIPTION:Fotografie · Museum Folkwang\, Essen\nhttps://www.museum-folkw
+ ang.de/de/ausstellung/dokumentarfotografie-foerderpreise-16
+URL:https://www.museum-folkwang.de/de/ausstellung/dokumentarfotografie-foer
+ derpreise-16
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

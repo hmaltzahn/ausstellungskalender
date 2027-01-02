@@ -4,9 +4,9 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-xyxabt-20270101@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
-DTSTART;VALUE=DATE:20270101
+UID:ak-xyxabt-20270102@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270301
 SUMMARY:Barbara Davatz. Porträt einer Schweizer Firma & Mise en Scène. Mo
  defotografie von der Belle Époque bis heute

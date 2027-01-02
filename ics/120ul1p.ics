@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-120ul1p-20261126@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270407
 SUMMARY:Was nicht in euren Kinderbüchern war. Walter Trier als Pressezeich
  ner
 LOCATION:Valentin-Karlstadt-Musäum\, München
 DESCRIPTION:Kunst · Valentin-Karlstadt-Musäum\, München\nhttps://www.val
- entin-karlstadt-musaeum.de/
-URL:https://www.valentin-karlstadt-musaeum.de/
+ entin-karlstadt-musaeum.de/ausstellung/detail/was-nicht-in-euren-kinderbue
+ chern-war-new6ab14118b06ca674103736
+URL:https://www.valentin-karlstadt-musaeum.de/ausstellung/detail/was-nicht-
+ in-euren-kinderbuechern-war-new6ab14118b06ca674103736
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

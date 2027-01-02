@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-7tnios-20261106@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270308
 SUMMARY:Angelica e Élisabeth. L'età delle donne pittrici
 LOCATION:Gallerie d'Italia\, Neapel
-DESCRIPTION:Kunst · Gallerie d'Italia\, Neapel\nhttps://group.intesasanpao
- lo.com/it/newsroom/tutte-le-news/mostre/2026/gallerie-d-italia-napoli-ange
- lica-elisabeth
-URL:https://group.intesasanpaolo.com/it/newsroom/tutte-le-news/mostre/2026/
- gallerie-d-italia-napoli-angelica-elisabeth
+DESCRIPTION:Kunst · Gallerie d'Italia\, Neapel\nhttps://gallerieditalia.co
+ m/it/napoli/mostre-e-iniziative/mostre/2026/11/06/mostra-angelica-elisabet
+ h-eta-delle-donne-pittrici-napoli/
+URL:https://gallerieditalia.com/it/napoli/mostre-e-iniziative/mostre/2026/1
+ 1/06/mostra-angelica-elisabeth-eta-delle-donne-pittrici-napoli/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

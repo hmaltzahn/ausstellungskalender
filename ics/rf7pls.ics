@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-rf7pls-20270126@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270531
 SUMMARY:Jonathas de Andrade. Gueule de bois tropicale et autres histoires
 LOCATION:Jeu de Paume\, Paris
-DESCRIPTION:Kunst · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/whatso
- n/
-URL:https://jeudepaume.org/en/whatson/
+DESCRIPTION:Kunst · Jeu de Paume\, Paris\nhttps://jeudepaume.org/evenement
+ /jonathas-de-andrade-paris/
+URL:https://jeudepaume.org/evenement/jonathas-de-andrade-paris/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

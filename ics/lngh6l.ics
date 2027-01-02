@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-lngh6l-20270603@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270830
 SUMMARY:Zohra Opoku. Give Me Back My Black Dolls
@@ -14,8 +14,8 @@ LOCATION:Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frankfur
 DESCRIPTION:Kunst · Schirn Kunsthalle (Bockenheim)\, Frankfurt am Main\nAu
  sweichort: Schirn Bockenheimer Warte\, Gabriel-Riesser-Weg 3\, 60325 Frank
  furt am Main (Interimsstandort der Schirn in Bockenheim)\nhttps://www.schi
- rn.de/en/program/
-URL:https://www.schirn.de/en/program/
+ rn.de/ausstellung/zohra-opoku/
+URL:https://www.schirn.de/ausstellung/zohra-opoku/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

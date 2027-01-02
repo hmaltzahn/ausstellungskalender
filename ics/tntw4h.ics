@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-tntw4h-20261117@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20270405
 SUMMARY:Eine andere Schönheit. Japanische Keramik-Meisterwerke
 LOCATION:Kunsthistorisches Museum\, Wien
 DESCRIPTION:Kunst · Kunsthistorisches Museum\, Wien\nhttps://www.khm.at/en
- /museum/press/exhibtions-2026-kunsthistorisches-museum
-URL:https://www.khm.at/en/museum/press/exhibtions-2026-kunsthistorisches-mu
- seum
+ /exhibitions/a-different-beauty-japanese-ceramic-masterworks
+URL:https://www.khm.at/en/exhibitions/a-different-beauty-japanese-ceramic-m
+ asterworks
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

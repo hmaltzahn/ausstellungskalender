@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-h037p3-20270205@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270809
+SUMMARY:Schönheit des Nordens. Skandinavisches Jugendstil-Porzellan (Desig
+ n)
+LOCATION:Museum Wiesbaden\, Wiesbaden
+DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
+ .de/jugendstil-porzellan
+URL:https://museum-wiesbaden.de/jugendstil-porzellan
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

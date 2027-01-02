@@ -4,15 +4,15 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-8yxgh9-20270608@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
-DTSTART;VALUE=DATE:20270608
+UID:ak-8yxgh9-20270615@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270920
 SUMMARY:Stanley Greene. Le parti de la révolte
 LOCATION:Jeu de Paume\, Paris
-DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/en/e
- venement/stanley-greene/
-URL:https://jeudepaume.org/en/evenement/stanley-greene/
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/even
+ ement/stanley-greene-paris/
+URL:https://jeudepaume.org/evenement/stanley-greene-paris/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

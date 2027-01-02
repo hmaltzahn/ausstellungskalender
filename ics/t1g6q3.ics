@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-t1g6q3-20270821@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20280110
+SUMMARY:Man gönnt sich ja sonst nichts. Plakate voll Genuss (Design)
+LOCATION:Museum Folkwang\, Essen
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/de/ausstellung/man-goennt-sich-ja-sonst-nichts
+URL:https://www.museum-folkwang.de/de/ausstellung/man-goennt-sich-ja-sonst-
+ nichts
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

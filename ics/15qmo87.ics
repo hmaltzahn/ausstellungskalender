@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-15qmo87-20270217@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270705
 SUMMARY:Marie Laurencin
 LOCATION:Musée du Luxembourg\, Paris
 DESCRIPTION:Kunst · Musée du Luxembourg\, Paris\nhttps://museeduluxembour
- g.fr/fr/agenda
-URL:https://museeduluxembourg.fr/fr/agenda
+ g.fr/fr/agenda/evenement/marie-laurencin
+URL:https://museeduluxembourg.fr/fr/agenda/evenement/marie-laurencin
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

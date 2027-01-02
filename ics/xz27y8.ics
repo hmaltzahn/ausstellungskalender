@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-xz27y8-20270810@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20271213
+SUMMARY:Can You Imagine? | UN\\CERTAINTIES – Territories
+LOCATION:Pinakothek der Moderne (Sammlung Moderne Kunst)\, München
+DESCRIPTION:Kunst · Pinakothek der Moderne (Sammlung Moderne Kunst)\, Mün
+ chen\nhttps://www.pinakothek-der-moderne.de/ausstellungen/can-you-imagine-
+ uncertainties/
+URL:https://www.pinakothek-der-moderne.de/ausstellungen/can-you-imagine-unc
+ ertainties/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

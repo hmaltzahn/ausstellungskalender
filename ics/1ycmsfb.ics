@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-1ycmsfb-20270615@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270920
+SUMMARY:Laura Huertas Millan. Poison / Remède
+LOCATION:Jeu de Paume\, Paris
+DESCRIPTION:Kunst · Jeu de Paume\, Paris\nhttps://jeudepaume.org/evenement
+ /laura-huertas-millan/
+URL:https://jeudepaume.org/evenement/laura-huertas-millan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

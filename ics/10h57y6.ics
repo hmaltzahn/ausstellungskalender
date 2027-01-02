@@ -4,10 +4,10 @@ PRODID:-//hmaltzahn//Ausstellungskalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ak-10h57y6-20270101@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+UID:ak-10h57y6-20270102@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
 SUMMARY:Henri Matisse: Chapelle du Rosaire
 LOCATION:Chapelle du Rosaire (Matisse-Kapelle)\, Vence
 DESCRIPTION:Kunst · Chapelle du Rosaire (Matisse-Kapelle)\, Vence\nhttp://

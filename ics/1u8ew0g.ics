@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1u8ew0g-20271009@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20280228
 SUMMARY:Mehr das\, was nicht ist. Formen der Überschreitung
 LOCATION:Kunstmuseum Basel | Gegenwart\, Basel
 DESCRIPTION:Kunst · Kunstmuseum Basel | Gegenwart\, Basel\nhttps://kunstmu
- seumbasel.ch/de/ausstellungen/2027/mehr-das\,-was-nicht-ist-formen-der-üb
- erschreitung-2027-1798542309
+ seumbasel.ch/de/ausstellungen/2027/mehr-das\,-was-nicht-ist-formen-der-%C3
+ %BCberschreitung-2027-1798542309
 URL:https://kunstmuseumbasel.ch/de/ausstellungen/2027/mehr-das,-was-nicht-i
- st-formen-der-überschreitung-2027-1798542309
+ st-formen-der-%C3%BCberschreitung-2027-1798542309
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

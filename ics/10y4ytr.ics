@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-10y4ytr-20270910@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20280131
 SUMMARY:Mondrian: Boogie Woogie – Die letzten Jahre in New York
 LOCATION:Kunstmuseum Den Haag\, Den Haag
 DESCRIPTION:Kunst · Kunstmuseum Den Haag\, Den Haag\nhttps://www.kunstmuse
- um.nl/nl/node/44941
-URL:https://www.kunstmuseum.nl/nl/node/44941
+ um.nl/nl/tentoonstellingen/mondriaan-boogie-woogie
+URL:https://www.kunstmuseum.nl/nl/tentoonstellingen/mondriaan-boogie-woogie
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-16nx9k8-20261023@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270208
 SUMMARY:Katja Ruge. To See the Beat. To Hear a Moment
 LOCATION:MOMEM – Museum of Modern Electronic Music\, Frankfurt am Main
 DESCRIPTION:Fotografie · MOMEM – Museum of Modern Electronic Music\, Fra
- nkfurt am Main\nhttps://momem.org/en/ausstellung-kalender/
-URL:https://momem.org/en/ausstellung-kalender/
+ nkfurt am Main\nhttps://momem.org/katja-ruge-to-see-the-bear-to-hear-a-mom
+ ent/
+URL:https://momem.org/katja-ruge-to-see-the-bear-to-hear-a-moment/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

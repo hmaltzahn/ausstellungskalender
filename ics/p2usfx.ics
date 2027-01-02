@@ -5,13 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-p2usfx-20270717@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270809
 SUMMARY:100 beste Plakate 26. Deutschland Österreich Schweiz (Design)
 LOCATION:Museum Folkwang\, Essen
-DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://museum-folkwang.de/
-URL:https://museum-folkwang.de/
+DESCRIPTION:Kunst · Museum Folkwang\, Essen\nhttps://www.museum-folkwang.d
+ e/de/ausstellung/100-beste-plakate-26
+URL:https://www.museum-folkwang.de/de/ausstellung/100-beste-plakate-26
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

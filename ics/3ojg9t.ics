@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-3ojg9t-20270116@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270419
 SUMMARY:Grand Hotel Parr
 LOCATION:The Photo Book Museum\, Köln
 DESCRIPTION:Fotografie · The Photo Book Museum\, Köln\nhttps://www.thepho
- tobookmuseum.com/
-URL:https://www.thephotobookmuseum.com/
+ tobookmuseum.com/de/allcategories-de-de/2-uncategorised/36-ghp-xtra-de
+URL:https://www.thephotobookmuseum.com/de/allcategories-de-de/2-uncategoris
+ ed/36-ghp-xtra-de
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

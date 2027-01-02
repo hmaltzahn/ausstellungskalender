@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hmaltzahn//Ausstellungskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ak-5yimmq-20271012@hmaltzahn.github.io
+DTSTAMP:20270102T045820Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20280124
+SUMMARY:J. D. ’Okhai Ojeikere. Hairstyles
+LOCATION:Jeu de Paume\, Paris
+DESCRIPTION:Fotografie · Jeu de Paume\, Paris\nhttps://jeudepaume.org/even
+ ement/j-d-okhai-ojeikere/
+URL:https://jeudepaume.org/evenement/j-d-okhai-ojeikere/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

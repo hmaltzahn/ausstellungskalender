@@ -2151,7 +2151,7 @@
 "start": "2026-12-04",
 "ende": "2027-05-09",
 "art": "Fotografie",
-"quelle": "https://jeudepaume.org/en/evenement/stanley-greene/",
+"quelle": "https://jeudepaume.org/evenement/stanley-greene-tours/",
 "erfasst": "2026-12-01"
 },
 {
@@ -2888,7 +2888,7 @@
 "start": "2026-09-11",
 "ende": "2027-03-14",
 "art": "Kunst",
-"quelle": "https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/musee-sentimental",
+"quelle": "https://www.mba-lyon.fr/fr/fiche-programmation/musee-sentimental",
 "erfasst": "2026-12-01"
 },
 {
@@ -4186,7 +4186,7 @@
 "start": "2027-02-05",
 "ende": "2027-05-09",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/wu-tsang/",
 "erfasst": "2026-12-01",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim"
@@ -4892,7 +4892,7 @@
 "start": "2026-11-26",
 "ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/vorschau/out-of-place-kunst-geschichten-fluechtlingslager-welt",
+"quelle": "https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/sonderausstellungen/out-of-place-kunst-geschichten-fluechtlingslager-welt",
 "erfasst": "2026-12-01"
 },
 {
@@ -5345,7 +5345,7 @@
 "start": "2027-01-16",
 "ende": "2027-04-18",
 "art": "Fotografie",
-"quelle": "https://www.thephotobookmuseum.com/",
+"quelle": "https://www.thephotobookmuseum.com/de/allcategories-de-de/2-uncategorised/36-ghp-xtra-de",
 "erfasst": "2026-12-01"
 },
 {
@@ -5455,7 +5455,7 @@
 "start": "2026-10-23",
 "ende": "2027-02-07",
 "art": "Fotografie",
-"quelle": "https://momem.org/en/ausstellung-kalender/",
+"quelle": "https://momem.org/katja-ruge-to-see-the-bear-to-hear-a-moment/",
 "erfasst": "2026-12-01"
 },
 {
@@ -5875,7 +5875,7 @@
 "start": "2026-12-04",
 "ende": "2027-02-28",
 "art": "Fotografie",
-"quelle": "https://www.westlicht.com/westlicht/de/programm/ausstellungen/falschewahrheiten",
+"quelle": "https://www.ostlicht.org/westlicht/en/program/exhibitions/falschewahrheiten",
 "erfasst": "2026-12-01"
 },
 {
@@ -6263,7 +6263,7 @@
 "start": "2027-09-10",
 "ende": "2028-01-30",
 "art": "Kunst",
-"quelle": "https://www.kunstmuseum.nl/nl/node/44941",
+"quelle": "https://www.kunstmuseum.nl/nl/tentoonstellingen/mondriaan-boogie-woogie",
 "erfasst": "2026-12-01"
 },
 {
@@ -7429,7 +7429,7 @@
 "start": "2026-11-06",
 "ende": "2027-03-07",
 "art": "Kunst",
-"quelle": "https://group.intesasanpaolo.com/it/newsroom/tutte-le-news/mostre/2026/gallerie-d-italia-napoli-angelica-elisabeth",
+"quelle": "https://gallerieditalia.com/it/napoli/mostre-e-iniziative/mostre/2026/11/06/mostra-angelica-elisabeth-eta-delle-donne-pittrici-napoli/",
 "erfasst": "2026-12-01"
 },
 {
@@ -7594,7 +7594,7 @@
 "start": "2026-11-28",
 "ende": "2028-01-10",
 "art": "Kunst",
-"quelle": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou",
+"quelle": "https://kanal.brussels/en/collection/truly-immense-journey",
 "erfasst": "2026-12-01"
 },
 {
@@ -9523,7 +9523,7 @@
 "start": "2026-11-24",
 "ende": "2027-01-22",
 "art": "Kunst",
-"quelle": "https://ropac.net/exhibitions/817-martha-jungwirth-minna-s-bedroom/",
+"quelle": "https://ropac.net/online-exhibitions/264-martha-jungwirth-minnas-bedroom/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9547,7 +9547,7 @@
 "start": "2026-10-21",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/exhibitions/813-david-salle-the-venice-paintings/",
+"quelle": "https://ropac.net/online-exhibitions/265-david-salle-the-venice-paintings/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9571,7 +9571,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/exhibitions/805-valie-export-ketty-la-rocca-body-sign/",
+"quelle": "https://ropac.net/online-exhibitions/260-valie-export-ketty-la-rocca-body-sign/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -9583,7 +9583,7 @@
 "start": "2026-10-03",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://ropac.net/exhibitions/807-marc-brandenburg-all-hail-the-berlinian/",
+"quelle": "https://ropac.net/online-exhibitions/259-marc-brandenburg-all-hail-the-berlinian/",
 "galerie": true,
 "erfasst": "2026-12-15"
 },
@@ -10783,7 +10783,7 @@
 "start": "2027-04-09",
 "ende": "2027-08-01",
 "art": "Kunst",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/screen-shots",
 "erfasst": "2027-01-01"
 },
 {
@@ -10794,18 +10794,18 @@
 "start": "2027-07-17",
 "ende": "2027-08-08",
 "art": "Kunst",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/100-beste-plakate-26",
 "erfasst": "2027-01-01"
 },
 {
-"titel": "We Only Live Once. Plakatgenuss (Design)",
+"titel": "Man gönnt sich ja sonst nichts. Plakate voll Genuss (Design)",
 "ort": "Museum Folkwang",
 "stadt": "Essen",
 "land": "DE",
 "start": "2027-08-21",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/man-goennt-sich-ja-sonst-nichts",
 "erfasst": "2027-01-01"
 },
 {
@@ -10816,7 +10816,7 @@
 "start": "2027-10-22",
 "ende": "2028-02-20",
 "art": "Kunst",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/va-woelfl",
 "erfasst": "2027-01-01"
 },
 {
@@ -10827,7 +10827,7 @@
 "start": "2027-10-22",
 "ende": "2028-02-20",
 "art": "Fotografie",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/dokumentarfotografie-foerderpreise-16",
 "erfasst": "2027-01-01"
 },
 {
@@ -10838,7 +10838,7 @@
 "start": "2027-10-29",
 "ende": "2028-04-23",
 "art": "Kunst",
-"quelle": "https://museum-folkwang.de/",
+"quelle": "https://www.museum-folkwang.de/de/ausstellung/norbert-thomas",
 "erfasst": "2027-01-01"
 },
 {
@@ -10891,9 +10891,9 @@
 "stadt": "München",
 "land": "DE",
 "start": "2027-01-29",
-"ende": "2027-05-30",
+"ende": "2027-05-23",
 "art": "Kunst",
-"quelle": "https://www.pinakothek-der-moderne.de/en/",
+"quelle": "https://www.pinakothek-der-moderne.de/ausstellungen/raku-x-wols/",
 "erfasst": "2027-01-01"
 },
 {
@@ -10937,7 +10937,7 @@
 "start": "2026-11-27",
 "ende": "2027-04-11",
 "art": "Kunst",
-"quelle": "https://www.staatsgalerie.de/",
+"quelle": "https://www.staatsgalerie.de/en/exhibitions/current/nightmare-and-vision",
 "erfasst": "2027-01-01"
 },
 {
@@ -10948,7 +10948,7 @@
 "start": "2027-09-24",
 "ende": "2028-01-23",
 "art": "Fotografie",
-"quelle": "https://www.staatsgalerie.de/",
+"quelle": "https://www.staatsgalerie.de/en/exhibitions/preview/fc-gundlach",
 "erfasst": "2027-01-01"
 },
 {
@@ -11113,7 +11113,7 @@
 "start": "2026-10-23",
 "ende": "2027-05-02",
 "art": "Kunst",
-"quelle": "https://www.museum-fuenf-kontinente.de/",
+"quelle": "https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/sonderausstellungen/kabuki-schauspiel-drucke-fankultur",
 "erfasst": "2027-01-01"
 },
 {
@@ -11521,7 +11521,7 @@
 "start": "2027-03-23",
 "ende": "2027-08-01",
 "art": "Kunst",
-"quelle": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/exPuQvP",
+"quelle": "https://www.grandpalais.fr/fr/programme/marcel-duchamp",
 "erfasst": "2027-01-01"
 },
 {
@@ -11673,9 +11673,9 @@
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-01-26",
-"ende": "2027-05-23",
+"ende": "2027-05-30",
 "art": "Fotografie",
-"quelle": "https://jeudepaume.org/en/whatson/",
+"quelle": "https://jeudepaume.org/evenement/william-klein-revoir-new-york/",
 "erfasst": "2027-01-01"
 },
 {
@@ -11684,9 +11684,9 @@
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-01-26",
-"ende": "2027-05-23",
+"ende": "2027-05-30",
 "art": "Kunst",
-"quelle": "https://jeudepaume.org/en/whatson/",
+"quelle": "https://jeudepaume.org/evenement/jonathas-de-andrade-paris/",
 "erfasst": "2027-01-01"
 },
 {
@@ -11694,21 +11694,21 @@
 "ort": "Jeu de Paume",
 "stadt": "Paris",
 "land": "FR",
-"start": "2027-06-08",
+"start": "2027-06-15",
 "ende": "2027-09-19",
 "art": "Fotografie",
-"quelle": "https://jeudepaume.org/en/evenement/stanley-greene/",
+"quelle": "https://jeudepaume.org/evenement/stanley-greene-paris/",
 "erfasst": "2027-01-01"
 },
 {
-"titel": "Pictures Generation et No Wave, New York, 1977–1981",
+"titel": "Cold Glamour. Art, musique et cinéma dans le New York underground",
 "ort": "Jeu de Paume",
 "stadt": "Paris",
 "land": "FR",
 "start": "2027-10-12",
 "ende": "2028-01-23",
 "art": "Kunst",
-"quelle": "https://jeudepaume.org/en/whatson/",
+"quelle": "https://jeudepaume.org/evenement/cold-glamour/",
 "erfasst": "2027-01-01"
 },
 {
@@ -11716,10 +11716,10 @@
 "ort": "Jeu de Paume – Tours",
 "stadt": "Tours",
 "land": "FR",
-"start": "2027-06-18",
-"ende": "2027-11-14",
+"start": "2027-06-04",
+"ende": "2027-11-07",
 "art": "Fotografie",
-"quelle": "https://jeudepaume.org/en/whatson/?lieu=57",
+"quelle": "https://jeudepaume.org/evenement/alexandra-catiere/",
 "erfasst": "2027-01-01"
 },
 {
@@ -11928,7 +11928,7 @@
 "start": "2026-11-17",
 "ende": "2027-04-04",
 "art": "Kunst",
-"quelle": "https://www.khm.at/en/museum/press/exhibtions-2026-kunsthistorisches-museum",
+"quelle": "https://www.khm.at/en/exhibitions/a-different-beauty-japanese-ceramic-masterworks",
 "erfasst": "2027-01-01"
 },
 {
@@ -12113,9 +12113,9 @@
 "stadt": "Genua",
 "land": "IT",
 "start": "2026-12-18",
-"ende": "2027-03-28",
+"ende": "2027-03-29",
 "art": "Fotografie",
-"quelle": "https://palazzoducale.genova.it/en/mostre/",
+"quelle": "https://palazzoducale.genova.it/mostra/willy-ronis/",
 "erfasst": "2027-01-01"
 },
 {
@@ -12137,7 +12137,7 @@
 "start": "2027-02-17",
 "ende": "2027-07-04",
 "art": "Kunst",
-"quelle": "https://museeduluxembourg.fr/fr/agenda",
+"quelle": "https://museeduluxembourg.fr/fr/agenda/evenement/marie-laurencin",
 "erfasst": "2027-01-01"
 },
 {
@@ -12203,7 +12203,7 @@
 "start": "2027-03-20",
 "ende": "2027-07-25",
 "art": "Kunst",
-"quelle": "https://www.palazzostrozzi.org/en/?p=23760",
+"quelle": "https://www.palazzostrozzi.org/en/exhibition/california-dreaming/",
 "erfasst": "2027-01-01"
 },
 {
@@ -12214,7 +12214,7 @@
 "start": "2026-11-06",
 "ende": "2027-08-08",
 "art": "Kunst",
-"quelle": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+"quelle": "https://designmuseum.org/exhibitions-and-displays/the-nue-black-aesthetic",
 "erfasst": "2027-01-01"
 },
 {
@@ -12438,7 +12438,7 @@
 "start": "2027-10-09",
 "ende": "2028-02-27",
 "art": "Kunst",
-"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/mehr-das,-was-nicht-ist-formen-der-überschreitung-2027-1798542309",
+"quelle": "https://kunstmuseumbasel.ch/de/ausstellungen/2027/mehr-das,-was-nicht-ist-formen-der-%C3%BCberschreitung-2027-1798542309",
 "erfasst": "2027-01-01"
 },
 {
@@ -13411,7 +13411,7 @@
 "start": "2026-09-30",
 "ende": "2027-01-16",
 "art": "Kunst",
-"quelle": "https://melasmartinos.com/",
+"quelle": "https://melasmartinos.com/exhibitions/panchito-maxsi/",
 "galerie": true,
 "erfasst": "2027-01-01"
 },
@@ -13526,7 +13526,7 @@
 "start": "2026-11-26",
 "ende": "2027-04-06",
 "art": "Kunst",
-"quelle": "https://www.valentin-karlstadt-musaeum.de/",
+"quelle": "https://www.valentin-karlstadt-musaeum.de/ausstellung/detail/was-nicht-in-euren-kinderbuechern-war-new6ab14118b06ca674103736",
 "erfasst": "2027-01-01"
 },
 {
@@ -13548,7 +13548,7 @@
 "start": "2027-03-18",
 "ende": "2027-06-13",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/finally-famous/",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim",
 "erfasst": "2027-01-01"
@@ -13561,7 +13561,7 @@
 "start": "2027-06-03",
 "ende": "2027-08-29",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/zohra-opoku/",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim",
 "erfasst": "2027-01-01"
@@ -13574,7 +13574,7 @@
 "start": "2027-07-08",
 "ende": "2027-10-03",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/whats-news/",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim",
 "erfasst": "2027-01-01"
@@ -13587,7 +13587,7 @@
 "start": "2027-09-23",
 "ende": "2028-01-09",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/wael-shawky/",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim",
 "erfasst": "2027-01-01"
@@ -13600,7 +13600,7 @@
 "start": "2027-10-28",
 "ende": "2028-02-27",
 "art": "Kunst",
-"quelle": "https://www.schirn.de/en/program/",
+"quelle": "https://www.schirn.de/ausstellung/roberto-matta/",
 "ausweichort": "Schirn Bockenheimer Warte, Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main",
 "hinweis": "Interimsstandort der Schirn in Bockenheim",
 "erfasst": "2027-01-01"
@@ -13624,18 +13624,7 @@
 "start": "2027-09-09",
 "ende": null,
 "art": "Kunst",
-"quelle": "https://museum-wiesbaden.de/ausstellungen",
-"erfasst": "2027-01-01"
-},
-{
-"titel": "Die 90er. Das Bild im Aufbruch",
-"ort": "Städel Museum",
-"stadt": "Frankfurt am Main",
-"land": "DE",
-"start": "2027-09-15",
-"ende": "2028-01-23",
-"art": "Kunst",
-"quelle": "https://www.staedelmuseum.de/",
+"quelle": "https://museum-wiesbaden.de/jawlensky-privat",
 "erfasst": "2027-01-01"
 },
 {
@@ -14260,5 +14249,82 @@
 "art": "Kunst",
 "quelle": "https://courtauld.ac.uk/whats-on/exh-paula-rego-pendle-witches/",
 "erfasst": "2027-01-01"
+},
+{
+"titel": "J. D. ’Okhai Ojeikere. Hairstyles",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-10-12",
+"ende": "2028-01-23",
+"art": "Fotografie",
+"quelle": "https://jeudepaume.org/evenement/j-d-okhai-ojeikere/",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "Laura Huertas Millan. Poison / Remède",
+"ort": "Jeu de Paume",
+"stadt": "Paris",
+"land": "FR",
+"start": "2027-06-15",
+"ende": "2027-09-19",
+"art": "Kunst",
+"quelle": "https://jeudepaume.org/evenement/laura-huertas-millan/",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "Aus Ascona! Marianne von Werefkin zu Gast in Wiesbaden",
+"ort": "Museum Wiesbaden",
+"stadt": "Wiesbaden",
+"land": "DE",
+"start": "2027-03-12",
+"ende": "2027-09-12",
+"art": "Kunst",
+"quelle": "https://museum-wiesbaden.de/werefkin",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "Suzan Frecon. Alexej von Jawlensky-Preis",
+"ort": "Museum Wiesbaden",
+"stadt": "Wiesbaden",
+"land": "DE",
+"start": "2027-05-14",
+"ende": "2027-10-10",
+"art": "Kunst",
+"quelle": "https://museum-wiesbaden.de/suzan-frecon",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "Schönheit des Nordens. Skandinavisches Jugendstil-Porzellan (Design)",
+"ort": "Museum Wiesbaden",
+"stadt": "Wiesbaden",
+"land": "DE",
+"start": "2027-02-05",
+"ende": "2027-08-08",
+"art": "Kunst",
+"quelle": "https://museum-wiesbaden.de/jugendstil-porzellan",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "BECOMING",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2027-10-01",
+"ende": "2028-01-30",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/ausstellungen/becoming/",
+"erfasst": "2027-01-02"
+},
+{
+"titel": "Can You Imagine? | UN\\CERTAINTIES – Territories",
+"ort": "Pinakothek der Moderne (Sammlung Moderne Kunst)",
+"stadt": "München",
+"land": "DE",
+"start": "2027-08-10",
+"ende": "2027-12-12",
+"art": "Kunst",
+"quelle": "https://www.pinakothek-der-moderne.de/ausstellungen/can-you-imagine-uncertainties/",
+"erfasst": "2027-01-02"
 }
 ]

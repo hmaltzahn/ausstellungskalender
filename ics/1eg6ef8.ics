@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1eg6ef8-20270909@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Alexej von Jawlensky. Privat
 LOCATION:Museum Wiesbaden\, Wiesbaden
 DESCRIPTION:Kunst · Museum Wiesbaden\, Wiesbaden\nhttps://museum-wiesbaden
- .de/ausstellungen
-URL:https://museum-wiesbaden.de/ausstellungen
+ .de/jawlensky-privat
+URL:https://museum-wiesbaden.de/jawlensky-privat
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

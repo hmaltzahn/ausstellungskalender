@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1dthwd6-20270924@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20280124
 SUMMARY:F.C. Gundlach. You'll Never Watch Alone
 LOCATION:Staatsgalerie\, Stuttgart
 DESCRIPTION:Fotografie · Staatsgalerie\, Stuttgart\nhttps://www.staatsgale
- rie.de/
-URL:https://www.staatsgalerie.de/
+ rie.de/en/exhibitions/preview/fc-gundlach
+URL:https://www.staatsgalerie.de/en/exhibitions/preview/fc-gundlach
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

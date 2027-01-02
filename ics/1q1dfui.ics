@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ak-1q1dfui-20261126@hmaltzahn.github.io
-DTSTAMP:20270101T121642Z
+DTSTAMP:20270102T045820Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270531
 SUMMARY:Out of Place. Kunst und Geschichten aus den Flüchtlingslagern der 
  Welt
 LOCATION:Museum Fünf Kontinente\, München
 DESCRIPTION:Kunst · Museum Fünf Kontinente\, München\nhttps://www.museum
- -fuenf-kontinente.de/besuch/ausstellungen/vorschau/out-of-place-kunst-gesc
- hichten-fluechtlingslager-welt
-URL:https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/vorschau/ou
- t-of-place-kunst-geschichten-fluechtlingslager-welt
+ -fuenf-kontinente.de/besuch/ausstellungen/sonderausstellungen/out-of-place
+ -kunst-geschichten-fluechtlingslager-welt
+URL:https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/sonderausst
+ ellungen/out-of-place-kunst-geschichten-fluechtlingslager-welt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
