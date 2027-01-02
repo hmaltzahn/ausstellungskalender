@@ -2,7 +2,7 @@
  "ARKEN Museum for Samtidskunst|Ishøj/Kopenhagen": {
   "automatisch": true,
   "uebersicht": "https://via.ritzau.dk/pressemeddelelse/15134730/",
-  "website": "via.ritzau.dk",
+  "website": "arken.dk",
   "website_automatisch": true
  },
  "Akropolismuseum (Garten, Westflügel)|Athen": {
@@ -31,6 +31,18 @@
   "automatisch": true,
   "uebersicht": "https://aestiftung.de/",
   "website": "aestiftung.de",
+  "website_automatisch": true
+ },
+ "Almine Rech|Brüssel": {
+  "automatisch": true,
+  "uebersicht": "https://www.alminerech.com/exhibitions/",
+  "website": "alminerech.com",
+  "website_automatisch": true
+ },
+ "Almine Rech|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.alminerech.com/exhibitions/",
+  "website": "alminerech.com",
   "website_automatisch": true
  },
  "Alte Nationalgalerie|Berlin": {
@@ -167,6 +179,12 @@
   "website": "berlinischegalerie.de",
   "website_automatisch": true
  },
+ "Bibliothèque nationale de France (Richelieu)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.bnf.fr/fr/agenda/",
+  "website": "bnf.fr",
+  "website_automatisch": true
+ },
  "BlackBox (Alexander Tutsek-Stiftung)|München": {
   "uebersicht": "https://www.atstiftung.de/",
   "website": "atstiftung.de"
@@ -248,6 +266,12 @@
  "Caumont – Centre d'Art|Aix-en-Provence": {
   "uebersicht": "https://www.caumont-centredart.com/en/exhibitions",
   "website": "caumont-centredart.com"
+ },
+ "Centre Pompidou-Metz|Metz": {
+  "automatisch": true,
+  "uebersicht": "https://www.centrepompidou-metz.fr/en/programme/exposition/",
+  "website": "centrepompidou-metz.fr",
+  "website_automatisch": true
  },
  "Centre de la photographie Genève (zu Gast im MEA Hospital)|Genf": {
   "automatisch": true,
@@ -388,6 +412,12 @@
   "uebersicht": "https://www.estherschipper.com/exhibitions/",
   "website": "estherschipper.com"
  },
+ "FOMU – Fotomuseum Antwerpen|Antwerpen": {
+  "automatisch": true,
+  "uebersicht": "https://fomu.be/expos/",
+  "website": "fomu.be",
+  "website_automatisch": true
+ },
  "Flatz Museum – Zentrum für Photographie|Dornbirn": {
   "uebersicht": "https://www.flatzmuseum.at/aktuelle-ausstellung",
   "website": "flatzmuseum.at"
@@ -413,7 +443,7 @@
  "Fondation Louis Vuitton|Paris": {
   "automatisch": true,
   "uebersicht": "https://www.fondationlouisvuitton.fr/",
-  "website": "fondationlouisvuitton.fr",
+  "website": "presse.fondationlouisvuitton.fr",
   "website_automatisch": true
  },
  "Fondation Maeght|Saint-Paul-de-Vence": {
@@ -483,9 +513,21 @@
   "uebersicht": "https://fundacionmapfre.org/en/art-and-culture/exhibitions/recoletos-hall/",
   "website": "fundacionmapfre.org"
  },
+ "Gagosian (Davies Street)|London": {
+  "automatisch": true,
+  "uebersicht": "https://gagosian.com/exhibitions/2027/",
+  "website": "gagosian.com",
+  "website_automatisch": true
+ },
  "Gagosian (Grosvenor Hill)|London": {
   "automatisch": true,
   "uebersicht": "https://gagosian.com/exhibitions/",
+  "website": "gagosian.com",
+  "website_automatisch": true
+ },
+ "Gagosian (Le Bourget)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://gagosian.com/exhibitions/2026/",
   "website": "gagosian.com",
   "website_automatisch": true
  },
@@ -505,6 +547,18 @@
   "uebersicht": "https://gagosian.com/locations/anapiron-polemou-street-athens/",
   "website": "gagosian.com"
  },
+ "Gagosian Gstaad|Gstaad": {
+  "automatisch": true,
+  "uebersicht": "https://gagosian.com/exhibitions/2026/",
+  "website": "gagosian.com",
+  "website_automatisch": true
+ },
+ "Gagosian Rom|Rom": {
+  "automatisch": true,
+  "uebersicht": "https://gagosian.com/exhibitions/2026/",
+  "website": "gagosian.com",
+  "website_automatisch": true
+ },
  "Galerie Anita Beckers|Frankfurt am Main": {
   "uebersicht": "https://galerie-beckers.com/exhibitions/",
   "website": "galerie-beckers.com"
@@ -521,6 +575,12 @@
   "website": "berinson.de",
   "website_automatisch": true
  },
+ "Galerie Buchholz|Köln": {
+  "automatisch": true,
+  "uebersicht": "https://www.galeriebuchholz.de/exhibitions/",
+  "website": "galeriebuchholz.de",
+  "website_automatisch": true
+ },
  "Galerie Julian Sander|Köln": {
   "uebersicht": "https://galeriejuliansander.de/exhibitions/",
   "website": "galeriejuliansander.de"
@@ -528,6 +588,24 @@
  "Galerie Karsten Greve|Köln": {
   "uebersicht": "https://galerie-karsten-greve.com/en",
   "website": "galerie-karsten-greve.com"
+ },
+ "Galerie Karsten Greve|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://galerie-karsten-greve.com/en/exhibitions/detail/",
+  "website": "galerie-karsten-greve.com",
+  "website_automatisch": true
+ },
+ "Galerie Karsten Greve|St. Moritz": {
+  "automatisch": true,
+  "uebersicht": "https://galerie-karsten-greve.com/en/exhibitions/detail/",
+  "website": "galerie-karsten-greve.com",
+  "website_automatisch": true
+ },
+ "Galerie Klüser|München": {
+  "automatisch": true,
+  "uebersicht": "https://www.galerieklueser.com/en/program/",
+  "website": "galerieklueser.com",
+  "website_automatisch": true
  },
  "Galerie Max Hetzler (Bleibtreustraße)|Berlin": {
   "automatisch": true,
@@ -569,6 +647,12 @@
   "uebersicht": "https://www.templon.com/exhibitions/",
   "website": "templon.com"
  },
+ "Galerie Thomas Schulte|Berlin": {
+  "automatisch": true,
+  "uebersicht": "https://www.galeriethomasschulte.com/exhibitions/",
+  "website": "galeriethomasschulte.com",
+  "website_automatisch": true
+ },
  "Galerie Thomas Zander|Köln": {
   "uebersicht": "https://zandergalerie.com/exhibitions/",
   "website": "zandergalerie.com"
@@ -580,6 +664,30 @@
  "Galleria Borghese|Rom": {
   "uebersicht": "https://galleriaborghese.cultura.gov.it/en/mostre/passate/",
   "website": "galleriaborghese.cultura.gov.it"
+ },
+ "Galleria Continua (Les Moulins)|Boissy-le-Châtel": {
+  "automatisch": true,
+  "uebersicht": "https://www.galleriacontinua.com/exhibitions/",
+  "website": "galleriacontinua.com",
+  "website_automatisch": true
+ },
+ "Galleria Continua (Marais)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.galleriacontinua.com/exhibitions/",
+  "website": "galleriacontinua.com",
+  "website_automatisch": true
+ },
+ "Galleria Continua (Matignon)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.galleriacontinua.com/exhibitions/",
+  "website": "galleriacontinua.com",
+  "website_automatisch": true
+ },
+ "Galleria Continua|San Gimignano": {
+  "automatisch": true,
+  "uebersicht": "https://www.galleriacontinua.com/exhibitions/",
+  "website": "galleriacontinua.com",
+  "website_automatisch": true
  },
  "Galleria Nazionale d'Arte Moderna|Rom": {
   "uebersicht": "https://gnamc.cultura.gov.it/en/whats-on/",
@@ -600,7 +708,7 @@
  "Gemäldegalerie Alte Meister (Zwinger)|Dresden": {
   "automatisch": true,
   "uebersicht": "https://www.dresden.de/de/tourismus/sehen/kunstundkultur/ausstellungen/",
-  "website": "dresden.de",
+  "website": "gemaeldegalerie.skd.museum",
   "website_automatisch": true
  },
  "Gemäldegalerie|Berlin": {
@@ -640,6 +748,12 @@
   "website": "berlinerfestspiele.de",
   "website_automatisch": true
  },
+ "Gustav-Lübcke-Museum|Hamm": {
+  "automatisch": true,
+  "uebersicht": "https://museum-hamm.de/ausstellungen/aktuell/",
+  "website": "museum-hamm.de",
+  "website_automatisch": true
+ },
  "Göteborgs Konsthall (Slakthuset)|Göteborg": {
   "automatisch": true,
   "uebersicht": "https://goteborgskonsthall.se/",
@@ -676,6 +790,12 @@
   "uebersicht": "https://kunstmuseenkrefeld.de/en/Exhibitions",
   "website": "kunstmuseenkrefeld.de"
  },
+ "Haus Lange (Kunstmuseen Krefeld)|Krefeld": {
+  "automatisch": true,
+  "uebersicht": "https://kunstmuseenkrefeld.de/en/Exhibitions/2026/",
+  "website": "kunstmuseenkrefeld.de",
+  "website_automatisch": true
+ },
  "Haus am Kleistpark|Berlin": {
   "automatisch": true,
   "uebersicht": "https://www.hausamkleistpark.de/",
@@ -688,6 +808,12 @@
  "Haus der Kunst|München": {
   "uebersicht": "https://www.hausderkunst.de/en/whats-on/exhibitions",
   "website": "hausderkunst.de"
+ },
+ "Hauser & Wirth (Bahnhofstrasse)|Zürich": {
+  "automatisch": true,
+  "uebersicht": "https://www.hauserwirth.com/hauser-wirth-exhibitions/",
+  "website": "hauserwirth.com",
+  "website_automatisch": true
  },
  "Hauser & Wirth (Limmatstrasse)|Zürich": {
   "automatisch": true,
@@ -758,6 +884,12 @@
   "uebersicht": "https://www.iwalewahaus.uni-bayreuth.de/",
   "website": "iwalewahaus.uni-bayreuth.de"
  },
+ "Jahn und Jahn|München": {
+  "automatisch": true,
+  "uebersicht": "https://www.jahnundjahn.com/exhibitions/detail/",
+  "website": "jahnundjahn.com",
+  "website_automatisch": true
+ },
  "Jeu de Paume – Tours|Tours": {
   "uebersicht": "https://jeudepaume.org/en/whatson/?lieu=57",
   "website": "jeudepaume.org"
@@ -766,10 +898,22 @@
   "uebersicht": "https://jeudepaume.org/en/whatson/",
   "website": "jeudepaume.org"
  },
+ "Josef Albers Museum Quadrat|Bottrop": {
+  "automatisch": true,
+  "uebersicht": "https://quadrat.bottrop.de/ausstellungen/",
+  "website": "quadrat.bottrop.de",
+  "website_automatisch": true
+ },
  "Jüdisches Museum Frankfurt|Frankfurt am Main": {
   "automatisch": true,
   "uebersicht": "https://www.juedischesmuseum.de/",
   "website": "juedischesmuseum.de",
+  "website_automatisch": true
+ },
+ "Jüdisches Museum München|München": {
+  "automatisch": true,
+  "uebersicht": "https://www.juedisches-museum-muenchen.de/",
+  "website": "juedisches-museum-muenchen.de",
   "website_automatisch": true
  },
  "Jüdisches Museum Westfalen|Dorsten": {
@@ -854,6 +998,12 @@
   "website": "versicherungskammer-kulturstiftung.de",
   "website_automatisch": true
  },
+ "Kunstgebäude am Schlossplatz (Kunstmuseum Stuttgart)|Stuttgart": {
+  "automatisch": true,
+  "uebersicht": "https://www.kunstmuseum-stuttgart.de/sites/default/files/2026-04/",
+  "website": "kunstmuseum-stuttgart.de",
+  "website_automatisch": true
+ },
  "Kunstgebäude am Schlossplatz|Stuttgart": {
   "automatisch": true,
   "uebersicht": "https://www.staatsgalerie.de/",
@@ -868,6 +1018,12 @@
   "automatisch": true,
   "uebersicht": "https://www.kunsthal.nl/en/plan-your-visit/",
   "website": "kunsthal.nl",
+  "website_automatisch": true
+ },
+ "Kunsthalle Bielefeld|Bielefeld": {
+  "automatisch": true,
+  "uebersicht": "https://kunsthalle-bielefeld.de/en/exhibitions/",
+  "website": "kunsthalle-bielefeld.de",
   "website_automatisch": true
  },
  "Kunsthalle Bremen|Bremen": {
@@ -887,6 +1043,12 @@
   "automatisch": true,
   "uebersicht": "https://www.uni-erfurt.de/philosophische-fakultaet/seminare-professuren/medien-und-kommunikationswissenschaft/newsdetail/",
   "website": "kunstmuseen.erfurt.de",
+  "website_automatisch": true
+ },
+ "Kunsthalle Gießen|Gießen": {
+  "automatisch": true,
+  "uebersicht": "https://kunsthalle-giessen.de/wp-content/uploads/2026/01/",
+  "website": "kunsthalle-giessen.de",
   "website_automatisch": true
  },
  "Kunsthalle Jesuitenkirche|Aschaffenburg": {
@@ -914,6 +1076,12 @@
   "website": "nuernberg.de",
   "website_automatisch": true
  },
+ "Kunsthalle Osnabrück|Osnabrück": {
+  "automatisch": true,
+  "uebersicht": "https://kunsthalle.osnabrueck.de/en/programm/ausstellungen/",
+  "website": "kunsthalle.osnabrueck.de",
+  "website_automatisch": true
+ },
  "Kunsthalle Rostock|Rostock": {
   "uebersicht": "https://www.kunsthallerostock.de/de/ausstellungen/vorschau",
   "website": "kunsthallerostock.de"
@@ -937,6 +1105,12 @@
   "automatisch": true,
   "uebersicht": "https://museen.heilbronn.de/",
   "website": "museen.heilbronn.de",
+  "website_automatisch": true
+ },
+ "Kunsthalle Wilhelmshaven|Wilhelmshaven": {
+  "automatisch": true,
+  "uebersicht": "https://kunsthalle-wilhelmshaven.de/en/exhibitions/",
+  "website": "kunsthalle-wilhelmshaven.de",
   "website_automatisch": true
  },
  "Kunsthalle Würth|Schwäbisch Hall": {
@@ -988,6 +1162,12 @@
   "website": "kunstmuseumbern.ch",
   "website_automatisch": true
  },
+ "Kunstmuseum Bochum|Bochum": {
+  "automatisch": true,
+  "uebersicht": "https://www.kunstmuseumbochum.de/app/uploads/",
+  "website": "kunstmuseumbochum.de",
+  "website_automatisch": true
+ },
  "Kunstmuseum Bonn|Bonn": {
   "uebersicht": "https://www.kunstmuseum-bonn.de/de/ausstellungen/",
   "website": "kunstmuseum-bonn.de"
@@ -995,7 +1175,7 @@
  "Kunstmuseum Den Haag|Den Haag": {
   "automatisch": true,
   "uebersicht": "https://denhaag.com/nl/node/",
-  "website": "denhaag.com",
+  "website": "kunstmuseum.nl",
   "website_automatisch": true
  },
  "Kunstmuseum Heidenheim|Heidenheim": {
@@ -1018,6 +1198,12 @@
   "uebersicht": "https://www.kunstmuseumluzern.ch/en/upcoming/",
   "website": "kunstmuseumluzern.ch"
  },
+ "Kunstmuseum Marburg|Marburg": {
+  "automatisch": true,
+  "uebersicht": "https://www.uni-marburg.de/de/museum/aktuelles/nachrichten/",
+  "website": "uni-marburg.de",
+  "website_automatisch": true
+ },
  "Kunstmuseum Schloss Derneburg (Hall Art Foundation)|Holle-Derneburg": {
   "automatisch": true,
   "uebersicht": "https://hallartfoundation.org/kunstmuseum-schloss-derneburg/",
@@ -1032,6 +1218,12 @@
   "automatisch": true,
   "uebersicht": "https://www.kunstmuseum.de/en/exhibition/",
   "website": "kunstmuseum.de",
+  "website_automatisch": true
+ },
+ "Kunstmuseum im Marstall|Paderborn": {
+  "automatisch": true,
+  "uebersicht": "https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-der-staedtischen-museen-und-galerien.php.media/321260/",
+  "website": "paderborn.de",
   "website_automatisch": true
  },
  "Kunstpalais Erlangen|Erlangen": {
@@ -1053,6 +1245,12 @@
  "Kunstsammlungen am Theaterplatz|Chemnitz": {
   "uebersicht": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/",
   "website": "kunstsammlungen-chemnitz.de",
+  "website_automatisch": true
+ },
+ "Kunstverein Braunschweig|Braunschweig": {
+  "automatisch": true,
+  "uebersicht": "https://kunstvereinbraunschweig.de/en/exhibitions/",
+  "website": "kunstvereinbraunschweig.de",
   "website_automatisch": true
  },
  "Kunstwerk Sammlung Klein|Eberdingen-Nussdorf": {
@@ -1098,10 +1296,16 @@
   "website": "kunstmeile.at",
   "website_automatisch": true
  },
+ "Landeshaus (Kunsthalle zu Kiel zu Gast)|Kiel": {
+  "automatisch": true,
+  "uebersicht": "https://www.landtag.ltsh.de/export/sites/ltsh/aktuelles/veranstaltungen/zwischen-sammlung-und-sanierung/",
+  "website": "landtag.ltsh.de",
+  "website_automatisch": true
+ },
  "Landesmuseum Hannover|Hannover": {
   "automatisch": true,
   "uebersicht": "https://www.hannover.de/Veranstaltungskalender/Ausstellungen/Landesmuseum-Hannover/",
-  "website": "hannover.de",
+  "website": "landesmuseum-hannover.de",
   "website_automatisch": true
  },
  "Landesmuseum Kunst & Kultur (Schloss)|Oldenburg": {
@@ -1193,9 +1397,21 @@
   "website": "leica-camera.com",
   "website_automatisch": true
  },
+ "Leica Gallery Madrid|Madrid": {
+  "automatisch": true,
+  "uebersicht": "https://leica-camera.com/en-GB/event/",
+  "website": "leica-camera.com",
+  "website_automatisch": true
+ },
  "Leica Gallery Milano|Mailand": {
   "automatisch": true,
   "uebersicht": "https://leica-camera.com/de/",
+  "website": "leica-camera.com",
+  "website_automatisch": true
+ },
+ "Leica Gallery Paris|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://leica-camera.com/fr-FR/event/",
   "website": "leica-camera.com",
   "website_automatisch": true
  },
@@ -1244,6 +1460,12 @@
  "Liebieghaus Skulpturensammlung|Frankfurt am Main": {
   "uebersicht": "https://liebieghaus.de/en",
   "website": "liebieghaus.de",
+  "website_automatisch": true
+ },
+ "Lisson Gallery (Lisson Street)|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.lissongallery.com/exhibitions/",
+  "website": "lissongallery.com",
   "website_automatisch": true
  },
  "Louisiana Museum of Modern Art|Humlebæk/Kopenhagen": {
@@ -1342,6 +1564,12 @@
   "uebersicht": "https://www.momus.gr/en/museum/museum-contemporary-art",
   "website": "momus.gr"
  },
+ "MOMus – Museum of Modern Art (Sammlung Costakis)|Thessaloniki": {
+  "automatisch": true,
+  "uebersicht": "https://backend.momus.gr/en/exhibitions/",
+  "website": "backend.momus.gr",
+  "website_automatisch": true
+ },
  "MSK – Museum voor Schone Kunsten|Gent": {
   "uebersicht": "https://www.mskgent.be/programma/tentoonstellingen",
   "website": "mskgent.be"
@@ -1376,10 +1604,28 @@
   "uebersicht": "https://www.mart.tn.it/mostre-in-corso",
   "website": "mart.tn.it"
  },
+ "Massimo De Carlo|Mailand": {
+  "automatisch": true,
+  "uebersicht": "https://massimodecarlo.com/exhibitions/",
+  "website": "massimodecarlo.com",
+  "website_automatisch": true
+ },
  "Mauritshuis|Den Haag": {
   "automatisch": true,
   "uebersicht": "https://www.mauritshuis.nl/en/what-s-on/exhibitions/",
   "website": "mauritshuis.nl",
+  "website_automatisch": true
+ },
+ "Melas Martinos|Athen": {
+  "automatisch": true,
+  "uebersicht": "https://melasmartinos.com/",
+  "website": "melasmartinos.com",
+  "website_automatisch": true
+ },
+ "Mennour (rue du Pont de Lodi)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://mennour.com/exhibitions/",
+  "website": "mennour.com",
   "website_automatisch": true
  },
  "MoMu – Modemuseum Antwerpen|Antwerpen": {
@@ -1487,6 +1733,12 @@
   "uebersicht": "https://www.museum-giersch.de/",
   "website": "mggu.de"
  },
+ "Museum Gunzenhauser|Chemnitz": {
+  "automatisch": true,
+  "uebersicht": "https://www.kunstsammlungen-chemnitz.de/en/ausstellungen/",
+  "website": "kunstsammlungen-chemnitz.de",
+  "website_automatisch": true
+ },
  "Museum Haus Löwenberg|Gengenbach": {
   "uebersicht": "https://www.museum-haus-loewenberg.de/",
   "website": "museum-haus-loewenberg.de"
@@ -1559,6 +1811,12 @@
   "uebersicht": "https://museum-wiesbaden.de/ausstellungen",
   "website": "museum-wiesbaden.de"
  },
+ "Museum der Moderne Rupertinum|Salzburg": {
+  "automatisch": true,
+  "uebersicht": "https://www.museumdermoderne.at/en/exhibitions/detail/",
+  "website": "museumdermoderne.at",
+  "website_automatisch": true
+ },
  "Museum der Moderne Salzburg|Salzburg": {
   "uebersicht": "https://www.museumdermoderne.at/en/exhibitions/",
   "website": "museumdermoderne.at"
@@ -1608,6 +1866,12 @@
   "uebersicht": "https://museum-fuer-ostasiatische-kunst.de/Ausstellungen",
   "website": "museum-fuer-ostasiatische-kunst.de"
  },
+ "Museum für Photographie Braunschweig|Braunschweig": {
+  "automatisch": true,
+  "uebersicht": "https://www.photomuseum.de/en/index.php/project/",
+  "website": "photomuseum.de",
+  "website_automatisch": true
+ },
  "Museum für zeitgenössische Kunst Kreta|Rethymno": {
   "automatisch": true,
   "uebersicht": "https://cca.gr/",
@@ -1631,6 +1895,12 @@
  "Museum of Contemporary Art (Goulandris Foundation)|Andros": {
   "uebersicht": "https://goulandris.gr/en/exhibition/current",
   "website": "goulandris.gr"
+ },
+ "Museum of Urban and Contemporary Art (MUCA)|München": {
+  "automatisch": true,
+  "uebersicht": "https://www.muca.eu/en/exhibition/",
+  "website": "muca.eu",
+  "website_automatisch": true
  },
  "Musée Bonnard|Le Cannet": {
   "automatisch": true,
@@ -1922,6 +2192,12 @@
   "website": "deichtorhallen.de",
   "website_automatisch": true
  },
+ "Pace London|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.pacegallery.com/exhibitions/",
+  "website": "pacegallery.com",
+  "website_automatisch": true
+ },
  "Palais de Tokyo|Paris": {
   "automatisch": true,
   "uebersicht": "https://parisjetaime.com/evenement/",
@@ -1981,6 +2257,12 @@
   "uebersicht": "https://www.palazzoesposizioniroma.it/pagine/palazzo-esposizioni-roma-mostre-in-programma",
   "website": "palazzoesposizioniroma.it"
  },
+ "Panthéon (Centre Pompidou zu Gast)|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.centrepompidou.fr/en/offre-aux-professionnels/espace-presse/",
+  "website": "centrepompidou.fr",
+  "website_automatisch": true
+ },
  "Paula Modersohn-Becker Museum|Bremen": {
   "automatisch": true,
   "uebersicht": "https://www.museen-boettcherstrasse.de/ausstellungen/",
@@ -2017,7 +2299,7 @@
  "Pinakothek der Moderne (Architekturmuseum der TUM)|München": {
   "automatisch": true,
   "uebersicht": "https://www.architekturmuseum.de/en/",
-  "website": "architekturmuseum.de",
+  "website": "pinakothek-der-moderne.de",
   "website_automatisch": true
  },
  "Pinakothek der Moderne (Die Neue Sammlung)|München": {
@@ -2093,6 +2375,12 @@
   "website": "modernegalerie.org",
   "website_automatisch": true
  },
+ "Sadie Coles HQ (Bury Street)|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.sadiecoles.com/exhibitions/",
+  "website": "sadiecoles.com",
+  "website_automatisch": true
+ },
  "Sammlung Falckenberg (Deichtorhallen)|Hamburg": {
   "automatisch": true,
   "uebersicht": "https://www.deichtorhallen.de/en/",
@@ -2131,10 +2419,22 @@
   "uebersicht": "https://www.schirn.de/en/program/",
   "website": "schirn.de"
  },
+ "Schlesisches Museum zu Görlitz|Görlitz": {
+  "automatisch": true,
+  "uebersicht": "https://www.schlesisches-museum.de/en/exhibitions/exhibition-archive/",
+  "website": "schlesisches-museum.de",
+  "website_automatisch": true
+ },
  "Schloss Clervaux (Centre national de l'audiovisuel)|Clervaux": {
   "automatisch": true,
   "uebersicht": "https://steichencollections-cna.lu/deu/collections/",
   "website": "steichencollections-cna.lu",
+  "website_automatisch": true
+ },
+ "Schmuckmuseum Pforzheim|Pforzheim": {
+  "automatisch": true,
+  "uebersicht": "https://www.schmuckmuseum.de/en/exhibitions/upcoming-exhibitions/",
+  "website": "schmuckmuseum.de",
   "website_automatisch": true
  },
  "Scottish National Gallery (National)|Edinburgh": {
@@ -2158,6 +2458,12 @@
  "Serpentine North Gallery|London": {
   "uebersicht": "https://www.serpentinegalleries.org/whats-on/",
   "website": "serpentinegalleries.org"
+ },
+ "Serpentine South Gallery|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.serpentinegalleries.org/whats-on/",
+  "website": "serpentinegalleries.org",
+  "website_automatisch": true
  },
  "Situation Kunst (für Max Imdahl)|Bochum": {
   "uebersicht": "https://situation-kunst.de/ausstellungen/wechselausstellungen/",
@@ -2204,7 +2510,7 @@
  "Staatsbibliothek zu Berlin|Berlin": {
   "automatisch": true,
   "uebersicht": "https://staatsbibliothek-berlin.de/",
-  "website": "staatsbibliothek-berlin.de",
+  "website": "stabi-kulturwerk.de",
   "website_automatisch": true
  },
  "Staatsgalerie|Stuttgart": {
@@ -2230,6 +2536,12 @@
  "Stadtmuseum Schleswig|Schleswig": {
   "uebersicht": "https://www.stadtmuseum-schleswig.de/CMS_2015/aktuell/jahresprogramm",
   "website": "stadtmuseum-schleswig.de",
+  "website_automatisch": true
+ },
+ "Stadtmuseum Simeonstift|Trier": {
+  "automatisch": true,
+  "uebersicht": "https://museum-trier.de/startseite-english/",
+  "website": "museum-trier.de",
   "website_automatisch": true
  },
  "Stavros Niarchos Foundation Cultural Center|Athen": {
@@ -2261,10 +2573,22 @@
   "uebersicht": "https://www.staedelmuseum.de/de/ausstellungen-programm",
   "website": "staedelmuseum.de"
  },
+ "Städtische Galerie in der Reithalle|Paderborn": {
+  "automatisch": true,
+  "uebersicht": "https://www.paderborn.de/microsite/stadtmuseum/news/halbjahresprogramm-der-staedtischen-museen-und-galerien.php.media/321260/",
+  "website": "paderborn.de",
+  "website_automatisch": true
+ },
  "Städtische Kunstgalerie Chania|Chania": {
   "automatisch": true,
   "uebersicht": "https://www.emst.gr/en/exhibitions-en/",
   "website": "emst.gr",
+  "website_automatisch": true
+ },
+ "Städtische Wessenberg-Galerie|Konstanz": {
+  "automatisch": true,
+  "uebersicht": "https://www.rosgartenmuseum.de/wp-content/uploads/2026/02/",
+  "website": "rosgartenmuseum.de",
   "website_automatisch": true
  },
  "TOWER MMK|Frankfurt am Main": {
@@ -2287,6 +2611,12 @@
   "automatisch": true,
   "uebersicht": "https://www.tate.org.uk/whats-on/tate-modern/",
   "website": "tate.org.uk",
+  "website_automatisch": true
+ },
+ "Tchoban Foundation – Museum für Architekturzeichnung|Berlin": {
+  "automatisch": true,
+  "uebersicht": "https://tchoban-foundation.de/de/",
+  "website": "tchoban-foundation.de",
   "website_automatisch": true
  },
  "Teloglion Foundation of Arts|Thessaloniki": {
@@ -2372,6 +2702,12 @@
   "website": "vam.ac.uk",
   "website_automatisch": true
  },
+ "Valentin-Karlstadt-Musäum|München": {
+  "automatisch": true,
+  "uebersicht": "https://www.valentin-karlstadt-musaeum.de/",
+  "website": "valentin-karlstadt-musaeum.de",
+  "website_automatisch": true
+ },
  "Vallisaari, Esplanadi, HAM|Helsinki": {
   "automatisch": true,
   "uebersicht": "https://www.hel.fi/en/news/",
@@ -2398,6 +2734,12 @@
   "automatisch": true,
   "uebersicht": "https://emop-berlin.eu/",
   "website": "emop-berlin.eu",
+  "website_automatisch": true
+ },
+ "Victoria Miro|London": {
+  "automatisch": true,
+  "uebersicht": "https://www.victoria-miro.com/exhibitions/",
+  "website": "victoria-miro.com",
   "website_automatisch": true
  },
  "Villa Dessauer|Bamberg": {
@@ -2440,6 +2782,12 @@
  "White Cube (Mason's Yard)|London": {
   "automatisch": true,
   "uebersicht": "https://www.whitecube.com/locations/",
+  "website": "whitecube.com",
+  "website_automatisch": true
+ },
+ "White Cube Paris|Paris": {
+  "automatisch": true,
+  "uebersicht": "https://www.whitecube.com/gallery-exhibitions/",
   "website": "whitecube.com",
   "website_automatisch": true
  },
@@ -2502,6 +2850,12 @@
  "f³ – freiraum für fotografie|Berlin": {
   "uebersicht": "https://fhochdrei.org/ausstellungen/",
   "website": "fhochdrei.org"
+ },
+ "mpk Museum Pfalzgalerie Kaiserslautern|Kaiserslautern": {
+  "automatisch": true,
+  "uebersicht": "https://mpk.de/en/sonderausstellungen/",
+  "website": "mpk.de",
+  "website_automatisch": true
  },
  "mumok|Wien": {
   "automatisch": true,
